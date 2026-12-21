@@ -4,7 +4,10 @@
 
 **Can AI agents deliver research without a fatal flaw?**
 
-[Website](https://entropyorder.github.io/SSLE/) · [Tasks](tasks/) · [Contributing](CONTRIBUTING.md) · [Citation](#citation)
+[![Website](https://img.shields.io/badge/Website-entropyorder.github.io%2FSSLE-8C2D2D)](https://entropyorder.github.io/SSLE/)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-SSLE_Data-FFB020)](https://huggingface.co/datasets/Entrix-Lab/SSLE_Data)
+[![Tasks](https://img.shields.io/badge/Tasks-118%20commissions-333333)](tasks/)
+[![Contributing](https://img.shields.io/badge/Contributing-welcome-333333)](CONTRIBUTING.md)
 
 </div>
 
@@ -201,6 +204,7 @@ SSLE is a research data repository. Contributions that improve task quality, ver
 ## Links
 
 - **Website:** https://entropyorder.github.io/SSLE/
+- **Hugging Face:** https://huggingface.co/datasets/Entrix-Lab/SSLE_Data
 - **Repository:** https://github.com/Entropyorder/SSLE
 - **Issues:** https://github.com/Entropyorder/SSLE/issues
 - **Task directory:** [`tasks/`](tasks/)
