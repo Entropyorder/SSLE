@@ -810,7 +810,9 @@ body.menu-open { overflow: hidden; }
 }
 .resource-link:hover { transform: translateY(-2px); background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .resource-link img { height: 18px; width: auto; max-width: 42px; filter: brightness(0); }
+.resource-link .hf-logo { height: 32px; margin: -8px -4px -8px -6px; filter: none; }
 .resource-link:hover img { filter: brightness(0) invert(1); }
+.resource-link:hover .hf-logo { filter: none; }
 .link-tip {
   position: absolute;
   left: 50%;
