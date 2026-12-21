@@ -1,95 +1,42 @@
 (() => {
   "use strict";
 
+  document.documentElement.classList.add("js");
+
   const DATA = window.SSLE_DATA || {};
   const TASKS = window.SSLE_TASKS || [];
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+  const clamp = (value, min = 0, max = 1) => Math.max(min, Math.min(max, value));
 
   const stageColors = {};
   (DATA.stages || []).forEach((stage) => {
     stage.letters.forEach((letter) => { stageColors[letter] = stage.color; });
   });
 
-  const domainByLetter = {};
-  (DATA.domains || []).forEach((domain) => { domainByLetter[domain.letter] = domain; });
+  /* ---------- Menu overlay ---------- */
 
-  /* ---------- Composition overview ---------- */
-
-  const stageBar = document.getElementById("stage-bar");
-  const stageLegend = document.getElementById("stage-legend");
-  if (stageBar && DATA.stages) {
-    DATA.stages.forEach((stage) => {
-      const segment = document.createElement("span");
-      segment.style.width = `${(stage.count / DATA.stats.tasks) * 100}%`;
-      segment.style.background = stage.color;
-      segment.title = `${stage.name}: ${stage.count} tasks`;
-      stageBar.appendChild(segment);
-
-      const item = document.createElement("span");
-      item.className = "legend-item";
-      const dot = document.createElement("i");
-      dot.className = "legend-dot";
-      dot.style.background = stage.color;
-      item.append(dot, `${stage.name} · ${stage.count}`);
-      stageLegend.appendChild(item);
+  const menuBtn = $("#menu-toggle");
+  const overlay = $("#menu-overlay");
+  const setMenu = (open) => {
+    if (!menuBtn || !overlay) return;
+    overlay.classList.toggle("open", open);
+    overlay.setAttribute("aria-hidden", String(!open));
+    menuBtn.setAttribute("aria-expanded", String(open));
+    menuBtn.innerHTML = open ? `Close <span class="menu-plus">+</span>` : `Index <span class="menu-plus">+</span>`;
+    document.body.classList.toggle("menu-open", open);
+  };
+  if (menuBtn && overlay) {
+    menuBtn.addEventListener("click", () => setMenu(!overlay.classList.contains("open")));
+    $$("a", overlay).forEach((link) => link.addEventListener("click", () => setMenu(false)));
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") setMenu(false);
     });
   }
 
-  const compositionBody = document.getElementById("composition-tbody");
-  if (compositionBody && DATA.stages) {
-    DATA.stages.forEach((stage) => {
-      const stageRow = document.createElement("tr");
-      stageRow.className = "stage-row";
-      const stageCell = document.createElement("td");
-      stageCell.colSpan = 6;
-      stageCell.textContent = `${stage.name} — ${stage.letters.join(" · ")}`;
-      stageRow.appendChild(stageCell);
-      compositionBody.appendChild(stageRow);
+  /* ---------- Leaderboard ledger + results table ---------- */
 
-      DATA.domains
-        .filter((domain) => stage.letters.includes(domain.letter))
-        .forEach((domain) => {
-          const row = document.createElement("tr");
-          const letterCell = document.createElement("td");
-          const badge = document.createElement("span");
-          badge.className = "domain-letter";
-          badge.style.background = stage.color;
-          badge.textContent = domain.letter;
-          letterCell.appendChild(badge);
-
-          const nameCell = document.createElement("td");
-          nameCell.className = "domain-name";
-          nameCell.textContent = domain.name;
-
-          const rawCell = document.createElement("td");
-          rawCell.className = "domain-detail";
-          rawCell.textContent = domain.raw;
-
-          const deliverableCell = document.createElement("td");
-          deliverableCell.className = "domain-detail";
-          deliverableCell.textContent = domain.deliverable;
-
-          const tasksCell = document.createElement("td");
-          tasksCell.className = "num";
-          tasksCell.textContent = domain.tasks;
-
-          const itemsCell = document.createElement("td");
-          itemsCell.className = "num";
-          itemsCell.textContent = domain.items;
-
-          row.append(letterCell, nameCell, rawCell, deliverableCell, tasksCell, itemsCell);
-          compositionBody.appendChild(row);
-        });
-    });
-
-    const totalRow = document.createElement("tr");
-    totalRow.className = "table-total";
-    totalRow.innerHTML = `<td></td><td>Total</td><td colspan="2">Ten domains across four stages</td><td class="num">${DATA.stats.tasks}</td><td class="num">${DATA.stats.rubricItems.toLocaleString()} items</td>`;
-    compositionBody.appendChild(totalRow);
-  }
-
-  /* ---------- Leaderboard bars ---------- */
-
-  const leaderboardBars = document.getElementById("leaderboard-bars");
+  const leaderboardBars = $("#leaderboard-bars");
   if (leaderboardBars && DATA.leaderboard) {
     DATA.leaderboard.forEach((model) => {
       const row = document.createElement("div");
@@ -113,14 +60,14 @@
       normalTrack.appendChild(normalFill);
       pair.append(hardTrack, normalTrack);
 
-      const hardValue = document.createElement("div");
-      hardValue.className = "bar-value";
-      hardValue.textContent = model.rv.toFixed(1);
-      const normalValue = document.createElement("div");
-      normalValue.className = "bar-value";
-      normalValue.textContent = model.cc.toFixed(1);
+      const rvValue = document.createElement("div");
+      rvValue.className = "bar-value";
+      rvValue.textContent = model.rv.toFixed(1);
+      const ccValue = document.createElement("div");
+      ccValue.className = "bar-value";
+      ccValue.textContent = model.cc.toFixed(1);
 
-      row.append(label, pair, hardValue, normalValue);
+      row.append(label, pair, rvValue, ccValue);
       leaderboardBars.appendChild(row);
 
       requestAnimationFrame(() => {
@@ -130,31 +77,29 @@
     });
   }
 
-  /* ---------- Main results table ---------- */
-
-  const resultsBody = document.getElementById("results-tbody");
+  const resultsBody = $("#results-tbody");
   if (resultsBody && DATA.leaderboard) {
     DATA.leaderboard.forEach((row) => {
       const tr = document.createElement("tr");
       tr.innerHTML = `
         <td><span class="model-name">${row.model}</span></td>
-        <td class="score-cell"><strong>${row.rv.toFixed(1)}</strong><span class="ci">[${row.rvCi[0].toFixed(1)}, ${row.rvCi[1].toFixed(1)}]</span></td>
-        <td class="score-cell">${row.cc.toFixed(1)}<span class="ci">[${row.ccCi[0].toFixed(1)}, ${row.ccCi[1].toFixed(1)}]</span></td>
-        <td class="score-cell">${row.fp.toFixed(1)}%</td>
-        <td class="score-cell">${row.positive}/${DATA.stats.tasks}</td>
+        <td><strong>${row.rv.toFixed(1)}</strong><span class="ci">[${row.rvCi[0].toFixed(1)}, ${row.rvCi[1].toFixed(1)}]</span></td>
+        <td>${row.cc.toFixed(1)}<span class="ci">[${row.ccCi[0].toFixed(1)}, ${row.ccCi[1].toFixed(1)}]</span></td>
+        <td>${row.fp.toFixed(1)}%</td>
+        <td>${row.positive}/${DATA.stats.tasks}</td>
       `;
       resultsBody.appendChild(tr);
     });
   }
 
-  /* ---------- Task explorer ---------- */
+  /* ---------- Task archive ---------- */
 
-  const grid = document.getElementById("task-grid");
-  const filters = document.getElementById("task-filters");
-  const search = document.getElementById("task-search");
-  const count = document.getElementById("task-count");
-  const moreWrap = document.getElementById("task-more");
-  const moreBtn = document.getElementById("task-more-btn");
+  const grid = $("#task-grid");
+  const filters = $("#task-filters");
+  const search = $("#task-search");
+  const count = $("#task-count");
+  const moreWrap = $("#task-more");
+  const moreBtn = $("#task-more-btn");
 
   if (grid && filters && TASKS.length) {
     let activeDomain = "all";
@@ -162,6 +107,7 @@
     let limit = 18;
 
     const allButton = document.createElement("button");
+    allButton.type = "button";
     allButton.className = "filter-chip active";
     allButton.dataset.domain = "all";
     allButton.innerHTML = `All <span class="count">${TASKS.length}</span>`;
@@ -170,6 +116,7 @@
     (DATA.domains || []).forEach((domain) => {
       const n = TASKS.filter((task) => task.domain === domain.letter).length;
       const button = document.createElement("button");
+      button.type = "button";
       button.className = "filter-chip";
       button.dataset.domain = domain.letter;
       button.innerHTML = `${domain.letter} · ${domain.name} <span class="count">${n}</span>`;
@@ -188,7 +135,7 @@
           .some((value) => value.toLowerCase().includes(q));
       });
 
-      count.textContent = `${filtered.length} of ${TASKS.length} tasks`;
+      if (count) count.textContent = `${filtered.length} of ${TASKS.length} commissions`;
       const visible = filtered.slice(0, limit);
 
       visible.forEach((task) => {
@@ -197,13 +144,14 @@
         card.href = `https://github.com/Entropyorder/SSLE/tree/main/${task.path}`;
         card.target = "_blank";
         card.rel = "noreferrer";
+        card.style.setProperty("--tab", stageColors[task.domain] || "#8c2d2d");
 
         const top = document.createElement("div");
         top.className = "task-top";
         const domain = document.createElement("span");
         domain.className = "task-domain";
         const badge = document.createElement("b");
-        badge.style.background = stageColors[task.domain] || "#1f3a5f";
+        badge.style.background = stageColors[task.domain] || "#8c2d2d";
         badge.textContent = task.domain;
         domain.append(badge, `${task.domain_label} · ${task.stage}`);
         const arrow = document.createElement("span");
@@ -227,13 +175,13 @@
       if (!filtered.length) {
         const empty = document.createElement("div");
         empty.className = "task-empty";
-        empty.textContent = "No tasks match this filter.";
+        empty.textContent = "No commissions match this filter.";
         grid.appendChild(empty);
       }
 
       if (moreWrap && moreBtn) {
         moreWrap.hidden = filtered.length <= limit;
-        moreBtn.textContent = `Show more (${Math.max(0, filtered.length - limit)} remaining)`;
+        moreBtn.textContent = `Open more cards (${Math.max(0, filtered.length - limit)} remaining)`;
       }
     };
 
@@ -242,7 +190,7 @@
       if (!button) return;
       activeDomain = button.dataset.domain;
       limit = 18;
-      filters.querySelectorAll(".filter-chip").forEach((chip) => chip.classList.toggle("active", chip === button));
+      $$(".filter-chip", filters).forEach((chip) => chip.classList.toggle("active", chip === button));
       renderTasks();
     });
 
@@ -264,25 +212,107 @@
     renderTasks();
   }
 
-  /* ---------- Active section in sidebar ---------- */
+  /* ---------- Reveal on scroll ---------- */
 
-  const navLinks = Array.from(document.querySelectorAll(".nav-link"));
-  const sections = navLinks
-    .map((link) => document.querySelector(link.getAttribute("href")))
-    .filter(Boolean);
-
-  if ("IntersectionObserver" in window && sections.length) {
-    const observer = new IntersectionObserver(
+  const revealItems = $$(".reveal");
+  if ("IntersectionObserver" in window && revealItems.length) {
+    const revealObserver = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return;
-          navLinks.forEach((link) => {
-            link.classList.toggle("active", link.getAttribute("href") === `#${entry.target.id}`);
-          });
+          entry.target.classList.add("in");
+          revealObserver.unobserve(entry.target);
         });
       },
-      { rootMargin: "-18% 0px -70% 0px", threshold: 0 }
+      { rootMargin: "0px 0px -10% 0px", threshold: 0.08 }
     );
-    sections.forEach((section) => observer.observe(section));
+    revealItems.forEach((item) => revealObserver.observe(item));
+  } else {
+    revealItems.forEach((item) => item.classList.add("in"));
   }
+
+  /* ---------- Scroll-driven layers ---------- */
+
+  const progress = $("#progress-line");
+  const hero = $("#overview");
+  const heroArt = $(".hero-art");
+  const horizontalScene = $("#benchmark");
+  const horizontalTrack = $("#horizontal-track");
+  const horizontalBg = $(".horizontal-bg");
+  const horizontalCount = $("#horizontal-count");
+  const vetoWrap = $(".veto-sticky-wrap");
+  const vetoPin = $(".veto-pin");
+  const vetoArt = $(".veto-art");
+  const vetoCopy = $(".veto-copy");
+  const vetoTags = $(".veto-tags");
+  const diagHero = $(".diag-hero");
+  const diagBg = $(".diag-bg");
+  const desktopQuery = window.matchMedia("(min-width: 801px)");
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  let rafPending = false;
+  const updateScroll = () => {
+    rafPending = false;
+    const scrollY = window.scrollY || window.pageYOffset;
+    const vh = window.innerHeight;
+    const docHeight = document.documentElement.scrollHeight - vh;
+
+    if (progress) {
+      progress.style.width = `${clamp(scrollY / Math.max(docHeight, 1)) * 100}%`;
+    }
+
+    if (hero && heroArt && !reduceMotion.matches) {
+      const heroProgress = clamp(scrollY / Math.max(hero.offsetHeight, 1));
+      heroArt.style.setProperty("--hero-y", `${heroProgress * 130}px`);
+    }
+
+    const isDesktop = desktopQuery.matches;
+    if (horizontalScene && horizontalTrack) {
+      if (isDesktop) {
+        const top = horizontalScene.offsetTop;
+        const range = Math.max(horizontalScene.offsetHeight - vh, 1);
+        const p = clamp((scrollY - top) / range);
+        const max = Math.max(horizontalTrack.scrollWidth - window.innerWidth, 0);
+        horizontalTrack.style.transform = `translate3d(${-p * max}px, 0, 0)`;
+        if (horizontalBg) horizontalBg.style.setProperty("--h-bg-y", `${(p - 0.5) * -42}px`);
+        if (horizontalCount) {
+          const index = Math.min(4, Math.floor(p * 4.999));
+          horizontalCount.textContent = `0${index + 1} — 05`;
+        }
+      } else {
+        horizontalTrack.style.transform = "";
+        if (horizontalBg) horizontalBg.style.setProperty("--h-bg-y", "0px");
+        if (horizontalCount) horizontalCount.textContent = "01 — 05";
+      }
+    }
+
+    if (vetoWrap && vetoPin && isDesktop && !reduceMotion.matches) {
+      const top = vetoWrap.offsetTop;
+      const range = Math.max(vetoWrap.offsetHeight - vh, 1);
+      const p = clamp((scrollY - top) / range);
+      if (vetoArt) {
+        vetoArt.style.setProperty("--veto-x", `${(p - 0.5) * -48}px`);
+        vetoArt.style.setProperty("--veto-y", `${(p - 0.5) * -26}px`);
+      }
+      if (vetoCopy) vetoCopy.style.setProperty("--veto-copy-y", `${(p - 0.5) * -18}px`);
+      if (vetoTags) vetoTags.style.setProperty("--tag-y", `${(p - 0.5) * 24}px`);
+    }
+
+    if (diagHero && diagBg && !reduceMotion.matches) {
+      const rect = diagHero.getBoundingClientRect();
+      const p = clamp((vh - rect.top) / (vh + rect.height));
+      diagBg.style.setProperty("--diag-y", `${(p - 0.5) * -38}px`);
+    }
+  };
+
+  const onScroll = () => {
+    if (rafPending) return;
+    rafPending = true;
+    requestAnimationFrame(updateScroll);
+  };
+
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
+  if (desktopQuery.addEventListener) desktopQuery.addEventListener("change", onScroll);
+  updateScroll();
 })();

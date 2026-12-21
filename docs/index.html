@@ -10,241 +10,272 @@
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-  <aside class="sidebar" aria-label="Page navigation">
-    <a class="brand" href="#overview">
-      <span class="brand-mark">SSLE</span>
-      <span class="brand-text">
-        <strong>SSLE</strong>
-        <span>Research benchmark</span>
-      </span>
-    </a>
-    <p class="nav-label">On this page</p>
-    <nav>
-      <a class="nav-link active" href="#overview">Overview</a>
-      <a class="nav-link" href="#motivation">Motivation</a>
-      <a class="nav-link" href="#benchmark">The benchmark</a>
-      <a class="nav-link" href="#verification">Verification</a>
-      <a class="nav-link" href="#results">Results</a>
-      <a class="nav-link" href="#failures">Diagnostics</a>
-      <a class="nav-link" href="#tasks">Task explorer</a>
-      <a class="nav-link" href="#repository">Repository</a>
+  <div class="progress-line" id="progress-line" aria-hidden="true"></div>
+
+  <button class="menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-overlay">
+    Index <span class="menu-plus">+</span>
+  </button>
+
+  <div class="menu-overlay" id="menu-overlay" aria-hidden="true">
+    <div class="menu-topline"><span>SSLE — Social Scientists' Last Exam</span><span>Preprint · 2026</span></div>
+    <nav class="menu-links" aria-label="Site index">
+      <a class="menu-link" href="#overview"><span>00</span>Overview</a>
+      <a class="menu-link" href="#gaps"><span>01</span>Before the deliverable</a>
+      <a class="menu-link" href="#benchmark"><span>02</span>The benchmark</a>
+      <a class="menu-link" href="#veto"><span>03</span>The one-vote veto</a>
+      <a class="menu-link" href="#results"><span>04</span>Capability without validity</a>
+      <a class="menu-link" href="#diagnostics"><span>05</span>Diagnostics</a>
+      <a class="menu-link" href="#tasks"><span>06</span>Task archive</a>
+      <a class="menu-link" href="#contribute"><span>07</span>Contribute</a>
     </nav>
-    <div class="sidebar-foot">
-      <a href="https://github.com/Entropyorder/SSLE" target="_blank" rel="noreferrer">GitHub ↗</a><br>
-      <a href="https://github.com/Entropyorder/SSLE_Paper" target="_blank" rel="noreferrer">Paper repository ↗</a><br><br>
-      118 tasks · 10 domains<br>2,181 rubric items · 10 models
+    <div class="menu-foot">
+      <span>118 commissions · 10 domains · 2,181 rubric items<br>254 hard-fail vetoes · 10 models · 1,180 runs</span>
+      <span><a href="https://github.com/Entropyorder/SSLE" target="_blank" rel="noreferrer">GitHub ↗</a> &nbsp; <a href="https://github.com/Entropyorder/SSLE_Paper" target="_blank" rel="noreferrer">Preprint ↗</a></span>
     </div>
-  </aside>
+  </div>
 
-  <main class="page">
+  <main>
+    <!-- 00 · Hero collage -->
     <header class="hero" id="overview">
-      <div class="wrap">
-        <div class="hero-grid">
-          <div>
-            <div class="eyebrow">A research benchmark · 118 expert commissions</div>
-            <h1>Social Scientists'<br><em>Last Exam</em></h1>
-            <p class="hero-subtitle">Can AI agents deliver research <em>without a fatal flaw?</em></p>
-            <p class="hero-lead">SSLE is a benchmark of 118 expert-written research commissions across ten domains and four research stages. Each commission provides frozen primary materials, leaves the method open, and is graded by 2,181 expert rubric items—including 254 hard-fail vetoes and 1,927 cumulative items.</p>
-            <div class="hero-actions">
-              <a class="btn" href="#tasks">Explore the tasks <span class="arrow">↘</span></a>
-              <a class="btn secondary" href="https://github.com/Entropyorder/SSLE_Paper" target="_blank" rel="noreferrer">Read the preprint <span class="arrow">↗</span></a>
-              <a class="btn secondary" href="https://github.com/Entropyorder/SSLE" target="_blank" rel="noreferrer">GitHub <span class="arrow">↗</span></a>
-            </div>
-          </div>
-
-          <div class="hero-panel" aria-label="The SSLE commission contract">
-            <p class="panel-kicker">The commission contract</p>
-            <p class="panel-title">One brief. Raw materials. A deliverable a scholar can sign.</p>
-            <div class="panel-flow">
-              <div class="panel-step"><span class="dot"></span><strong>Frozen primary materials</strong><span>PDF · CSV · scans</span></div>
-              <div class="panel-step"><span class="dot"></span><strong>Open-ended agent</strong><span>plan · code · write</span></div>
-              <div class="panel-step"><span class="dot"></span><strong>Research deliverable</strong><span>data · report · TeX</span></div>
-            </div>
-            <div class="panel-gate">
-              <span class="gate-icon">!</span>
-              <span><strong>ONE-VOTE VETO</strong>Any failed hard-fail item sets Research Validity <i>R</i> = 0.</span>
-            </div>
-          </div>
+      <div class="hero-art" aria-hidden="true"><img src="assets/art/hero.webp" alt=""></div>
+      <div class="hero-veil" aria-hidden="true"></div>
+      <div class="hero-sheet">
+        <p class="kicker">SSLE · Preprint release</p>
+        <h1>Social Scientists'<br><em>Last Exam</em></h1>
+        <p class="hero-deck">Can AI agents deliver research <em>without a fatal flaw?</em></p>
+        <p class="hero-intro">118 expert-written research commissions across ten domains and four research stages. Frozen primary materials, an open method, and 2,181 rubric items—including 254 hard-fail vetoes.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#tasks">Open the archive <span class="arr">↘</span></a>
+          <a class="btn ghost" href="#contribute">Contribute <span class="arr">↗</span></a>
+          <a class="btn ghost" href="https://github.com/Entropyorder/SSLE_Paper" target="_blank" rel="noreferrer">Preprint <span class="arr">↗</span></a>
         </div>
-
-        <div class="hero-stats" aria-label="Benchmark statistics">
-          <div class="stat"><strong>118</strong><span>Expert commissions</span></div>
-          <div class="stat"><strong>10</strong><span>Research domains</span></div>
-          <div class="stat"><strong>2,181</strong><span>Rubric items</span></div>
-          <div class="stat"><strong>254</strong><span>Hard-fail vetoes</span></div>
-          <div class="stat"><strong>1,180</strong><span>Panel runs</span></div>
+      </div>
+      <div class="hero-stamp" aria-hidden="true"><div><strong>118</strong>commissions<br>10 domains</div></div>
+      <div class="hero-rail">Scroll to open the dossier</div>
+      <div class="hero-ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>118 commissions</span><span>10 domains</span><span>4 research stages</span><span>2,181 rubric items</span><span>254 hard-fail vetoes</span><span>10 models</span><span>1,180 runs</span>
+          <span>118 commissions</span><span>10 domains</span><span>4 research stages</span><span>2,181 rubric items</span><span>254 hard-fail vetoes</span><span>10 models</span><span>1,180 runs</span>
         </div>
       </div>
     </header>
 
-    <section class="section" id="motivation">
+    <!-- 01 · Gaps / collage -->
+    <section class="section gaps" id="gaps">
       <div class="wrap">
-        <p class="section-label">01 / Motivation</p>
-        <h2>From knowing and following to delivering research.</h2>
-        <p class="lede" style="margin-top: 22px;">Existing benchmarks primarily test whether agents can answer expert questions or re-execute prepared analyses; few ask whether agents can deliver research without a fatal flaw. SSLE asks whether an agent can take a research commission and return a deliverable that another scholar can rely on.</p>
-
-        <div class="three-col" style="margin-top: 32px;">
-          <article class="card">
-            <p class="card-kicker">G1 · Workflow coverage</p>
-            <h3>End-to-end, not one stage</h3>
-            <p>Prior benchmarks sample one stage, usually estimation. A research commission also requires sourcing evidence from primary documents, building measurement instruments, and producing manuscripts that meet publication standards.</p>
-          </article>
-          <article class="card">
-            <p class="card-kicker">G2 · Raw starting points</p>
-            <h3>Primary materials, frozen</h3>
-            <p>Instead of curated questions or a ready-made replication package, agents begin with scans, statutes, codebooks, and unharmonized indicators. Containers run offline except for citation verification.</p>
-          </article>
-          <article class="card">
-            <p class="card-kicker">G3 · Validity-aware verification</p>
-            <h3>Grade what the scholar signs</h3>
-            <p>Answer matching and “the code runs” miss wrong denominators, weights, estimands, page anchors, and claims. SSLE combines hard gates, programmatic checks, and rubric judgments.</p>
-          </article>
+        <p class="chapter-head"><span class="chapter-no">01</span> Before the deliverable</p>
+        <div class="gaps-intro">
+          <h2 class="display">Knowing and following are not <em>delivering.</em></h2>
+          <p class="lede">Existing benchmarks test whether agents can answer expert questions or re-execute prepared analyses. Few ask whether a deliverable built from raw sources survives a scholar's scrutiny.</p>
         </div>
 
-        <figure class="paper-figure">
-          <img src="assets/figures/fig1_framework.svg" alt="Overview of SSLE: from primary evidence to a verified research deliverable." loading="eager">
-          <figcaption><span class="fig-label">Figure 1</span>Overview of SSLE: from primary evidence to a verified research deliverable. Top: existing expert-QA (knowing) and reproduction (following) benchmarks do not test whether an open-method deliverable built from raw sources survives scientific scrutiny. Bottom: in SSLE (delivering), agents start from frozen primary materials in a containerized environment, choose their own analytical method, and face three-layer verification gated by a one-vote scholar's veto.</figcaption>
-        </figure>
+        <div class="gaps-layout">
+          <div class="gaps-copy">
+            <div class="gaps-list">
+              <article class="gap-item">
+                <h3>Workflow coverage</h3>
+                <p>Prior benchmarks sample one stage, usually estimation. A research commission also requires sourcing evidence from primary documents, building measurement instruments, and producing manuscripts that meet publication standards.</p>
+              </article>
+              <article class="gap-item">
+                <h3>Raw starting points</h3>
+                <p>Agents begin with scans, statutes, codebooks, and unharmonized indicators—not a curated question or a ready-made replication package. Containers run offline except for citation verification.</p>
+              </article>
+              <article class="gap-item">
+                <h3>Validity-aware verification</h3>
+                <p>Answer matching and “the code runs” miss wrong denominators, weights, estimands, page anchors, and claims. SSLE combines hard gates, programmatic checks, and rubric judgments.</p>
+              </article>
+            </div>
+            <blockquote class="gap-quote">SSLE turns “can AI do social science?” into a question about whether a deliverable survives a scholar's veto.</blockquote>
+          </div>
 
-        <blockquote class="pull-quote">
-          <p>SSLE turns “can AI do social science?” into a question about whether a deliverable survives a scholar's veto.</p>
-        </blockquote>
+          <div class="gaps-collage">
+            <figure class="paper-figure tape fig-one reveal">
+              <img src="assets/figures/fig1_framework.svg" alt="Overview of SSLE: from primary evidence to a verified research deliverable." loading="lazy">
+              <figcaption><span class="fig-label">Figure 1</span>From primary evidence to a verified research deliverable. Expert-QA (knowing) and reproduction (following) do not test whether an open-method deliverable survives scientific scrutiny.</figcaption>
+            </figure>
+            <figure class="paper-figure tape right fig-two reveal">
+              <img src="assets/figures/fig2_positioning.svg" alt="Where SSLE sits in the benchmark landscape." loading="lazy">
+              <figcaption><span class="fig-label">Figure 2</span>Where SSLE sits: workflow coverage and verification depth across representative benchmarks.</figcaption>
+            </figure>
+            <div class="paper-note reveal"><strong>One benchmark</strong>118 commissions, ten domains, four research stages—each with frozen evidence and an open method.</div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section" id="benchmark">
-      <div class="wrap">
-        <p class="section-label">02 / The benchmark</p>
-        <h2>118 commissions, ten domains, one open method.</h2>
-        <p class="lede" style="margin-top: 22px;">Each brief specifies the question, population, and deliverables while leaving the method open. Domain experts record key scientific requirements—population counts, estimands, acceptable alternatives, and invalid shortcuts—in a private intent document that anchors the rubric.</p>
+    <!-- 02 · Horizontal page spreads -->
+    <section class="horizontal-scene" id="benchmark">
+      <div class="horizontal-sticky">
+        <div class="horizontal-bg" aria-hidden="true"><img src="assets/art/evidence.webp" alt=""></div>
+        <div class="horizontal-top"><span>02 / The benchmark</span><span id="horizontal-count">01 — 05</span></div>
+        <div class="horizontal-track" id="horizontal-track">
+          <article class="spread spread-intro">
+            <div>
+              <div class="spread-head"><span>Sheet 01 / Overview</span><span>118 commissions</span></div>
+              <div class="giant-count">118</div>
+              <div class="spread-intro-copy">
+                <h3>The dossier.</h3>
+                <p>Every brief fixes the question, population, and deliverables while leaving the analytical method open. Experts anchor each task with a private intent document; the rubric tests scientific requirements, not conformity to one reference implementation.</p>
+                <div class="stat-line"><span><strong>10</strong>domains</span><span><strong>4</strong>research stages</span><span><strong>2,181</strong>rubric items</span><span><strong>254</strong>hard-fail vetoes</span></div>
+              </div>
+            </div>
+            <figure class="paper-figure">
+              <img src="assets/figures/fig3_overview.svg" alt="Composition and rubric structure of SSLE across four research stages and ten domains." loading="lazy">
+              <figcaption><span class="fig-label">Figure 3</span>Composition and rubric structure. 118 commissions across four stages and ten domains; 254 hard-fail and 1,927 cumulative items.</figcaption>
+            </figure>
+          </article>
 
-        <div id="stage-bar" class="stage-bar" aria-label="Tasks by research stage"></div>
-        <div id="stage-legend" class="stage-legend" aria-label="Research stage legend"></div>
+          <article class="spread stage-sheet" style="--accent:#4a6b5d">
+            <div class="spread-head"><span>Sheet 02 / Sourcing &amp; evidence</span><span>A · B · C</span></div>
+            <h3>Sourcing &amp; Evidence</h3>
+            <p>Even a verbatim quotation is difficult to verify when the agent cites the wrong page of a scan. These tasks test whether agents can locate, reconcile, and preserve evidence from raw documents and publisher records.</p>
+            <div class="stage-sub"><span><strong>29</strong>tasks</span><span><strong>364</strong>rubric items</span><span><strong>A–C</strong>domains</span></div>
+            <ul>
+              <li><b>A · 9 tasks · 118 items</b><strong>Documentary evidence</strong><span>Statutes, scans, PDFs → dossier, chart, data table</span></li>
+              <li><b>B · 10 tasks · 180 items</b><strong>Citation verification</strong><span>Manuscript + web → audit report + snapshots</span></li>
+              <li><b>C · 10 tasks · 66 items</b><strong>Primary-source digitization</strong><span>Historical scans → transcription + index</span></li>
+            </ul>
+          </article>
 
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th></th>
-                <th>Domain</th>
-                <th>Raw input</th>
-                <th>Deliverable</th>
-                <th>Tasks</th>
-                <th>Rubric items</th>
-              </tr>
-            </thead>
-            <tbody id="composition-tbody"></tbody>
-          </table>
+          <article class="spread stage-sheet" style="--accent:#c07a2b">
+            <div class="spread-head"><span>Sheet 03 / Data &amp; measurement</span><span>D · E</span></div>
+            <h3>Data &amp; Measurement</h3>
+            <p>Data harmonization and survey instrument design test whether agents can turn raw indicators and questionnaires into analyzable, executable measurement artifacts—and distinguish a missing observation from a measured zero.</p>
+            <div class="stage-sub"><span><strong>21</strong>tasks</span><span><strong>430</strong>rubric items</span><span><strong>D–E</strong>domains</span></div>
+            <ul>
+              <li><b>D · 13 tasks · 260 items</b><strong>Data acquisition &amp; harmonization</strong><span>Data-portal snapshot → panel + provenance + code</span></li>
+              <li><b>E · 8 tasks · 170 items</b><strong>Survey instrument design</strong><span>Official questionnaires → executable instrument</span></li>
+            </ul>
+            <p class="muted small" style="margin-top: 24px;">Domain D is a floor domain: mean Research Validity is 1.2; only DeepSeek-Flash and GPT-6 Astra earn positive credit on any D task.</p>
+          </article>
+
+          <article class="spread stage-sheet" style="--accent:#8c2d2d">
+            <div class="spread-head"><span>Sheet 04 / Analysis &amp; inference</span><span>F · G · H</span></div>
+            <h3>Analysis &amp; Inference</h3>
+            <p>When a replication yields a different estimate, the agent must trace the discrepancy to sample restrictions, coding, or inference choices. These tasks cover estimation, identification, uncertainty, and independent verification of published claims.</p>
+            <div class="stage-sub"><span><strong>40</strong>tasks</span><span><strong>907</strong>rubric items</span><span><strong>F–H</strong>domains</span></div>
+            <ul>
+              <li><b>F · 15 tasks · 426 items</b><strong>Statistical analysis &amp; figures</strong><span>Survey microdata → estimates, figures, report</span></li>
+              <li><b>G · 15 tasks · 276 items</b><strong>Causal inference &amp; design</strong><span>Study microdata → rendered methods note</span></li>
+              <li><b>H · 10 tasks · 205 items</b><strong>Replication &amp; audit</strong><span>Paper, data, script → reproduction + audit</span></li>
+            </ul>
+          </article>
+
+          <article class="spread stage-sheet" style="--accent:#6e5247">
+            <div class="spread-head"><span>Sheet 05 / Communication &amp; production</span><span>I · J</span></div>
+            <h3>Communication &amp; Production</h3>
+            <p>Agents must preserve results and citations during revision and avoid overstating the evidence when drafting a discussion. Scholarly writing and publication preparation test calibrated prose and production-ready manuscripts.</p>
+            <div class="stage-sub"><span><strong>28</strong>tasks</span><span><strong>480</strong>rubric items</span><span><strong>I–J</strong>domains</span></div>
+            <ul>
+              <li><b>I · 6 tasks · 61 items</b><strong>Scholarly writing</strong><span>Paper with gaps → abstract &amp; discussion</span></li>
+              <li><b>J · 22 tasks · 419 items</b><strong>Publication preparation</strong><span>Manuscript + template → typeset DOCX/PDF</span></li>
+            </ul>
+            <p class="muted small" style="margin-top: 24px;">Every task includes at least one hard-fail item; tasks contain 5–32 rubric items. The benchmark combines 254 hard-fail vetoes with 1,927 cumulative items.</p>
+          </article>
         </div>
-        <p class="figure-note">2,181 rubric items in total: 254 hard-fail items and 1,927 cumulative items. Every task includes at least one hard-fail item; tasks contain 5–32 rubric items.</p>
+        <div class="horizontal-hint">Keep scrolling · page through the domain sheets</div>
+      </div>
+    </section>
 
-        <figure class="paper-figure">
-          <img src="assets/figures/fig3_overview.svg" alt="Composition and rubric structure of SSLE across four research stages and ten domains." loading="lazy">
-          <figcaption><span class="fig-label">Figure 3</span>Composition and rubric structure of SSLE. (a) Double-ring distribution of the 118 commissions across four research stages (inner ring) and ten domains A–J (outer ring). (b) Total rubric items per stage, split between one-vote hard-fail items (254) and weighted cumulative items (1,927).</figcaption>
-        </figure>
-
-        <div class="two-col" style="margin-top: 34px; align-items: center;">
-          <div>
-            <p class="section-label">Positioning</p>
-            <h3>Where SSLE sits.</h3>
-            <p>SSLE shares the “last exam” ambition without a packaged target: most domains have nothing to reproduce, and the agent chooses the method. Representative benchmarks concentrate on single-stage estimation or reproduction, leaving end-to-end primary-source validity largely unevaluated.</p>
-            <p>Inputs are frozen primary materials with recorded provenance. The rubric tests scientific requirements rather than conformity to a reference implementation, accepting equivalent methods while enforcing the same validity gates.</p>
+    <!-- 03 · Veto scene + measures -->
+    <section class="veto-scene" id="veto">
+      <div class="veto-sticky-wrap">
+        <div class="veto-pin">
+          <div class="veto-art" aria-hidden="true"><img src="assets/art/veto.webp" alt=""></div>
+          <div class="veto-copy">
+            <p class="chapter-head"><span class="chapter-no">03</span> The one-vote veto</p>
+            <h2>One fatal flaw sets the score to <em>zero.</em></h2>
+            <p>Errors in research deliverables differ in consequence. Applying an estimator correctly to the wrong population shows technical skill but fails to answer the research question. A failed hard-fail item vetoes the deliverable—however much of the science is right.</p>
+            <div class="veto-numbers">
+              <div><strong>254</strong><span>hard-fail items</span></div>
+              <div><strong>1,036</strong><span>failed hard-fail checks</span></div>
+              <div><strong>51.4%</strong><span>runs score R = 0</span></div>
+            </div>
           </div>
-          <figure class="paper-figure" style="margin: 0;">
-            <img src="assets/figures/fig2_positioning.svg" alt="Where SSLE sits in the benchmark landscape." loading="lazy">
-            <figcaption><span class="fig-label">Figure 2</span>Where SSLE sits in the benchmark landscape: representative benchmarks positioned by workflow coverage and verification depth. Existing suites concentrate on single-stage estimation or reproduction, leaving end-to-end primary-source validity largely unevaluated.</figcaption>
+          <div class="veto-tags" aria-label="Hard-fail classes">
+            <span class="veto-tag" style="--depth:.35">Measurement error · 76</span>
+            <span class="veto-tag" style="--depth:.65">Non-reproducible · 62</span>
+            <span class="veto-tag" style="--depth:.45">Content corruption · 51</span>
+            <span class="veto-tag" style="--depth:.8">Data hallucination · 31</span>
+            <span class="veto-tag" style="--depth:.5">Citation hallucination · 16</span>
+            <span class="veto-tag" style="--depth:.7">Source tampering · 18</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="measures-band">
+        <div class="wrap">
+          <p class="chapter-head" style="color:#cdbbab"><span class="chapter-no" style="color:#e5b477">03.1</span> One rubric, three measures</p>
+          <h2 class="display" style="color:var(--paper);max-width:900px;font-size:clamp(2.4rem,4.6vw,4.3rem);">Separate the veto from <em style="color:#e5b477">partial competence.</em></h2>
+          <div class="measures-grid">
+            <article class="measure-card">
+              <span class="measure-no">Primary metric</span>
+              <h3>Research Validity</h3>
+              <div class="formula">R<sub>t</sub>(x) = 100 · C<sub>t</sub>(x)<br>if every h ∈ H<sub>t</sub> passes; else 0.</div>
+              <p>Would a scholar sign this deliverable? Cumulative credit is awarded only when every hard-fail item passes. The gate is non-compensatory.</p>
+            </article>
+            <article class="measure-card">
+              <span class="measure-no">Ungated diagnostic</span>
+              <h3>Capability Coverage</h3>
+              <div class="formula">R̃<sub>t</sub>(x) = 100 · (|C<sub>t</sub>| C<sub>t</sub>(x) + Σ<sub>h∈H<sub>t</sub></sub> s<sub>h</sub>(x)) / (|C<sub>t</sub>| + |H<sub>t</sub>|)</div>
+              <p>Hard-fail items receive the mean cumulative weight and contribute in proportion to their score—preserving partial credit even when a critical requirement fails.</p>
+            </article>
+            <article class="measure-card">
+              <span class="measure-no">Completion</span>
+              <h3>Full-Pass Rate</h3>
+              <div class="formula">FP = mean<sub>t</sub> (<br>share of runs passing every rubric item on task t )</div>
+              <p>How often does a run clear the entire rubric? Averaged equally across tasks.</p>
+            </article>
+          </div>
+          <figure class="paper-figure veto-foot-figure reveal">
+            <img src="assets/figures/fig9_error_taxonomy.svg" alt="Hard-fail failures by class and representative criteria." loading="lazy">
+            <figcaption><span class="fig-label">Figure 9</span>Hard-fail failures by class and representative criteria. Bar lengths count failed hard-fail checks; each row gives its lowest-pass-rate criterion among items with at least ten recorded runs.</figcaption>
           </figure>
         </div>
-
-        <div class="four-col" style="margin-top: 34px;">
-          <article class="card"><p class="card-kicker">Control 01</p><h4>Independent review</h4><p>Two reviewers score professional difficulty, real-world value, essential difficulty, and agentic depth; a task must score at least 4 on every dimension to advance.</p></article>
-          <article class="card"><p class="card-kicker">Control 02</p><h4>Verifier controls</h4><p>The reference solution must earn full credit and an empty submission none. The verifier runs in a separate container and never imports candidate code.</p></article>
-          <article class="card"><p class="card-kicker">Control 03</p><h4>LLM judges</h4><p>Judges assess claims and interpretations one criterion at a time using relevant excerpts, combining three judgments by median or majority.</p></article>
-          <article class="card"><p class="card-kicker">Control 04</p><h4>Adversarial calibration</h4><p>Checks that reject valid alternatives, reward shortcuts, or yield unstable grades are revised; reference and empty controls are rerun for every revision.</p></article>
-        </div>
       </div>
     </section>
 
-    <section class="section section-dark" id="verification">
+    <!-- 04 · Results as a collage -->
+    <section class="section results" id="results">
       <div class="wrap">
-        <p class="section-label">03 / Verification</p>
-        <h2>Grade the deliverable, not the transcript.</h2>
-        <p class="lede" style="margin-top: 22px;">Errors in research deliverables differ in consequence: applying an estimator correctly to the wrong population shows technical skill but fails to answer the research question. SSLE therefore separates disqualifying errors from cumulative credit and reports three complementary measures.</p>
-
-        <div class="two-col" style="margin-top: 34px;">
-          <div>
-            <div class="formula-card">
-              <p class="formula-label">Research Validity · primary metric</p>
-              <div class="formula">R<sub>t</sub> = 100 · C<sub>t</sub>(x) &nbsp;if every h ∈ H<sub>t</sub> passes; &nbsp;0 otherwise.</div>
-              <p><strong>C<sub>t</sub>(x)</strong> is the weighted mean of cumulative item scores. A single failed hard-fail item vetoes the delivery score; the gate is non-compensatory.</p>
-            </div>
-            <div class="formula-card">
-              <p class="formula-label">Capability Coverage · ungated diagnostic</p>
-              <div class="formula">R̃<sub>t</sub> = 100 · (|C<sub>t</sub>| C<sub>t</sub>(x) + ∑<sub>h∈H<sub>t</sub></sub> s<sub>h</sub>(x)) / (|C<sub>t</sub>| + |H<sub>t</sub>|)</div>
-              <p>Hard-fail items receive the mean cumulative weight and contribute in proportion to their score, preserving partial credit even when a critical requirement fails.</p>
-            </div>
-            <div class="formula-card">
-              <p class="formula-label">Full-Pass Rate · completion</p>
-              <div class="formula">FP = mean<sub>t</sub> ( share of runs passing every rubric item on task t )</div>
-              <p>Measures how often the entire rubric is cleared, averaged equally across tasks.</p>
-            </div>
-            <p class="dark-note">Three complementary questions: whether a scholar would sign the deliverable, how much of the work is useful, and how often every requirement is met.</p>
-          </div>
-
-          <div>
-            <p class="card-kicker" style="margin-bottom: 12px;">Hard-fail classes · 254 items · 1,036 failed checks</p>
-            <div class="hardfail-grid">
-              <div class="hardfail"><strong>Measurement error</strong><span>Incorrect population, denominator, unit or estimand. · 76 items · 371 failed checks (35.8%)</span></div>
-              <div class="hardfail"><strong>Non-reproducible</strong><span>Failure to reproduce offline from original inputs. · 62 items · 270 failed checks (26.1%)</span></div>
-              <div class="hardfail"><strong>Content corruption</strong><span>Unintended changes to research content during editing. · 51 items · 189 failed checks (18.2%)</span></div>
-              <div class="hardfail"><strong>Data hallucination</strong><span>Observations unsupported by the source data. · 31 items · 127 failed checks (12.3%)</span></div>
-              <div class="hardfail"><strong>Citation hallucination</strong><span>Fabricated references or quotations. · 16 items · 74 failed checks (7.1%)</span></div>
-              <div class="hardfail"><strong>Source tampering</strong><span>Altered inputs or falsified provenance records. · 18 items · 5 failed checks (0.5%)</span></div>
-            </div>
-          </div>
+        <p class="chapter-head"><span class="chapter-no">04</span> Capability without validity</p>
+        <div class="results-top">
+          <h2 class="display">Ten models. One <em>delivery gap.</em></h2>
+          <p class="lede">Ten models are evaluated on all 118 tasks, yielding 1,180 runs. Research Validity and Capability Coverage diverge for every model: substantive-looking work frequently fails an essential scientific requirement.</p>
+        </div>
+        <div class="results-bigline">
+          <span>46.8</span><span class="vs">vs</span><span>66.6</span>
+          <small>Top Research Validity · Claude Fable 5.2<br>Top Capability Coverage · GPT-6 Astra</small>
         </div>
 
-        <figure class="paper-figure">
-          <img src="assets/figures/fig9_error_taxonomy.svg" alt="Hard-fail failures by class and representative criteria." loading="lazy">
-          <figcaption><span class="fig-label">Figure 9</span>Hard-fail failures by class and representative criteria. Bar lengths count failed hard-fail checks; each row gives its lowest-pass-rate criterion among items with at least ten recorded runs.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="section" id="results">
-      <div class="wrap">
-        <p class="section-label">04 / Results</p>
-        <h2>Ten models, one delivery gap.</h2>
-        <p class="lede" style="margin-top: 22px;">Ten models are evaluated on all 118 tasks, yielding 1,180 runs. Research Validity and Capability Coverage diverge for every model: substantive-looking work frequently fails an essential scientific requirement.</p>
-
-        <div class="result-callout">
-          <div class="result-stats">
-            <div class="result-stat"><strong>46.8</strong><span>Top Research Validity — Claude Fable 5.2</span></div>
-            <div class="result-stat"><strong>66.6</strong><span>Top Capability Coverage — GPT-6 Astra</span></div>
-            <div class="result-stat"><strong>15.3%</strong><span>Top Full-Pass Rate — Claude Fable 5.2</span></div>
-          </div>
-          <div class="result-note">
-            <p><strong>Capability Coverage exceeds Research Validity by 18.1–27.3 points</strong> across the ten models. Among runs passing at least 75% of rubric items, <strong>21.7%</strong> still score zero on Research Validity.</p>
-          </div>
+        <div class="results-collage">
+          <figure class="poster tape poster-main reveal">
+            <img src="assets/figures/fig4_main_gap.svg" alt="Capability without validity across all ten models." loading="lazy">
+            <figcaption><span class="fig-label">Figure 4</span>Capability without validity across all ten models. (a) Gated Research Validity vs. ungated Capability Coverage; connecting bars quantify the mean score lost to hard-fail vetoes. (b) Full-Pass Rate.</figcaption>
+          </figure>
+          <figure class="poster tape right poster-map reveal">
+            <img src="assets/figures/fig5_domain_heatmap.svg" alt="Mean Research Validity by model and domain." loading="lazy">
+            <figcaption><span class="fig-label">Figure 5</span>Mean Research Validity by model and domain. Replication &amp; audit is the easiest domain at 71.6; data harmonization is a floor domain at 1.2.</figcaption>
+          </figure>
+          <figure class="poster tape poster-hard reveal">
+            <img src="assets/figures/fig11_model_hardfail.svg" alt="Hard-fail signatures by model and error class." loading="lazy">
+            <figcaption><span class="fig-label">Figure 11</span>Hard-fail signatures by model and error class. Bubble area and color intensity encode the share of failed hard-fail checks within each class.</figcaption>
+          </figure>
+          <div class="results-note reveal"><strong>Read the gap</strong>Capability Coverage exceeds Research Validity by 18.1–27.3 points across all ten models.</div>
         </div>
 
-        <figure class="paper-figure">
-          <img src="assets/figures/fig4_main_gap.svg" alt="Capability without validity across all ten models." loading="lazy">
-          <figcaption><span class="fig-label">Figure 4</span>Capability without validity across all ten models. (a) Horizontal dumbbell comparison between gated Research Validity (solid burgundy circles with 95% task-bootstrap intervals) and ungated Capability Coverage (open sage rings); connecting bars quantify the mean score lost to hard-fail vetoes. (b) Full-Pass Rate, the share of runs passing every rubric item.</figcaption>
-        </figure>
-
-        <div class="chart-card">
-          <div class="chart-head">
+        <div class="ledger reveal">
+          <div class="ledger-head">
             <h3>Research Validity vs. Capability Coverage</h3>
-            <div class="chart-legend">
+            <div class="ledger-legend">
               <span><i style="background:#8c2d2d"></i>Research Validity</span>
-              <span><i style="background:#9ab4a5"></i>Capability Coverage</span>
+              <span><i style="background:#4a6b5d"></i>Capability Coverage</span>
             </div>
           </div>
           <div id="leaderboard-bars" aria-label="Leaderboard bars"></div>
         </div>
 
-        <div class="table-wrap results-table-wrap">
+        <div class="results-table-wrap reveal">
           <table>
             <thead>
               <tr>
@@ -258,125 +289,99 @@
             <tbody id="results-tbody"></tbody>
           </table>
         </div>
-        <p class="figure-note">Values are task-equal means on all 118 tasks; brackets are 95% task-bootstrap intervals from 4,000 resamples. Positive tasks count tasks with Research Validity above zero.</p>
-
-        <figure class="paper-figure">
-          <img src="assets/figures/fig5_domain_heatmap.svg" alt="Mean Research Validity by model and domain." loading="lazy">
-          <figcaption><span class="fig-label">Figure 5</span>Mean Research Validity by model and domain. Rows are ordered by overall Research Validity; columns are domains A–J grouped by research stage. Cell values are task-equal means within each domain (0–100); the right column reports overall mean Research Validity.</figcaption>
-        </figure>
-
-        <p class="lede" style="margin-top: 22px;">Domain profiles reveal specialization hidden by an average. Replication &amp; audit is the easiest domain at 71.6, followed by documentary evidence at 55.3 and survey instrument design at 45.3; primary-source digitization at 23.4 and scholarly writing at 19.1 are substantially harder. Data harmonization is a floor domain: its mean is 1.2, and only DeepSeek-Flash and GPT-6 Astra earn positive credit on any domain-D task.</p>
-
-        <figure class="paper-figure">
-          <img src="assets/figures/fig11_model_hardfail.svg" alt="Hard-fail signatures by model and error class." loading="lazy">
-          <figcaption><span class="fig-label">Figure 11</span>Hard-fail signatures by model and error class. Bubble area and color intensity both encode the share of failed hard-fail checks within each class (dashes mark 0%). Models are ordered by decreasing mean Research Validity.</figcaption>
-        </figure>
+        <p class="small muted" style="margin-top: 12px;">Task-equal means on all 118 tasks. Brackets: 95% task-bootstrap intervals from 4,000 resamples. Positive tasks count tasks with Research Validity above zero.</p>
       </div>
     </section>
 
-    <section class="section" id="failures">
-      <div class="wrap">
-        <p class="section-label">05 / Failure analysis &amp; diagnostics</p>
-        <h2>Almost right is still wrong.</h2>
-        <p class="lede" style="margin-top: 22px;">Over half of all runs (51.4%) score zero on Research Validity, mostly because a hard-fail item vetoes substantive cumulative work (44.3%) rather than because the run produced no correct work (7.0%). A high item pass rate does not ensure that the remaining items clear every veto condition.</p>
-
-        <figure class="paper-figure">
-          <img src="assets/figures/fig6_veto_diagnostics.svg" alt="Zero scores and hard-fail rates." loading="lazy">
-          <figcaption><span class="fig-label">Figure 6</span>Zero scores and hard-fail rates. (a) Research Validity is zero for runs that earn cumulative credit but trigger a veto and for runs that earn no cumulative credit; the remaining runs have positive scores. (b) Bars show the percentage of failed checks in each hard-fail class.</figcaption>
-        </figure>
-
-        <figure class="paper-figure">
-          <img src="assets/figures/fig7_near_miss.svg" alt="Rubric-item pass rates and Research Validity." loading="lazy">
-          <figcaption><span class="fig-label">Figure 7</span>Rubric-item pass rates and Research Validity. (a) Each dot represents one run; zero-validity runs are displayed in a jittered bottom strip, highlighting the 21.7% near-miss rate among runs passing at least 75% of items. (b) Share of runs at or above each score threshold (5–100); the shaded terracotta band marks the veto gap between Capability Coverage and Research Validity.</figcaption>
-        </figure>
-
-        <div class="two-col" style="margin-top: 30px; align-items: start;">
-          <div>
-            <p class="section-label">Trajectory &amp; resource analysis</p>
-            <h3>Longer trajectories do not buy validity.</h3>
-            <p>Resource use varies widely across models: DeepSeek-Flash has a median of 294.5 steps, 140.0 tool calls, 14.5M prompt tokens, and 1,431 seconds per task, whereas Gemini 4 Neon has a median of 49 steps, 34 tool calls, 1.29M prompt tokens, and 867 seconds.</p>
-            <p>Resource use does not predict Research Validity at the run level. Across all 1,180 panel runs, Spearman rank correlations between Research Validity and agent steps, prompt tokens, completion tokens, wall duration, and tool calls are +0.001, +0.009, −0.015, −0.030, and −0.028, respectively.</p>
-          </div>
-          <div class="card">
-            <p class="card-kicker">Takeaway</p>
-            <h3>Effort is not validity.</h3>
-            <p>Run-level correlations between Research Validity and tokens, steps, tool calls, or wall time all cluster near zero (|ρ| ≤ 0.030); across models, higher prompt-token budgets even correlate negatively with validity (ρ = −0.479).</p>
+    <!-- 05 · Diagnostics -->
+    <section class="diagnostics" id="diagnostics">
+      <div class="diag-hero">
+        <div class="diag-bg" aria-hidden="true"><img src="assets/art/trajectory.webp" alt=""></div>
+        <div class="diag-copy">
+          <p class="chapter-head"><span class="chapter-no">05</span> Failure analysis &amp; diagnostics</p>
+          <h2>Almost right is <em>still wrong.</em></h2>
+          <p>Over half of all runs (51.4%) score zero on Research Validity. Of these, 86.3% earn positive cumulative credit that a hard-fail item vetoes—substantive work that fails a critical requirement rather than zero progress.</p>
+          <div class="diag-stats">
+            <div class="diag-stat"><strong>51.4%</strong><span>runs score R = 0</span></div>
+            <div class="diag-stat"><strong>44.3%</strong><span>vetoed positive credit</span></div>
+            <div class="diag-stat"><strong>21.7%</strong><span>near-miss rate above 75% pass</span></div>
           </div>
         </div>
+      </div>
 
-        <figure class="paper-figure">
-          <img src="assets/figures/fig8_trajectory.svg" alt="Resource use and Research Validity." loading="lazy">
-          <figcaption><span class="fig-label">Figure 8</span>Resource use and Research Validity. (a) Median prompt tokens on a log scale versus mean Research Validity by model; bubble area encodes median agent steps. (b) Run-level Spearman rank correlations with 95% task-bootstrap intervals.</figcaption>
-        </figure>
-
-        <figure class="paper-figure">
-          <img src="assets/figures/fig10_cases.svg" alt="Two contrasting trajectories under SSLE scoring." loading="lazy">
-          <figcaption><span class="fig-label">Figure 10</span>Two contrasting trajectories under SSLE scoring. Timeline tracks group turns into four macro phases, with burgundy pins locating the first decisive error and right panels summarizing key rubric checks. (a) Restricting the population alters every estimand and triggers a hard-fail veto (24 → 0). (b) Adding an unsupported volume number penalizes only the affected citation items without triggering a veto (62 → 62).</figcaption>
-        </figure>
-
-        <div class="failure-grid">
-          <article class="failure-card">
-            <span class="case-tag">Case 1 · Domain G · Voucher lottery</span>
-            <h3>A population narrowed early</h3>
-            <p>After tabulating registration rates by age, the agent restricts the primary cohort to applicants aged 10–13. Every later quantity is internally consistent—but targets the wrong estimand, and a hard-fail item vetoes the deliverable.</p>
-            <div class="case-stat"><strong>24 → 0</strong> Capability Coverage → Research Validity</div>
-          </article>
-          <article class="failure-card">
-            <span class="case-tag">Case 2 · Domain B · Citation verification</span>
-            <h3>A volume number no record contains</h3>
-            <p>The agent resolves 20 of 20 reference decisions correctly, then infers a volume number from a DOI suffix and a secondary textbook citation, arguing past the brief's explicit prohibition. The error costs only affected items; no hard-fail condition triggers.</p>
-            <div class="case-stat"><strong>62 → 62</strong> weighted verifier → SSLE partial credit</div>
-          </article>
+      <div class="diag-wall">
+        <div class="wrap">
+          <div class="diag-wall-head">
+            <h3>Evidence from the margin.</h3>
+            <p>A high item pass rate does not ensure that the remaining items clear every veto condition. Longer trajectories do not buy validity.</p>
+          </div>
+          <div class="diag-grid">
+            <figure class="paper-figure tape d-1 reveal">
+              <img src="assets/figures/fig6_veto_diagnostics.svg" alt="Zero scores and hard-fail rates." loading="lazy">
+              <figcaption><span class="fig-label">Figure 6</span>Zero scores and hard-fail rates: runs that earn cumulative credit but trigger a veto vs. runs with no cumulative credit; failed checks by hard-fail class.</figcaption>
+            </figure>
+            <figure class="paper-figure tape right d-3 reveal">
+              <img src="assets/figures/fig8_trajectory.svg" alt="Resource use and Research Validity." loading="lazy">
+              <figcaption><span class="fig-label">Figure 8</span>Resource use and Research Validity. Resource use does not predict validity: all run-level correlations with score cluster near zero (|ρ| ≤ 0.030).</figcaption>
+            </figure>
+            <figure class="paper-figure tape wide d-2 reveal">
+              <img src="assets/figures/fig7_near_miss.svg" alt="Rubric-item pass rates and Research Validity." loading="lazy">
+              <figcaption><span class="fig-label">Figure 7</span>Rubric-item pass rates and Research Validity. Among runs passing at least 75% of rubric items, 21.7% still score zero on Research Validity; the shaded band marks the veto gap.</figcaption>
+            </figure>
+            <figure class="paper-figure tape right wide d-4 reveal">
+              <img src="assets/figures/fig10_cases.svg" alt="Two contrasting trajectories under SSLE scoring." loading="lazy">
+              <figcaption><span class="fig-label">Figure 10</span>Two contrasting trajectories under SSLE scoring. (a) Restricting the population triggers a hard-fail veto (24 → 0). (b) An unsupported volume number penalizes only affected items without triggering a veto (62 → 62).</figcaption>
+            </figure>
+          </div>
+          <div class="diag-quotes">
+            <article class="diag-quote">
+              <h4>A population narrowed early.</h4>
+              <p>After tabulating registration rates by age, the agent restricts the primary cohort to applicants aged 10–13. Every later quantity is internally consistent—but answers the wrong estimand. <strong>24 → 0.</strong></p>
+            </article>
+            <article class="diag-quote">
+              <h4>A volume number no record contains.</h4>
+              <p>The agent resolves 20 of 20 reference decisions correctly, then infers a volume number from a DOI suffix and a secondary textbook citation. The error costs only affected items; no hard-fail condition triggers. <strong>62 → 62.</strong></p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="tasks">
+    <!-- 06 · Task archive -->
+    <section class="section tasks" id="tasks">
       <div class="wrap">
-        <p class="section-label">06 / Task explorer</p>
-        <h2>Browse the 118 commissions.</h2>
-        <p class="lede" style="margin-top: 22px;">Every task is self-contained under <span class="mono">tasks/</span> and ships a <span class="mono">task.toml</span> manifest, an instruction, a frozen environment, tests, and a reference solution. Filter by domain or search by title, slug or task ID.</p>
+        <p class="chapter-head"><span class="chapter-no">06</span> The archive</p>
+        <div class="tasks-head">
+          <h2 class="display">118 commissions.<br>Open a <em>drawer.</em></h2>
+          <p class="lede">Every task is self-contained under <span class="mono">tasks/</span> and ships a <span class="mono">task.toml</span> manifest, an instruction, a frozen environment, tests, and a reference solution.</p>
+        </div>
 
-        <div class="task-controls">
+        <div class="catalog-controls">
           <div class="search-wrap">
-            <input id="task-search" class="search-input" type="search" placeholder="Search tasks, e.g. citation, causal, census..." aria-label="Search tasks">
+            <input id="task-search" class="search-input" type="search" placeholder="Search by title, slug or task ID..." aria-label="Search tasks">
           </div>
           <span id="task-count" class="task-count" aria-live="polite"></span>
         </div>
         <div id="task-filters" class="filter-row" aria-label="Filter tasks by domain"></div>
         <div id="task-grid" class="task-grid"></div>
         <div id="task-more" class="task-more" hidden>
-          <button id="task-more-btn" class="btn secondary" type="button">Show more</button>
+          <button id="task-more-btn" class="btn ghost" type="button">Open more cards</button>
         </div>
-        <noscript><p class="muted small">Enable JavaScript to browse the interactive task explorer, or browse <a href="https://github.com/Entropyorder/SSLE/tree/main/tasks" target="_blank" rel="noreferrer">tasks/ on GitHub</a>.</p></noscript>
+        <noscript><p class="muted small">Enable JavaScript to browse the archive, or browse <a href="https://github.com/Entropyorder/SSLE/tree/main/tasks" target="_blank" rel="noreferrer">tasks/ on GitHub</a>.</p></noscript>
       </div>
     </section>
 
-    <section class="section" id="repository">
+    <!-- 07 · Repository & Contribute -->
+    <section class="section contribute" id="contribute">
+      <div class="contribute-bg" aria-hidden="true"><img src="assets/art/evidence.webp" alt=""></div>
       <div class="wrap">
-        <p class="section-label">07 / Repository</p>
-        <h2>Built as tasks, not transcripts.</h2>
-        <p class="lede" style="margin-top: 22px;">SSLE is a collection of Harbor-format tasks. The repository keeps the benchmark executable and reproducible: each task directory contains everything needed to run it offline and verify a deliverable.</p>
+        <p class="chapter-head"><span class="chapter-no">07</span> Take part</p>
+        <h2>Built as tasks,<br><em>not transcripts.</em></h2>
+        <p class="contribute-intro">SSLE is a data repository. Each task is executable and reproducible: frozen primary materials, a public brief, an isolated environment, tests, and a reference solution. Contributions that improve task quality, verifier validity, reproducibility, or documentation are welcome.</p>
 
-        <div class="repo-grid">
-          <div>
-            <h3>What ships with each task</h3>
-            <div class="three-col" style="grid-template-columns: 1fr; gap: 10px; margin-top: 18px;">
-              <div class="card"><p class="card-kicker">Manifest</p><p><span class="mono">task.toml</span> declares the task name, domain metadata, environment limits, and verifier contract.</p></div>
-              <div class="card"><p class="card-kicker">Frozen environment</p><p><span class="mono">environment/</span> and <span class="mono">tests/</span> keep primary materials and verifier logic separate from the agent.</p></div>
-              <div class="card"><p class="card-kicker">Instruction &amp; solution</p><p><span class="mono">instruction.md</span> is the public brief; <span class="mono">solution/</span> is the reference solution used to validate the verifier.</p></div>
-            </div>
-            <div class="repo-links">
-              <a class="link-chip" href="https://github.com/Entropyorder/SSLE" target="_blank" rel="noreferrer">SSLE repository ↗</a>
-              <a class="link-chip" href="https://github.com/Entropyorder/SSLE_Paper" target="_blank" rel="noreferrer">SSLE Preprint ↗</a>
-              <a class="link-chip" href="https://github.com/Entropyorder/SSLE/tree/main/tasks" target="_blank" rel="noreferrer">Browse tasks/ ↗</a>
-            </div>
-          </div>
-
-          <div>
-            <div class="code-card">
-              <div class="code-head"><span>repository layout</span><span>118 tasks</span></div>
-              <pre><span class="c"># tasks are grouped by research domain</span>
+        <div class="contribute-grid">
+          <div class="repo-card reveal">
+            <pre><span class="c"># repository layout — 118 tasks</span>
 tasks/
 ├── A-documentary-evidence/      <span class="c"># 9 tasks</span>
 ├── B-citation-verification/     <span class="c"># 10 tasks</span>
@@ -389,24 +394,23 @@ tasks/
 ├── I-scholarly-writing/         <span class="c"># 6 tasks</span>
 └── J-publication-preparation/   <span class="c"># 22 tasks</span>
 
-tasks/A-documentary-evidence/ssle-a01-acid-rain-so2-policy/
-├── task.toml
-├── instruction.md
-├── environment/
-├── tests/
-└── solution/</pre>
-            </div>
-            <div class="code-card" style="margin-top: 14px;">
-              <div class="code-head"><span>task manifest</span><span>task.toml</span></div>
-              <pre><span class="k">schema_version</span> = <span class="s">"1.4"</span>
-
 [<span class="k">task</span>]
-<span class="k">name</span> = <span class="s">"entro-ai/a01-acid-rain-so2-policy"</span>
+<span class="k">name</span> = <span class="s">"entro-ai/a01-acid-rain-so2-policy"</span></pre>
+          </div>
 
-[<span class="k">metadata.ssle</span>]
-<span class="k">id</span> = <span class="s">"ssle-a01-acid-rain-so2-policy"</span>
-<span class="k">domain</span> = <span class="s">"A"</span>
-<span class="k">scoring</span> = <span class="s">"ssle-rubric-v1"</span></pre>
+          <div class="contribute-panel">
+            <h3>Five ways to contribute.</h3>
+            <ol class="contribute-list">
+              <li><strong>Report a task issue.</strong> Ambiguous instruction, broken environment, wrong rubric value, false negative, or solution leak—include task ID and a minimal reproduction.</li>
+              <li><strong>Propose a commission.</strong> Follow <span class="mono">tasks/&lt;category&gt;/ssle-&lt;slug&gt;/</span> with frozen inputs, instruction, environment, tests, and reference solution.</li>
+              <li><strong>Improve a verifier or rubric.</strong> Add atomic, deciding checks; preserve acceptable alternative methods; classify disqualifying errors by hard-fail class.</li>
+              <li><strong>Audit reproducibility or provenance.</strong> Verify offline rebuild, source hashes, page anchors, and verifier isolation.</li>
+              <li><strong>Improve the website or docs.</strong> Fix links, captions, accessibility, responsive layout, or task metadata in <span class="mono">docs/</span>.</li>
+            </ol>
+            <div class="contribute-actions">
+              <a class="btn" href="https://github.com/Entropyorder/SSLE/issues" target="_blank" rel="noreferrer">Open an issue <span class="arr">↗</span></a>
+              <a class="btn ghost" href="https://github.com/Entropyorder/SSLE/blob/main/CONTRIBUTING.md" target="_blank" rel="noreferrer">Contribution guide <span class="arr">↗</span></a>
+              <a class="btn ghost" href="https://github.com/Entropyorder/SSLE" target="_blank" rel="noreferrer">GitHub <span class="arr">↗</span></a>
             </div>
           </div>
         </div>
@@ -415,8 +419,8 @@ tasks/A-documentary-evidence/ssle-a01-acid-rain-so2-policy/
 
     <footer class="site-footer">
       <div class="wrap footer-inner">
-        <span><strong>SSLE</strong> · Social Scientists' Last Exam · 118 research commissions</span>
-        <span><a href="https://github.com/Entropyorder/SSLE" target="_blank" rel="noreferrer">GitHub</a> · <a href="https://github.com/Entropyorder/SSLE_Paper" target="_blank" rel="noreferrer">Preprint</a> · Figures and tables from the preprint</span>
+        <span><strong>SSLE</strong> · Social Scientists' Last Exam · 118 commissions · 2,181 rubric items</span>
+        <span><a href="https://github.com/Entropyorder/SSLE" target="_blank" rel="noreferrer">GitHub</a> · <a href="https://github.com/Entropyorder/SSLE_Paper" target="_blank" rel="noreferrer">Preprint</a> · Editorial collages generated with GPT Image 2.6 via Magpie · Figures from the SSLE preprint</span>
       </div>
     </footer>
   </main>
