@@ -159,7 +159,7 @@ tasks/<category>/ssle-<slug>/
 └── solution/          # reference solution
 ```
 
-Task directories use `ssle-<slug>`; manifests use `entro-ai/<slug>`:
+Task directories use `ssle-<slug>`; manifests use `<author>/<slug>`. Official SSLE tasks use the `entro-ai` namespace:
 
 ```toml
 schema_version = "1.4"
@@ -171,7 +171,7 @@ name = "entro-ai/a01-acid-rain-so2-policy"
 scoring = "ssle-rubric-v1"
 ```
 
-All 118 task directories follow this convention and all 118 `[task].name` values are unique. The static project website is in [`docs/`](docs/); preview it locally with:
+All 118 official task directories follow this convention and use `entro-ai/<slug>`; all 118 `[task].name` values are unique. Third-party contributions should use their own author namespace, e.g. `name = "<author>/<slug>"`, while keeping the `ssle-<slug>` directory name aligned with the same slug. The static project website is in [`docs/`](docs/); preview it locally with:
 
 ```bash
 python3 -m http.server --directory docs 8000

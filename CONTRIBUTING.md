@@ -23,14 +23,14 @@ tasks/<category>/ssle-<slug>/
 └── solution/          # reference solution
 ```
 
-The manifest naming convention is:
+The manifest naming convention is `<author>/<slug>`; official SSLE tasks use the `entro-ai` namespace:
 
 ```toml
 [task]
-name = "entro-ai/<slug>"
+name = "<author>/<slug>"
 ```
 
-Keep the folder name `ssle-<slug>` and the `[task].name` aligned with the same slug.
+Third-party contributors should use their own author or organization namespace instead of `entro-ai`. Keep the folder name `ssle-<slug>` and the `[task].name` aligned with the same slug.
 
 ## Contribution types
 
@@ -75,7 +75,7 @@ The static website is in [`docs/`](docs/). Fixes to accessibility, broken links,
 ## PR checklist
 
 - [ ] The change is limited to one task or one coherent improvement.
-- [ ] `task.toml` parses and follows `entro-ai/<slug>` naming.
+- [ ] `task.toml` parses and follows `<author>/<slug>` naming (official tasks: `entro-ai/<slug>`).
 - [ ] The reference solution earns full credit and an empty submission earns zero.
 - [ ] No private data, credentials, or verifier secrets were added.
 - [ ] Existing task IDs and frozen inputs were preserved unless the PR explicitly documents a versioned change.
