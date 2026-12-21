@@ -725,3 +725,67 @@ body.menu-open { overflow: hidden; }
   .contribute h2, .contribute h3, .contribute .chapter-head, .diag-copy h2 { color: var(--ink); }
   .contribute p, .diag-copy p { color: var(--ink-soft); }
 }
+
+/* ---------- Legibility pass: no micro-type ---------- */
+
+.menu-btn,
+.btn,
+.menu-link span,
+.horizontal-top,
+.spread-head,
+.horizontal-hint,
+.stage-sub,
+.spread-intro .stat-line,
+.stage-sheet li b,
+.veto-numbers span,
+.veto-tag,
+.measure-card .measure-no,
+.measure-card .formula,
+.results-bigline small,
+.results-note strong,
+.ledger-legend,
+.bar-label,
+.bar-value,
+.results-table-wrap th,
+.ci,
+.diag-stat span,
+.task-count,
+.filter-chip,
+.task-domain,
+.task-domain b,
+.task-slug,
+.contribute-ways article > span,
+.contribute-list li::before,
+.site-footer,
+.paper-note strong,
+.hero-stamp,
+.hero-rail {
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 1.5;
+  text-transform: none;
+}
+
+.menu-btn, .btn {
+  font-size: 14px;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+}
+
+.search-input { font-size: 16px; }
+.task-card h3 { font-size: 1.22rem; }
+.results-legend { margin: 18px 0 0; color: var(--ink-soft); font-size: 1rem; line-height: 1.5; }
+.stage-sheet li span,
+.gap-item p,
+.measure-card p,
+.diag-wall-head p,
+.diag-quote p,
+.contribute-panel > p,
+.contribute-list li,
+.contribute-ways p {
+  font-size: 1rem;
+}
+
+/* Remove decorative counters from gap items */
+.gap-item { padding-left: 0; }
+.gap-item::before { display: none; }
