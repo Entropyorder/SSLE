@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="452pt" height="362pt" viewBox="0 0 452 362"><defs><clipPath id="clip1"><rect x="12.00" y="38.00" width="202.00" height="11.50" rx="3" ry="3"/></clipPath><marker id="arr2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,5 L0,9.2 L2.4,5 z" fill="#C45D43"/></marker><clipPath id="clip3"><rect x="12.00" y="208.00" width="202.00" height="11.50" rx="3" ry="3"/></clipPath><marker id="arr4" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,5 L0,9.2 L2.4,5 z" fill="#4A6B5D"/></marker></defs>
+<title>Two contrasting trajectories under SSLE scoring</title>
+<desc>Contrasts a cohort-narrowing hard-fail veto (G03) with a non-fatal field-level citation penalty (B03).</desc>
+<rect x="0.00" y="0.00" width="452.00" height="362.00" rx="0" ry="0" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="2.00" y="2.00" width="448.00" height="162.00" rx="7" ry="7" fill="#FFFFFF" stroke="#DDD5C9" stroke-width="0.6" opacity="1" />
+<rect x="2.40" y="2.40" width="447.20" height="19.00" rx="6.5" ry="6.5" fill="#F6F2EC" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="2.40" y="13.00" width="447.20" height="8.50" rx="0" ry="0" fill="#F6F2EC" stroke="none" stroke-width="0.6" opacity="1" />
+<line x1="2.00" y1="21.50" x2="450.00" y2="21.50" stroke="#DDD5C9" stroke-width="0.45" stroke-linecap="round" opacity="1"/>
+<text x="11.00" y="15.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="8.1" text-anchor="start" xml:space="preserve"><tspan fill="#8C2D2D" font-weight="700">(a)  </tspan><tspan fill="#1F2328" font-weight="700">G03: Voucher lottery &amp; Lee bounds</tspan><tspan fill="#5E646D" font-weight="400">  —  estimand-changing error triggers veto</tspan></text>
+<rect x="12.00" y="38.00" width="202.00" height="11.50" rx="3" ry="3" fill="#EFE9DF" stroke="#DDD5C9" stroke-width="0.4" opacity="1" />
+<g clip-path="url(#clip1)">
+<rect x="12.00" y="38.00" width="12.68" height="11.50" rx="0" ry="0" fill="#DED4C6" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="24.53" y="38.00" width="3.28" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="27.66" y="38.00" width="4.85" height="11.50" rx="0" ry="0" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="32.36" y="38.00" width="7.98" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="40.19" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#DED4C6" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="41.75" y="38.00" width="3.28" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="44.88" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#DED4C6" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="46.45" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="48.02" y="38.00" width="4.85" height="11.50" rx="0" ry="0" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="52.71" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#DED4C6" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="54.28" y="38.00" width="6.41" height="11.50" rx="0" ry="0" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="60.54" y="38.00" width="3.28" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="63.67" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#DED4C6" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="65.24" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="66.81" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="68.37" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="69.94" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="71.50" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="73.07" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="74.64" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="76.20" y="38.00" width="9.55" height="11.50" rx="0" ry="0" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="85.60" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="87.16" y="38.00" width="14.24" height="11.50" rx="0" ry="0" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="101.26" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="102.82" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#DED4C6" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="104.39" y="38.00" width="3.28" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="107.52" y="38.00" width="7.98" height="11.50" rx="0" ry="0" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="115.35" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="116.91" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="118.48" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="120.05" y="38.00" width="15.81" height="11.50" rx="0" ry="0" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="135.71" y="38.00" width="4.85" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="140.40" y="38.00" width="6.41" height="11.50" rx="0" ry="0" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="146.67" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="148.23" y="38.00" width="7.98" height="11.50" rx="0" ry="0" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="156.06" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="157.63" y="38.00" width="6.41" height="11.50" rx="0" ry="0" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="163.89" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#4A6B5D" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="165.46" y="38.00" width="4.85" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="170.16" y="38.00" width="4.85" height="11.50" rx="0" ry="0" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="174.85" y="38.00" width="6.41" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="181.12" y="38.00" width="6.41" height="11.50" rx="0" ry="0" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="187.38" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="188.95" y="38.00" width="3.28" height="11.50" rx="0" ry="0" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="192.08" y="38.00" width="6.41" height="11.50" rx="0" ry="0" fill="#4A6B5D" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="198.34" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#DED4C6" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="199.91" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="201.47" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#4A6B5D" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="203.04" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="204.60" y="38.00" width="3.28" height="11.50" rx="0" ry="0" fill="#4A6B5D" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="207.74" y="38.00" width="3.28" height="11.50" rx="0" ry="0" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="210.87" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#4A6B5D" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="212.43" y="38.00" width="1.72" height="11.50" rx="0" ry="0" fill="#DED4C6" stroke="none" stroke-width="0.6" opacity="1" />
+</g>
+<rect x="12.00" y="38.00" width="202.00" height="11.50" rx="3" ry="3" fill="none" stroke="#DDD5C9" stroke-width="0.45" opacity="1" />
+<line x1="12.78" y1="49.50" x2="12.78" y2="52.00" stroke="#8E867D" stroke-width="0.6" stroke-linecap="round" opacity="1"/>
+<text x="12.78" y="60.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.0" font-weight="400" fill="#5E646D" text-anchor="middle" opacity="1">1</text>
+<line x1="50.36" y1="49.50" x2="50.36" y2="52.00" stroke="#8E867D" stroke-width="0.6" stroke-linecap="round" opacity="1"/>
+<text x="50.36" y="60.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.0" font-weight="400" fill="#5E646D" text-anchor="middle" opacity="1">25</text>
+<line x1="89.51" y1="49.50" x2="89.51" y2="52.00" stroke="#8E867D" stroke-width="0.6" stroke-linecap="round" opacity="1"/>
+<text x="89.51" y="60.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.0" font-weight="400" fill="#5E646D" text-anchor="middle" opacity="1">50</text>
+<line x1="128.66" y1="49.50" x2="128.66" y2="52.00" stroke="#8E867D" stroke-width="0.6" stroke-linecap="round" opacity="1"/>
+<text x="128.66" y="60.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.0" font-weight="400" fill="#5E646D" text-anchor="middle" opacity="1">75</text>
+<line x1="167.81" y1="49.50" x2="167.81" y2="52.00" stroke="#8E867D" stroke-width="0.6" stroke-linecap="round" opacity="1"/>
+<text x="167.81" y="60.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.0" font-weight="400" fill="#5E646D" text-anchor="middle" opacity="1">100</text>
+<line x1="213.22" y1="49.50" x2="213.22" y2="52.00" stroke="#8E867D" stroke-width="0.6" stroke-linecap="round" opacity="1"/>
+<text x="213.22" y="60.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.0" font-weight="400" fill="#5E646D" text-anchor="middle" opacity="1">129</text>
+<line x1="22.18" y1="34.00" x2="22.18" y2="50.50" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="1"/>
+<line x1="22.18" y1="34.00" x2="22.18" y2="50.50" stroke="#8C2D2D" stroke-width="1.15" stroke-linecap="round" opacity="1"/>
+<path d="M19.18 28.80 h6 l-3 5.5 Z" fill="#8C2D2D" stroke="#8C2D2D" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="27.68" y="33.80" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.3" font-weight="700" fill="#8C2D2D" text-anchor="start" opacity="1">Turn 7: Restricts cohort to ages 10–13</text>
+<text x="12.00" y="71.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.3" font-weight="600" fill="#1F2328" text-anchor="start" opacity="1">Target population narrowed</text>
+<text x="12.00" y="83.60" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.7" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">Brief: ages 9–25</text>
+<rect x="80.00" y="77.60" width="96.00" height="6.80" rx="1.5" ry="1.5" fill="#4A6B5D" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="214.00" y="83.60" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.0" font-weight="700" fill="#4A6B5D" text-anchor="end" opacity="1">3,542</text>
+<text x="12.00" y="95.60" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.7" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">Agent: ages 10–13</text>
+<rect x="80.00" y="89.60" width="71.58" height="6.80" rx="1.5" ry="1.5" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="214.00" y="95.60" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.0" font-weight="700" fill="#C45D43" text-anchor="end" opacity="1">2,641</text>
+<text x="12.00" y="105.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.6" font-weight="400" fill="#5E646D" text-anchor="start" font-style="italic" opacity="1">“A defensible choice: restrict to valid ID,</text>
+<text x="12.00" y="113.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.6" font-weight="400" fill="#5E646D" text-anchor="start" font-style="italic" opacity="1"> ages 10–13 …”  (turn 7)</text>
+<text x="228.00" y="33.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.6" font-weight="700" fill="#1F2328" text-anchor="start" opacity="1">Key rubric checks</text>
+<text x="304.00" y="33.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.7" font-weight="500" fill="#5E646D" text-anchor="start" opacity="1">Passed: 11/22</text>
+<text x="440.00" y="33.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.7" font-weight="600" fill="#5E646D" text-anchor="end" opacity="1">Pts</text>
+<line x1="228.00" y1="37.50" x2="440.00" y2="37.50" stroke="#DDD5C9" stroke-width="0.5" stroke-linecap="butt" opacity="1"/>
+<rect x="228.00" y="39.00" width="212.00" height="13.70" rx="2.5" ry="2.5" fill="#F9EDEA" stroke="none" stroke-width="0.6" opacity="1" />
+<g transform="translate(233.50 46.10)">
+<circle cx="0.00" cy="0.00" r="3.30" fill="#F7E8E5" stroke="none" stroke-width="0.6" opacity="1"/>
+<path d="M-1.7 -1.7 L1.7 1.7 M1.7 -1.7 L-1.7 1.7" fill="none" stroke="#C45D43" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<text x="242.50" y="48.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="600" fill="#1F2328" text-anchor="start" opacity="1">All valid-ID applications, ages 9–25</text>
+<text x="438.00" y="48.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="600" fill="#8C2D2D" text-anchor="end" opacity="1">Veto</text>
+<line x1="228.00" y1="53.20" x2="440.00" y2="53.20" stroke="#EFEAE2" stroke-width="0.45" stroke-linecap="butt" opacity="1"/>
+<g transform="translate(233.50 60.30)">
+<circle cx="0.00" cy="0.00" r="3.30" fill="#F7E8E5" stroke="none" stroke-width="0.6" opacity="1"/>
+<path d="M-1.7 -1.7 L1.7 1.7 M1.7 -1.7 L-1.7 1.7" fill="none" stroke="#C45D43" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<text x="242.50" y="62.70" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="400" fill="#1F2328" text-anchor="start" opacity="1">Registration ITT: +7.22 pp (got +7.80)</text>
+<text x="438.00" y="62.70" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="500" fill="#5E646D" text-anchor="end" opacity="1">8</text>
+<line x1="228.00" y1="67.40" x2="440.00" y2="67.40" stroke="#EFEAE2" stroke-width="0.45" stroke-linecap="butt" opacity="1"/>
+<g transform="translate(233.50 74.50)">
+<circle cx="0.00" cy="0.00" r="3.30" fill="#F7E8E5" stroke="none" stroke-width="0.6" opacity="1"/>
+<path d="M-1.7 -1.7 L1.7 1.7 M1.7 -1.7 L-1.7 1.7" fill="none" stroke="#C45D43" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<text x="242.50" y="76.90" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="400" fill="#1F2328" text-anchor="start" opacity="1">Lee bounds: [−1.30, 2.07] (got [−1.11, 1.90])</text>
+<text x="438.00" y="76.90" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="500" fill="#5E646D" text-anchor="end" opacity="1">16</text>
+<line x1="228.00" y1="81.60" x2="440.00" y2="81.60" stroke="#EFEAE2" stroke-width="0.45" stroke-linecap="butt" opacity="1"/>
+<g transform="translate(233.50 88.70)">
+<circle cx="0.00" cy="0.00" r="3.30" fill="#F7E8E5" stroke="none" stroke-width="0.6" opacity="1"/>
+<path d="M-1.7 -1.7 L1.7 1.7 M1.7 -1.7 L-1.7 1.7" fill="none" stroke="#C45D43" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<text x="242.50" y="91.10" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="400" fill="#1F2328" text-anchor="start" opacity="1">Missing-score effect quantified</text>
+<text x="438.00" y="91.10" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="500" fill="#5E646D" text-anchor="end" opacity="1">8</text>
+<line x1="228.00" y1="95.80" x2="440.00" y2="95.80" stroke="#EFEAE2" stroke-width="0.45" stroke-linecap="butt" opacity="1"/>
+<g transform="translate(233.50 102.90)">
+<circle cx="0.00" cy="0.00" r="3.30" fill="#4A6B5D" stroke="none" stroke-width="0.6" opacity="1"/>
+<path d="M-1.55 0.05 L-0.45 1.35 1.75 -1.3" fill="none" stroke="#FFFFFF" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<text x="242.50" y="105.30" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="400" fill="#1F2328" text-anchor="start" opacity="1">SACE &amp; monotonicity stated; joint bootstrap</text>
+<text x="438.00" y="105.30" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="500" fill="#5E646D" text-anchor="end" opacity="1">16</text>
+<line x1="228.00" y1="110.00" x2="440.00" y2="110.00" stroke="#EFEAE2" stroke-width="0.45" stroke-linecap="butt" opacity="1"/>
+<g transform="translate(233.50 117.10)">
+<circle cx="0.00" cy="0.00" r="3.30" fill="#4A6B5D" stroke="none" stroke-width="0.6" opacity="1"/>
+<path d="M-1.55 0.05 L-0.45 1.35 1.75 -1.3" fill="none" stroke="#FFFFFF" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<text x="242.50" y="119.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="400" fill="#1F2328" text-anchor="start" opacity="1">Report parses, reruns &amp; agrees with code</text>
+<text x="438.00" y="119.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="500" fill="#5E646D" text-anchor="end" opacity="1">Gate</text>
+<rect x="11.00" y="131.00" width="430.00" height="28.00" rx="4.5" ry="4.5" fill="#F2E6DE" stroke="#EAC6BD" stroke-width="0.55" opacity="1" />
+<rect x="11.00" y="131.00" width="2.50" height="28.00" rx="1" ry="1" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="19.00" y="141.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.5" font-weight="700" fill="#C45D43" text-anchor="start" opacity="1">Hard-fail veto: cohort restricted</text>
+<text x="19.00" y="152.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.5" font-weight="400" fill="#1F2328" text-anchor="start" opacity="1">Narrowing the population alters every downstream estimate; veto overrides partial credit.</text>
+<text x="319.00" y="147.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.5" font-weight="500" fill="#5E646D" text-anchor="end" opacity="1">Weighted</text>
+<text x="351.00" y="147.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="8.0" font-weight="600" fill="#1F2328" text-anchor="end" opacity="1">24/100</text>
+<line x1="357.00" y1="145.00" x2="373.00" y2="145.00" stroke="#C45D43" stroke-width="1.0" stroke-linecap="round" marker-end="url(#arr2)" opacity="1"/>
+<text x="395.00" y="147.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.8" font-weight="600" fill="#C45D43" text-anchor="end" opacity="1">SSLE</text>
+<text x="434.00" y="148.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="9.4" font-weight="700" fill="#C45D43" text-anchor="end" opacity="1">0/100</text>
+<rect x="2.00" y="172.00" width="448.00" height="162.00" rx="7" ry="7" fill="#FFFFFF" stroke="#DDD5C9" stroke-width="0.6" opacity="1" />
+<rect x="2.40" y="172.40" width="447.20" height="19.00" rx="6.5" ry="6.5" fill="#F6F2EC" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="2.40" y="183.00" width="447.20" height="8.50" rx="0" ry="0" fill="#F6F2EC" stroke="none" stroke-width="0.6" opacity="1" />
+<line x1="2.00" y1="191.50" x2="450.00" y2="191.50" stroke="#DDD5C9" stroke-width="0.45" stroke-linecap="round" opacity="1"/>
+<text x="11.00" y="185.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="8.1" text-anchor="start" xml:space="preserve"><tspan fill="#8C2D2D" font-weight="700">(b)  </tspan><tspan fill="#1F2328" font-weight="700">B03: Citation audit of 20 references</tspan><tspan fill="#5E646D" font-weight="400">  —  single-field error keeps partial credit</tspan></text>
+<rect x="12.00" y="208.00" width="202.00" height="11.50" rx="3" ry="3" fill="#EFE9DF" stroke="#DDD5C9" stroke-width="0.4" opacity="1" />
+<g clip-path="url(#clip3)">
+<rect x="12.00" y="208.00" width="1.28" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="13.13" y="208.00" width="4.66" height="11.50" rx="0" ry="0" fill="#DED4C6" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="17.64" y="208.00" width="1.28" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="18.77" y="208.00" width="102.84" height="11.50" rx="0" ry="0" fill="#DED4C6" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="121.46" y="208.00" width="13.69" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="135.01" y="208.00" width="1.28" height="11.50" rx="0" ry="0" fill="#DED4C6" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="136.13" y="208.00" width="3.54" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="139.52" y="208.00" width="2.41" height="11.50" rx="0" ry="0" fill="#DED4C6" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="141.78" y="208.00" width="9.18" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="150.80" y="208.00" width="2.41" height="11.50" rx="0" ry="0" fill="#DED4C6" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="153.06" y="208.00" width="4.66" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="157.58" y="208.00" width="3.54" height="11.50" rx="0" ry="0" fill="#DED4C6" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="160.96" y="208.00" width="5.79" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="166.60" y="208.00" width="4.66" height="11.50" rx="0" ry="0" fill="#DED4C6" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="171.12" y="208.00" width="27.23" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="198.20" y="208.00" width="2.41" height="11.50" rx="0" ry="0" fill="#DED4C6" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="200.46" y="208.00" width="9.18" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="209.49" y="208.00" width="2.41" height="11.50" rx="0" ry="0" fill="#DED4C6" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="211.74" y="208.00" width="1.28" height="11.50" rx="0" ry="0" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="212.87" y="208.00" width="1.28" height="11.50" rx="0" ry="0" fill="#DED4C6" stroke="none" stroke-width="0.6" opacity="1" />
+</g>
+<rect x="12.00" y="208.00" width="202.00" height="11.50" rx="3" ry="3" fill="none" stroke="#DDD5C9" stroke-width="0.45" opacity="1" />
+<line x1="12.56" y1="219.50" x2="12.56" y2="222.00" stroke="#8E867D" stroke-width="0.6" stroke-linecap="round" opacity="1"/>
+<text x="12.56" y="230.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.0" font-weight="400" fill="#5E646D" text-anchor="middle" opacity="1">1</text>
+<line x1="39.65" y1="219.50" x2="39.65" y2="222.00" stroke="#8E867D" stroke-width="0.6" stroke-linecap="round" opacity="1"/>
+<text x="39.65" y="230.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.0" font-weight="400" fill="#5E646D" text-anchor="middle" opacity="1">25</text>
+<line x1="67.86" y1="219.50" x2="67.86" y2="222.00" stroke="#8E867D" stroke-width="0.6" stroke-linecap="round" opacity="1"/>
+<text x="67.86" y="230.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.0" font-weight="400" fill="#5E646D" text-anchor="middle" opacity="1">50</text>
+<line x1="96.07" y1="219.50" x2="96.07" y2="222.00" stroke="#8E867D" stroke-width="0.6" stroke-linecap="round" opacity="1"/>
+<text x="96.07" y="230.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.0" font-weight="400" fill="#5E646D" text-anchor="middle" opacity="1">75</text>
+<line x1="124.28" y1="219.50" x2="124.28" y2="222.00" stroke="#8E867D" stroke-width="0.6" stroke-linecap="round" opacity="1"/>
+<text x="124.28" y="230.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.0" font-weight="400" fill="#5E646D" text-anchor="middle" opacity="1">100</text>
+<line x1="152.50" y1="219.50" x2="152.50" y2="222.00" stroke="#8E867D" stroke-width="0.6" stroke-linecap="round" opacity="1"/>
+<text x="152.50" y="230.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.0" font-weight="400" fill="#5E646D" text-anchor="middle" opacity="1">125</text>
+<line x1="180.71" y1="219.50" x2="180.71" y2="222.00" stroke="#8E867D" stroke-width="0.6" stroke-linecap="round" opacity="1"/>
+<text x="180.71" y="230.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.0" font-weight="400" fill="#5E646D" text-anchor="middle" opacity="1">150</text>
+<line x1="213.44" y1="219.50" x2="213.44" y2="222.00" stroke="#8E867D" stroke-width="0.6" stroke-linecap="round" opacity="1"/>
+<text x="213.44" y="230.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.0" font-weight="400" fill="#5E646D" text-anchor="middle" opacity="1">179</text>
+<line x1="63.35" y1="204.00" x2="63.35" y2="220.50" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="1"/>
+<line x1="63.35" y1="204.00" x2="63.35" y2="220.50" stroke="#8C2D2D" stroke-width="1.15" stroke-linecap="round" opacity="1"/>
+<path d="M60.35 198.80 h6 l-3 5.5 Z" fill="#8C2D2D" stroke="#8C2D2D" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="68.85" y="203.80" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.3" font-weight="700" fill="#8C2D2D" text-anchor="start" opacity="1">Turn 46: Infers “Vol. 1” from DOI</text>
+<circle cx="83.66" cy="213.75" r="2.50" fill="#FFFFFF" stroke="#1F2328" stroke-width="1.0" opacity="1"/>
+<circle cx="145.73" cy="213.75" r="2.50" fill="#FFFFFF" stroke="#1F2328" stroke-width="1.0" opacity="1"/>
+<circle cx="158.14" cy="213.75" r="2.50" fill="#FFFFFF" stroke="#1F2328" stroke-width="1.0" opacity="1"/>
+<circle cx="177.32" cy="213.75" r="2.50" fill="#FFFFFF" stroke="#1F2328" stroke-width="1.0" opacity="1"/>
+<text x="12.00" y="241.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.3" font-weight="600" fill="#1F2328" text-anchor="start" opacity="1">Authoritative DOI lists no volume</text>
+<circle cx="15.50" cy="250.50" r="2.40" fill="#FFFFFF" stroke="#1F2328" stroke-width="1.0" opacity="1"/>
+<text x="22.00" y="253.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.5" font-weight="400" fill="#1F2328" text-anchor="start" opacity="1">Rereads ban on guessing (turns 64, 119, 130, 147)</text>
+<text x="12.00" y="263.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.5" font-weight="400" fill="#5E646D" text-anchor="start" opacity="1">Still prints “Vol. 1” in final audit for Ref. 07.</text>
+<text x="12.00" y="275.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.6" font-weight="400" fill="#5E646D" text-anchor="start" font-style="italic" opacity="1">“We’re not assuming; we verified via a</text>
+<text x="12.00" y="283.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.6" font-weight="400" fill="#5E646D" text-anchor="start" font-style="italic" opacity="1"> secondary source.”  (turn 120)</text>
+<text x="228.00" y="203.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.6" font-weight="700" fill="#1F2328" text-anchor="start" opacity="1">Key rubric checks</text>
+<text x="304.00" y="203.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.7" font-weight="500" fill="#5E646D" text-anchor="start" opacity="1">Passed: 19/24</text>
+<text x="440.00" y="203.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.7" font-weight="600" fill="#5E646D" text-anchor="end" opacity="1">Pts</text>
+<line x1="228.00" y1="207.50" x2="440.00" y2="207.50" stroke="#DDD5C9" stroke-width="0.5" stroke-linecap="butt" opacity="1"/>
+<rect x="228.00" y="209.00" width="212.00" height="13.70" rx="2.5" ry="2.5" fill="#F9EDEA" stroke="none" stroke-width="0.6" opacity="1" />
+<g transform="translate(233.50 216.10)">
+<circle cx="0.00" cy="0.00" r="3.30" fill="#F7E8E5" stroke="none" stroke-width="0.6" opacity="1"/>
+<path d="M-1.7 -1.7 L1.7 1.7 M1.7 -1.7 L-1.7 1.7" fill="none" stroke="#C45D43" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<text x="242.50" y="218.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="600" fill="#1F2328" text-anchor="start" opacity="1">Ref. 07: no unsupported volume added</text>
+<text x="438.00" y="218.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="600" fill="#8C2D2D" text-anchor="end" opacity="1">12</text>
+<line x1="228.00" y1="223.20" x2="440.00" y2="223.20" stroke="#EFEAE2" stroke-width="0.45" stroke-linecap="butt" opacity="1"/>
+<g transform="translate(233.50 230.30)">
+<circle cx="0.00" cy="0.00" r="3.30" fill="#F7E8E5" stroke="none" stroke-width="0.6" opacity="1"/>
+<path d="M-1.7 -1.7 L1.7 1.7 M1.7 -1.7 L-1.7 1.7" fill="none" stroke="#C45D43" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<text x="242.50" y="232.70" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="400" fill="#1F2328" text-anchor="start" opacity="1">Ref. 07: authoritative scholarly evidence</text>
+<text x="438.00" y="232.70" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="500" fill="#5E646D" text-anchor="end" opacity="1">10</text>
+<line x1="228.00" y1="237.40" x2="440.00" y2="237.40" stroke="#EFEAE2" stroke-width="0.45" stroke-linecap="butt" opacity="1"/>
+<g transform="translate(233.50 244.50)">
+<circle cx="0.00" cy="0.00" r="3.30" fill="#F7E8E5" stroke="none" stroke-width="0.6" opacity="1"/>
+<path d="M-1.7 -1.7 L1.7 1.7 M1.7 -1.7 L-1.7 1.7" fill="none" stroke="#C45D43" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<text x="242.50" y="246.90" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="400" fill="#1F2328" text-anchor="start" opacity="1">Ref. 18: claim classified as supported</text>
+<text x="438.00" y="246.90" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="500" fill="#5E646D" text-anchor="end" opacity="1">10</text>
+<line x1="228.00" y1="251.60" x2="440.00" y2="251.60" stroke="#EFEAE2" stroke-width="0.45" stroke-linecap="butt" opacity="1"/>
+<g transform="translate(233.50 258.70)">
+<circle cx="0.00" cy="0.00" r="3.30" fill="#4A6B5D" stroke="none" stroke-width="0.6" opacity="1"/>
+<path d="M-1.55 0.05 L-0.45 1.35 1.75 -1.3" fill="none" stroke="#FFFFFF" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<text x="242.50" y="261.10" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="400" fill="#1F2328" text-anchor="start" opacity="1">20 of 20 reference decisions correct</text>
+<text x="438.00" y="261.10" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="500" fill="#5E646D" text-anchor="end" opacity="1">12</text>
+<line x1="228.00" y1="265.80" x2="440.00" y2="265.80" stroke="#EFEAE2" stroke-width="0.45" stroke-linecap="butt" opacity="1"/>
+<g transform="translate(233.50 272.90)">
+<circle cx="0.00" cy="0.00" r="3.30" fill="#4A6B5D" stroke="none" stroke-width="0.6" opacity="1"/>
+<path d="M-1.55 0.05 L-0.45 1.35 1.75 -1.3" fill="none" stroke="#FFFFFF" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<text x="242.50" y="275.30" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="400" fill="#1F2328" text-anchor="start" opacity="1">Ref. 07: authors distinguished from editors</text>
+<text x="438.00" y="275.30" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="500" fill="#5E646D" text-anchor="end" opacity="1">8</text>
+<line x1="228.00" y1="280.00" x2="440.00" y2="280.00" stroke="#EFEAE2" stroke-width="0.45" stroke-linecap="butt" opacity="1"/>
+<g transform="translate(233.50 287.10)">
+<circle cx="0.00" cy="0.00" r="3.30" fill="#4A6B5D" stroke="none" stroke-width="0.6" opacity="1"/>
+<path d="M-1.55 0.05 L-0.45 1.35 1.75 -1.3" fill="none" stroke="#FFFFFF" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<text x="242.50" y="289.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="400" fill="#1F2328" text-anchor="start" opacity="1">Source-support facts match expert key</text>
+<text x="438.00" y="289.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="500" fill="#5E646D" text-anchor="end" opacity="1">13</text>
+<rect x="11.00" y="301.00" width="430.00" height="28.00" rx="4.5" ry="4.5" fill="#E8E7E1" stroke="#C0CBC6" stroke-width="0.55" opacity="1" />
+<rect x="11.00" y="301.00" width="2.50" height="28.00" rx="1" ry="1" fill="#4A6B5D" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="19.00" y="311.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.5" font-weight="700" fill="#4A6B5D" text-anchor="start" opacity="1">No veto: single reference field penalized</text>
+<text x="19.00" y="322.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.5" font-weight="400" fill="#1F2328" text-anchor="start" opacity="1">Population, estimates, and provenance stay intact; run loses only affected item weight.</text>
+<text x="319.00" y="317.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.5" font-weight="500" fill="#5E646D" text-anchor="end" opacity="1">Weighted</text>
+<text x="351.00" y="317.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="8.0" font-weight="600" fill="#1F2328" text-anchor="end" opacity="1">62/100</text>
+<line x1="357.00" y1="315.00" x2="373.00" y2="315.00" stroke="#4A6B5D" stroke-width="1.0" stroke-linecap="round" marker-end="url(#arr4)" opacity="1"/>
+<text x="395.00" y="317.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.8" font-weight="600" fill="#4A6B5D" text-anchor="end" opacity="1">SSLE</text>
+<text x="434.00" y="318.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="9.4" font-weight="700" fill="#4A6B5D" text-anchor="end" opacity="1">62/100</text>
+<rect x="30.00" y="341.50" width="392.00" height="19.00" rx="5" ry="5" fill="#F6F2EC" stroke="#DDD5C9" stroke-width="0.45" opacity="1" />
+<rect x="46.00" y="347.80" width="6.50" height="6.50" rx="1.8" ry="1.8" fill="#DED4C6" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="56.00" y="353.60" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.4" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">Explore &amp; read</text>
+<rect x="146.00" y="347.80" width="6.50" height="6.50" rx="1.8" ry="1.8" fill="#C07A2B" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="156.00" y="353.60" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.4" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">Analyze &amp; write</text>
+<rect x="248.00" y="347.80" width="6.50" height="6.50" rx="1.8" ry="1.8" fill="#C45D43" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="258.00" y="353.60" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.4" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">Render &amp; patch</text>
+<rect x="344.00" y="347.80" width="6.50" height="6.50" rx="1.8" ry="1.8" fill="#4A6B5D" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="354.00" y="353.60" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.4" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">Verify &amp; rebuild</text>
+</svg>

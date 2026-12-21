@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="452pt" height="248pt" viewBox="0 0 452 248"><defs><marker id="arr1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,5 L0,9.2 L2.4,5 z" fill="#8E867D"/></marker></defs>
+<title>Positioning of SSLE against representative benchmarks</title>
+<desc>Benchmarks positioned by workflow coverage (horizontal) and verification depth (vertical). Only SSLE occupies the multi-stage scientific validity regime.</desc>
+<rect x="0.00" y="0.00" width="452.00" height="248.00" rx="0" ry="0" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<rect x="311.33" y="14.00" width="128.67" height="58.00" rx="5" ry="5" fill="#EFE5E0" stroke="#DFC4C4" stroke-width="0.6" stroke-dasharray="3 2" opacity="1" />
+<line x1="182.67" y1="14.00" x2="182.67" y2="188.00" stroke="#DDD5C9" stroke-width="0.45" stroke-linecap="round" stroke-dasharray="2.8 2.4" opacity="1"/>
+<line x1="54.00" y1="130.00" x2="440.00" y2="130.00" stroke="#DDD5C9" stroke-width="0.45" stroke-linecap="round" stroke-dasharray="2.8 2.4" opacity="1"/>
+<line x1="311.33" y1="14.00" x2="311.33" y2="188.00" stroke="#DDD5C9" stroke-width="0.45" stroke-linecap="round" stroke-dasharray="2.8 2.4" opacity="1"/>
+<line x1="54.00" y1="72.00" x2="440.00" y2="72.00" stroke="#DDD5C9" stroke-width="0.45" stroke-linecap="round" stroke-dasharray="2.8 2.4" opacity="1"/>
+<line x1="54.00" y1="188.00" x2="54.00" y2="10.00" stroke="#8E867D" stroke-width="0.65" stroke-linecap="round" marker-end="url(#arr1)" opacity="1"/>
+<line x1="54.00" y1="188.00" x2="444.00" y2="188.00" stroke="#8E867D" stroke-width="0.65" stroke-linecap="round" marker-end="url(#arr1)" opacity="1"/>
+<text x="118.33" y="200.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.4" font-weight="500" fill="#5E646D" text-anchor="middle" opacity="1">Single answer</text>
+<g transform="translate(43.00 159.00) rotate(-90)">
+<text x="0.00" y="0.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.7" font-weight="500" fill="#5E646D" text-anchor="middle" opacity="1">Answer match</text>
+</g>
+<text x="247.00" y="200.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.4" font-weight="500" fill="#5E646D" text-anchor="middle" opacity="1">One stage</text>
+<g transform="translate(43.00 101.00) rotate(-90)">
+<text x="0.00" y="0.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.7" font-weight="500" fill="#5E646D" text-anchor="middle" opacity="1">Numerical match</text>
+</g>
+<text x="375.67" y="200.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.4" font-weight="600" fill="#8C2D2D" text-anchor="middle" opacity="1">Multi-stage</text>
+<g transform="translate(43.00 43.00) rotate(-90)">
+<text x="0.00" y="0.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.7" font-weight="600" fill="#8C2D2D" text-anchor="middle" opacity="1">Scientific validity</text>
+</g>
+<text x="247.00" y="213.50" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="8.0" font-weight="600" fill="#1F2328" text-anchor="middle" opacity="1">Workflow coverage</text>
+<g transform="translate(23.00 101.00) rotate(-90)">
+<text x="0.00" y="0.00" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="8.0" font-weight="600" fill="#1F2328" text-anchor="middle" opacity="1">Verification depth</text>
+</g>
+<g transform="translate(77.16 174.08) scale(1.05)">
+<circle cx="0.00" cy="0.00" r="2.90" fill="#FFFFFF" stroke="#8E867D" stroke-width="1.25" opacity="1"/>
+</g>
+<rect x="82.96" y="169.78" width="24.29" height="9.20" rx="1.5" ry="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="84.16" y="176.68" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">MMLU</text>
+<g transform="translate(108.04 160.16) scale(1.05)">
+<circle cx="0.00" cy="0.00" r="2.90" fill="#FFFFFF" stroke="#8E867D" stroke-width="1.25" opacity="1"/>
+</g>
+<rect x="113.84" y="155.86" width="21.41" height="9.20" rx="1.5" ry="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="115.04" y="162.76" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">GPQA</text>
+<g transform="translate(81.02 149.72) scale(1.05)">
+<circle cx="0.00" cy="0.00" r="2.90" fill="#FFFFFF" stroke="#8E867D" stroke-width="1.25" opacity="1"/>
+</g>
+<rect x="86.82" y="145.42" width="42.00" height="9.20" rx="1.5" ry="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="88.02" y="152.32" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">SuperGPQA</text>
+<g transform="translate(138.92 144.50) scale(1.05)">
+<circle cx="0.00" cy="0.00" r="2.90" fill="#FFFFFF" stroke="#8E867D" stroke-width="1.25" opacity="1"/>
+</g>
+<rect x="144.72" y="139.20" width="16.66" height="9.20" rx="1.5" ry="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="145.92" y="146.10" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">HLE</text>
+<g transform="translate(223.84 153.20) scale(1.05)">
+<path d="M-2.9 -2.9 H2.9 V2.9 H-2.9 Z" fill="#C07A2B" stroke="#FFFFFF" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<rect x="229.64" y="148.90" width="32.50" height="9.20" rx="1.5" ry="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="230.84" y="155.80" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">DSBench</text>
+<g transform="translate(324.20 137.54) scale(1.05)">
+<path d="M-2.9 -2.9 H2.9 V2.9 H-2.9 Z" fill="#C07A2B" stroke="#FFFFFF" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<rect x="330.00" y="134.24" width="51.29" height="9.20" rx="1.5" ry="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="331.20" y="141.14" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">DSAgentBench</text>
+<g transform="translate(277.88 120.14) scale(1.05)">
+<path d="M-2.9 -2.9 H2.9 V2.9 H-2.9 Z" fill="#C07A2B" stroke="#FFFFFF" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<rect x="283.68" y="115.84" width="68.50" height="9.20" rx="1.5" ry="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="284.88" y="122.74" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">ScienceAgentBench</text>
+<g transform="translate(219.98 87.08) scale(1.05)">
+<path d="M-2.9 -2.9 H2.9 V2.9 H-2.9 Z" fill="#C07A2B" stroke="#FFFFFF" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<rect x="188.02" y="82.78" width="26.16" height="9.20" rx="1.5" ry="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="212.98" y="89.68" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="end" opacity="1">BLADE</text>
+<g transform="translate(204.54 125.36) scale(1.05)">
+<path d="M0 -4.1 L4.1 0 0 4.1 -4.1 0 Z" fill="#FFFFFF" stroke="#6E5247" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<rect x="152.78" y="121.06" width="45.96" height="9.20" rx="1.5" ry="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="197.54" y="127.96" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="end" opacity="1">CORE-Bench</text>
+<g transform="translate(358.94 111.44) scale(1.05)">
+<path d="M0 -4.1 L4.1 0 0 4.1 -4.1 0 Z" fill="#FFFFFF" stroke="#6E5247" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<rect x="309.56" y="107.14" width="43.58" height="9.20" rx="1.5" ry="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="351.94" y="114.04" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="end" opacity="1">PaperBench</text>
+<g transform="translate(219.98 66.20) scale(1.05)">
+<path d="M0 -4.1 L4.1 0 0 4.1 -4.1 0 Z" fill="#FFFFFF" stroke="#6E5247" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<rect x="163.47" y="61.90" width="50.71" height="9.20" rx="1.5" ry="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="212.98" y="68.80" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="end" opacity="1">REPRO-Bench</text>
+<g transform="translate(250.86 104.48) scale(1.05)">
+<path d="M0 -4.1 L4.1 0 0 4.1 -4.1 0 Z" fill="#FFFFFF" stroke="#6E5247" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<rect x="170.01" y="99.18" width="75.05" height="9.20" rx="1.5" ry="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="243.86" y="106.08" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="end" opacity="1">SocSci-Repro-Bench</text>
+<g transform="translate(308.76 94.04) scale(1.05)">
+<path d="M0 -4.1 L4.1 0 0 4.1 -4.1 0 Z" fill="#FFFFFF" stroke="#6E5247" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<rect x="314.56" y="89.74" width="57.98" height="9.20" rx="1.5" ry="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="315.76" y="96.64" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">ReplicatorBench</text>
+<g transform="translate(92.60 132.32) scale(1.05)">
+<path d="M0 -4.0 L3.8 3.0 H-3.8 Z" fill="#4A6B5D" stroke="#FFFFFF" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<rect x="98.40" y="128.02" width="31.70" height="9.20" rx="1.5" ry="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="99.60" y="134.92" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">CLadder</text>
+<g transform="translate(146.64 106.22) scale(1.05)">
+<path d="M0 -4.0 L3.8 3.0 H-3.8 Z" fill="#4A6B5D" stroke="#FFFFFF" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<rect x="117.83" y="111.92" width="57.62" height="9.20" rx="1.5" ry="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="146.64" y="118.82" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="middle" opacity="1">InterveneBench</text>
+<g transform="translate(254.72 52.28) scale(1.05)">
+<path d="M0 -4.0 L3.8 3.0 H-3.8 Z" fill="#4A6B5D" stroke="#FFFFFF" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<rect x="260.52" y="47.98" width="46.10" height="9.20" rx="1.5" ry="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="261.72" y="54.88" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">CausalVerify</text>
+<g transform="translate(370.52 160.16) scale(1.05)">
+<path d="M-1.2 -3.6 H1.2 V-1.2 H3.6 V1.2 H1.2 V3.6 H-1.2 V1.2 H-3.6 V-1.2 H-1.2 Z" fill="#C45D43" stroke="#FFFFFF" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<rect x="376.32" y="155.86" width="26.74" height="9.20" rx="1.5" ry="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="377.52" y="162.76" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">GDPval</text>
+<g transform="translate(401.40 83.60) scale(1.05)">
+<path d="M-1.2 -3.6 H1.2 V-1.2 H3.6 V1.2 H1.2 V3.6 H-1.2 V1.2 H-3.6 V-1.2 H-1.2 Z" fill="#C45D43" stroke="#FFFFFF" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<rect x="378.94" y="79.30" width="16.66" height="9.20" rx="1.5" ry="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="394.40" y="86.20" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="end" opacity="1">ALE</text>
+<g transform="translate(382.10 62.72) scale(1.05)">
+<path d="M-1.2 -3.6 H1.2 V-1.2 H3.6 V1.2 H1.2 V3.6 H-1.2 V1.2 H-3.6 V-1.2 H-1.2 Z" fill="#C45D43" stroke="#FFFFFF" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<rect x="359.64" y="58.42" width="16.66" height="9.20" rx="1.5" ry="1.5" fill="#EFE5E0" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="375.10" y="65.32" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="end" opacity="1">PLE</text>
+<g transform="translate(351.22 78.38) scale(1.05)">
+<path d="M-1.2 -3.6 H1.2 V-1.2 H3.6 V1.2 H1.2 V3.6 H-1.2 V1.2 H-3.6 V-1.2 H-1.2 Z" fill="#C45D43" stroke="#FFFFFF" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<rect x="328.76" y="74.08" width="16.66" height="9.20" rx="1.5" ry="1.5" fill="#FFFFFF" stroke="none" stroke-width="0.6" opacity="1" />
+<text x="344.22" y="80.98" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.2" font-weight="500" fill="#1F2328" text-anchor="end" opacity="1">ILE</text>
+<circle cx="397.54" cy="36.62" r="14.50" fill="#F2E8E8" stroke="none" stroke-width="0.6" opacity="1"/>
+<circle cx="397.54" cy="36.62" r="9.20" fill="#FFFFFF" stroke="#8C2D2D" stroke-width="1.0" opacity="1"/>
+<g transform="translate(397.54 36.62) scale(1.35)">
+<path d="M0 -5.0 L1.45 -1.8 4.9 -1.5 2.2 .8 3.05 4.2 0 2.35 -3.05 4.2 -2.2 .8 -4.9 -1.5 -1.45 -1.8 Z" fill="#8C2D2D" stroke="#FFFFFF" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<text x="382.54" y="40.82" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#8C2D2D" text-anchor="end" opacity="1">SSLE</text>
+<rect x="6.00" y="222.50" width="440.00" height="20.00" rx="5" ry="5" fill="#F6F2EC" stroke="#DDD5C9" stroke-width="0.45" opacity="1" />
+<g transform="translate(18.00 232.50) scale(0.92)">
+<circle cx="0.00" cy="0.00" r="2.90" fill="#FFFFFF" stroke="#8E867D" stroke-width="1.25" opacity="1"/>
+</g>
+<text x="24.00" y="234.80" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">Expert QA</text>
+<g transform="translate(76.00 232.50) scale(0.92)">
+<path d="M-2.9 -2.9 H2.9 V2.9 H-2.9 Z" fill="#C07A2B" stroke="#FFFFFF" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<text x="82.00" y="234.80" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">Data-science agents</text>
+<g transform="translate(162.00 232.50) scale(0.92)">
+<path d="M0 -4.1 L4.1 0 0 4.1 -4.1 0 Z" fill="#FFFFFF" stroke="#6E5247" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<text x="168.00" y="234.80" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">Reproduction</text>
+<g transform="translate(229.00 232.50) scale(0.92)">
+<path d="M0 -4.0 L3.8 3.0 H-3.8 Z" fill="#4A6B5D" stroke="#FFFFFF" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<text x="235.00" y="234.80" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">Social-science evals</text>
+<g transform="translate(314.00 232.50) scale(0.92)">
+<path d="M-1.2 -3.6 H1.2 V-1.2 H3.6 V1.2 H1.2 V3.6 H-1.2 V1.2 H-3.6 V-1.2 H-1.2 Z" fill="#C45D43" stroke="#FFFFFF" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<text x="320.00" y="234.80" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="500" fill="#1F2328" text-anchor="start" opacity="1">Professional tasks</text>
+<g transform="translate(396.00 232.50) scale(0.92)">
+<path d="M0 -5.0 L1.45 -1.8 4.9 -1.5 2.2 .8 3.05 4.2 0 2.35 -3.05 4.2 -2.2 .8 -4.9 -1.5 -1.45 -1.8 Z" fill="#8C2D2D" stroke="#FFFFFF" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<text x="402.00" y="234.80" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="6.9" font-weight="600" fill="#8C2D2D" text-anchor="start" opacity="1">SSLE (ours)</text>
+</svg>
