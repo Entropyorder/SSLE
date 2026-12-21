@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use SSLE, please cite this benchmark."
+title: "Social Scientists' Last Exam: Can AI Agents Deliver Research Without a Fatal Flaw?"
+year: 2026
+license: CC-BY-NC-4.0
+url: "https://entropyorder.github.io/SSLE/"
+repository-code: "https://github.com/Entropyorder/SSLE"
+authors:
+  - family-names: Su
+    given-names: Yuxuan
+    affiliation: "Tsinghua University"
+  - family-names: Li
+    given-names: Xinhua
+    affiliation: "Tsinghua University"
+  - family-names: Yang
+    given-names: Lei
+    affiliation: "Beihang University"
+  - family-names: Wang
+    given-names: Kun
+    affiliation: "Southern University of Science and Technology"
+  - family-names: Zhang
+    given-names: Rongzhou
+    affiliation: "Tsinghua University"
+  - family-names: Wu
+    given-names: Linhao
+    affiliation: "Peking University"
+  - family-names: Meng
+    given-names: Tianguang
+    affiliation: "Tsinghua University"
+keywords:
+  - social science
+  - AI agents
+  - benchmark
+  - research validity

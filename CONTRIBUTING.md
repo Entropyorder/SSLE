@@ -8,6 +8,7 @@ SSLE is a benchmark repository of research commissions. Contributions that make 
 - Keep each pull request scoped to one task or one small set of related checks.
 - Do not commit private data, credentials, survey microdata with personal identifiers, or solution material that is not part of the public task contract.
 - Preserve frozen inputs; do not silently rewrite source materials or hashes.
+- By contributing, you agree that your contribution is released under the repository license in `LICENSE` (CC BY-NC 4.0 with the additional no-commercial-use and no-AI-training terms).
 
 ## Task layout
 

@@ -1,0 +1,55 @@
+Social Scientists' Last Exam (SSLE)
+=================================
+
+License: Creative Commons Attribution-NonCommercial 4.0 International
+(CC BY-NC 4.0)
+URL: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Copyright (c) 2026 Entropyorder and the SSLE authors.
+
+This repository contains benchmark tasks, instructions, environment materials,
+verifiers, rubrics, reference solutions, evaluation results, documentation,
+and the project website.
+
+The contents of this repository are made available under CC BY-NC 4.0,
+subject to the additional terms below.
+
+Additional SSLE Terms
+---------------------
+
+1. No commercial use.
+   You may not use any part of this repository for commercial purposes.
+   Commercial use, including commercial evaluation, commercial internal
+   benchmarking, or incorporation into a commercial product, requires prior
+   written permission from Entropyorder.
+
+2. No AI training.
+   No permission is granted to use any part of this repository -- including
+   task instructions, primary materials, rubrics, verifier code, reference
+   solutions, trajectories, or evaluation outputs -- for training,
+   fine-tuning, distillation, alignment, reinforcement learning, or
+   synthetic-data generation for any AI model.
+
+3. Evaluation scope.
+   Evaluation of AI systems against SSLE is permitted only for non-commercial
+   academic research and must preserve attribution to SSLE, its authors, and
+   the accompanying license notice. You may not redistribute a model or
+   system trained or tuned on SSLE data.
+
+4. Third-party materials.
+   Primary sources, scanned documents, survey instruments, microdata, and
+   other external materials included in task environments retain their original
+   copyright and license terms. This repository does not relicense third-party
+   material. Users are responsible for complying with all applicable
+   third-party terms.
+
+5. Attribution.
+   When sharing or adapting the covered material, provide appropriate credit
+   to "Social Scientists' Last Exam (SSLE)", link to this license, and indicate
+   whether changes were made.
+
+For the canonical legal code of CC BY-NC 4.0, see:
+https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+For permission requests beyond the scope of this notice, contact Entropyorder
+through https://github.com/Entropyorder.
