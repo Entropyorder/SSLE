@@ -198,21 +198,6 @@ SSLE is a research data repository. Contributions that improve task quality, ver
 - **Audit reproducibility or provenance.** Verify offline rebuilds, source hashes, page anchors, and verifier isolation.
 - **Improve documentation or website.** Keep the project page aligned with the Preprint figures and task metadata.
 
-## Citation
-
-If you use SSLE in your work, please cite:
-
-```bibtex
-@misc{su2026ssle,
-  title  = {Social Scientists' Last Exam: Can AI Agents Deliver Research Without a Fatal Flaw?},
-  author = {Su, Yuxuan and Li, Xinhua and Yang, Lei and Wang, Kun and Zhang, Rongzhou and Wu, Linhao and Meng, Tianguang},
-  year   = {2026},
-  url    = {https://github.com/Entropyorder/SSLE}
-}
-```
-
-Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff).
-
 ## Links
 
 - **Website:** https://entropyorder.github.io/SSLE/
