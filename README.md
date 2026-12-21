@@ -1,15 +1,15 @@
-<div align="center">
+<p align="center">
+  <a href="https://entropyorder.github.io/SSLE/">
+    <img src="docs/assets/art/banner.webp" alt="Social Scientists' Last Exam: Can AI agents deliver research without a fatal flaw?" width="100%">
+  </a>
+</p>
 
-# Social Scientists' Last Exam
-
-**Can AI agents deliver research without a fatal flaw?**
-
-[![Website](https://img.shields.io/badge/Website-entropyorder.github.io%2FSSLE-8C2D2D)](https://entropyorder.github.io/SSLE/)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-SSLE_Data-FFB020)](https://huggingface.co/datasets/Entrix-Lab/SSLE_Data)
-[![Tasks](https://img.shields.io/badge/Tasks-118%20commissions-333333)](tasks/)
-[![Contributing](https://img.shields.io/badge/Contributing-welcome-333333)](CONTRIBUTING.md)
-
-</div>
+<p align="center">
+  <a href="https://entropyorder.github.io/SSLE/"><img alt="Website" src="https://img.shields.io/badge/Website-entropyorder.github.io%2FSSLE-8C2D2D"></a>
+  <a href="https://huggingface.co/datasets/Entrix-Lab/SSLE_Data"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-SSLE_Data-FFB020"></a>
+  <a href="tasks/"><img alt="Tasks" src="https://img.shields.io/badge/Tasks-118%20commissions-333333"></a>
+  <a href="CONTRIBUTING.md"><img alt="Contributing" src="https://img.shields.io/badge/Contributing-welcome-333333"></a>
+</p>
 
 ## Overview
 
@@ -17,7 +17,7 @@
 
 SSLE evaluates whether an agent can produce work that a scholar would sign: documentary dossiers, harmonized data panels, executable survey instruments, statistical analyses, causal notes, replication audits, scholarly prose, and publication-ready manuscripts. Its scoring separates **Research Validity** — zeroed by any disqualifying error — from a continuous measure of partial competence.
 
-| | |
+| Metric | Value |
 |---|---:|
 | Research commissions | 118 |
 | Domains | 10 |
