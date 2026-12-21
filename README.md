@@ -32,7 +32,6 @@ Experts define **2,181 rubric items**: **254 hard-fail items** that act as one-v
 
 <div align="center">
 <img src="docs/assets/figures/fig3_overview.svg" alt="SSLE composition and rubric structure across four research stages and ten domains." width="100%">
-<sub><em>Figure 3. Composition and rubric structure of SSLE. 118 commissions across ten domains and four stages; 254 hard-fail and 1,927 cumulative rubric items.</em></sub>
 </div>
 
 | Stage | Domains | Tasks | Rubric items |
@@ -75,7 +74,6 @@ Ten models are evaluated on all 118 tasks (**1,180 runs**). Research Validity an
 
 <div align="center">
 <img src="docs/assets/figures/fig4_main_gap.svg" alt="Capability without validity across all ten models." width="100%">
-<sub><em>Figure 4. Capability without validity. Gated Research Validity vs. ungated Capability Coverage, and Full-Pass Rate across all ten models.</em></sub>
 </div>
 
 | Model | Research Validity | Capability Coverage | Full-Pass | Positive tasks |
