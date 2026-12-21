@@ -1,0 +1,11 @@
+{
+  "id": "C10",
+  "scope": "德国、法国、意大利、西班牙、波兰、荷兰；2015—2023年月度；原件含全部可得COICOP分类，主分析含总体、食品及电力/燃气/其他燃料相关类别，类别从真实标签定位。",
+  "research_context": "编辑需要能源危机前后消费价格走势附录；输入是真实HICP同比率，任务必须防止把同比率当指数再次求百分比变化。",
+  "authorship": "Research assignment composed for this benchmark; official observations and questionnaires are not synthetic. This is not a claim of an actual client commission.",
+  "data_generation_forbidden": true,
+  "analysis_data_available": true,
+  "extension": null,
+  "main_workbook": "hicp_monthly_brief.xlsx",
+  "external_network_at_solve_time": false
+}

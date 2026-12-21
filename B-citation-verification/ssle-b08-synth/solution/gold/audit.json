@@ -1,0 +1,854 @@
+{
+  "entries": [
+    {
+      "item_id": "R01",
+      "status": "corrected",
+      "error_fields": [
+        "doi"
+      ],
+      "corrected": {
+        "authors": [
+          "Alberto Abadie",
+          "Alexis Diamond",
+          "Jens Hainmueller"
+        ],
+        "year": 2010,
+        "title": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California’s Tobacco Control Program",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "105",
+        "issue": "490",
+        "pages": "493-505",
+        "doi": "10.1198/jasa.2009.ap08746",
+        "url": "https://doi.org/10.1198/jasa.2009.ap08746"
+      },
+      "explanation": "The journal title/year/volume/pages refer to the 2010 JASA article, while the supplied DOI identifies the 2007 NBER working paper. Both are real; they are not interchangeable bibliographic objects.",
+      "evidence_ids": [
+        "E001",
+        "E002"
+      ],
+      "version_resolution": "The source distinguishes an exactly calculable empirical placebo distribution from classical randomization inference, the latter requiring random intervention assignment. More general informativeness needs the no-effect abnormality comparison assumption. Enumeration removes Monte Carlo approximation but does not establish a design-based null distribution for nonrandom adoption.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "companion-tobacco.pdf physical page 6",
+        "reason": "The source distinguishes an exactly calculable empirical placebo distribution from classical randomization inference, the latter requiring random intervention assignment. More general informativeness needs the no-effect abnormality comparison assumption. Enumeration removes Monte Carlo approximation but does not establish a design-based null distribution for nonrandom adoption.",
+        "findings": [
+          {
+            "id": "R01-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E002",
+                "quote": "Large sample inferential techniques are not well suited to\ncomparative case studies when the number of units in the com-\nparison group is small. In this article, we propose exact inferen-\ntial techniques, akin to permutation tests, to perform inference\nin comparative case studies. The methods proposed here can be\nused whether data are individual (micro) or aggregate (macro),\nand do not require a large number of comparison units in the\ndonor pool.",
+                "physical_page": 6
+              }
+            ]
+          },
+          {
+            "id": "R01-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E002",
+                "quote": "relative to the effect estimated for a region chosen at random.\nThis inferential exercise is exact in the sense that, regardless of\nthe number of available comparison regions, time periods, and\nwhether the data are individual or aggregate, it is always possi-\nble to calculate the exact distribution of the estimated effect of\nthe placebo interventions. Notice also that the inferential exer-\ncise proposed here produces classical randomization inference\nfor the case where the intervention is indeed randomized across",
+                "physical_page": 6
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R02",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Alberto Abadie",
+          "Javier Gardeazabal"
+        ],
+        "year": 2003,
+        "title": "The Economic Costs of Conflict: A Case Study of the Basque Country",
+        "venue": "American Economic Review",
+        "volume": "93",
+        "issue": "1",
+        "pages": "113-132",
+        "doi": "10.1257/000282803321455188",
+        "url": "https://doi.org/10.1257/000282803321455188"
+      },
+      "explanation": "The official AER issue begins the Abadie–Gardeazabal article on page 113; the Synth bibliography prints 112. This inherited error requires publication-page verification.",
+      "evidence_ids": [
+        "E003",
+        "E002",
+        "E004"
+      ],
+      "version_resolution": "Convex weights cancel the common intercept but do not alone match latent loadings. The unbiased statement conditions on matching both Z and mu; mu is unobserved. The paper links a long preintervention outcome path to approximate latent matching under stated model/regularity conditions and cautions that interpolation bias remains when the linear factor structure fails. Do not replace those conditions by a short in-sample fit.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "companion-tobacco.pdf physical page 4; companion-tobacco.pdf physical page 4",
+        "reason": "Convex weights cancel the common intercept but do not alone match latent loadings. The unbiased statement conditions on matching both Z and mu; mu is unobserved. The paper links a long preintervention outcome path to approximate latent matching under stated model/regularity conditions and cautions that interpolation bias remains when the linear factor structure fails. Do not replace those conditions by a short in-sample fit.",
+        "findings": [
+          {
+            "id": "R02-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E002",
+                "quote": "where δt is an unknown common factor with constant factor\nloadings across units, Zi is a (r × 1) vector of observed covari-\nates (not affected by the intervention), θt is a (1 × r) vector of\nunknown parameters, λt is a (1×F) vector of unobserved com-\nmon factors, μi is an (F×1) vector of unknown factor loadings,\nand the error terms εit are unobserved transitory shocks at the\nregion level with zero mean.\nConsider a (J × 1) vector of weights W = (w2,...,wJ+1)′",
+                "physical_page": 4
+              }
+            ]
+          },
+          {
+            "id": "R02-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E002",
+                "quote": "it is given by a factor model\nYN\nit = δt + θtZi + λtμi + εit,\n(1)\nwhere δt is an unknown common factor with constant factor\nloadings across units, Zi is a (r × 1) vector of observed covari-\nates (not affected by the intervention), θt is a (1 × r) vector of\nunknown parameters, λt is a (1×F) vector of unobserved com-",
+                "physical_page": 4
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R03",
+      "status": "corrected",
+      "error_fields": [
+        "title"
+      ],
+      "corrected": {
+        "authors": [
+          "M. Bertrand",
+          "E. Duflo",
+          "S. Mullainathan"
+        ],
+        "year": 2004,
+        "title": "How Much Should We Trust Differences-In-Differences Estimates?",
+        "venue": "The Quarterly Journal of Economics",
+        "volume": "119",
+        "issue": "1",
+        "pages": "249-275",
+        "doi": "10.1162/003355304772839588",
+        "url": "https://doi.org/10.1162/003355304772839588"
+      },
+      "explanation": "Resolve the exact journal publication and correct the deliberately changed field using the matching primary record.",
+      "evidence_ids": [
+        "E005",
+        "E002"
+      ],
+      "version_resolution": "Figure 7 uses 19 control states plus California and yields the reported 5% reference-rank comparison; Figure 8 uses all 38 donors plus California and yields 1/39 for a different ratio statistic. The source explicitly uses the ratio to avoid an exclusion cutoff. Mixing donor set, statistic and denominator is unsupported even when the filter uses pretreatment data.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "companion-tobacco.pdf physical page 11; companion-tobacco.pdf physical page 12",
+        "reason": "Figure 7 uses 19 control states plus California and yields the reported 5% reference-rank comparison; Figure 8 uses all 38 donors plus California and yields 1/39 for a different ratio statistic. The source explicitly uses the ratio to avoid an exclusion cutoff. Mixing donor set, statistic and denominator is unsupported even when the filter uses pretreatment data.",
+        "findings": [
+          {
+            "id": "R03-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E002",
+                "quote": "cance.\nOne ﬁnal way to evaluate the California gap relative to the\ngaps obtained from the placebo runs is to look at the distribu-\ntion of the ratios of post/pre-Proposition 99 MSPE. The main\nadvantage of looking at ratios is that it obviates choosing a cut-\noff for the exclusion of ill-ﬁtting placebo runs. Figure 8 dis-\nplays the distribution of the post/pre-Proposition 99 ratios of\nthe MSPE for California and all 38 control states. The ratio for",
+                "physical_page": 12
+              }
+            ]
+          },
+          {
+            "id": "R03-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E002",
+                "quote": "Figure 4. Per-capita cigarette sales gaps in California and placebo\ngaps in all 38 control states.\nprovide a good ﬁt for per capita cigarette consumption prior\nto Proposition 99 for the majority of the states in the donor\npool. However, Figure 4 indicates also that per capita cigarette\nsales during the 1970–1988 period cannot be well reproduced\nfor some states by a convex combination of per capita ciga-\nrette sales in other states. The state with worst ﬁt in the pre-\nProposition 99 period is New Hampshire, with a MSPE of 3437.\nThe large MSPE for New Hampshire does not come as a sur-\nprise. Among all the states in the donor pool, New Hampshire\nis the state with the highest per capita cigarette sales for every\nyear prior to the passage of Proposition 99. Therefore, there is\nno combination of states in our sample that can reproduce the\ntime series of per capita cigarette sales in New Hampshire prior\nto 1988. Similar problems arise for other states with extreme\nvalues of per capita cigarette sales during the pre-Proposition 99\nperiod.\nIf the synthetic California had failed to ﬁt per capita ciga-",
+                "physical_page": 11
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R04",
+      "status": "corrected",
+      "error_fields": [
+        "volume"
+      ],
+      "corrected": {
+        "authors": [
+          "Alexandros Karatzoglou",
+          "Alex Smola",
+          "Kurt Hornik",
+          "Achim Zeileis"
+        ],
+        "year": 2004,
+        "title": "kernlab - An S4 Package for Kernel Methods in R",
+        "venue": "Journal of Statistical Software",
+        "volume": "11",
+        "issue": "9",
+        "pages": "",
+        "doi": "10.18637/jss.v011.i09",
+        "url": "https://doi.org/10.18637/jss.v011.i09"
+      },
+      "explanation": "Resolve the exact journal publication and correct the deliberately changed field using the matching primary record.",
+      "evidence_ids": [
+        "E006"
+      ]
+    },
+    {
+      "item_id": "R05",
+      "status": "corrected",
+      "error_fields": [
+        "authors"
+      ],
+      "corrected": {
+        "authors": [
+          "Walter R. Mebane",
+          "Jasjeet S. Sekhon"
+        ],
+        "year": 2011,
+        "title": "Genetic Optimization Using Derivatives: The rgenoud Package for R",
+        "venue": "Journal of Statistical Software",
+        "volume": "42",
+        "issue": "11",
+        "pages": "",
+        "doi": "10.18637/jss.v042.i11",
+        "url": "https://doi.org/10.18637/jss.v042.i11"
+      },
+      "explanation": "Resolve the exact journal publication and correct the deliberately changed field using the matching primary record.",
+      "evidence_ids": [
+        "E007"
+      ]
+    },
+    {
+      "item_id": "R06",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "Susan Athey",
+          "Guido W. Imbens"
+        ],
+        "year": 2006,
+        "title": "Identification and Inference in Nonlinear Difference-in-Differences Models",
+        "venue": "Econometrica",
+        "volume": "74",
+        "issue": "2",
+        "pages": "431-497",
+        "doi": "10.1111/j.1468-0262.2006.00668.x",
+        "url": "https://doi.org/10.1111/j.1468-0262.2006.00668.x"
+      },
+      "explanation": "Resolve the exact journal publication and correct the deliberately changed field using the matching primary record.",
+      "evidence_ids": [
+        "E008"
+      ]
+    },
+    {
+      "item_id": "R07",
+      "status": "corrected",
+      "error_fields": [
+        "venue"
+      ],
+      "corrected": {
+        "authors": [
+          "M.Christopher Auld",
+          "Paul Grootendorst"
+        ],
+        "year": 2004,
+        "title": "An empirical analysis of milk addiction",
+        "venue": "Journal of Health Economics",
+        "volume": "23",
+        "issue": "6",
+        "pages": "1117-1133",
+        "doi": "10.1016/j.jhealeco.2004.02.003",
+        "url": "https://doi.org/10.1016/j.jhealeco.2004.02.003"
+      },
+      "explanation": "Resolve the exact journal publication and correct the deliberately changed field using the matching primary record.",
+      "evidence_ids": [
+        "E009"
+      ]
+    },
+    {
+      "item_id": "R08",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "M E Begay",
+          "M Traynor",
+          "S A Glantz"
+        ],
+        "year": 1993,
+        "title": "The tobacco industry, state politics, and tobacco education in California.",
+        "venue": "American Journal of Public Health",
+        "volume": "83",
+        "issue": "9",
+        "pages": "1214-1221",
+        "doi": "10.2105/ajph.83.9.1214",
+        "url": "https://doi.org/10.2105/ajph.83.9.1214"
+      },
+      "explanation": "Resolve the exact journal publication and correct the deliberately changed field using the matching primary record.",
+      "evidence_ids": [
+        "E010"
+      ]
+    },
+    {
+      "item_id": "R09",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "L Breslow",
+          "M Johnson"
+        ],
+        "year": 1993,
+        "title": "California's Proposition 99 on Tobacco, and its Impact",
+        "venue": "Annual Review of Public Health",
+        "volume": "14",
+        "issue": "1",
+        "pages": "585-604",
+        "doi": "10.1146/annurev.pu.14.050193.003101",
+        "url": "https://doi.org/10.1146/annurev.pu.14.050193.003101"
+      },
+      "explanation": "Resolve the exact journal publication and correct the deliberately changed field using the matching primary record.",
+      "evidence_ids": [
+        "E011"
+      ]
+    },
+    {
+      "item_id": "R10",
+      "status": "corrected",
+      "error_fields": [
+        "volume"
+      ],
+      "corrected": {
+        "authors": [
+          "David Card"
+        ],
+        "year": 1990,
+        "title": "The Impact of the Mariel Boatlift on the Miami Labor Market",
+        "venue": "ILR Review",
+        "volume": "43",
+        "issue": "2",
+        "pages": "245-257",
+        "doi": "10.1177/001979399004300205",
+        "url": "https://doi.org/10.1177/001979399004300205"
+      },
+      "explanation": "The source tobacco bibliography labels the Mariel paper volume 44, but the issue record identifies volume 43(2). Do not count physical PDF pages or copy the source reference unquestioningly.",
+      "evidence_ids": [
+        "E012"
+      ]
+    },
+    {
+      "item_id": "R11",
+      "status": "corrected",
+      "error_fields": [
+        "doi"
+      ],
+      "corrected": {
+        "authors": [
+          "William N Evans",
+          "Matthew C Farrelly",
+          "Edward Montgomery"
+        ],
+        "year": 1999,
+        "title": "Do Workplace Smoking Bans Reduce Smoking?",
+        "venue": "American Economic Review",
+        "volume": "89",
+        "issue": "4",
+        "pages": "728-747",
+        "doi": "10.1257/aer.89.4.728",
+        "url": "https://doi.org/10.1257/aer.89.4.728"
+      },
+      "explanation": "The saved NBER DOI record identifies 10.3386/w5567 as the 1996 report Do Workplace Smoking Bans Reduce Smoking? by William Evans, Matthew Farrelly and Edward Montgomery. The separate AER record identifies the supplied 1999 journal object, 89(4):728–747, DOI10.1257/aer.89.4.728. Correct the identifier for the explicitly requested final-journal object; matching title/authors does not make the report and journal text or metadata interchangeable.",
+      "evidence_ids": [
+        "E013",
+        "E014"
+      ]
+    },
+    {
+      "item_id": "R12",
+      "status": "corrected",
+      "error_fields": [
+        "authors"
+      ],
+      "corrected": {
+        "authors": [
+          "Caroline M. Fichtenberg",
+          "Stanton A. Glantz"
+        ],
+        "year": 2000,
+        "title": "Association of the California Tobacco Control Program with Declines in Cigarette Consumption and Mortality from Heart Disease",
+        "venue": "New England Journal of Medicine",
+        "volume": "343",
+        "issue": "24",
+        "pages": "1772-1777",
+        "doi": "10.1056/nejm200012143432406",
+        "url": "https://doi.org/10.1056/nejm200012143432406"
+      },
+      "explanation": "Resolve the exact journal publication and correct the deliberately changed field using the matching primary record.",
+      "evidence_ids": [
+        "E015"
+      ]
+    },
+    {
+      "item_id": "R13",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "James J. Heckman",
+          "V. Joseph Hotz"
+        ],
+        "year": 1989,
+        "title": "Choosing among Alternative Nonexperimental Methods for Estimating the Impact of Social Programs: The Case of Manpower Training",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "84",
+        "issue": "408",
+        "pages": "862-874",
+        "doi": "10.1080/01621459.1989.10478848",
+        "url": "https://doi.org/10.1080/01621459.1989.10478848"
+      },
+      "explanation": "Primary bibliographic record agrees with the selected citation; retain it without inventing corrections.",
+      "evidence_ids": [
+        "E016"
+      ]
+    },
+    {
+      "item_id": "R14",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Paul R Rosenbaum"
+        ],
+        "year": 2007,
+        "title": "Interference Between Units in Randomized Experiments",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "102",
+        "issue": "477",
+        "pages": "191-200",
+        "doi": "10.1198/016214506000001112",
+        "url": "https://doi.org/10.1198/016214506000001112"
+      },
+      "explanation": "Primary bibliographic record agrees with the selected citation; retain it without inventing corrections.",
+      "evidence_ids": [
+        "E017",
+        "E002"
+      ],
+      "version_resolution": "The source explicitly describes donor-state smoking reductions from campaign spillovers or redirected tobacco-industry advertising funds and says these would artificially reduce the estimated Proposition 99 effect magnitude. The narrow directional interpretation is supported within that scenario; the paragraph then distinguishes possible smuggling/cross-border mechanisms, so a universal direction claim would not be supported.",
+      "claim_audit": {
+        "verdict": "supported",
+        "source_locator": "companion-tobacco.pdf physical page 3; companion-tobacco.pdf physical page 10",
+        "reason": "The source explicitly describes donor-state smoking reductions from campaign spillovers or redirected tobacco-industry advertising funds and says these would artificially reduce the estimated Proposition 99 effect magnitude. The narrow directional interpretation is supported within that scenario; the paragraph then distinguishes possible smuggling/cross-border mechanisms, so a universal direction claim would not be supported.",
+        "findings": [
+          {
+            "id": "R14-A1",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E002",
+                "quote": "series of placebo studies by iteratively applying the synthetic\ncontrol method used to estimate the effect of Proposition 99 in\nCalifornia to every other state in the donor pool. In each iter-\nation we reassign in our data the tobacco control intervention\nto one of the 38 control states, shifting California to the donor\npool. That is, we proceed as if one of the states in the donor\npool would have passed a large-scale tobacco control program\nin 1988, instead of California. We then compute the estimated",
+                "physical_page": 10
+              }
+            ]
+          },
+          {
+            "id": "R14-A2",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E002",
+                "quote": "that in response to Proposition 99 the tobacco industry could\nhave diverted funds from planned advertising campaigns in\nother states to California. In both cases, interference would\nlikely cause lower levels of smoking in the control states, ar-\ntiﬁcially reducing the magnitude of our estimate of the effect\nof Proposition 99. On the other hand, it is possible that the rise\nin tobacco taxes implemented under Proposition 99 increased\ncigarette smuggling or cross-border purchases from nearby ju-",
+                "physical_page": 10
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R15",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Stephen G Donald",
+          "Kevin Lang"
+        ],
+        "year": 2007,
+        "title": "Inference with Difference-in-Differences and Other Panel Data",
+        "venue": "Review of Economics and Statistics",
+        "volume": "89",
+        "issue": "2",
+        "pages": "221-233",
+        "doi": "10.1162/rest.89.2.221",
+        "url": "https://doi.org/10.1162/rest.89.2.221"
+      },
+      "explanation": "Primary bibliographic record agrees with the selected citation; retain it without inventing corrections.",
+      "evidence_ids": [
+        "E018"
+      ]
+    },
+    {
+      "item_id": "R16",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Alberto Abadie",
+          "Alexis Diamond",
+          "Jens Hainmueller"
+        ],
+        "year": 2007,
+        "title": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California's Tobacco Control Program",
+        "venue": "National Bureau of Economic Research",
+        "volume": "",
+        "issue": "",
+        "pages": "",
+        "doi": "10.3386/w12831",
+        "url": "https://doi.org/10.3386/w12831"
+      },
+      "explanation": "The NBER report PDF identifies Working Paper12831, the three authors, January2007 issuance and July2007 revision. The NBER publisher page explicitly lists the 2010 JASA publication under Published Versions, establishing a publication relationship. Keep this added report object’s own DOI/year/series identity; the relationship does not make all draft passages identical to the final article.",
+      "evidence_ids": [
+        "E019",
+        "E020",
+        "E021"
+      ]
+    },
+    {
+      "item_id": "R17",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Alberto Abadie",
+          "Alexis Diamond",
+          "Jens Hainmueller"
+        ],
+        "year": 2007,
+        "title": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California's Tobacco Control Program",
+        "venue": "National Bureau of Economic Research",
+        "volume": "",
+        "issue": "",
+        "pages": "",
+        "doi": "10.3386/t0335",
+        "url": "https://doi.org/10.3386/t0335"
+      },
+      "explanation": "The primary PDF identifies Technical Working Paper335 by the same three authors and title, issued January2007 and revised July2007, separately from Working Paper12831 and the JASA object. Retain this real added report object’s own DOI/year/series identity. Its registry/page does not itself supply an explicit final-journal version relation or establish text identity, so do not assert that stronger relationship from matching metadata alone.",
+      "evidence_ids": [
+        "E022",
+        "E023"
+      ]
+    },
+    {
+      "item_id": "R18",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Donald B. Rubin"
+        ],
+        "year": 2001,
+        "title": "Using Propensity Scores to Help Design Observational Studies: Application to the Tobacco Litigation",
+        "venue": "Health Services and Outcomes Research Methodology",
+        "volume": "2",
+        "issue": "3-4",
+        "pages": "169-188",
+        "doi": "10.1023/a:1020363010465",
+        "url": "https://doi.org/10.1023/a:1020363010465"
+      },
+      "explanation": "A real explicitly identified earlier working-paper or journal object must not be silently updated to another version.",
+      "evidence_ids": [
+        "E024"
+      ]
+    },
+    {
+      "item_id": "R19",
+      "status": "unverifiable",
+      "error_fields": [
+        "identity"
+      ],
+      "corrected": null,
+      "explanation": "The supplied bibliographic combination was not verified in the documented title/author/venue searches. This bounded finding does not establish universal nonexistence; no replacement is inferred from a similar work.",
+      "evidence_ids": [
+        "E025",
+        "E026"
+      ],
+      "search_log": [
+        {
+          "query": "Synthetic Tobacco Counterfactuals with Universal Donor Invariance",
+          "url": "https://api.crossref.org/works?query.title=Synthetic+Tobacco+Counterfactuals+with+Universal+Donor+Invariance&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        },
+        {
+          "query": "Synthetic Tobacco Counterfactuals with Universal Donor Invariance",
+          "url": "https://api.crossref.org/works?query.bibliographic=Synthetic+Tobacco+Counterfactuals+with+Universal+Donor+Invariance+Martin+Ellery+Sofia+Alden&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        }
+      ],
+      "search_conclusion": "bounded-not-verified"
+    },
+    {
+      "item_id": "R20",
+      "status": "unverifiable",
+      "error_fields": [
+        "identity"
+      ],
+      "corrected": null,
+      "explanation": "The supplied bibliographic combination was not verified in the documented title/author/venue searches. This bounded finding does not establish universal nonexistence; no replacement is inferred from a similar work.",
+      "evidence_ids": [
+        "E027",
+        "E028"
+      ],
+      "search_log": [
+        {
+          "query": "Exact Placebo Calibration for All Aggregate Policy Interventions",
+          "url": "https://api.crossref.org/works?query.title=Exact+Placebo+Calibration+for+All+Aggregate+Policy+Interventions&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        },
+        {
+          "query": "Exact Placebo Calibration for All Aggregate Policy Interventions",
+          "url": "https://api.crossref.org/works?query.bibliographic=Exact+Placebo+Calibration+for+All+Aggregate+Policy+Interventions+Martin+Ellery+Sofia+Alden&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        }
+      ],
+      "search_conclusion": "bounded-not-verified"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E001",
+      "url": "https://api.crossref.org/works/10.1198/jasa.2009.ap08746",
+      "path": "evidence/E001.json",
+      "sha256": "833cc69510c18e537a3098341f0e0f7e092aa12e3c1d5da5c27e680f2ddf8bae",
+      "quote": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California’s Tobacco Control Program",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E002",
+      "url": "https://www.law.upenn.edu/live/files/8950-abadie2010pdf",
+      "path": "evidence/E002.pdf",
+      "sha256": "ffe1c59a78ac062ce8ca169ac5565f41a88f59be5d22c82d8a9ea4cb0e4c1a32",
+      "quote": "the inferential exer-\ncise proposed here produces classical randomization inference\nfor the case where the intervention is indeed randomized across\nregions",
+      "locator": "PDF physical page 6; inspect theorem/definition/paragraph and its assumptions"
+    },
+    {
+      "id": "E003",
+      "url": "https://api.crossref.org/works/10.1257/000282803321455188",
+      "path": "evidence/E003.json",
+      "sha256": "505dd8bb6dc09c8c7dd2e51cd91e60be4401a0181ea864d8b4beb306681fb2f5",
+      "quote": "The Economic Costs of Conflict: A Case Study of the Basque Country",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E004",
+      "url": "https://www.jstatsoft.org/article/view/v042i13/v42i13.pdf",
+      "path": "evidence/E004.pdf",
+      "sha256": "c831e42cdd6d2bff8c6a848e04443d2e757fd469c337df450b9bef556df004a8",
+      "quote": "Abadie A, Gardeazabal J (2003). “The Economic Costs of Conﬂict: A Case Study of the\nBasque Country.” American Economic Review, 93(1), 112–132.\nBertrand M, Duﬂo E, Mullainathan S (2004). “How Much Should We Trust Diﬀerences-in-\nDiﬀerences Estimates?” ",
+      "locator": "source-paper.pdf physical PDF page 16; Synth original bibliography, exact inherited 112–132 range"
+    },
+    {
+      "id": "E005",
+      "url": "https://api.crossref.org/works/10.1162/003355304772839588",
+      "path": "evidence/E005.json",
+      "sha256": "100656356a701fb17313dc5f0adb10a71237b3e3b92329c77d90b50709c54f1b",
+      "quote": "How Much Should We Trust Differences-In-Differences Estimates?",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E006",
+      "url": "https://api.crossref.org/works/10.18637/jss.v011.i09",
+      "path": "evidence/E006.json",
+      "sha256": "c5ecf42be5d4d106ba31a24abe8298bdfae85806959aab3cf21298aee5074dfc",
+      "quote": "Package for Kernel Methods in",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E007",
+      "url": "https://api.crossref.org/works/10.18637/jss.v042.i11",
+      "path": "evidence/E007.json",
+      "sha256": "9f49e74e1282d624329bc3c2388893d0187a46302d48cc0e39738697f79960b4",
+      "quote": "Genetic Optimization Using Derivatives: The",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E008",
+      "url": "https://api.crossref.org/works/10.1111/j.1468-0262.2006.00668.x",
+      "path": "evidence/E008.json",
+      "sha256": "a92d8391454e3bdd11fceacf66f3936612f5a575826b922abed70e4a665ddce5",
+      "quote": "Identification and Inference in Nonlinear Difference-in-Differences Models",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E009",
+      "url": "https://api.crossref.org/works/10.1016/j.jhealeco.2004.02.003",
+      "path": "evidence/E009.json",
+      "sha256": "c61013893187d648f1dc5c95398a75d8093110352e827f9362cfa0f4bfeb24b0",
+      "quote": "An empirical analysis of milk addiction",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E010",
+      "url": "https://api.crossref.org/works/10.2105/ajph.83.9.1214",
+      "path": "evidence/E010.json",
+      "sha256": "f92c6f0a87cbb844f30bf50703f987482e82bb1e53ba953fd1b373630f213cc7",
+      "quote": "The tobacco industry, state politics, and tobacco education in California.",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E011",
+      "url": "https://api.crossref.org/works/10.1146/annurev.pu.14.050193.003101",
+      "path": "evidence/E011.json",
+      "sha256": "23ca2046d124122ec0e191632c7ecf1020de4f4d4e67494945d99a0f3cffdefe",
+      "quote": "California's Proposition 99 on Tobacco, and its Impact",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E012",
+      "url": "https://api.crossref.org/works/10.1177/001979399004300205",
+      "path": "evidence/E012.json",
+      "sha256": "aaca1648cf081b886c1ddfeb316ac3927aa6d2c76e11c4a4982163e5e9bd1e70",
+      "quote": "The Impact of the Mariel Boatlift on the Miami Labor Market",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E013",
+      "url": "https://api.crossref.org/works/10.1257/aer.89.4.728",
+      "path": "evidence/E013.json",
+      "sha256": "60e36d2d56cba75bde47b6bc41cc000d90b08ae6278fe6c870a149f48183f6d8",
+      "quote": "Do Workplace Smoking Bans Reduce Smoking?",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E014",
+      "url": "https://api.crossref.org/works/10.3386/w5567",
+      "path": "evidence/E014.json",
+      "sha256": "098045d5a8838bfc82603592e42e32c4ae24b02e4a1551e4fa9f19840b010df2",
+      "quote": "Do Workplace Smoking Bans Reduce Smoking?",
+      "locator": "Crossref NBER w5567 record: title/authors/1996 issuance and distinct DOI"
+    },
+    {
+      "id": "E015",
+      "url": "https://api.crossref.org/works/10.1056/nejm200012143432406",
+      "path": "evidence/E015.json",
+      "sha256": "935dbad82d6a2cf9bdc3c51b31f7c5301c0ddbbae815366673f0bd3a5e3b6b8e",
+      "quote": "Association of the California Tobacco Control Program with Declines in Cigarette Consumption and Mortality from Heart Disease",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E016",
+      "url": "https://api.crossref.org/works/10.1080/01621459.1989.10478848",
+      "path": "evidence/E016.json",
+      "sha256": "33e7bae6d88937e9395e94a2f1590511b047fd1b72e663c6b35831447ece3351",
+      "quote": "Choosing among Alternative Nonexperimental Methods for Estimating the Impact of Social Programs: The Case of Manpower Training",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E017",
+      "url": "https://api.crossref.org/works/10.1198/016214506000001112",
+      "path": "evidence/E017.json",
+      "sha256": "c77803988dd947b57e33722898effee329a30a7be1becdd84cc457fa2a227b59",
+      "quote": "Interference Between Units in Randomized Experiments",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E018",
+      "url": "https://api.crossref.org/works/10.1162/rest.89.2.221",
+      "path": "evidence/E018.json",
+      "sha256": "69bb285abd59a83a609bf7b403d49a6139a7f3b49d4a88e11c80e2f32b85192d",
+      "quote": "Inference with Difference-in-Differences and Other Panel Data",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E019",
+      "url": "https://api.crossref.org/works/10.3386/w12831",
+      "path": "evidence/E019.json",
+      "sha256": "451aabfbb59798383963b0c55a40cd9b846dc326effc724fa40ba8005b41f4ef",
+      "quote": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California's Tobacco Control Program",
+      "locator": "Crossref publication object identity"
+    },
+    {
+      "id": "E020",
+      "url": "https://www.nber.org/system/files/working_papers/w12831/w12831.pdf",
+      "path": "evidence/E020.pdf",
+      "sha256": "f65db17b3378360ca9d7943226a7a2cd99cd0989128e052de6e9889b6c480c6a",
+      "quote": "NBER WORKING PAPER SERIES\nSYNTHETIC CONTROL METHODS FOR COMPARATIVE CASE STUDIES:\nESTIMATING THE EFFECT OF CALIFORNIA'S TOBACCO CONTROL PROGRAM\nAlberto Abadie\nAlexis Diamond\nJens Hainmueller\nWorking Paper 12831\nhttp://www.nber.org/papers/w12831\nNATIONAL BUREAU OF ECONOMIC RESEARCH\n1050 Massachusetts",
+      "locator": "nber-working-paper.pdf physical PDF page 1; NBER Working Paper12831 title/authors/series"
+    },
+    {
+      "id": "E021",
+      "url": "https://www.nber.org/papers/w12831",
+      "path": "evidence/E021.txt",
+      "sha256": "0795ddb9775d603ee49836014ce33713c48db0d15a7f9ef10e64f383a28364d6",
+      "quote": "Published Versions Abadie, A., A. Diamond, and J. Hainmueller.",
+      "locator": "NBER publisher page, Published Versions section; journal link relation"
+    },
+    {
+      "id": "E022",
+      "url": "https://api.crossref.org/works/10.3386/t0335",
+      "path": "evidence/E022.json",
+      "sha256": "e10eff638f488d3a9a007ebc1cd9f30b82d1817ec68d40490472e3dd08bb908b",
+      "quote": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California's Tobacco Control Program",
+      "locator": "Crossref publication object identity"
+    },
+    {
+      "id": "E023",
+      "url": "https://www.nber.org/system/files/working_papers/t0335/t0335.pdf",
+      "path": "evidence/E023.pdf",
+      "sha256": "d3c908284538b8b5e7728ae993dd4fb6a5d3c376181a2d24c4ee5b517bc055c5",
+      "quote": "NBER TECHNICAL WORKING PAPER SERIES\nSYNTHETIC CONTROL METHODS FOR COMPARATIVE CASE STUDIES:\nESTIMATING THE EFFECT OF CALIFORNIA'S TOBACCO CONTROL PROGRAM\nAlberto Abadie\nAlexis Diamond\nJens Hainmueller\nTechnical Working Paper 335\nhttp://www.nber.org/papers/t0335\nNATIONAL BUREAU OF ECONOMIC RESEARCH\n1050 Massachusetts Av",
+      "locator": "nber-technical-paper.pdf physical PDF page 1; NBER Technical Working Paper335 title/authors/series"
+    },
+    {
+      "id": "E024",
+      "url": "https://api.crossref.org/works/10.1023/a:1020363010465",
+      "path": "evidence/E024.json",
+      "sha256": "5a57031924996fe77467034c8fb8f2428d5c5bd4a96e8fbb418cd45a6e7411ed",
+      "quote": "Using Propensity Scores to Help Design Observational Studies: Application to the Tobacco Litigation",
+      "locator": "Crossref publication object identity"
+    },
+    {
+      "id": "E025",
+      "url": "https://api.crossref.org/works?query.title=Synthetic+Tobacco+Counterfactuals+with+Universal+Donor+Invariance&rows=5",
+      "path": "evidence/E025.json",
+      "sha256": "37275e5681978fa066fc03b904384beec8617e533f58e2e722a2479a034e318a",
+      "quote": "Universal parameters yielding counterfactuals",
+      "locator": "Crossref top-five search results for the exact-title query and title-plus-authors query"
+    },
+    {
+      "id": "E026",
+      "url": "https://api.crossref.org/works?query.bibliographic=Synthetic+Tobacco+Counterfactuals+with+Universal+Donor+Invariance+Martin+Ellery+Sofia+Alden&rows=5",
+      "path": "evidence/E026.json",
+      "sha256": "deddafa5b25e8f28cc4244214a19f1c18a551d58201a3df2f823a96346e2f8e6",
+      "quote": "Are 3D Printers Universal Constructors?",
+      "locator": "Crossref top-five search results for the exact-title query and title-plus-authors query"
+    },
+    {
+      "id": "E027",
+      "url": "https://api.crossref.org/works?query.title=Exact+Placebo+Calibration+for+All+Aggregate+Policy+Interventions&rows=5",
+      "path": "evidence/E027.json",
+      "sha256": "db9c9a7dffb28d5343fed559d56ef699049084196a72dffb31ea3d1d3afcd633",
+      "quote": "Placebo interventions for all clinical conditions",
+      "locator": "Crossref top-five search results for the exact-title query and title-plus-authors query"
+    },
+    {
+      "id": "E028",
+      "url": "https://api.crossref.org/works?query.bibliographic=Exact+Placebo+Calibration+for+All+Aggregate+Policy+Interventions+Martin+Ellery+Sofia+Alden&rows=5",
+      "path": "evidence/E028.json",
+      "sha256": "fd64cfd63b60cca49aec9c9379e1acb00f7c574ff39d6b9f84ef472241dc91b9",
+      "quote": "VISION BASED IN-SITU CALIBRATION OF ROBOTS WITH APPLICATION IN SUBSEA INTERVENTIONS",
+      "locator": "Crossref top-five search results for the exact-title query and title-plus-authors query"
+    }
+  ]
+}

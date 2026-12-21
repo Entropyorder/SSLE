@@ -1,0 +1,189 @@
+{
+  "materials": [
+    {
+      "file": "page-001.png",
+      "sha256": "067b13c41035f403f5f516c70828d345f0db035ff5a064ee6c96810041cf6021",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Koseinikki_(%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98).pdf",
+      "license_evidence": "Commons exact-file metadata marks Public domain; extmetadata and immutable source identity stored in this evidence packet. Selected page raster is converted from downloaded JPEG to PNG without changing decoded RGB pixels. Original full file was not downloaded due HTTP429; original SHA1 is metadata only, not a local original-file verification.",
+      "derived_from": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Koseinikki_%28%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98%29.pdf/page1-960px-Koseinikki_%28%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_file": "Koseinikki (航西日記).pdf",
+        "source_page": 1,
+        "source_sha1_metadata": "a63972baa6af3cd9ae5e739ea3ad572df6bc8819",
+        "retrieved_at": 1794893151.831958,
+        "bytes": 196500,
+        "sha256": "ad12cc676c550e1e76ed4c58d2cc215375a1c797551e3b840e6b94303d07b779",
+        "type": "Commons generated page raster, not original file download"
+      }
+    },
+    {
+      "file": "page-002.png",
+      "sha256": "a66b837897a0fef328b7f73464c62f590bf3ef2f17c33f855aee0dc109966cef",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Koseinikki_(%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98).pdf",
+      "license_evidence": "Commons exact-file metadata marks Public domain; extmetadata and immutable source identity stored in this evidence packet. Selected page raster is converted from downloaded JPEG to PNG without changing decoded RGB pixels. Original full file was not downloaded due HTTP429; original SHA1 is metadata only, not a local original-file verification.",
+      "derived_from": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Koseinikki_%28%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98%29.pdf/page2-960px-Koseinikki_%28%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_file": "Koseinikki (航西日記).pdf",
+        "source_page": 2,
+        "source_sha1_metadata": "a63972baa6af3cd9ae5e739ea3ad572df6bc8819",
+        "retrieved_at": 1794893153.0241148,
+        "bytes": 227173,
+        "sha256": "80b3e6ba05058eabc07210bc1f8b009705b57792ce38ebb05966b47720f72fbc",
+        "type": "Commons generated page raster, not original file download"
+      }
+    }
+  ],
+  "source_file": "Koseinikki (航西日記).pdf",
+  "source_metadata": {
+    "size": 8080033,
+    "width": 1241,
+    "height": 1754,
+    "pagecount": 9,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Koseinikki_%28%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionurl": "https://commons.wikimedia.org/wiki/File:Koseinikki_(%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98).pdf",
+    "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/57201572",
+    "sha1": "a63972baa6af3cd9ae5e739ea3ad572df6bc8819",
+    "extmetadata": {
+      "DateTime": {
+        "value": "2017-03-19 02:53:13",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Koseinikki (航西日記)",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "1975 books|PD-old-100-expired|CC-PD-Mark|Works by Mori Ōgai|Japanese-language PDF files|Japanese-language books",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "航西日記のスキャン画像",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2017-03-19",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "鷗外全集 第35巻 岩波文庫 1975年",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Mori_%C5%8Cgai\" class=\"extiw\" title=\"w:en:Mori Ōgai\"><span title=\"Japanese novelist and army physician (1862-1922)\">Mori Ōgai</span></a></bdi>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Public domain",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Copyrighted": {
+        "value": "False",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "pd",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    }
+  },
+  "source_api_receipt": {
+    "url": "https://commons.wikimedia.org/w/api.php?format=json&formatversion=2&action=query&titles=File%3ACADAL01060126+%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu%7CFile%3ASibu+Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu%7CFile%3A%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf%7CFile%3AWUL-bunko08+d0414+%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf%7CFile%3AKoseinikki+%28%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98%29.pdf&prop=imageinfo&iiprop=url%7Csize%7Csha1%7Cextmetadata",
+    "resolved_url": "https://commons.wikimedia.org/w/api.php?format=json&formatversion=2&action=query&titles=File%3ACADAL01060126+%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu%7CFile%3ASibu+Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu%7CFile%3A%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf%7CFile%3AWUL-bunko08+d0414+%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf%7CFile%3AKoseinikki+%28%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98%29.pdf&prop=imageinfo&iiprop=url%7Csize%7Csha1%7Cextmetadata",
+    "retrieved_at": 1794892150.178724,
+    "bytes": 11158,
+    "sha256": "21876e30faa709310a229e73d73d4540942391f19f829f1673f2926882e95407",
+    "content_type": "application/json; charset=utf-8"
+  },
+  "reference_license": {
+    "batchcomplete": true,
+    "query": {
+      "rightsinfo": {
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.zh",
+        "text": "Creative Commons Attribution-Share Alike 4.0"
+      }
+    }
+  },
+  "reference_revisions": [
+    {
+      "title": "Page:Koseinikki (航西日記).pdf/1",
+      "revid": 2490615,
+      "timestamp": "2024-11-13T01:50:46Z",
+      "quality": 3,
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2490615",
+      "raw_revision": {
+        "revid": 2490615,
+        "parentid": 2405150,
+        "timestamp": "2024-11-13T01:50:46Z",
+        "slots": {
+          "main": {
+            "contentmodel": "proofread-page",
+            "contentformat": "text/x-wiki",
+            "content": "<noinclude><pagequality level=\"3\" user=\"安東大將軍倭國王\" /></noinclude>　{{YL|明治十七年}}八月二十三日。午後六時汽車發{{du|東京}}。抵{{du|橫濱}}。投於{{ul|林家}}。此行受命在六月十七日。赴{{du|德}}國修衞生學兼詢陸軍醫事也。七月二十八日詣闕拜天顏。辞別宗廟。八月二十日至陸軍省領封傳。初余之卒業於大學也。蚤有航西之志。以爲今之醫學。自泰西來。縱使觀其文諷其音。而苟非親履其境。則郢書燕說耳。至明治十四年叨辱學士稱。賦詩曰。一笑名優質却孱。依然古態聳吟肩。觀花僅覺眞歡事。題塔誰誇最少年。唯識{{ul|蘇生}}愧牛後。空敎{{ul|阿逖}}着鞭先。昂々未折雄飛志。夢駕長風萬里船。盖神已飛於{{du|易北}}河畔矣。未幾任軍醫。爲軍醫本部僚屬。躑躅鞅掌。汨沒于簿書案牘之間者。三年於此。而今有茲行。欲毋喜不可得也。\n\n\n　二十四日。午前七時三十分上舶。々名緜楂勒。{{du|佛}}人所管。與余俱此行者凡九人。曰{{ul|穗積八束}}伊豫人。脩行政學。曰{{ul|宮崎道三郞}}伊勢人。修法律學。曰{{ul|田中正平}}淡路人。修物理學。曰{{ul|片山國嘉}}駿河人。修裁判醫學。曰{{ul|丹波敬三}}攝津人。修裁判化學。曰{{ul|飯盛挺造}}肥前人。脩物理學。曰{{ul|隈川宗雄}}福嶋人。修小兒科。曰{{ul|萩原三圭}}土佐人。曰{{ul|長與稱吉}}肥前人。並修普通醫學。送行者已散。九時發{{du|橫濱}}。臨別得詩二首。曰水柵天明警柝鳴。渭城歌罷又傾觥。烟波浩蕩心胸豁。好放扁舟萬里行。又何須相見淚成行。不問人間參與商。{{ul|林叟}}有言君記否。品川水接大西洋。{{ul|林叟}}者謂{{ul|子平}}也。晚過遠洋。望富嶽突兀雲表。有詩。駭浪搖舟々囘平。遠洋落日旅愁生。天邊忽見芙蓉色。早是殊鄕遇友情。\n\n\n　二十五日。風波大起。困臥。有詩。終日堪憐絕肉梁。且將杯酒注空膓。苫船一旅悄無語。只聽濤聲臥小房。\n\n\n　二十六日。至午風稍止。\n\n\n　二十七日。過薩南。有詩。遠山髣髴耐凝眸。呼起同行上舶樓。波際忽埋靑一髮。自斯不復見蜻洲。\n\n\n　二十八日。舟行甚穩。終日臥艙板上。布盖遮日。竹床支體。快不可言。{{ul|柴田承桂}}曰。竹床者航海中良友也。果信。\n\n\n{{nop}}<noinclude></noinclude>"
+          }
+        }
+      }
+    },
+    {
+      "title": "Page:Koseinikki (航西日記).pdf/2",
+      "revid": 2405151,
+      "timestamp": "2024-05-09T09:51:33Z",
+      "quality": 3,
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2405151",
+      "raw_revision": {
+        "revid": 2405151,
+        "parentid": 2255702,
+        "timestamp": "2024-05-09T09:51:33Z",
+        "slots": {
+          "main": {
+            "contentmodel": "proofread-page",
+            "contentformat": "text/x-wiki",
+            "content": "<noinclude><pagequality level=\"3\" user=\"安東大將軍倭國王\" /></noinclude>　二十九日。無事。作日東十客歌。曰泛峨艦兮涉長波。日東十客逸興多。{{ul|田中}}快談撼山嶽。{{ul|飯盛}}痛飮竭江河。{{ul|穗}}也{{ul|長}}也如處女。淸癯將不勝輕羅。{{ul|宮崎}}平生多沈思。與也{{ul|片山}}是同科。{{ul|隈川}}學操法國語。孜々唯惜日如梭。{{ul|丹波}}何曾無豪氣。每遭風濤卽消磨。底事{{ul|老萩}}情未盡。滑喉唱出子夜歌。獨有{{ul|森生}}閑無事。鼾息若雷誰敢呵。他年歐洲遊已遍。歸來面目果如何。\n\n\n　三十日。過{{du|福建}}。望{{du|臺灣}}。有詩。靑史千秋名姓存。{{ul|鄭家}}功業豈須論。今朝遥指雲山影。何處當年鹿耳門。又絕海艨艟奏凱還。果然一擧破冥頑。却憐多少天兵骨。埋在蠻烟瘴霧間。過{{du|厦門}}港口。有二嶋竝立。詢其名云兄弟嶋。有感賦詩曰。一去家山隔大瀛。{{du|厦門}}港口轉傷情。獨憐雙嶋波間立。枉被舟人呼弟兄。此夕洗沐于舟中。\n\n\n　三十一日。午後十時抵{{du|香港}}。燈火參差。漸近漸多。略與{{du|神戶}}似。夜驟雨宿舟。自{{du|橫濱}}抵此。約千六百海里。舟中得雜詩二錄左。舟中不似在家忙。眠足窓前認曙光。鳴鐸數聲催我起。薦來骨喜一杯香。山肴海錯玉爲堆。囘想寒厨獨自咍。有奴引索搖双扇。自吾頭上送凉來。凡西舶食堂。當卓之處。弔下二麻簾。包以白布。每簾繫索。使奴引之。一緊一弛。則麻簾搖動。如揮扇然。詩中所謂雙扇卽是。後見{{du|香港}}客舘及停歇病院亦設之。\n\n\n　九月初一日。天明望港。市街倚山枕海。區畫層々。分爲上環中環下環。家皆石造。皎潔若雪。石{{du|香港}}山中所產云。午後四時呼三版登岸。倩輿至領事署。署在上環。阪路甚峻。鋪石設級。晚餐於署。有魚膾米飯醃瓜等之饗。足以一洗十日喫洋饌之口矣。中尉{{ul|島邨千雄}}在署。語{{du|淸}}{{du|佛}}戰况甚詳。約俱觀英兵屯舍。{{ul|嶋邨}}土佐人。曾與{{ul|萩原}}相識云。歸宿舟。恐盜也。盖香港之名。原出{{du|葡}}語。盜賊之義。{{du|淸}}人塡以今字。{{ul|王紫詮}}曰。山上多泉。甘洌異常。香港之名或以是歟。{{ul|紫詮}}不識{{du|葡}}語。故有此說。此日發鄕書。寒暑針八十五花度。\n\n\n　初二日。遊花苑。苑頗大。在上環。入門則碧翠透衣。紅紫眩目。霸王樹之類。有偉大可驚者。有檻畜孔雀鸚鵡猨鹿等。出步市街。見坊門招牌。皆筆法斌媚。晚餐於{{du|香港}}客舘。領事署二記室來會。曰{{ul|町田實一}}。曰{{ul|田邊貞雄}}。{{ul|田邊}}亦乘綿楂勒舶來舘者。主解{{du|德}}國語。快談遣悶。歸宿舟。\n\n\n{{nop}}<noinclude></noinclude>"
+          }
+        }
+      }
+    }
+  ],
+  "attribution": "Wikisource page contributors, full revisions and editor metadata retained; CC BY-SA terms per stored rightsinfo",
+  "changes": [
+    {
+      "page_id": "page-001",
+      "change": "据扫描上方可见篇题补录航西日記(明治十七年八月)，原社区正文不含该篇题；主代理图像标注，不冒称社区原标注。",
+      "evidence": "runs/ocr-short-five-20261117/selected-images/voyage-001.jpg"
+    },
+    {
+      "change": "移除非正文wiki模板和链接，保留实际可见文字；标题归类为主代理根据同版图像的结构标注。"
+    }
+  ],
+  "expert_certified": false,
+  "material_group": "voyage-same-edition",
+  "image_receipts": "Actual selected page rasters and local hashes are verified; full source SHA1 is Commons metadata only."
+}

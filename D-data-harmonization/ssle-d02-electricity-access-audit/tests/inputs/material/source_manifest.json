@@ -1,0 +1,365 @@
+{
+  "task": "C03",
+  "files": [
+    {
+      "id": "wb_EG.ELC.ACCS.ZS",
+      "filename": "wb_EG.ELC.ACCS.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS?format=json&date=2000:2023&per_page=20000",
+      "final_url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS?format=json&date=2000:2023&per_page=20000",
+      "bytes": 1431804,
+      "sha256": "2fb8eb771d3c3aef729fae4373cc732d4831f966cc303fa062831ce6070c1488",
+      "retrieved_at_utc": "2026-11-17T07:13:29.925494+00:00",
+      "format": "wb",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "rows": 6384,
+      "non_null": 6287,
+      "year_min": 2000,
+      "year_max": 2023,
+      "indicator": {
+        "id": "EG.ELC.ACCS.ZS",
+        "value": "Access to electricity (% of population)"
+      },
+      "entity_count": 262,
+      "api_metadata": {
+        "page": 1,
+        "pages": 1,
+        "per_page": 20000,
+        "total": 6384,
+        "sourceid": "2",
+        "lastupdated": "2026-11-11"
+      }
+    },
+    {
+      "id": "wb_EG.ELC.ACCS.RU.ZS",
+      "filename": "wb_EG.ELC.ACCS.RU.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.RU.ZS?date=2000:2023&format=json&per_page=20000",
+      "final_url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.RU.ZS?date=2000:2023&format=json&per_page=20000",
+      "bytes": 1533675,
+      "sha256": "2979c1827664c92ee25c5f5fa148f8a259b1d597df438d422fd3a1d2c99a15f0",
+      "retrieved_at_utc": "2026-11-17T07:20:12.068980+00:00",
+      "format": "wb",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "rows": 6384,
+      "non_null": 5994,
+      "year_min": 2000,
+      "year_max": 2023,
+      "indicator": {
+        "id": "EG.ELC.ACCS.RU.ZS",
+        "value": "Access to electricity, rural (% of rural population)"
+      },
+      "entity_count": 262,
+      "api_metadata": {
+        "page": 1,
+        "pages": 1,
+        "per_page": 20000,
+        "total": 6384,
+        "sourceid": "2",
+        "lastupdated": "2026-11-11"
+      }
+    },
+    {
+      "id": "wb_EG.ELC.ACCS.UR.ZS",
+      "filename": "wb_EG.ELC.ACCS.UR.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.UR.ZS?date=2000:2023&format=json&per_page=20000",
+      "final_url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.UR.ZS?date=2000:2023&format=json&per_page=20000",
+      "bytes": 1534141,
+      "sha256": "2e61846a7ba6da0bf4983877e9a41b6416f301216def789c216769c706fec6ec",
+      "retrieved_at_utc": "2026-11-17T07:20:12.070465+00:00",
+      "format": "wb",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "rows": 6384,
+      "non_null": 6237,
+      "year_min": 2000,
+      "year_max": 2023,
+      "indicator": {
+        "id": "EG.ELC.ACCS.UR.ZS",
+        "value": "Access to electricity, urban (% of urban population)"
+      },
+      "entity_count": 262,
+      "api_metadata": {
+        "page": 1,
+        "pages": 1,
+        "per_page": 20000,
+        "total": 6384,
+        "sourceid": "2",
+        "lastupdated": "2026-11-11"
+      }
+    },
+    {
+      "id": "wb_SP.URB.TOTL.IN.ZS",
+      "filename": "wb_SP.URB.TOTL.IN.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2000:2023&per_page=20000",
+      "final_url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2000:2023&per_page=20000",
+      "bytes": 1519022,
+      "sha256": "28a304c69fa1b09b9a060c74be40929e6a3b5ebe68d52448713fae54c0123520",
+      "retrieved_at_utc": "2026-11-17T07:14:49.898165+00:00",
+      "format": "wb",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "rows": 6384,
+      "non_null": 6360,
+      "year_min": 2000,
+      "year_max": 2023,
+      "indicator": {
+        "id": "SP.URB.TOTL.IN.ZS",
+        "value": "Urban population (% of total population)"
+      },
+      "entity_count": 262,
+      "api_metadata": {
+        "page": 1,
+        "pages": 1,
+        "per_page": 20000,
+        "total": 6384,
+        "sourceid": "2",
+        "lastupdated": "2026-11-11"
+      }
+    },
+    {
+      "id": "wb_SP.POP.TOTL",
+      "filename": "wb_SP.POP.TOTL.json",
+      "upstream_url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2000:2023&per_page=20000",
+      "final_url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2000:2023&per_page=20000",
+      "bytes": 1283983,
+      "sha256": "2db67f366bdc7b44ff482d83ae0f2fdfa47ecdf04f70f1486bf717d95d2c37cc",
+      "retrieved_at_utc": "2026-11-17T07:14:48.707218+00:00",
+      "format": "wb",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "rows": 6384,
+      "non_null": 6360,
+      "year_min": 2000,
+      "year_max": 2023,
+      "indicator": {
+        "id": "SP.POP.TOTL",
+        "value": "Population, total"
+      },
+      "entity_count": 262,
+      "api_metadata": {
+        "page": 1,
+        "pages": 1,
+        "per_page": 20000,
+        "total": 6384,
+        "sourceid": "2",
+        "lastupdated": "2026-11-11"
+      }
+    },
+    {
+      "id": "meta_EG.ELC.ACCS.ZS",
+      "filename": "meta_EG.ELC.ACCS.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/indicator/EG.ELC.ACCS.ZS?format=json",
+      "final_url": "https://api.worldbank.org/v2/indicator/EG.ELC.ACCS.ZS?format=json",
+      "bytes": 812,
+      "sha256": "b97baf3b8af89e755fb51e00bf690940fddff51d8af3dbf32849662ece66559b",
+      "retrieved_at_utc": "2026-11-17T07:15:05.750662+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true,
+      "metadata_records": [
+        {
+          "id": "EG.ELC.ACCS.ZS",
+          "name": "Access to electricity (% of population)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Access to electricity is the percentage of population with access to electricity. Electrification data are collected from industry, national surveys and international sources.",
+          "sourceOrganization": "SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023",
+          "topics": [
+            {
+              "id": "5",
+              "value": "Energy & Mining "
+            },
+            {
+              "id": "19",
+              "value": "Climate Change"
+            },
+            {
+              "id": "6",
+              "value": "Environment "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meta_EG.ELC.ACCS.RU.ZS",
+      "filename": "meta_EG.ELC.ACCS.RU.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/indicator/EG.ELC.ACCS.RU.ZS?format=json",
+      "final_url": "https://api.worldbank.org/v2/indicator/EG.ELC.ACCS.RU.ZS?format=json",
+      "bytes": 731,
+      "sha256": "a1310401ed079ebdfba4863372333fac772fd5c87fd1f4d90cc0faa10a4b3f0b",
+      "retrieved_at_utc": "2026-11-17T07:15:06.525357+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true,
+      "metadata_records": [
+        {
+          "id": "EG.ELC.ACCS.RU.ZS",
+          "name": "Access to electricity, rural (% of rural population)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Access to electricity, rural is the percentage of rural population with access to electricity.",
+          "sourceOrganization": "SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023",
+          "topics": [
+            {
+              "id": "1",
+              "value": "Agriculture & Rural Development  "
+            },
+            {
+              "id": "5",
+              "value": "Energy & Mining "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meta_EG.ELC.ACCS.UR.ZS",
+      "filename": "meta_EG.ELC.ACCS.UR.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/indicator/EG.ELC.ACCS.UR.ZS?per_page=100&format=json",
+      "final_url": "https://api.worldbank.org/v2/indicator/EG.ELC.ACCS.UR.ZS?per_page=100&format=json",
+      "bytes": 718,
+      "sha256": "1da1c5cb0f28f5a16a2db33237c638663056e080897977d25abae4dacee1c93e",
+      "retrieved_at_utc": "2026-11-17T07:26:37.418271+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true,
+      "metadata_records": [
+        {
+          "id": "EG.ELC.ACCS.UR.ZS",
+          "name": "Access to electricity, urban (% of urban population)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Access to electricity, urban is the percentage of urban population with access to electricity.",
+          "sourceOrganization": "SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023",
+          "topics": [
+            {
+              "id": "5",
+              "value": "Energy & Mining "
+            },
+            {
+              "id": "16",
+              "value": "Urban Development "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meta_SP.URB.TOTL.IN.ZS",
+      "filename": "meta_SP.URB.TOTL.IN.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/indicator/SP.URB.TOTL.IN.ZS?format=json",
+      "final_url": "https://api.worldbank.org/v2/indicator/SP.URB.TOTL.IN.ZS?format=json",
+      "bytes": 719,
+      "sha256": "ada77d666a1469f69379933d0597cdd420299806163905af52de79d538da95e6",
+      "retrieved_at_utc": "2026-11-17T07:16:05.748201+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true,
+      "metadata_records": [
+        {
+          "id": "SP.URB.TOTL.IN.ZS",
+          "name": "Urban population (% of total population)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Urban population refers to people living in urban areas as defined by national statistical offices. The data are collected and smoothed by United Nations Population Division.",
+          "sourceOrganization": "World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division",
+          "topics": [
+            {
+              "id": "19",
+              "value": "Climate Change"
+            },
+            {
+              "id": "16",
+              "value": "Urban Development "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meta_SP.POP.TOTL",
+      "filename": "meta_SP.POP.TOTL.json",
+      "upstream_url": "https://api.worldbank.org/v2/indicator/SP.POP.TOTL?format=json",
+      "final_url": "https://api.worldbank.org/v2/indicator/SP.POP.TOTL?format=json",
+      "bytes": 1099,
+      "sha256": "2f8491efc00bf2c0995112ff8e87aba69e5e9d22d0880b22f7e3a4ec757ba05c",
+      "retrieved_at_utc": "2026-11-17T07:16:05.203495+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true,
+      "metadata_records": [
+        {
+          "id": "SP.POP.TOTL",
+          "name": "Population, total",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates.",
+          "sourceOrganization": "World Population Prospects, United Nations (UN), uri: https://population.un.org/wpp/, publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), uri: https://unstats.un.org/home/nso_sites/, publisher: National Statistical Offices;\nEurostat: Demographic Statistics, Eurostat (ESTAT), uri: https://ec.europa.eu/eurostat/data/database?node_code=earn_ses_monthly, publisher: Eurostat;\nPopulation and Vital Statistics Report (various years), United Nations (UN), uri: https://unstats.un.org, publisher: UN Statistics Division",
+          "topics": [
+            {
+              "id": "19",
+              "value": "Climate Change"
+            },
+            {
+              "id": "8",
+              "value": "Health "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wb_countries",
+      "filename": "wb_countries.json",
+      "upstream_url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+      "final_url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+      "bytes": 113954,
+      "sha256": "c9acf3932785191a649cbc04c3056af4cf64a236e5c3b49d49be25ddb0440bce",
+      "retrieved_at_utc": "2026-11-17T07:14:52.760041+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true
+    }
+  ],
+  "raw_bytes_unmodified": true,
+  "acquired": true,
+  "status": "format_and_content_profile_verified_not_full_task_oracle",
+  "derivative_files": [
+    "source_manifest.json",
+    "request.json"
+  ]
+}

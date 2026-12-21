@@ -1,0 +1,60 @@
+{
+  "task": "H18",
+  "files": [
+    {
+      "id": "share9_en",
+      "filename": "share9_en.pdf",
+      "upstream_url": "https://share-eric.eu/fileadmin/user_upload/Questionnaires/Q-Wave_9/paperversion_en_GB_9_2_2a.pdf",
+      "final_url": "https://share-eric.eu/fileadmin/user_upload/Questionnaires/Q-Wave_9/paperversion_en_GB_9_2_2a.pdf",
+      "bytes": 705698,
+      "sha256": "553f75d27767631f42b9d3655aea9dca71f5d77052e4f6b7db7244db03a533d1",
+      "retrieved_at_utc": "2026-11-17T07:14:33.961416+00:00",
+      "format": "pdf",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "pages": 140,
+      "text_characters": 359469,
+      "document_title": "file:///H/Notizen/paperversion_en_GB_9_2_2a.html"
+    },
+    {
+      "id": "share9_de",
+      "filename": "share9_de.pdf",
+      "upstream_url": "https://share-eric.eu/fileadmin/user_upload/Questionnaires/Q-Wave_9/paperversion_de_DE_9_2_2a.pdf",
+      "final_url": "https://share-eric.eu/fileadmin/user_upload/Questionnaires/Q-Wave_9/paperversion_de_DE_9_2_2a.pdf",
+      "bytes": 5612274,
+      "sha256": "681dbdcac45524fd3e5b38f0b1019dd5d554ff6164837d72a918eed68e42ec1b",
+      "retrieved_at_utc": "2026-11-17T07:14:33.962063+00:00",
+      "format": "pdf",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "pages": 135,
+      "text_characters": 407074,
+      "document_title": ""
+    },
+    {
+      "id": "share9_cover",
+      "filename": "share9_cover.pdf",
+      "upstream_url": "https://share-eric.eu/fileadmin/user_upload/Questionnaires/Q-Wave_9/SHAREW9_Coverscreen_content.pdf",
+      "final_url": "https://share-eric.eu/fileadmin/user_upload/Questionnaires/Q-Wave_9/SHAREW9_Coverscreen_content.pdf",
+      "bytes": 840270,
+      "sha256": "57a63468dbcfed4acf137295fd010acc225dbaa05b9948666b9400abcc119990",
+      "retrieved_at_utc": "2026-11-17T07:14:33.962606+00:00",
+      "format": "pdf",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "pages": 6,
+      "text_characters": 1766,
+      "document_title": "Microsoft Word - SHAREW9_Coverscreen_content.docx"
+    }
+  ],
+  "raw_bytes_unmodified": true,
+  "acquired": true,
+  "status": "format_and_content_profile_verified_not_full_task_oracle",
+  "derivative_files": [
+    "source_manifest.json",
+    "reading-index.json"
+  ]
+}

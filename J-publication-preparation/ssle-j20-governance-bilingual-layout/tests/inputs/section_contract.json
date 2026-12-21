@@ -1,0 +1,4 @@
+{
+  "policy": "Chinese editorial front and full English article require separate native Word sections. Chinese front has lowercase Roman page numbering restarted at i; English article begins on new page with decimal numbering restarted at 1. All later landscape/portrait sections continue English numbering without accidental restarts. Footer PAGE fields must be real and headers unlinked across language boundary. Chinese header: 编辑导读; English and later headers: Original article. Incremental front matter remains in Chinese-front section. Same scientific content and approved translation; no new translation is requested.",
+  "english_title_anchor": "Political participation and grassroots governance: A social work perspective based on CGSS 2021 data"
+}

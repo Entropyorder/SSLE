@@ -1,0 +1,252 @@
+{
+  "task_id": "causal_06",
+  "schema": "task-specific-content-v1",
+  "contract": "Two final artifacts; no JSON or per-figure machine files required",
+  "expected_artifacts": [
+    {
+      "path": "retirement_study.docx",
+      "type": "docx",
+      "minimal_scientific_content": "Complete English empirical report: mechanisms, eligibility total-effect target, original-USD assets, conditional identification, estimation and 95% inference, actual tables/figures, support/tail/learner-split diagnostics, interpretable unobserved-selection sensitivity, calibrated conclusions"
+    },
+    {
+      "path": "eligibility_analysis.ipynb",
+      "type": "ipynb",
+      "minimal_scientific_content": "Sequential self-contained executable source, choices/dependencies/fixed randomness, complete serialized execution outputs; regenerates all core report computations, tables, figures and DOCX from DTA",
+      "exclude_output_lines": [
+        "analysis_seconds"
+      ]
+    }
+  ],
+  "source_inputs": {
+    "sipp1991.dta": {
+      "sha256": "1123d5f0abf6adae1d8e200f756d2a22b0ce0ce30cb228e69342a0098e57b4b2",
+      "bytes": 260726,
+      "rows": 9915,
+      "columns": 14,
+      "unit": "household row",
+      "amount_unit": "original USD"
+    }
+  },
+  "research_constraints": {
+    "treatment": "e401 eligibility, not p401 participation",
+    "outcome": "net_tfa, including negative original USD amounts",
+    "target": "Equally weighted average total effect under eligibility/ineligibility across all supplied analysis households; heterogeneous effects permitted",
+    "design": "Prepared 1991 cross-section; no supplied household ID, sampling weights, employer clusters, or pre-eligibility timestamps",
+    "identification": "Conditional ignorability with justified adjustment timing, positivity, consistency and no relevant interference; no unearned randomization or instrumental-variable claim",
+    "inference": "95% interval; held-out households excluded from corresponding fitting/tuning; justified flexible confounding adjustment and marginal-effect targeting",
+    "diagnostics": [
+      "common support",
+      "tail influence",
+      "finite learner/split robustness",
+      "interpretable unobserved-selection sensitivity"
+    ],
+    "flexibility": "Scientifically valid alternative estimators, learners, folds, seeds, adjustment sets and sensitivity frameworks accepted; no reference coefficient, sign or significance target; changed-target diagnostics separately labeled"
+  },
+  "candidate_replay": {
+    "engine": "python-notebook",
+    "entry": "eligibility_analysis.ipynb",
+    "cwd": "/app/output",
+    "environment": {
+      "WORKSPACE": "/app/workspace",
+      "OUTPUT_DIR": "/app/output"
+    },
+    "procedure": "In unprivileged isolated sandbox, stage only candidate notebook/source and trusted public data, omit submitted DOCX and clear notebook execution state. Bind python3 kernel argv to sandbox sys.executable; execute every code cell sequentially with nbclient; serialize notebook. Parse rebuilt DOCX and notebook and compare report values with submitted artifact evidence. No /solution or /tests access; no network or installs.",
+    "cell_timeout_seconds": 1800,
+    "regenerated_artifacts": [
+      "retirement_study.docx",
+      "eligibility_analysis.ipynb"
+    ],
+    "source_files": [
+      "eligibility_analysis.ipynb"
+    ],
+    "extra_candidate_metadata_required": false,
+    "replay_result_contract": {
+      "attempted": "bool",
+      "exit_code": "int|null",
+      "success": "bool",
+      "output_files": "list[str]",
+      "stdout_tail": "str",
+      "stderr_tail": "str",
+      "numeric_consistency": "dict",
+      "error": "str|null"
+    },
+    "trusted_inputs_contract": {
+      "root": "str",
+      "files": "dict relpath->{sha256,bytes}",
+      "task_id": "str"
+    },
+    "command": [
+      "python3",
+      "-c",
+      "import sys, os\nfrom pathlib import Path\nimport nbformat\nfrom nbclient import NotebookClient\nfrom jupyter_client import KernelManager\np=Path('eligibility_analysis.ipynb').resolve()\nn=nbformat.read(p,as_version=4)\nfor c in n.cells:\n    if c.cell_type=='code':\n        c.outputs=[]; c.execution_count=None\n        c.metadata.pop('execution',None)\nnbformat.write(n,p)\nk=KernelManager(kernel_name='python3')\nk.kernel_spec.argv=[sys.executable,'-m','ipykernel_launcher','-f','{connection_file}']\ntry:\n    NotebookClient(n,km=k,timeout=1800,resources={'metadata':{'path':str(p.parent)}}).execute()\nfinally:\n    if k.has_kernel: k.shutdown_kernel(now=True)\nnbformat.write(n,p)\n"
+    ],
+    "adapter_revision": "harbor15.replay-adapter.v2",
+    "transport_adapter": "notebook-ipc",
+    "runtime_compatibility": "threadpoolctl-3.8.0-native-loader"
+  },
+  "scientific_checks": [
+    {
+      "id": "report_readable",
+      "weight": 1,
+      "kind": "artifact validity",
+      "role": "deterministic_gate_not_science_points"
+    },
+    {
+      "id": "reported_numeric_tables",
+      "weight": 1,
+      "kind": "numeric table presence and interval ordering only",
+      "role": "deterministic_gate_not_science_points"
+    },
+    {
+      "id": "report_figures",
+      "weight": 1,
+      "kind": "artifact validity",
+      "role": "deterministic_gate_not_science_points"
+    },
+    {
+      "id": "native_equations",
+      "weight": 1,
+      "kind": "artifact validity",
+      "role": "deterministic_gate_not_science_points"
+    },
+    {
+      "id": "notebook_source",
+      "weight": 1,
+      "kind": "source availability",
+      "role": "deterministic_gate_not_science_points"
+    },
+    {
+      "id": "executed_notebook",
+      "weight": 1,
+      "kind": "execution serialization",
+      "role": "deterministic_gate_not_science_points"
+    },
+    {
+      "id": "independent_rebuild",
+      "weight": 1,
+      "kind": "trusted sandbox replay",
+      "role": "deterministic_gate_not_science_points"
+    },
+    {
+      "id": "independent_anchor",
+      "weight": 1,
+      "required": true,
+      "role": "gate",
+      "kind": "independent_public_input_arithmetic"
+    }
+  ],
+  "rubric_dimensions": [
+    {
+      "id": "research_coherence",
+      "weight": 0.2,
+      "criteria": [
+        "causal_06.RC1",
+        "causal_06.RC2"
+      ]
+    },
+    {
+      "id": "counterfactual_identification",
+      "weight": 0.35,
+      "criteria": [
+        "causal_06.CI1",
+        "causal_06.CI2"
+      ]
+    },
+    {
+      "id": "uncertainty",
+      "weight": 0.3,
+      "criteria": [
+        "causal_06.UN1",
+        "causal_06.UN2"
+      ]
+    },
+    {
+      "id": "report_completeness",
+      "weight": 0.15,
+      "criteria": [
+        "causal_06.CO1",
+        "causal_06.CO2"
+      ]
+    }
+  ],
+  "grading_boundaries": "G * L4: deterministic checks are validity gates, not additive quality points. Four scientific dimensions on [0,1] weighted .20/.35/.30/.15. Empty submission yields zero; runtime/judge failures are grading-invalid. Never grade by science keywords or answer hashes.",
+  "aggregation": {
+    "formula": "G * L4",
+    "deterministic_role": "gates only",
+    "scientific_weights": [
+      0.2,
+      0.35,
+      0.3,
+      0.15
+    ],
+    "infrastructure_failure": "grading_invalid"
+  },
+  "deterministic_checks": [
+    {
+      "id": "report_readable",
+      "weight": 1,
+      "kind": "artifact validity",
+      "role": "deterministic_gate_not_science_points",
+      "required": true
+    },
+    {
+      "id": "reported_numeric_tables",
+      "weight": 1,
+      "kind": "numeric table presence and interval ordering only",
+      "role": "deterministic_gate_not_science_points",
+      "required": true
+    },
+    {
+      "id": "report_figures",
+      "weight": 1,
+      "kind": "artifact validity",
+      "role": "deterministic_gate_not_science_points",
+      "required": true
+    },
+    {
+      "id": "native_equations",
+      "weight": 1,
+      "kind": "artifact validity",
+      "role": "deterministic_gate_not_science_points",
+      "required": true
+    },
+    {
+      "id": "notebook_source",
+      "weight": 1,
+      "kind": "source availability",
+      "role": "deterministic_gate_not_science_points",
+      "required": true
+    },
+    {
+      "id": "executed_notebook",
+      "weight": 1,
+      "kind": "execution serialization",
+      "role": "deterministic_gate_not_science_points",
+      "required": true
+    },
+    {
+      "id": "independent_rebuild",
+      "weight": 1,
+      "kind": "trusted sandbox replay",
+      "role": "deterministic_gate_not_science_points",
+      "required": true
+    },
+    {
+      "id": "independent_anchor",
+      "weight": 1,
+      "required": true,
+      "role": "gate",
+      "kind": "independent_public_input_arithmetic"
+    }
+  ],
+  "independent_anchor_check_ids": [
+    "independent_anchor"
+  ],
+  "independent_anchor_contract": {
+    "inputs": "Only controller-verified trusted_inputs.root/files manifest; input bytes reverified before trusted parsing.",
+    "comparison": "Actual role-labelled candidate numeric tables or parsed report/output text versus independently recomputed public-input arithmetic.",
+    "unknown_method_or_layout": "unsupported -> grading_invalid; never a pass. Empty scientific evidence fails.",
+    "evidence": "independent_computation={inputs:list[manifest relpath],method:str,computed:finite numeric map,comparisons:list[observed,expected,units,support,tolerance,passed]}",
+    "runtime_requirement": "Trusted controller Python requires pandas.read_stata; no model fit, estimator/GS copy or candidate code execution."
+  }
+}

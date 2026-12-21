@@ -1,0 +1,59 @@
+{
+  "source_xml_sha256": "0c8d816e3c2120833e9f8856fb898031f6e688706e163090c6454dd73f71f0f7",
+  "complete_paper_sha256": "f36a50a5d66f71282b191bf006cf150696fc58e3a1af0f189bc87d439e6420af",
+  "doi": "10.1371/journal.pone.0202244",
+  "source_bundle": "/Users/zhangrongzhou/Desktop/SJZX/tb4-prd/runs/abstractpack-five-20261117/bundles-complete/ssle-w02-wechat-politics-abstract",
+  "targets": {
+    "abstract": {
+      "source_ids": [
+        "front/article-meta/abstract"
+      ],
+      "gold_sha256": "5208745b14c5c4b3173168c474bcd31808ee81d200628a436dbffcfa6535f62f",
+      "words": 197
+    },
+    "results": {
+      "source_ids": [
+        "p037",
+        "p038",
+        "p039"
+      ],
+      "gold_sha256": "d54d26545ef9ea2253b6dddc3e24ccfa4791dae35f5d1094cc58d82f76bb2607",
+      "words": 565
+    },
+    "closing": {
+      "source_ids": [
+        "p042",
+        "p043",
+        "p045"
+      ],
+      "gold_sha256": "df17438db6c82464de76bce71ef98c3f172f5d82f52c32ffe483abd863a67efd",
+      "words": 609
+    }
+  },
+  "removed_context": [
+    {
+      "paragraph_id": "p037",
+      "text_sha256": "87fc0a827f1338e487836658eb38885335fa769034eb8cb3462836c6d1f75d43"
+    },
+    {
+      "paragraph_id": "p038",
+      "text_sha256": "0a6a141c0b0ccfd9e3e1a65e6052c4242c03f0dd4b7a52a45b10e9f549aeb169"
+    },
+    {
+      "paragraph_id": "p039",
+      "text_sha256": "23076d0e8a47575b8b50d110f533fbd9c56edbffd9dea0220f8e921ca1a7acc6"
+    },
+    {
+      "paragraph_id": "p042",
+      "text_sha256": "3165284420a34bd6ae087c1a902b46ddea5c11d2bee077cd04abdb152aee7f22"
+    },
+    {
+      "paragraph_id": "p043",
+      "text_sha256": "ecdcf941974efb9d9b987b2974aaa6aec99c34055f1de0fea7e0af9047ca6ed5"
+    },
+    {
+      "paragraph_id": "p045",
+      "text_sha256": "fd834c471bdaa3891bf9a4fba11462e004a8214cb8707dd9200eea6dda27d052"
+    }
+  ]
+}

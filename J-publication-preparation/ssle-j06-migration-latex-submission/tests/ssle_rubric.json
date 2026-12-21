@@ -1,0 +1,239 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-j06-migration-latex-submission",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "A04-1-C01",
+  "A04-1-C02",
+  "A04-1-C03",
+  "A04-1-C04",
+  "A04-1-C05",
+  "A04-1-C06",
+  "A04-1-C07",
+  "A04-1-C08",
+  "A04-1-C09",
+  "A04-1-C10",
+  "A04-1-C11",
+  "A04-1-C12",
+  "A04-1-C13",
+  "A04-1-C14",
+  "A04-1-C15",
+  "A04-1-C16",
+  "A04-1-C17",
+  "A04-1-C18",
+  "A04-1-C19",
+  "A04-1-C20",
+  "diagnostic-invalid-project"
+ ],
+ "unscored_native_ids": {
+  "diagnostic-invalid-project": "verifier negative-case diagnostic (malformed project rejected)"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Full Word text and all authors/affiliations survive conversion",
+   "native_ids": [
+    "A04-1-C01"
+   ],
+   "pass_threshold": 0.95,
+   "rationale": "Proportional paragraph conservation measured from PDF text extraction; below 95% research text or authorship is materially lost, above it differences are extraction noise."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Citations and bibliography entries conserved through conversion",
+   "native_ids": [
+    "A04-1-C15"
+   ],
+   "pass_threshold": 0.95,
+   "rationale": "Dropping references or authors in conversion corrupts the scholarly record; 0.95 tolerates PDF-extraction noise on long entries."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Final two-supplement project recompiles cleanly in two fresh absolute paths",
+   "native_ids": [
+    "A04-1-C19"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "The deliverable is a portable LaTeX submission; if the final project cannot be rebuilt by its documented build it is unusable for the journal."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Native math conversion with structure and labels",
+   "native_ids": [
+    "A04-1-C02"
+   ],
+   "rationale": "Core conversion fidelity for equations."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Two supplements have independent stable label namespaces in assembly order",
+   "native_ids": [
+    "A04-1-C03"
+   ],
+   "rationale": "Supplement integrity."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Real \\label/\\ref cross-references instead of hard-coded numbers",
+   "native_ids": [
+    "A04-1-C04"
+   ],
+   "rationale": "Core dynamic-reference requirement."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Supplement tables/math reproduced completely as editorial reprint",
+   "native_ids": [
+    "A04-1-C05"
+   ],
+   "rationale": "Supplement content fidelity."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Pageref navigation updates after page insertion",
+   "native_ids": [
+    "A04-1-C06"
+   ],
+   "rationale": "Dynamic references."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Existing refs update after inserting editorial figure/table",
+   "native_ids": [
+    "A04-1-C07"
+   ],
+   "rationale": "Dynamic references robustness."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Final merged project rebuilds from clean caches in new directories",
+   "native_ids": [
+    "A04-1-C08"
+   ],
+   "rationale": "Build robustness (partially overlaps HF3 evidence)."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Native table headers, spans and numeric precision preserved",
+   "native_ids": [
+    "A04-1-C09"
+   ],
+   "rationale": "Table fidelity."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Figures and captions bound correctly with project-local paths",
+   "native_ids": [
+    "A04-1-C10"
+   ],
+   "rationale": "Figure fidelity."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Source resource closure (includes, macros, images inside project)",
+   "native_ids": [
+    "A04-1-C11"
+   ],
+   "rationale": "Portability."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "No undefined references, duplicate labels or missing glyphs",
+   "native_ids": [
+    "A04-1-C12"
+   ],
+   "rationale": "Build quality."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Long-table page quality",
+   "native_ids": [
+    "A04-1-C13"
+   ],
+   "rationale": "Presentation."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Long math and URLs do not overflow",
+   "native_ids": [
+    "A04-1-C14"
+   ],
+   "rationale": "Presentation."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Two clean-path builds produce identical pages",
+   "native_ids": [
+    "A04-1-C16"
+   ],
+   "rationale": "Reproducibility detail."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Dynamic-test evidence lists before/after label values",
+   "native_ids": [
+    "A04-1-C17"
+   ],
+   "rationale": "Documentation."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "article.pdf corresponds to final source",
+   "native_ids": [
+    "A04-1-C18"
+   ],
+   "rationale": "Deliverable consistency."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Dependency/hash manifest",
+   "native_ids": [
+    "A04-1-C20"
+   ],
+   "rationale": "Documentation."
+  }
+ ],
+ "review_notes": [
+  "A04-1-C01 and C15 are measured via PDF text extraction; thresholds 0.95 tolerate extraction noise."
+ ]
+}

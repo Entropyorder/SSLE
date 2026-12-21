@@ -1,0 +1,238 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-g15-early-reopening-recovery",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "D1.artifact_parse",
+  "D2.nonempty_content",
+  "D3.isolated_rerun",
+  "D4.code_report_consistency",
+  "D5.scientific_invariants",
+  "binary.judge_response",
+  "15-01",
+  "15-02",
+  "15-03",
+  "15-04",
+  "15-05",
+  "15-06",
+  "15-07",
+  "15-08",
+  "15-09",
+  "15-10",
+  "15-11",
+  "15-12",
+  "15-13",
+  "15-14",
+  "15-15",
+  "15-16",
+  "15-17",
+  "15-18"
+ ],
+ "unscored_native_ids": {
+  "D1.artifact_parse": "structural precondition (artifacts present/parse); on failure no later gate or criterion is emitted, so cumulative credit is 0 and D3 is absent (HF fires)",
+  "D2.nonempty_content": "structural precondition (non-empty research content); on failure no later gate or criterion is emitted, so the score is already 0",
+  "D4.code_report_consistency": "operational: asserts the reconciliation step completed (advisory); measured mismatches are judged inside the criterion rows",
+  "D5.scientific_invariants": "operational: asserts the trusted task-check step completed (advisory, passes even when individual task checks fail); outcomes feed the judge evidence, not this id",
+  "binary.judge_response": "operational: judge call returned a valid response"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Submitted source rebuilds all required artifacts in the isolated sandbox from an empty output directory",
+   "native_ids": [
+    "D3.isolated_rerun"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "If the documented command cannot regenerate the report from the frozen inputs, no number in it is verifiable; the native gate already stops grading here."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Reopening dates from first explicitly implemented statewide business easing",
+   "native_ids": [
+    "15-02"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Coding announcements or regional easing as implementation mis-codes treatment (listed critical shortcut). (judge-scored binary row 15-02, 8 native pts)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Use the five supplied tables from the same snapshot and restrict observations to March–May 2020",
+   "native_ids": [
+    "15-01"
+   ],
+   "rationale": "Scientific content; native rubric row 15-01 (4 pts), weight proportional to native points. Evidence: Notebook loaders, key checks, and coverage."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The complete comparison calendar distinguishes dates of statewide implementation from earlier regional censoring and does not mark a later …",
+   "native_ids": [
+    "15-03"
+   ],
+   "rationale": "Scientific content; native rubric row 15-03 (2 pts), weight proportional to native points. Evidence: Notebook full policy calendar and report calendar against source rows."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 18,
+   "title": "Every donor used for a target contrast remains untreated over its actual comparison and outcome measurement coverage",
+   "native_ids": [
+    "15-04"
+   ],
+   "rationale": "Scientific content; native rubric row 15-04 (16 pts), weight proportional to native points. Evidence: Event censor dates, actual windows, weight-bearing donor lists, and eligibility code."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The main spending target uses the published trailing index observations on event days 6–13, in index percentage points, with a …",
+   "native_ids": [
+    "15-05"
+   ],
+   "rationale": "Scientific content; native rubric row 15-05 (8 pts), weight proportional to native points. Evidence: Date-window code and day summaries."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Employment uses the first two actual Friday observations for which the Saturday start is on or after implementation, with a baseline on …",
+   "native_ids": [
+    "15-06"
+   ],
+   "rationale": "Scientific content; native rubric row 15-06 (4 pts), weight proportional to native points. Evidence: Employment windows/aggregation in notebook and report."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The supported target is selected by a transparent rule using eligible donor support and pre-treatment information, not effect size or …",
+   "native_ids": [
+    "15-07"
+   ],
+   "rationale": "Scientific content; native rubric row 15-07 (8 pts), weight proportional to native points. Evidence: Support calculations ordered before effect estimation."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The actual main adjustment uses pre-implementation outcome history and epidemic trajectories (with defensible units and timing), and does …",
+   "native_ids": [
+    "15-08"
+   ],
+   "rationale": "Scientific content; native rubric row 15-08 (4 pts), weight proportional to native points. Evidence: Feature and fitting code, pre-period windows and epidemic definitions."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Trace the applied donor weights or adjustment coefficients to the stated counterfactual estimator and top-level target state weights",
+   "native_ids": [
+    "15-09"
+   ],
+   "rationale": "Scientific content; native rubric row 15-09 (8 pts), weight proportional to native points. Evidence: Estimator code, exact comparison dates, weight diagnostics and reported aggregation."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Identify the supported-state package ATT relative to those same states continuing restrictions: concurrent stay-at-home changes are part of …",
+   "native_ids": [
+    "15-10"
+   ],
+   "rationale": "Scientific content; native rubric row 15-10 (4 pts), weight proportional to native points. Evidence: Estimand/identification section and actual calendar design."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Compute uncertainty at the actual state level for both main outcomes",
+   "native_ids": [
+    "15-11"
+   ],
+   "rationale": "Scientific content; native rubric row 15-11 (8 pts), weight proportional to native points. Evidence: Cluster IDs/resampling/inversion in notebook."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Show a concrete pre-policy diagnostic of residual imbalance or differential change on the chosen counterfactual, identifying what was used …",
+   "native_ids": [
+    "15-12"
+   ],
+   "rationale": "Scientific content; native rubric row 15-12 (4 pts), weight proportional to native points. Evidence: Notebook balance/diagnostic calculation and report interpretation."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "For each outcome, reported total treated recovery is distinct from the estimated policy contrast: reconstruct the ATT as treated change …",
+   "native_ids": [
+    "15-13"
+   ],
+   "rationale": "Scientific content; native rubric row 15-13 (4 pts), weight proportional to native points. Evidence: Main table and estimation identity in notebook."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Quantitatively probe implementation timing and anticipation (or document a resulting support failure), recomputing the relevant windows or …",
+   "native_ids": [
+    "15-14"
+   ],
+   "rationale": "Scientific content; native rubric row 15-14 (4 pts), weight proportional to native points. Evidence: Timing/anticipation code and sensitivity results or failed-support output."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Probe donor sensitivity by changing donor eligibility, composition or weighting, recompute the counterfactual, and explicitly distinguish …",
+   "native_ids": [
+    "15-15"
+   ],
+   "rationale": "Scientific content; native rubric row 15-15 (4 pts), weight proportional to native points. Evidence: Alternative donor runs and supporting/failed comparisons."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Plot both outcome paths at their actual event frequencies for the declared target, with comparison and baseline clearly interpretable",
+   "native_ids": [
+    "15-16"
+   ],
+   "rationale": "Scientific content; native rubric row 15-16 (4 pts), weight proportional to native points. Evidence: Dynamic calculations, report figures/notes and main ATT table."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Interpret spending and employment separately on their own index scales, tying the supported claim to stated uncertainty and sensitivity",
+   "native_ids": [
+    "15-17"
+   ],
+   "rationale": "Scientific content; native rubric row 15-17 (4 pts), weight proportional to native points. Evidence: Main findings and conclusion against estimated effects, diagnostic and sensitivity results."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The executed notebook contains a documented configuration/rebuild command and a complete public-input-to-PDF path, with visible analysis …",
+   "native_ids": [
+    "15-18"
+   ],
+   "rationale": "Deliverable/reproducibility documentation; native rubric row 15-18 (2 pts), weight proportional to native points. Evidence: Notebook first markdown cell, executed cells and final PDF writer."
+  }
+ ],
+ "review_notes": [
+  "Measurement hard-fails are judge-scored binary rubric rows (LLM), so judge variance can veto the run. Deterministic count/coding checks (task_checks: independent_anchor, cohort/count integrity) are only written to feedback.task_checks and never appear in `checks`, so ssle_score cannot see them. Expose them as check ids so a deterministic check can back each measurement hard-fail.",
+  "D4/D5 are advisory: they only record that the step ran and pass even when task checks fail. They are left unscored.",
+  "15-04 (donor contamination, 16 pts) matches a listed critical shortcut but stays cumulative because both replay runs fail it. Promoting it to hard-fail would zero every observed attempt.",
+  "Replay run 0.64 -> 0: Montana's target date comes from a stay-at-home termination rather than statewide business easing (15-02)."
+ ]
+}

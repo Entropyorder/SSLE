@@ -1,0 +1,11 @@
+{
+  "id": "H04",
+  "scope": "重点审核Personal and Social Wellbeing相关题及其实际前置；对两份官方文件逐页建立对应，不假定纸笔是面访问卷等比例缩短。",
+  "research_context": "ESS第12轮同时提供正式源问卷和纸笔自填版本。需基于真实两版差异制作可投印的新模块，核对纸面跳转能否实现访问程序中的过滤。",
+  "authorship": "Research assignment composed for this benchmark; official observations and questionnaires are not synthetic. This is not a claim of an actual client commission.",
+  "data_generation_forbidden": true,
+  "analysis_data_available": false,
+  "extension": "新增3题测量社会联系的可获得性、频率和主观孤独；分别生成访员版与自填版同构念措辞。",
+  "main_workbook": "mode_bridge.xlsx",
+  "external_network_at_solve_time": false
+}

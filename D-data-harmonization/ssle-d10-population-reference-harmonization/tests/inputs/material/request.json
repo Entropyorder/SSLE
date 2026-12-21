@@ -1,0 +1,11 @@
+{
+  "id": "C12",
+  "scope": "德国、法国、意大利、西班牙、波兰、荷兰；2015—2023年；Eurostat原件含全部可得年龄/性别，重建0—14、15—64、65+和总人口，并与WDI总人口作来源对照。",
+  "research_context": "比较研究发现Eurostat与WDI人口不相等，要求制作来源对账工作簿与方法说明，区分年初人口与另一来源的年度人口口径，不任意选一个当真值。",
+  "authorship": "Research assignment composed for this benchmark; official observations and questionnaires are not synthetic. This is not a claim of an actual client commission.",
+  "data_generation_forbidden": true,
+  "analysis_data_available": true,
+  "extension": null,
+  "main_workbook": "population_source_bridge.xlsx",
+  "external_network_at_solve_time": false
+}

@@ -1,0 +1,8 @@
+{
+  "rubric_version": "projection-1.0.0",
+  "judge_protocol": "narrative-judge-2.5.0",
+  "samples": 3,
+  "judge_model": "${SSLE_JUDGE_MODEL}",
+  "prompt_source_sha256": "b6e3bb11c41b8acbc9666309040ebe6ecbefb8acbfe19e4ece98cef92803f060",
+  "reference_scope": "Conditional joint-normal known-covariance geometry, empirical HAC plug-in is not finite-sample weak-ID validity"
+}

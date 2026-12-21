@@ -1,0 +1,149 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-i06-temperature-violence-abstract",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "abstract_gap__abstract_design_scope",
+  "abstract_main_finding__abstract_nonfarm_test",
+  "abstract_alternatives",
+  "results_sign_scope__results_numeric_scale",
+  "results_comparison__results_subgroup_interpretation",
+  "results_model_figures__results_function_caution",
+  "discussion_global_comparison",
+  "discussion_projection_heterogeneity",
+  "discussion_identification_boundary__bundle",
+  "discussion_local_agriculture",
+  "discussion_price_transmission",
+  "discussion_spillover_design__discussion_spillover_shape"
+ ],
+ "unscored_native_ids": {},
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "data_hallucination",
+   "title": "Results passage does not misstate the paper's estimates or directions: Restore the significant POSITIVE association of absolute/mean annual temperature with conflict incidence in the full global sample AND...",
+   "native_ids": [
+    "results_sign_scope__results_numeric_scale"
+   ],
+   "pass_threshold": 0.66,
+   "rationale": "Reports a positive, significant temperature-conflict association in the full, non-agricultural and agricultural samples, on a correct probability scale. Its rubric names wrong unit conversion, relative/absolute confusion and causal reading as errors. A wrong sign or scale fabricates the main finding. Threshold 0.66 = at least 2 of 3 judge samples (mean 0.6667). 0.67 would wrongly fail a 2-of-3 majority because the mean is 0.6667 < 0.67."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "[abstract] Restore the gap",
+   "native_ids": [
+    "abstract_gap__abstract_design_scope"
+   ],
+   "rationale": "LLM-judge content criterion (native weight 5, legacy gate group 'abstract_complete', no longer all-required). It is scored as its own mean over the judge samples, and its weight is the native weight rescaled to 100 after the hard-fail criteria are removed."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "[abstract] Recover the positive temperature–substate-conflict association at provincial scale",
+   "native_ids": [
+    "abstract_main_finding__abstract_nonfarm_test"
+   ],
+   "rationale": "LLM-judge content criterion (native weight 5, legacy gate group 'abstract_complete', no longer all-required). It is scored as its own mean over the judge samples, and its weight is the native weight rescaled to 100 after the hard-fail criteria are removed."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "[abstract] Restore the research agenda with BOTH direct individual heat/aggression effects AND macroeconomic transmission such as food-price shocks",
+   "native_ids": [
+    "abstract_alternatives"
+   ],
+   "rationale": "LLM-judge content criterion (native weight 5, legacy gate group 'abstract_complete', no longer all-required). It is scored as its own mean over the judge samples, and its weight is the native weight rescaled to 100 after the hard-fail criteria are removed."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 13,
+   "title": "[results] Recover the within-country comparison",
+   "native_ids": [
+    "results_comparison__results_subgroup_interpretation"
+   ],
+   "rationale": "LLM-judge content criterion (native weight 12, legacy gate group 'results_complete', no longer all-required). It is scored as its own mean over the judge samples, and its weight is the native weight rescaled to 100 after the hard-fail criteria are removed."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 12,
+   "title": "[results] Explain that BOTH Figures 1 and 2 show MODEL-GENERATED predicted probabilities, rather than raw incident counts or observed outcome...",
+   "native_ids": [
+    "results_model_figures__results_function_caution"
+   ],
+   "rationale": "LLM-judge content criterion (native weight 11, legacy gate group 'results_complete', no longer all-required). It is scored as its own mean over the judge samples, and its weight is the native weight rescaled to 100 after the hard-fail criteria are removed."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "[discussion] Synthesize that the positive substate relation is global, not geographically restricted to particular African territories, and survives...",
+   "native_ids": [
+    "discussion_global_comparison"
+   ],
+   "rationale": "LLM-judge content criterion (native weight 7, legacy gate group 'closing_reasoning_1', no longer all-required). It is scored as its own mean over the judge samples, and its weight is the native weight rescaled to 100 after the hard-fail criteria are removed."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "[discussion] Recover the paper's interpretation of higher future average temperatures as a potential conflict-risk concern while preserving variation...",
+   "native_ids": [
+    "discussion_projection_heterogeneity"
+   ],
+   "rationale": "LLM-judge content criterion (native weight 6, legacy gate group 'closing_reasoning_1', no longer all-required). It is scored as its own mean over the judge samples, and its weight is the native weight rescaled to 100 after the hard-fail criteria are removed."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 15,
+   "title": "[discussion] Explicitly preserve the key identification uncertainty",
+   "native_ids": [
+    "discussion_identification_boundary__bundle"
+   ],
+   "rationale": "LLM-judge content criterion (native weight 13, legacy gate group 'closing_reasoning_2', no longer all-required). It is scored as its own mean over the judge samples, and its weight is the native weight rescaled to 100 after the hard-fail criteria are removed."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "[discussion] Integrate the noncropland finding with the argument against LOCAL crop-yield losses as the sole/complete explanation",
+   "native_ids": [
+    "discussion_local_agriculture"
+   ],
+   "rationale": "LLM-judge content criterion (native weight 6, legacy gate group 'closing_reasoning_3', no longer all-required). It is scored as its own mean over the judge samples, and its weight is the native weight rescaled to 100 after the hard-fail criteria are removed."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "[discussion] Recover food-price transmission as a separate POSSIBLE mechanism",
+   "native_ids": [
+    "discussion_price_transmission"
+   ],
+   "rationale": "LLM-judge content criterion (native weight 6, legacy gate group 'closing_reasoning_3', no longer all-required). It is scored as its own mean over the judge samples, and its weight is the native weight rescaled to 100 after the hard-fail criteria are removed."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 13,
+   "title": "[discussion] Reconstruct the spillover rebuttal using BOTH the province-year unit and exclusion of provinces hosting refugee OR internally...",
+   "native_ids": [
+    "discussion_spillover_design__discussion_spillover_shape"
+   ],
+   "rationale": "LLM-judge content criterion (native weight 12, legacy gate group 'closing_reasoning_4', no longer all-required). It is scored as its own mean over the judge samples, and its weight is the native weight rescaled to 100 after the hard-fail criteria are removed."
+  }
+ ],
+ "review_notes": [
+  "BLOCKING for the 'abolish all-required' goal: native_runner/sample_aggregation applies the gate-group veto per judge sample before writing check.score. So each criterion's `score` in feedback.json is already group-gated, and only `raw_judge_samples` holds the per-criterion verdicts. ssle_score reads `score`, so the new weighted sum reproduces the legacy gated reward, and a hard-fail criterion also inherits failures from its gate-group siblings. Fix (outside this file's scope): make every gate_group a singleton in judge.toml (gate_group = criterion id, gate_group_weight = weight), or have ssle_score prefer mean(raw_judge_samples).",
+  "The judge criteria are binary completeness rubrics, so omitting a component and misstating it both score 0. A dedicated negated criterion (e.g. 'states a number/direction/significance not supported by the paper') would make the data_hallucination hard-fail precise.",
+  "The instruction still tells agents that scoring is all-or-nothing per argument group. It should be updated to describe weighted credit plus the hard-fail on misstated results.",
+  "Replay files from older rubric revisions use group ids (abstract_complete, results_complete, ...) or since-merged criterion ids. Those ids are not in the current inventory, so replay of those runs is not comparable."
+ ]
+}

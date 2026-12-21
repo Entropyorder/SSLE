@@ -1,0 +1,406 @@
+{
+  "task_id": "b06-gsynth-reference-audit",
+  "title": "Election-registration methods review: disambiguate synthetic-control citations and publication objects",
+  "scenario": "A political-methods journal editor is checking the references of a review on voter-registration policy and interactive fixed-effects methods. The audit copy intentionally contains errors as well as unchanged controls. Audit the 20 numbered entries using online primary records, distinguish working-paper and final-article identities, and document what can and cannot be corrected.",
+  "source_manuscripts": [
+    {
+      "title": "Generalized Synthetic Control Method: Causal Inference with Interactive Fixed Effects Models",
+      "authors": [
+        "Yiqing Xu"
+      ],
+      "year": 2017,
+      "doi": "10.1017/pan.2016.2"
+    }
+  ],
+  "reference_entries": [
+    {
+      "item_id": "R01",
+      "observed": {
+        "authors": [
+          "Alberto Abadie"
+        ],
+        "year": 2005,
+        "title": "Nonparametric Difference-in-Differences Estimators",
+        "venue": "The Review of Economic Studies",
+        "volume": "72",
+        "issue": "1",
+        "pages": "1-19",
+        "doi": "10.1111/0034-6527.00321",
+        "url": "https://doi.org/10.1111/0034-6527.00321"
+      },
+      "source_paper_id": "gsynth-2017",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R02",
+      "observed": {
+        "authors": [
+          "Alberto Abadie",
+          "Alexis Diamond",
+          "Jens Hainmueller"
+        ],
+        "year": 2010,
+        "title": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California’s Tobacco Control Program",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "105",
+        "issue": "490",
+        "pages": "493-505",
+        "doi": "10.3386/w12831",
+        "url": "https://doi.org/10.1198/jasa.2009.ap08746"
+      },
+      "source_paper_id": "gsynth-2017",
+      "editorial_question": "The editor intends the final journal article identified by the supplied JASA issue metadata. Check whether the supplied DOI points to that publication object; record any earlier working-paper relationship without silently mixing editions."
+    },
+    {
+      "item_id": "R03",
+      "observed": {
+        "authors": [
+          "Alberto Abadie",
+          "Alexis Diamond",
+          "Jens Hainmueller"
+        ],
+        "year": 2010,
+        "title": "Comparative Politics and the Synthetic Control Method",
+        "venue": "American Journal of Political Science",
+        "volume": "59",
+        "issue": "2",
+        "pages": "495-510",
+        "doi": "10.1111/ajps.12116",
+        "url": "https://doi.org/10.1111/ajps.12116"
+      },
+      "source_paper_id": "gsynth-2017",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R04",
+      "observed": {
+        "authors": [
+          "Daron Acemoglu",
+          "Simon Johnson",
+          "Amir Kermani",
+          "James Kwak",
+          "Alexis Diamond"
+        ],
+        "year": 2016,
+        "title": "The value of connections in turbulent times: Evidence from the United States",
+        "venue": "Journal of Financial Economics",
+        "volume": "121",
+        "issue": "2",
+        "pages": "368-391",
+        "doi": "10.1016/j.jfineco.2015.10.001",
+        "url": "https://doi.org/10.1016/j.jfineco.2015.10.001"
+      },
+      "source_paper_id": "gsynth-2017",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R05",
+      "observed": {
+        "authors": [
+          "Joshua Angrist",
+          "Òscar Jordà",
+          "Guido Kuersteiner"
+        ],
+        "year": 2018,
+        "title": "Semiparametric Estimates of Monetary Policy Effects: String Theory Revisited",
+        "venue": "Econometrica",
+        "volume": "86",
+        "issue": "6",
+        "pages": "2123-2169",
+        "doi": "10.3386/w19355",
+        "url": "https://doi.org/10.3386/w19355"
+      },
+      "source_paper_id": "gsynth-2017",
+      "editorial_question": "For this entry, the editor explicitly asks you to verify the bibliographic object denoted by the supplied DOI and retain that identifier in the corrected citation. Determine its publication type and date from the original record; discuss any later publication separately instead of attaching later issue metadata to the requested object."
+    },
+    {
+      "item_id": "R06",
+      "observed": {
+        "authors": [
+          "Jushan Bai"
+        ],
+        "year": 2003,
+        "title": "Theory for Factor Models of Large Dimensions",
+        "venue": "Econometrica",
+        "volume": "71",
+        "issue": "1",
+        "pages": "135-137",
+        "doi": "10.1111/1468-0262.00392",
+        "url": "https://doi.org/10.1111/1468-0262.00392"
+      },
+      "source_paper_id": "gsynth-2017",
+      "claim_context": "The review cites Bai (2003, pp.135–137) and uses normalization F′F/T=I with diagonal Λ′Λ to interpret each estimated factor as a uniquely identified ideological shock. It treats sign flips across implementations as substantive disagreement, although both implementations give the same fitted common component.",
+      "editorial_question": "Audit the factor-interpretation assertion against the actual Bai (2003) published edition, especially section3.1 printed p.145 and AppendixA printed p.162, and compare with the separately identified Bai (2009) and Xu (2017) statements. Identify what is estimated up to invertible rotation, what retains column-sign indeterminacy, and what is identifiable as a common component. Correct the inherited truncated bibliographic title/pages separately; no new estimation is requested."
+    },
+    {
+      "item_id": "R07",
+      "observed": {
+        "authors": [],
+        "year": 2009,
+        "title": "Panel Data Models With Interactive Fixed Effects",
+        "venue": "Econometrica",
+        "volume": "71",
+        "issue": "4",
+        "pages": "135-171",
+        "doi": "10.3982/ecta6135",
+        "url": "https://doi.org/10.3982/ecta6135"
+      },
+      "source_paper_id": "gsynth-2017",
+      "claim_context": "For inference on GSC ATT, the review transfers Bai (2009)’s √NT consistency directly to a centered normal confidence interval: Nco grows without bound while T0 is fixed at six, the number of treated units stays one, and serial correlation is allowed. It cites Bai’s limiting-theory discussion and Xu’s Remark 2 as jointly sufficient.",
+      "editorial_question": "Perform a pinpoint citation-support audit: identify the actual theorem/remark and cited edition, compare its estimand, conditioning set and asymptotic regime to the attached assertion, and distinguish source text from the author of the review’s deduction. Give corrected locators and the narrowest supported wording; no new estimation is requested."
+    },
+    {
+      "item_id": "R08",
+      "observed": {
+        "authors": [
+          "Nathaniel Beck",
+          "Jonathan N. Katz"
+        ],
+        "year": 1995,
+        "title": "What To Do (and Not to Do) with Time-Series Cross-Section Data",
+        "venue": "American Political Science Review",
+        "volume": "89",
+        "issue": "3",
+        "pages": "634-647",
+        "doi": "10.2307/2585934",
+        "url": "https://doi.org/10.2307/2082979"
+      },
+      "source_paper_id": "gsynth-2017",
+      "claim_context": "A review cites the source paper’s block-resampling description as covering all uncertainty relevant to a policy-population ATT. Its claim is limited to serially correlated outcome shocks, but it additionally counts heterogeneity of treatment effects across sampled states as part of the reported interval.",
+      "editorial_question": "Perform a pinpoint citation-support audit: identify the actual theorem/remark and cited edition, compare its estimand, conditioning set and asymptotic regime to the attached assertion, and distinguish source text from the author of the review’s deduction. Give corrected locators and the narrowest supported wording; no new estimation is requested."
+    },
+    {
+      "item_id": "R09",
+      "observed": {
+        "authors": [
+          "Craig Leonard Brians",
+          "Bernard Grofman"
+        ],
+        "year": 2001,
+        "title": "Election Day Registration's Effect on U.S. Voter Turnout",
+        "venue": "American Political Science Review",
+        "volume": "82",
+        "issue": "1",
+        "pages": "170-183",
+        "doi": "10.1111/0038-4941.00015",
+        "url": "https://doi.org/10.1111/0038-4941.00015"
+      },
+      "source_paper_id": "gsynth-2017",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R10",
+      "observed": {
+        "authors": [
+          "Kay H. Brodersen",
+          "Fabian Gallusser",
+          "Jim Koehler",
+          "Nicolas Remy",
+          "Steven L. Scott"
+        ],
+        "year": 2014,
+        "title": "Inferring causal impact using Bayesian structural time-series models",
+        "venue": "The Annals of Applied Statistics",
+        "volume": "9",
+        "issue": "1",
+        "pages": "247-274",
+        "doi": "10.1214/14-aoas788",
+        "url": "https://doi.org/10.1214/14-aoas788"
+      },
+      "source_paper_id": "gsynth-2017",
+      "claim_context": "After leave-one-control-out cross-validation, the review treats the empirical distribution of held-out-control prediction errors as the treated-unit prediction-error law even when treated units have different idiosyncratic variances from controls. It cites the source’s reference to Efron prediction error and claims the cross-validation step removes the need for cross-sectional homoscedasticity.",
+      "editorial_question": "Perform a pinpoint citation-support audit: identify the actual theorem/remark and cited edition, compare its estimand, conditioning set and asymptotic regime to the attached assertion, and distinguish source text from the author of the review’s deduction. Give corrected locators and the narrowest supported wording; no new estimation is requested."
+    },
+    {
+      "item_id": "R11",
+      "observed": {
+        "authors": [
+          "Bradley Efron"
+        ],
+        "year": 2012,
+        "title": "The Estimation of Prediction Error",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "99",
+        "issue": "467",
+        "pages": "619-632",
+        "doi": "10.1198/016214504000000692",
+        "url": "https://doi.org/10.1198/016214504000000692"
+      },
+      "source_paper_id": "gsynth-2017",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R12",
+      "observed": {
+        "authors": [
+          "Khusrav Gaibulloev",
+          "Todd Sandler",
+          "Donggyu Sul"
+        ],
+        "year": 2014,
+        "title": "Dynamic Panel Analysis under Cross-Sectional Dependence",
+        "venue": "Political Analysis",
+        "volume": "22",
+        "issue": "2",
+        "pages": "258-283",
+        "doi": "10.1093/pan/mpt029",
+        "url": "https://doi.org/10.1093/pan/mpt029"
+      },
+      "source_paper_id": "gsynth-2017",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R13",
+      "observed": {
+        "authors": [
+          "Laurent Gobillon",
+          "Thierry Magnac"
+        ],
+        "year": 2016,
+        "title": "Regional Policy Evaluation: Interactive Fixed Effects and Synthetic Controls",
+        "venue": "Review of Economics and Statistics",
+        "volume": "98",
+        "issue": "3",
+        "pages": "535-551",
+        "doi": "10.1162/rest_a_00537",
+        "url": "https://doi.org/10.1162/rest_a_00537"
+      },
+      "source_paper_id": "gsynth-2017",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R14",
+      "observed": {
+        "authors": [
+          "Paul W. Holland"
+        ],
+        "year": 1986,
+        "title": "Statistics and Causal Inference",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "81",
+        "issue": "396",
+        "pages": "945-960",
+        "doi": "10.1080/01621459.1986.10478354",
+        "url": "https://doi.org/10.1080/01621459.1986.10478354"
+      },
+      "source_paper_id": "gsynth-2017",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R15",
+      "observed": {
+        "authors": [
+          "Cheng Hsiao",
+          "H. Steve Ching",
+          "Shui Ki Wan"
+        ],
+        "year": 2012,
+        "title": "A PANEL DATA APPROACH FOR PROGRAM EVALUATION: MEASURING THE BENEFITS OF POLITICAL AND ECONOMIC INTEGRATION OF HONG KONG WITH MAINLAND CHINA",
+        "venue": "Journal of Applied Econometrics",
+        "volume": "27",
+        "issue": "5",
+        "pages": "705-740",
+        "doi": "10.1002/jae.1230",
+        "url": "https://doi.org/10.1002/jae.1230"
+      },
+      "source_paper_id": "gsynth-2017",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R16",
+      "observed": {
+        "authors": [
+          "Luke Keele",
+          "William Minozzi"
+        ],
+        "year": 2013,
+        "title": "How Much Is Minnesota Like Wisconsin? Assumptions and Counterfactuals in Causal Inference with Observational Data",
+        "venue": "Political Analysis",
+        "volume": "21",
+        "issue": "2",
+        "pages": "193-216",
+        "doi": "10.1093/pan/mps041",
+        "url": "https://doi.org/10.1093/pan/mps041"
+      },
+      "source_paper_id": "gsynth-2017",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R17",
+      "observed": {
+        "authors": [
+          "Dukpa Kim",
+          "Tatsushi Oka"
+        ],
+        "year": 2014,
+        "title": "DIVORCE LAW REFORMS AND DIVORCE RATES IN THE USA: AN INTERACTIVE FIXED‐EFFECTS APPROACH",
+        "venue": "Journal of Applied Econometrics",
+        "volume": "29",
+        "issue": "2",
+        "pages": "231-245",
+        "doi": "10.1002/jae.2310",
+        "url": "https://doi.org/10.1002/jae.2310"
+      },
+      "source_paper_id": "gsynth-2017",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R18",
+      "observed": {
+        "authors": [
+          "Hyungsik Roger Moon",
+          "Martin Weidner"
+        ],
+        "year": 2017,
+        "title": "DYNAMIC LINEAR PANEL REGRESSION MODELS WITH INTERACTIVE FIXED EFFECTS",
+        "venue": "Econometric Theory",
+        "volume": "33",
+        "issue": "1",
+        "pages": "158-195",
+        "doi": "10.1017/s0266466615000328",
+        "url": "https://doi.org/10.1017/s0266466615000328"
+      },
+      "source_paper_id": "gsynth-2017",
+      "claim_context": "The review claims Xu’s Remark 1 and Bai (2009, p.1243) permit a lagged dependent variable while retaining serially correlated idiosyncratic errors, provided the latent common factor is included. It argues that the stated restriction is only for simplifying proofs and can therefore be ignored in interpreting an applied citation.",
+      "editorial_question": "Perform a pinpoint citation-support audit: identify the actual theorem/remark and cited edition, compare its estimand, conditioning set and asymptotic regime to the attached assertion, and distinguish source text from the author of the review’s deduction. Give corrected locators and the narrowest supported wording; no new estimation is requested."
+    },
+    {
+      "item_id": "R19",
+      "observed": {
+        "authors": [
+          "Elena Whitfield",
+          "Marcus Bellamy"
+        ],
+        "year": 2014,
+        "title": "Interactive Counterfactual Registration Models for Universal Voter Participation",
+        "venue": "Journal of Comparative Electoral Identification",
+        "volume": "8",
+        "issue": "2",
+        "pages": "101-129",
+        "doi": "",
+        "url": ""
+      },
+      "source_paper_id": "gsynth-2017",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R20",
+      "observed": {
+        "authors": [
+          "Elena Whitfield",
+          "Marcus Bellamy"
+        ],
+        "year": 2016,
+        "title": "Exact Randomization Inference for Generalized Electoral Synthetic Panels",
+        "venue": "Journal of Comparative Electoral Identification",
+        "volume": "8",
+        "issue": "2",
+        "pages": "101-129",
+        "doi": "",
+        "url": ""
+      },
+      "source_paper_id": "gsynth-2017",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Monetary-regime diagnostics-schema.json field interchange",
+  "description": "Names and types only: no default answers, numeric examples or mandatory optimizer/random stream. Additional fields are accepted; scientific obligations are in the research contract.",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "type": "string"
+    },
+    "region": {
+      "type": "object",
+      "properties": {
+        "center": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "covariance": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          }
+        },
+        "scores": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          }
+        },
+        "calendar": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "rank": {
+          "type": "number"
+        },
+        "cutoff": {
+          "type": "number"
+        },
+        "level": {
+          "type": "number"
+        },
+        "method": {
+          "type": "string"
+        },
+        "assumptions": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "center",
+        "covariance",
+        "scores",
+        "calendar",
+        "rank",
+        "cutoff",
+        "level",
+        "method",
+        "assumptions"
+      ],
+      "additionalProperties": true
+    },
+    "commutator": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "number"
+        },
+        "gradient": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "standard_error": {
+          "type": "number"
+        },
+        "regular_wald": {
+          "type": "number"
+        },
+        "regular_only": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "value",
+        "gradient",
+        "standard_error",
+        "regular_wald",
+        "regular_only"
+      ],
+      "additionalProperties": true
+    },
+    "common_model": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string"
+        },
+        "witness": {
+          "type": "object",
+          "properties": {
+            "A": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              }
+            },
+            "D": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              }
+            }
+          },
+          "required": [
+            "A",
+            "D"
+          ],
+          "additionalProperties": true
+        },
+        "exclusion_proven": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "status",
+        "witness",
+        "exclusion_proven"
+      ],
+      "additionalProperties": true
+    },
+    "labeled_model": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string"
+        },
+        "exclusion_proven": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "status",
+        "exclusion_proven"
+      ],
+      "additionalProperties": true
+    },
+    "labeled_witnesses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "A": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          },
+          "D": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          },
+          "responses": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              }
+            }
+          },
+          "conditional_lower": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              }
+            }
+          },
+          "conditional_upper": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              }
+            }
+          }
+        },
+        "required": [
+          "A",
+          "D",
+          "responses",
+          "conditional_lower",
+          "conditional_upper"
+        ],
+        "additionalProperties": true
+      }
+    },
+    "response_set": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string"
+        },
+        "selected_horizons": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "policy_spread": {
+          "type": "number"
+        },
+        "minimum": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "maximum": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "sharp": {
+          "type": "boolean"
+        },
+        "meaning": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "selected_horizons",
+        "policy_spread",
+        "minimum",
+        "maximum",
+        "sharp",
+        "meaning"
+      ],
+      "additionalProperties": true
+    },
+    "proportional_case": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string"
+        },
+        "witnesses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "A": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "D": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              }
+            },
+            "required": [
+              "A",
+              "D"
+            ],
+            "additionalProperties": true
+          }
+        },
+        "B": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          }
+        },
+        "covariances": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "responses": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          }
+        }
+      },
+      "required": [
+        "kind",
+        "witnesses",
+        "B",
+        "covariances",
+        "responses"
+      ],
+      "additionalProperties": true
+    },
+    "conditioning": {
+      "type": "object",
+      "properties": {
+        "financial": {
+          "type": "string"
+        },
+        "macro": {
+          "type": "string"
+        },
+        "joint_financial_macro": {
+          "type": "boolean"
+        },
+        "macro_signs_identify": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "financial",
+        "macro",
+        "joint_financial_macro",
+        "macro_signs_identify"
+      ],
+      "additionalProperties": true
+    },
+    "sensitivity": {
+      "type": "object",
+      "properties": {
+        "calendar_HAC25": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          }
+        },
+        "hc0_trace": {
+          "type": "number"
+        },
+        "hac25_trace": {
+          "type": "number"
+        },
+        "meaning": {
+          "type": "string"
+        },
+        "alternative_boundary": {
+          "type": "string"
+        },
+        "alternative_paired_counts": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "alternative_profile": {
+          "type": "object",
+          "properties": {
+            "a": {
+              "type": "number"
+            },
+            "cos4": {
+              "type": "number"
+            },
+            "sin4": {
+              "type": "number"
+            },
+            "minimum": {
+              "type": "number"
+            },
+            "maximum": {
+              "type": "number"
+            },
+            "nonunique_all_angles": {
+              "type": "boolean"
+            },
+            "relative_variance_profiles": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              }
+            }
+          },
+          "required": [
+            "a",
+            "cos4",
+            "sin4",
+            "minimum",
+            "maximum",
+            "nonunique_all_angles",
+            "relative_variance_profiles"
+          ],
+          "additionalProperties": true
+        },
+        "largest_leave_one_profile_change": {
+          "type": "array",
+          "items": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ]
+          }
+        }
+      },
+      "required": [
+        "calendar_HAC25",
+        "hc0_trace",
+        "hac25_trace",
+        "meaning",
+        "alternative_boundary",
+        "alternative_paired_counts",
+        "alternative_profile",
+        "largest_leave_one_profile_change"
+      ],
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "schema",
+    "region",
+    "commutator",
+    "common_model",
+    "labeled_model",
+    "labeled_witnesses",
+    "response_set",
+    "proportional_case",
+    "conditioning",
+    "sensitivity"
+  ],
+  "additionalProperties": true
+}

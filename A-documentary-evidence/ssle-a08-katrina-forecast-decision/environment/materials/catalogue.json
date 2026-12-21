@@ -1,0 +1,35 @@
+[
+  {
+    "source_id": "nhc",
+    "filename": "nhc-katrina.pdf",
+    "title": "Tropical Cyclone Report: Hurricane Katrina,23–30August2005",
+    "edition": "NHC; updated2023-01-04",
+    "url": "https://www.nhc.noaa.gov/data/tcr/AL122005_Katrina.pdf",
+    "sha256": "e53e9c3a333bb79718f0db218af6e547958e98d3a519762d53b60f7d04868fc6",
+    "pages": 43,
+    "bytes": 2438378,
+    "retrieved": "2026-11-16"
+  },
+  {
+    "source_id": "nws",
+    "filename": "nws-assessment-2006.pdf",
+    "title": "Hurricane Katrina, August23–31,2005: Service Assessment",
+    "edition": "NOAA/NWS, June2006",
+    "url": "https://www.weather.gov/media/publications/assessments/Katrina.pdf",
+    "sha256": "a98ac9d81b707db6e76dc7e3e5ceb1388e2e607247618ad500d1e81840078146",
+    "pages": 50,
+    "bytes": 1887749,
+    "retrieved": "2026-11-16"
+  },
+  {
+    "source_id": "whitehouse",
+    "filename": "whitehouse-2006.pdf",
+    "title": "The Federal Response to Hurricane Katrina: Lessons Learned",
+    "edition": "February2006",
+    "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX-PURL-LPS67263/pdf/GOVPUB-PREX-PURL-LPS67263.pdf",
+    "sha256": "83879fed9623206e2da3bbc567763482a866079d582acfbc9ff47d05b8e5e61c",
+    "pages": 228,
+    "bytes": 3417406,
+    "retrieved": "2026-11-16"
+  }
+]

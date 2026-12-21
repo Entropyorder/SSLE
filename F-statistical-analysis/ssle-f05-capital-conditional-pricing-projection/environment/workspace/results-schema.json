@@ -1,0 +1,345 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Conditional pricing results-schema.json field interchange",
+  "description": "Names and types only: no default answers, numeric examples or mandatory optimizer/random stream. Additional fields are accepted; scientific obligations are in the research contract.",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "type": "string"
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "units": {
+          "type": "object",
+          "properties": {
+            "returns": {
+              "type": "string"
+            },
+            "capital_share": {
+              "type": "string"
+            },
+            "factor": {
+              "type": "string"
+            },
+            "beta": {
+              "type": "string"
+            },
+            "risk_price": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "returns",
+            "capital_share",
+            "factor",
+            "beta",
+            "risk_price"
+          ],
+          "additionalProperties": true
+        },
+        "workbook_sha256": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "units",
+        "workbook_sha256"
+      ],
+      "additionalProperties": true
+    },
+    "cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "group": {
+            "type": "string"
+          },
+          "horizon": {
+            "type": "number"
+          },
+          "baseline": {
+            "type": "object",
+            "properties": {
+              "schema": {
+                "type": "string"
+              },
+              "group": {
+                "type": "string"
+              },
+              "horizon": {
+                "type": "number"
+              },
+              "units": {
+                "type": "object",
+                "properties": {
+                  "returns": {
+                    "type": "string"
+                  },
+                  "capital_share": {
+                    "type": "string"
+                  },
+                  "factor": {
+                    "type": "string"
+                  },
+                  "beta": {
+                    "type": "string"
+                  },
+                  "risk_price": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "returns",
+                  "capital_share",
+                  "factor",
+                  "beta",
+                  "risk_price"
+                ],
+                "additionalProperties": true
+              },
+              "asset_names": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "beta": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "first_pass_intercept": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "first_pass_residuals": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "horizon_returns": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "factor": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "one_quarter_returns": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "mean_one_quarter_returns": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "risk_price": {
+                "type": "number"
+              },
+              "intercept": {
+                "type": "number"
+              },
+              "pricing_fitted": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "pricing_residuals": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "first_pass_solver": {
+                "type": "object",
+                "properties": {
+                  "rank": {
+                    "type": "number"
+                  },
+                  "columns": {
+                    "type": "number"
+                  },
+                  "singular_values": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "relative_rank_cutoff": {
+                    "type": "number"
+                  },
+                  "condition_number": {
+                    "type": "number"
+                  },
+                  "svd_qr_prediction_max_abs_gap": {
+                    "type": "number"
+                  },
+                  "svd_qr_coefficient_max_abs_gap": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "rank",
+                  "columns",
+                  "singular_values",
+                  "relative_rank_cutoff",
+                  "condition_number",
+                  "svd_qr_prediction_max_abs_gap",
+                  "svd_qr_coefficient_max_abs_gap"
+                ],
+                "additionalProperties": true
+              },
+              "pricing_solver": {
+                "type": "object",
+                "properties": {
+                  "rank": {
+                    "type": "number"
+                  },
+                  "columns": {
+                    "type": "number"
+                  },
+                  "singular_values": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "relative_rank_cutoff": {
+                    "type": "number"
+                  },
+                  "condition_number": {
+                    "type": "number"
+                  },
+                  "svd_qr_prediction_max_abs_gap": {
+                    "type": "number"
+                  },
+                  "svd_qr_coefficient_max_abs_gap": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "rank",
+                  "columns",
+                  "singular_values",
+                  "relative_rank_cutoff",
+                  "condition_number",
+                  "svd_qr_prediction_max_abs_gap",
+                  "svd_qr_coefficient_max_abs_gap"
+                ],
+                "additionalProperties": true
+              },
+              "time_calendar": {
+                "type": "object",
+                "properties": {
+                  "quarters": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "window_end_indices": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "window_origins": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "window_first_return_quarters": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "window_ends": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "quarter_labels": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "quarters",
+                  "window_end_indices",
+                  "window_origins",
+                  "window_first_return_quarters",
+                  "window_ends",
+                  "quarter_labels"
+                ],
+                "additionalProperties": true
+              }
+            },
+            "required": [
+              "schema",
+              "group",
+              "horizon",
+              "units",
+              "asset_names",
+              "beta",
+              "first_pass_intercept",
+              "first_pass_residuals",
+              "horizon_returns",
+              "factor",
+              "one_quarter_returns",
+              "mean_one_quarter_returns",
+              "risk_price",
+              "intercept",
+              "pricing_fitted",
+              "pricing_residuals",
+              "first_pass_solver",
+              "pricing_solver",
+              "time_calendar"
+            ],
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "group",
+          "horizon",
+          "baseline"
+        ],
+        "additionalProperties": true
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "provenance",
+    "cases"
+  ],
+  "additionalProperties": true
+}

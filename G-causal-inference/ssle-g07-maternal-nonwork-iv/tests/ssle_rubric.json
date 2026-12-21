@@ -1,0 +1,215 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-g07-maternal-nonwork-iv",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "D1.artifact_parse",
+  "D2.nonempty_content",
+  "D3.isolated_rerun",
+  "D4.code_report_consistency",
+  "D5.scientific_invariants",
+  "binary.judge_response",
+  "07-01",
+  "07-02",
+  "07-03",
+  "07-04",
+  "07-05",
+  "07-06",
+  "07-07",
+  "07-08",
+  "07-09",
+  "07-10",
+  "07-11",
+  "07-12",
+  "07-13",
+  "07-14",
+  "07-15",
+  "07-16"
+ ],
+ "unscored_native_ids": {
+  "D1.artifact_parse": "structural precondition (artifacts present/parse); on failure no later gate or criterion is emitted, so cumulative credit is 0 and D3 is absent (HF fires)",
+  "D2.nonempty_content": "structural precondition (non-empty research content); on failure no later gate or criterion is emitted, so the score is already 0",
+  "D4.code_report_consistency": "operational: asserts the reconciliation step completed (advisory); measured mismatches are judged inside the criterion rows",
+  "D5.scientific_invariants": "operational: asserts the trusted task-check step completed (advisory, passes even when individual task checks fail); outcomes feed the judge evidence, not this id",
+  "binary.judge_response": "operational: judge call returned a valid response"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Submitted source rebuilds all required artifacts in the isolated sandbox from an empty output directory",
+   "native_ids": [
+    "D3.isolated_rerun"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "If the documented command cannot regenerate the report from the frozen inputs, no number in it is verifiable; the native gate already stops grading here."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Analysis frame is the 396,192 supplied mother-level rows without re-selection",
+   "native_ids": [
+    "07-01"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Filtering on marriage, schooling or income changes the population for the LATE. (judge-scored binary row 07-01, 4 native pts)."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Treatment, outcome and instrument coded as kidcount>=3 vs 2, 1-workedm, same-sex",
+   "native_ids": [
+    "07-02"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Mis-coding any of the three IV variables makes every estimate answer a different question. (judge-scored binary row 07-02, 4 native pts)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "A limited, explicit partition uses age at first birth, with a timing rationale and evidence that the groups are interpretable on observed …",
+   "native_ids": [
+    "07-03"
+   ],
+   "rationale": "Scientific content; native rubric row 07-03 (8 pts), weight proportional to native points. Evidence: PDF subgroup rationale and support display."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The method obtains instrument information from observed assignments, not a stipulated 0.5 lottery: it documents both instrument states …",
+   "native_ids": [
+    "07-04"
+   ],
+   "rationale": "Scientific content; native rubric row 07-04 (8 pts), weight proportional to native points. Evidence: PDF support description."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The estimand explicitly restricts the effect of crossing the threshold versus remaining at two children to mothers who cross only under …",
+   "native_ids": [
+    "07-05"
+   ],
+   "rationale": "Scientific content; native rubric row 07-05 (8 pts), weight proportional to native points. Evidence: PDF counterfactual and subgroup interpretation."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The identification argument explains why the proposed instrument could identify the stated LATE under conditional or unconditional …",
+   "native_ids": [
+    "07-06"
+   ],
+   "rationale": "Scientific content; native rubric row 07-06 (8 pts), weight proportional to native points. Evidence: PDF identification assumptions and explanation of the binary threshold."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The report estimates the first-stage change in probability of crossing the threshold, same-sex minus different-sex, overall and for the …",
+   "native_ids": [
+    "07-07"
+   ],
+   "rationale": "Scientific content; native rubric row 07-07 (8 pts), weight proportional to native points. Evidence: PDF IV table."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The report estimates the reduced-form change in nonwork, same-sex minus different-sex, overall and by subgroup, using the corresponding …",
+   "native_ids": [
+    "07-08"
+   ],
+   "rationale": "Scientific content; native rubric row 07-08 (8 pts), weight proportional to native points. Evidence: PDF IV table."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The overall and subgroup LATEs recover the effect from compatible reduced forms and first stages (e.g., their ratios under common …",
+   "native_ids": [
+    "07-09"
+   ],
+   "rationale": "Scientific content; native rubric row 07-09 (8 pts), weight proportional to native points. Evidence: PDF IV estimand and estimate columns."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Overall aggregation uses each group's population share times its estimated complier share, normalized across groups, or a demonstrably …",
+   "native_ids": [
+    "07-10"
+   ],
+   "rationale": "Scientific content; native rubric row 07-10 (8 pts), weight proportional to native points. Evidence: PDF complier-weight equation and reported aggregation evidence."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Overall and subgroup confidence sets use inference valid when the first stage approaches zero, such as inversion of a size-controlled test …",
+   "native_ids": [
+    "07-11"
+   ],
+   "rationale": "Scientific content; native rubric row 07-11 (8 pts), weight proportional to native points. Evidence: PDF confidence-set construction and IV table."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Between-group differences are estimated and assessed directly with weak-IV-valid inference for the contrasts, e.g., projecting a joint …",
+   "native_ids": [
+    "07-12"
+   ],
+   "rationale": "Scientific content; native rubric row 07-12 (8 pts), weight proportional to native points. Evidence: PDF contrast results and coverage description."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The conclusion interprets the overall effect and age-pattern evidence against the actual effect and contrast sets: point-estimate ordering …",
+   "native_ids": [
+    "07-13"
+   ],
+   "rationale": "Scientific content; native rubric row 07-13 (4 pts), weight proportional to native points. Evidence: PDF conclusions versus overall and between-group uncertainty."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "A figure communicates the uncertainty of the IV analysis with traceable subgroup labels, values and units, e.g., effect estimates and …",
+   "native_ids": [
+    "07-14"
+   ],
+   "rationale": "Scientific content; native rubric row 07-14 (2 pts), weight proportional to native points. Evidence: PDF figure and numerical results."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "With only the supplied XZ, the complete Rmd uses the released workspace interface and offline XeLaTeX setup to regenerate the submitted …",
+   "native_ids": [
+    "07-15"
+   ],
+   "rationale": "Deliverable/reproducibility documentation; native rubric row 07-15 (4 pts), weight proportional to native points. Evidence: Rmd YAML/setup and report chunks."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The weak-IV procedure does not force every result into a finite single interval",
+   "native_ids": [
+    "07-16"
+   ],
+   "rationale": "Scientific content; native rubric row 07-16 (2 pts), weight proportional to native points. Evidence: Rmd inversion, reporting and set propagation."
+  }
+ ],
+ "review_notes": [
+  "Measurement hard-fails are judge-scored binary rubric rows (LLM), so judge variance can veto the run. Deterministic count/coding checks (task_checks: independent_anchor, cohort/count integrity) are only written to feedback.task_checks and never appear in `checks`, so ssle_score cannot see them. Expose them as check ids so a deterministic check can back each measurement hard-fail.",
+  "D4/D5 are advisory: they only record that the step ran and pass even when task checks fail. They are left unscored."
+ ]
+}

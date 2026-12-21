@@ -1,0 +1,88 @@
+{
+  "events": {
+    "initial": "2008-09-16",
+    "statute": "2008-10-03",
+    "commit_peak": "2009-03",
+    "disb_peak": "2009-04",
+    "fed_valuation": "2010-05-24",
+    "refinance": "2011-01",
+    "assets_repaid": "2012-06",
+    "shares_exit": "2012-12",
+    "warrants": "2013-03-01",
+    "latest": "2017-10-13"
+  },
+  "issues": [
+    "peak",
+    "edition",
+    "agency",
+    "profit",
+    "economic",
+    "valuation_dates",
+    "tax",
+    "exit",
+    "pricing_identification"
+  ],
+  "groups": {
+    "source1": {
+      "exposure/extraordinary/commit": 122.8,
+      "exposure/extraordinary/disbursed": 90.3,
+      "exposure/assets/commit": 52.5,
+      "exposure/assets/disbursed": 43.8,
+      "exposure/cpff/commit": 20.9,
+      "exposure/cpff/disbursed": 16.1,
+      "exposure/tarp/commit": 69.8,
+      "exposure/tarp/disbursed": 67.8,
+      "exposure/system/commit": 197.5,
+      "exposure/system/disbursed": 141.8
+    },
+    "source2": {
+      "cash/tarp_outlay/value": 67.84,
+      "cash/sales/value": 54.35,
+      "cash/other/value": 0.96,
+      "cash/fed_equity/value": 17.55,
+      "cash/fed_interest/value": 18.1,
+      "cash/tax/value": 17.7
+    },
+    "source3": {
+      "valuation/cash_total/value": 23.1,
+      "valuation/treasury/value": 22.7,
+      "valuation/tarp_budget/value": 15,
+      "valuation/fed_inception/value": 2,
+      "valuation/fed_final/value": 35.6,
+      "valuation/peak2013/value": 184.6,
+      "valuation/peak2017/value": 141.8
+    },
+    "derived": {
+      "arithmetic/sum_commit/value": 266,
+      "arithmetic/sum_disb/value": 218,
+      "arithmetic/gain/value": 23.1,
+      "arithmetic/tarp_net/value": -12.53,
+      "arithmetic/headline_gap/value": 0.4,
+      "arithmetic/edition_gap/value": 42.8
+    }
+  },
+  "native_numbers": [
+    122.8,
+    90.3,
+    52.5,
+    43.8,
+    20.9,
+    16.1,
+    69.8,
+    67.8,
+    197.5,
+    141.8,
+    184.6,
+    23.1,
+    22.7,
+    17.55,
+    15,
+    2,
+    17.7,
+    266,
+    218
+  ],
+  "sign_free_metrics": [
+    "arithmetic/edition_gap/value"
+  ]
+}

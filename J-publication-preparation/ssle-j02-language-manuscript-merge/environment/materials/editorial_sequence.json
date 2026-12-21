@@ -1,0 +1,8 @@
+{
+  "order": [
+    "chapter_1.docx",
+    "chapter_2.docx",
+    "chapter_3.docx"
+  ],
+  "reference_policy": "Appendices/References follow merged body. Deduplicate citations by bibliographic identity, not source local relationship IDs. Preserve original numeric citation labels."
+}

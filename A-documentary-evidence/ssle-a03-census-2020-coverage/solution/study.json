@@ -1,0 +1,1440 @@
+{
+  "short_title": "Census coverage inference",
+  "evidence": {
+    "sources": [
+      {
+        "source_id": "pes",
+        "filename": "national-pes-2022.pdf",
+        "title": "National Census Coverage Estimates for People in the United States by Demographic Characteristics",
+        "edition": "2020 PES, March2022 release",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-C3-PURL-gpo190518/pdf/GOVPUB-C3-PURL-gpo190518.pdf",
+        "sha256": "c832426c5d27ec68747825ec04b607b8fdf9943dace2476a7dc44ea8a626df87",
+        "pages": 19,
+        "bytes": 977984,
+        "retrieved": "2026-11-16",
+        "use_and_limit": "Household universe only; original dual-system estimates, rounded counts, standard errors and overlapping category definitions."
+      },
+      {
+        "source_id": "gao",
+        "filename": "gao-2024.pdf",
+        "title": "2020 Census: Coverage Errors and Challenges Inform2030 Plans",
+        "edition": "GAO-25-107160, 2024-11-21; five-page highlights/landing-page attachment",
+        "url": "https://docs.house.gov/meetings/JU/JU10/20251119/118665/HHRG-119-JU10-20251119-SD007-U7.pdf",
+        "sha256": "cc99c1f2f4edcdd8bbbcb372a5d3b742abe8708eb49c6e0058faccb183923c7d",
+        "pages": 5,
+        "bytes": 1017898,
+        "retrieved": "2026-11-16",
+        "use_and_limit": "Only the supplied five pages support citations. It is not the full GAO report and supplies no state-specific microdata."
+      },
+      {
+        "source_id": "law",
+        "filename": "pl94-171.pdf",
+        "title": "Public Law94-171: population tabulations for state legislative districting",
+        "edition": "1975-12-23, 89Stat.1023–1024",
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-89/pdf/STATUTE-89-Pg1023.pdf",
+        "sha256": "aff0088ef97b19a0e764007abfecb9f83702e55866c0fffae7211b6e512d4859",
+        "pages": 2,
+        "bytes": 319230,
+        "retrieved": "2026-11-16",
+        "use_and_limit": "Original two-page statute; transmission deadline and geography procedure, not authority to replace apportionment counts with PES."
+      }
+    ],
+    "events": [
+      {
+        "id": "enactment",
+        "date": "1975-12-23",
+        "date_kind": "enactment",
+        "event": "Statute establishes state tabulation geography and transmission procedure, not PES-based adjustment.",
+        "citations": [
+          {
+            "source_id": "law",
+            "page": 1,
+            "anchor": "within one year"
+          },
+          {
+            "source_id": "law",
+            "page": 2,
+            "anchor": "Approved December23"
+          }
+        ]
+      },
+      {
+        "id": "census1990",
+        "date": "1990",
+        "date_kind": "reference census year",
+        "event": "Earliest national coverage comparison supplied; negative sign follows2022 report convention.",
+        "citations": [
+          {
+            "source_id": "pes",
+            "page": 10,
+            "anchor": "Table1"
+          }
+        ]
+      },
+      {
+        "id": "census2000",
+        "date": "2000",
+        "date_kind": "reference census year",
+        "event": "Net overcount estimate in the source household universe.",
+        "citations": [
+          {
+            "source_id": "pes",
+            "page": 10,
+            "anchor": "Table1"
+          }
+        ]
+      },
+      {
+        "id": "census2010",
+        "date": "2010",
+        "date_kind": "reference census year",
+        "event": "Earlier survey comparison uses re-expressed sign convention in2022 report.",
+        "citations": [
+          {
+            "source_id": "pes",
+            "page": 9,
+            "anchor": "reverse the sign"
+          },
+          {
+            "source_id": "pes",
+            "page": 10,
+            "anchor": "Table1"
+          }
+        ]
+      },
+      {
+        "id": "census2020",
+        "date": "2020",
+        "date_kind": "reference census year",
+        "event": "Household coverage reference; excluded group quarters and RemoteAlaska remain excluded.",
+        "citations": [
+          {
+            "source_id": "pes",
+            "page": 8,
+            "anchor": "INTRODUCTION"
+          }
+        ]
+      },
+      {
+        "id": "pes_release",
+        "date": "2022-03",
+        "date_kind": "report release",
+        "event": "National demographic PES publication; estimate date is distinct from census reference year.",
+        "citations": [
+          {
+            "source_id": "pes",
+            "page": 1,
+            "anchor": "Issued March2022"
+          }
+        ]
+      },
+      {
+        "id": "gao_release",
+        "date": "2024-11-21",
+        "date_kind": "assessment publication",
+        "event": "Later GAO highlights discuss state/group errors and future research; do not redefine the national PES universe.",
+        "citations": [
+          {
+            "source_id": "gao",
+            "page": 1,
+            "anchor": "Published: Nov21, 2024"
+          }
+        ]
+      }
+    ],
+    "tables": {
+      "national": {
+        "caption": "Table1. National household net coverage error; counts in thousands, rates in percent. pes p10. Sign is census minus DSE.",
+        "columns": [
+          {
+            "key": "count",
+            "label": "Census thousands"
+          },
+          {
+            "key": "net",
+            "label": "Net thousands"
+          },
+          {
+            "key": "se",
+            "label": "SE thousands"
+          }
+        ],
+        "rows": [
+          {
+            "id": "2020",
+            "label": "2020",
+            "values": {
+              "count": 323200,
+              "net": -782,
+              "se": 821
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 10,
+                "anchor": "Table1 2020"
+              }
+            ]
+          },
+          {
+            "id": "2010",
+            "label": "2010",
+            "values": {
+              "count": 300700,
+              "net": 36,
+              "se": 429
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 10,
+                "anchor": "Table1 2010"
+              }
+            ]
+          },
+          {
+            "id": "2000",
+            "label": "2000",
+            "values": {
+              "count": 273600,
+              "net": 1332,
+              "se": 542
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 10,
+                "anchor": "Table1 2000"
+              }
+            ]
+          },
+          {
+            "id": "1990",
+            "label": "1990",
+            "values": {
+              "count": 248700,
+              "net": -3994,
+              "se": 488
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 10,
+                "anchor": "Table1 1990"
+              }
+            ]
+          }
+        ]
+      },
+      "components": {
+        "caption": "Table2. Gross components use different denominators. Counts thousands; published percents independently rounded. pes p11.",
+        "columns": [
+          {
+            "key": "count",
+            "label": "Thousands"
+          },
+          {
+            "key": "percent",
+            "label": "Published percent"
+          },
+          {
+            "key": "denominator",
+            "label": "Percent denominator"
+          }
+        ],
+        "rows": [
+          {
+            "id": "census",
+            "label": "Census count",
+            "values": {
+              "count": 323200,
+              "percent": 100,
+              "denominator": "census"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 11,
+                "anchor": "Table2 Census count"
+              }
+            ]
+          },
+          {
+            "id": "correct",
+            "label": "Correct enumerations",
+            "values": {
+              "count": 305100,
+              "percent": 94.4,
+              "denominator": "census"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 11,
+                "anchor": "Table2 Correct enumerations"
+              }
+            ]
+          },
+          {
+            "id": "erroneous",
+            "label": "Erroneous enumerations",
+            "values": {
+              "count": 7167,
+              "percent": 2.2,
+              "denominator": "census"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 11,
+                "anchor": "Table2 Erroneous enumerations"
+              }
+            ]
+          },
+          {
+            "id": "duplicates",
+            "label": "Erroneous due to duplication",
+            "values": {
+              "count": 5170,
+              "percent": 1.6,
+              "denominator": "census"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 11,
+                "anchor": "Table2 Erroneous due to duplication"
+              }
+            ]
+          },
+          {
+            "id": "othererror",
+            "label": "Other erroneous enumerations",
+            "values": {
+              "count": 1997,
+              "percent": 0.6,
+              "denominator": "census"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 11,
+                "anchor": "Table2 Other erroneous enumerations"
+              }
+            ]
+          },
+          {
+            "id": "imputed",
+            "label": "Whole-person imputations",
+            "values": {
+              "count": 10850,
+              "percent": 3.4,
+              "denominator": "census"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 11,
+                "anchor": "Table2 Whole-person imputations"
+              }
+            ]
+          },
+          {
+            "id": "dse",
+            "label": "Dual-system estimate",
+            "values": {
+              "count": 323900,
+              "percent": 100,
+              "denominator": "DSE"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 11,
+                "anchor": "Table2 Dual-system estimate"
+              }
+            ]
+          },
+          {
+            "id": "dsecorrect",
+            "label": "Correct enumerations / DSE",
+            "values": {
+              "count": 305100,
+              "percent": 94.2,
+              "denominator": "DSE"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 11,
+                "anchor": "Table2 Correct enumerations / DSE"
+              }
+            ]
+          },
+          {
+            "id": "omissions",
+            "label": "Omissions",
+            "values": {
+              "count": 18800,
+              "percent": 5.8,
+              "denominator": "DSE"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 11,
+                "anchor": "Table2 Omissions"
+              }
+            ]
+          },
+          {
+            "id": "net",
+            "label": "Net coverage error",
+            "values": {
+              "count": -782,
+              "percent": -0.24,
+              "denominator": "DSE"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 11,
+                "anchor": "Table2 Net coverage error"
+              }
+            ]
+          }
+        ]
+      },
+      "groups": {
+        "caption": "Table3. Net coverage rate and marginal SE, percentage points. Race groups overlap; Hispanic origin overlaps race. pes p13 Table4.",
+        "columns": [
+          {
+            "key": "rate2020",
+            "label": "2020 rate"
+          },
+          {
+            "key": "se2020",
+            "label": "2020 SE"
+          },
+          {
+            "key": "rate2010",
+            "label": "2010 rate"
+          },
+          {
+            "key": "se2010",
+            "label": "2010 SE"
+          }
+        ],
+        "rows": [
+          {
+            "id": "total",
+            "label": "National household",
+            "values": {
+              "rate2020": -0.24,
+              "se2020": 0.25,
+              "rate2010": 0.01,
+              "se2010": 0.14
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 National household"
+              }
+            ]
+          },
+          {
+            "id": "white",
+            "label": "White alone/in combination",
+            "values": {
+              "rate2020": 0.66,
+              "se2020": 0.21,
+              "rate2010": 0.54,
+              "se2010": 0.14
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 White alone/in combination"
+              }
+            ]
+          },
+          {
+            "id": "nhwhite",
+            "label": "Non-Hispanic White alone",
+            "values": {
+              "rate2020": 1.64,
+              "se2020": 0.21,
+              "rate2010": 0.83,
+              "se2010": 0.15
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 Non-Hispanic White alone"
+              }
+            ]
+          },
+          {
+            "id": "black",
+            "label": "Black alone/in combination",
+            "values": {
+              "rate2020": -3.3,
+              "se2020": 0.61,
+              "rate2010": -2.06,
+              "se2010": 0.5
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 Black alone/in combination"
+              }
+            ]
+          },
+          {
+            "id": "asian",
+            "label": "Asian alone/in combination",
+            "values": {
+              "rate2020": 2.62,
+              "se2020": 0.77,
+              "rate2010": 0,
+              "se2010": 0.52
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 Asian alone/in combination"
+              }
+            ]
+          },
+          {
+            "id": "aian",
+            "label": "AIAN alone/in combination",
+            "values": {
+              "rate2020": -0.91,
+              "se2020": 0.54,
+              "rate2010": -0.15,
+              "se2010": 0.71
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 AIAN alone/in combination"
+              }
+            ]
+          },
+          {
+            "id": "reservation",
+            "label": "AIAN on reservation",
+            "values": {
+              "rate2020": -5.64,
+              "se2020": 2.72,
+              "rate2010": -4.88,
+              "se2010": 2.37
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 AIAN on reservation"
+              }
+            ]
+          },
+          {
+            "id": "aianoff",
+            "label": "AIAN areas off reservation",
+            "values": {
+              "rate2020": 3.06,
+              "se2020": 2.72,
+              "rate2010": 3.86,
+              "se2010": 2.99
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 AIAN areas off reservation"
+              }
+            ]
+          },
+          {
+            "id": "aianbalance",
+            "label": "AIAN balanceUS",
+            "values": {
+              "rate2020": -0.86,
+              "se2020": 0.47,
+              "rate2010": 0.05,
+              "se2010": 0.58
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 AIAN balanceUS"
+              }
+            ]
+          },
+          {
+            "id": "nhpi",
+            "label": "NHPI alone/in combination",
+            "values": {
+              "rate2020": 1.28,
+              "se2020": 2.11,
+              "rate2010": -1.02,
+              "se2010": 2.06
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 NHPI alone/in combination"
+              }
+            ]
+          },
+          {
+            "id": "other",
+            "label": "Some Other Race",
+            "values": {
+              "rate2020": -4.34,
+              "se2020": 0.49,
+              "rate2010": -1.63,
+              "se2010": 0.31
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 Some Other Race"
+              }
+            ]
+          },
+          {
+            "id": "hispanic",
+            "label": "Hispanic/Latino any race",
+            "values": {
+              "rate2020": -4.99,
+              "se2020": 0.53,
+              "rate2010": -1.54,
+              "se2010": 0.33
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 Hispanic/Latino any race"
+              }
+            ]
+          }
+        ]
+      },
+      "arithmetic": {
+        "caption": "Table4. Accounting diagnostics from rounded published counts; units thousands. Residuals are not repaired. pes pp10–11.",
+        "columns": [
+          {
+            "key": "value",
+            "label": "Thousands"
+          },
+          {
+            "key": "formula",
+            "label": "Calculation / interpretation"
+          }
+        ],
+        "rows": [
+          {
+            "id": "census_sum",
+            "label": "Correct+erroneous+imputed",
+            "values": {
+              "value": 323117,
+              "formula": "305100+7167+10850"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 11,
+                "anchor": "Table2"
+              }
+            ]
+          },
+          {
+            "id": "rounding_residual",
+            "label": "Census total minus component sum",
+            "values": {
+              "value": 83,
+              "formula": "323200−323117; disclosure-avoidance rounding"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 11,
+                "anchor": "rounding note"
+              }
+            ]
+          },
+          {
+            "id": "net_bridge",
+            "label": "Erroneous+imputed−omissions",
+            "values": {
+              "value": -783,
+              "formula": "7167+10850−18800; published net−782"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 11,
+                "anchor": "Table2"
+              }
+            ]
+          },
+          {
+            "id": "bridge_residual",
+            "label": "Bridge minus published net",
+            "values": {
+              "value": -1,
+              "formula": "−783−(−782)"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 11,
+                "anchor": "rounding note"
+              }
+            ]
+          },
+          {
+            "id": "rounded_net",
+            "label": "Difference of rounded total estimates",
+            "values": {
+              "value": -700,
+              "formula": "323200−323900; not the published−782"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 11,
+                "anchor": "Table2"
+              }
+            ]
+          },
+          {
+            "id": "gross_net_ratio",
+            "label": "Omissions / magnitude of net error",
+            "values": {
+              "value": 24.04092071611253,
+              "formula": "18800/782; not a population rate"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 11,
+                "anchor": "Omissions and net coverage"
+              }
+            ]
+          }
+        ]
+      },
+      "contrasts": {
+        "caption": "Table5. Covariance-robust sensitivity of year contrasts, percentage points. SE lies between |s20−s10| and s20+s10. Independent SE is an assumption, not supplied covariance.",
+        "columns": [
+          {
+            "key": "delta",
+            "label": "Rate difference"
+          },
+          {
+            "key": "se_min",
+            "label": "Min SE"
+          },
+          {
+            "key": "se_max",
+            "label": "Max SE"
+          },
+          {
+            "key": "se_independent",
+            "label": "SE if rho=0"
+          }
+        ],
+        "rows": [
+          {
+            "id": "nhwhite",
+            "label": "Non-Hispanic White alone 2020−2010",
+            "values": {
+              "delta": 0.8099999999999999,
+              "se_min": 0.06,
+              "se_max": 0.36,
+              "se_independent": 0.2580697580112788,
+              "rho_threshold": -2.7920970057473453
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 marginal standard errors"
+              }
+            ]
+          },
+          {
+            "id": "black",
+            "label": "Black alone/in combination 2020−2010",
+            "values": {
+              "delta": -1.2399999999999998,
+              "se_min": 0.10999999999999999,
+              "se_max": 1.1099999999999999,
+              "se_independent": 0.7887331614684399,
+              "rho_threshold": 0.0881726935109891
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 marginal standard errors"
+              }
+            ]
+          },
+          {
+            "id": "hispanic",
+            "label": "Hispanic/Latino any race 2020−2010",
+            "values": {
+              "delta": -3.45,
+              "se_min": 0.2,
+              "se_max": 0.8600000000000001,
+              "se_independent": 0.6243396511515187,
+              "rho_threshold": -11.462266985263554
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 marginal standard errors"
+              }
+            ]
+          },
+          {
+            "id": "reservation",
+            "label": "AIAN on reservation 2020−2010",
+            "values": {
+              "delta": -0.7599999999999998,
+              "se_min": 0.3500000000000001,
+              "se_max": 5.09,
+              "se_independent": 3.607672379803909,
+              "rho_threshold": 0.9929427581387419
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 marginal standard errors"
+              }
+            ]
+          }
+        ]
+      },
+      "thresholds": {
+        "caption": "Table6. Correlation threshold: two-sided10% Wald rejection iff rho exceeds the listed value, conditional on the marginal normal approximation. Values outside[−1,1] imply all/none within the admissible scalar covariance range.",
+        "columns": [
+          {
+            "key": "rho_threshold",
+            "label": "Threshold rho"
+          },
+          {
+            "key": "interpretation",
+            "label": "Covariance-robust statement"
+          }
+        ],
+        "rows": [
+          {
+            "id": "nhwhite",
+            "label": "Non-Hispanic White alone 2020−2010",
+            "values": {
+              "rho_threshold": -2.7920970057473453,
+              "interpretation": "Reject for every admissible rho"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4"
+              },
+              {
+                "source_id": "pes",
+                "page": 10,
+                "anchor": "10 percent two-tailed test"
+              }
+            ]
+          },
+          {
+            "id": "black",
+            "label": "Black alone/in combination 2020−2010",
+            "values": {
+              "rho_threshold": 0.0881726935109891,
+              "interpretation": "Conclusion depends on unreported covariance"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4"
+              },
+              {
+                "source_id": "pes",
+                "page": 10,
+                "anchor": "10 percent two-tailed test"
+              }
+            ]
+          },
+          {
+            "id": "hispanic",
+            "label": "Hispanic/Latino any race 2020−2010",
+            "values": {
+              "rho_threshold": -11.462266985263554,
+              "interpretation": "Reject for every admissible rho"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4"
+              },
+              {
+                "source_id": "pes",
+                "page": 10,
+                "anchor": "10 percent two-tailed test"
+              }
+            ]
+          },
+          {
+            "id": "reservation",
+            "label": "AIAN on reservation 2020−2010",
+            "values": {
+              "rho_threshold": 0.9929427581387419,
+              "interpretation": "Conclusion depends on unreported covariance"
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4"
+              },
+              {
+                "source_id": "pes",
+                "page": 10,
+                "anchor": "10 percent two-tailed test"
+              }
+            ]
+          }
+        ]
+      },
+      "family": {
+        "caption": "Table7. Four prespecified contrasts: conservative familywise10% normal inference using worst admissible covariance, then worst rounding. The last calculation treats each printed rate/SE as rounded to nearest0.01; this extra assumption is explicit.",
+        "columns": [
+          {
+            "key": "worst_z",
+            "label": "|delta| / maxSE"
+          },
+          {
+            "key": "rounded_worst_z",
+            "label": "Worstz after rounding"
+          },
+          {
+            "key": "robust_with_rounding",
+            "label": "Familywise rejection robustto rounding(1/0)"
+          }
+        ],
+        "rows": [
+          {
+            "id": "nhwhite",
+            "label": "Non-Hispanic White alone 2020−2010",
+            "values": {
+              "z_family": 2.2414027276049464,
+              "worst_z": 2.25,
+              "rounded_worst_z": 2.162162162162162,
+              "robust_at_printed": 1,
+              "robust_with_rounding": 0
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 two-decimal rates andSEs"
+              },
+              {
+                "source_id": "pes",
+                "page": 10,
+                "anchor": "10percent two-tailed test"
+              }
+            ]
+          },
+          {
+            "id": "black",
+            "label": "Black alone/in combination 2020−2010",
+            "values": {
+              "z_family": 2.2414027276049464,
+              "worst_z": 1.117117117117117,
+              "rounded_worst_z": 1.0982142857142856,
+              "robust_at_printed": 0,
+              "robust_with_rounding": 0
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 two-decimal rates andSEs"
+              },
+              {
+                "source_id": "pes",
+                "page": 10,
+                "anchor": "10percent two-tailed test"
+              }
+            ]
+          },
+          {
+            "id": "hispanic",
+            "label": "Hispanic/Latino any race 2020−2010",
+            "values": {
+              "z_family": 2.2414027276049464,
+              "worst_z": 4.011627906976744,
+              "rounded_worst_z": 3.954022988505747,
+              "robust_at_printed": 1,
+              "robust_with_rounding": 1
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 two-decimal rates andSEs"
+              },
+              {
+                "source_id": "pes",
+                "page": 10,
+                "anchor": "10percent two-tailed test"
+              }
+            ]
+          },
+          {
+            "id": "reservation",
+            "label": "AIAN on reservation 2020−2010",
+            "values": {
+              "z_family": 2.2414027276049464,
+              "worst_z": 0.14931237721021606,
+              "rounded_worst_z": 0.14705882352941174,
+              "robust_at_printed": 0,
+              "robust_with_rounding": 0
+            },
+            "citations": [
+              {
+                "source_id": "pes",
+                "page": 13,
+                "anchor": "Table4 two-decimal rates andSEs"
+              },
+              {
+                "source_id": "pes",
+                "page": 10,
+                "anchor": "10percent two-tailed test"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "issues": [
+      {
+        "id": "national_zero",
+        "claim": "No statistically significant national error proves an exact census.",
+        "verdict": "contradicted",
+        "decision": "The estimate−0.24 hasSE0.25 percentage points. A normal90% interval is approximately[−0.651,0.171], which contains0 but also material errors. The PES itself has sampling and nonsampling uncertainty. Failure to reject zero is neither proof of zero nor validation of each subgroup.",
+        "citations": [
+          {
+            "source_id": "pes",
+            "page": 7,
+            "anchor": "Overall Household Population"
+          },
+          {
+            "source_id": "pes",
+            "page": 9,
+            "anchor": "sampling and nonsampling errors"
+          },
+          {
+            "source_id": "pes",
+            "page": 10,
+            "anchor": "10 percent level"
+          }
+        ]
+      },
+      {
+        "id": "gross_net",
+        "claim": "18.8million omissions is the net number of people absent from the census.",
+        "verdict": "contradicted",
+        "decision": "Gross omissions18800thousand compare with a net−782thousand. Many omitted individuals may be represented by whole-person imputations; erroneous enumerations also offset the net account. Net count error cannot be identified with gross omissions or interpreted as a list of identifiable uncounted individuals.",
+        "citations": [
+          {
+            "source_id": "pes",
+            "page": 11,
+            "anchor": "Omissions"
+          },
+          {
+            "source_id": "pes",
+            "page": 11,
+            "anchor": "whole-person census imputations"
+          }
+        ]
+      },
+      {
+        "id": "rounding",
+        "claim": "Any failure of the displayed accounting bridge to close is evidence of extra missing people.",
+        "verdict": "contradicted",
+        "decision": "The original explicitly states disclosure-avoidance rounding. The gross census components sum323117,83 below the rounded census total; the net-component bridge is−783 versus−782. These are diagnostics of displayed precision, not extra population categories or proof of misconduct.",
+        "citations": [
+          {
+            "source_id": "pes",
+            "page": 11,
+            "anchor": "Estimates are rounded for disclosure avoidance"
+          }
+        ]
+      },
+      {
+        "id": "overlap",
+        "claim": "Race and Hispanic categories can be added to reconstruct the national error.",
+        "verdict": "contradicted",
+        "decision": "Race alone-or-in-combination overlaps, Non-Hispanic White Alone has a different category definition, and Hispanic origin overlaps race. Subgroup rates also have different population denominators. Summing them is invalid even if every marginal estimate is accurate.",
+        "citations": [
+          {
+            "source_id": "pes",
+            "page": 13,
+            "anchor": "a person may fall into several rows"
+          }
+        ]
+      },
+      {
+        "id": "year_inference",
+        "claim": "A star in2020 but no star in2010 proves a statistically significant deterioration.",
+        "verdict": "contradicted",
+        "decision": "Individual tests against zero are not a contrast test. Var(rate20−rate10)=s20²+s10²−2rho*s20*s10. For Black estimates,delta−1.24 andSE bounds0.11 to1.11 lead to covariance-dependent inference. The source does not publish this covariance. An independence calculation must be labeled as a sensitivity case, not a reported result.",
+        "citations": [
+          {
+            "source_id": "pes",
+            "page": 13,
+            "anchor": "Table4 estimates and standard errors"
+          },
+          {
+            "source_id": "pes",
+            "page": 10,
+            "anchor": "two-tailed test"
+          }
+        ]
+      },
+      {
+        "id": "robustness",
+        "claim": "Unknown covariance prevents every defensible cross-year statistical conclusion.",
+        "verdict": "qualified",
+        "decision": "Conditional on the marginal normal approximation, |rho|<=1 gives sharp scalar SE bounds. Hispanic difference−3.45 exceeds the10% critical threshold even atSE0.86; NHWhite difference0.81 likewise exceeds the threshold atSE0.36. These are robust scalar contrast calculations, not a joint simultaneous multiple-comparison procedure, and do not fix changing self-identification or other nonsampling errors.",
+        "citations": [
+          {
+            "source_id": "pes",
+            "page": 13,
+            "anchor": "categories may be less comparable across surveys"
+          },
+          {
+            "source_id": "pes",
+            "page": 9,
+            "anchor": "sampling and nonsampling errors"
+          }
+        ]
+      },
+      {
+        "id": "policy",
+        "claim": "The national PES estimate directly gives the seats or funds each state should gain.",
+        "verdict": "contradicted",
+        "decision": "The universe excludes group quarters and RemoteAlaska; the national record contains neither state-level correction data nor a funding/allocation formula. The report explicitly disclaims planned apportionment adjustment. PL94-171 governs state tabulation geography and deadlines, not a mechanical conversion of PES error into seats.",
+        "citations": [
+          {
+            "source_id": "pes",
+            "page": 8,
+            "anchor": "no plans to use PES results"
+          },
+          {
+            "source_id": "law",
+            "page": 1,
+            "anchor": "tabulations of population"
+          },
+          {
+            "source_id": "gao",
+            "page": 2,
+            "anchor": "14 states"
+          }
+        ]
+      },
+      {
+        "id": "causality",
+        "claim": "The2020-to2010 contrast measures the causal effect of the pandemic on census accuracy.",
+        "verdict": "contradicted",
+        "decision": "Neither the contrast nor a rejection robust to covariance identifies a counterfactual census without the pandemic. Operational changes, category self-identification, survey errors and long-standing coverage challenges coexist. GAO says potentially affected rather than estimating a causal contribution; the archive supports a risk diagnosis and research agenda, not an attributed causal effect.",
+        "citations": [
+          {
+            "source_id": "pes",
+            "page": 9,
+            "anchor": "COVID-19 pandemic"
+          },
+          {
+            "source_id": "pes",
+            "page": 13,
+            "anchor": "self-identification"
+          },
+          {
+            "source_id": "gao",
+            "page": 3,
+            "anchor": "potentially affected"
+          }
+        ]
+      },
+      {
+        "id": "joint_identification",
+        "claim": "Marginal normal standard errors establish a jointly calibrated and total-error guarantee for all demographic changes.",
+        "verdict": "contradicted",
+        "decision": "Worst-case scalar covariance plus Bonferroni supplies a conservative familywise test under marginal normal assumptions. It is not a sharp joint region and is sensitive to rounding for NHWhite. Dual-system dependence and latent heterogeneity create an identification issue outside the reported samplingSE; published component totals cannot recover the matching table or association parameter.",
+        "citations": [
+          {
+            "source_id": "pes",
+            "page": 9,
+            "anchor": "synthetic estimates and nonsampling errors"
+          },
+          {
+            "source_id": "pes",
+            "page": 13,
+            "anchor": "Table4"
+          }
+        ]
+      }
+    ]
+  },
+  "figures": [
+    {
+      "id": "groups",
+      "kind": "interval",
+      "title": "National balance hides heterogeneous household coverage",
+      "unit": "Net coverage error, percent; negative = undercount; normal90% intervals",
+      "rows": [
+        {
+          "label": "National household",
+          "estimate": -0.24,
+          "low": -0.6512134067378681,
+          "high": 0.17121340673786806
+        },
+        {
+          "label": "Non-Hispanic White alone",
+          "estimate": 1.64,
+          "low": 1.2945807383401908,
+          "high": 1.985419261659809
+        },
+        {
+          "label": "Black alone/in combination",
+          "estimate": -3.3,
+          "low": -4.303360712440398,
+          "high": -2.296639287559602
+        },
+        {
+          "label": "Asian alone/in combination",
+          "estimate": 2.62,
+          "low": 1.3534627072473664,
+          "high": 3.886537292752634
+        },
+        {
+          "label": "AIAN on reservation",
+          "estimate": -5.64,
+          "low": -10.114001865308005,
+          "high": -1.1659981346919954
+        },
+        {
+          "label": "Hispanic/Latino any race",
+          "estimate": -4.99,
+          "low": -5.861772422284281,
+          "high": -4.11822757771572
+        }
+      ],
+      "caption": "Figure1. Derived90% marginal normal intervals from pes p13Table4. These are not simultaneous intervals and do not include nonsampling/model error. Categories overlap; do not add them."
+    },
+    {
+      "id": "contrasts",
+      "kind": "bars",
+      "title": "Cross-year inference depends on the missing covariance",
+      "unit": "SE of2020−2010 rate contrast, percentage points",
+      "series": [
+        "Minimum SE",
+        "Independent SE",
+        "Maximum SE"
+      ],
+      "rows": [
+        {
+          "label": "nhwhite",
+          "Minimum SE": 0.06,
+          "Independent SE": 0.2580697580112788,
+          "Maximum SE": 0.36
+        },
+        {
+          "label": "black",
+          "Minimum SE": 0.10999999999999999,
+          "Independent SE": 0.7887331614684399,
+          "Maximum SE": 1.1099999999999999
+        },
+        {
+          "label": "hispanic",
+          "Minimum SE": 0.2,
+          "Independent SE": 0.6243396511515187,
+          "Maximum SE": 0.8600000000000001
+        },
+        {
+          "label": "reservation",
+          "Minimum SE": 0.3500000000000001,
+          "Independent SE": 3.607672379803909,
+          "Maximum SE": 5.09
+        }
+      ],
+      "caption": "Figure2. pes p13 supplies marginalSEs, not cross-year covariance. The bounds use Cauchy–Schwarz; rho=0 is one explicitly assumed case. Wider possibleSE does not mean the population estimate is known to be wrong."
+    }
+  ],
+  "chapters": [
+    {
+      "title": "2020 Census coverage: an inference audit",
+      "blocks": [
+        {
+          "p": "Decision memorandum for a survey-methodology review team. A small nonsignificant national net error coexists with substantial gross omission and heterogeneous subgroup errors. The public record supports targeted coverage research, while it does not support a mechanical adjustment of seats or funds."
+        },
+        {
+          "p": "The key inferential task is to separate what the published marginal standard errors identify from what requires unreported covariance or nonsampling-error assumptions. The year-contrast analysis below supplies algebraic bounds, an explicitly assumed independent case and correlation thresholds; it does not relabel these derived results as Census Bureau estimates."
+        },
+        {
+          "p": "All counts are thousands where specified. Net error uses the2022 sign convention: census minus dual-system estimate. The archive comprises19+5+2 physical pages. Printed page numbers are secondary to physical references."
+        }
+      ]
+    },
+    {
+      "title": "1. Evidence dates and institutional scope",
+      "blocks": [
+        {
+          "timeline": true
+        },
+        {
+          "p": "PL94-171 permits geography plans up to three years before census, requires criteria byApril1 four years before and transmission within one year. It does not authorize substituting this household PES estimate into state allocation rules. The5-page GAO file is a highlights attachment; its reference to a full-report figure is not evidence that the full report was supplied. law p1; gao pp1–3; pes p8."
+        }
+      ]
+    },
+    {
+      "title": "2. Gross accounting and net error",
+      "blocks": [
+        {
+          "table": "national"
+        },
+        {
+          "table": "components"
+        },
+        {
+          "p": "The denominator of94.4 is the census count; the denominator of94.2 isDSE even though both numerators display305100. The omission rate5.8 usesDSE, while imputation3.4 uses census. Whole-person imputation can account for people lacking adequate records, so an omission is not automatically absent from the census count. pes p11."
+        }
+      ]
+    },
+    {
+      "title": "3. Reconciliation at published precision",
+      "blocks": [
+        {
+          "table": "arithmetic"
+        },
+        {
+          "p": "No residual is redistributed to a subgroup or invented as an additional person category. The source states that disclosure-avoidance rounding can prevent counts from summing. Exact integer identities on rounded estimates would manufacture precision. The rounded totals difference−700 is not a substitute for independently rounded net estimate−782. pes p11."
+        }
+      ]
+    },
+    {
+      "title": "4. Group heterogeneity and uncertainty",
+      "blocks": [
+        {
+          "table": "groups"
+        },
+        {
+          "figure": "groups"
+        },
+        {
+          "p": "The national interval−0.24±1.644853627×0.25 includes zero. That marginal normal calculation concerns sampling error under the published estimator, not unbiasedness or total error. Race alone/in combination and Hispanic origin overlap, and categories may be less comparable across years because multiracial self-identification changed. Treat these features as part of the estimand, not a footnote to discard. pes pp9–10,13."
+        }
+      ]
+    },
+    {
+      "title": "5. Which year comparisons survive unknown covariance?",
+      "blocks": [
+        {
+          "table": "contrasts"
+        },
+        {
+          "table": "thresholds"
+        },
+        {
+          "p": "Derivation: for any scalar pair with publishedSEs s20,s10, covariance lies between−s20*s10 and+s20*s10 by Cauchy–Schwarz. Thus SEcontrast lies between|s20−s10| ands20+s10. Every value in that scalar interval is attainable by a two-variable positive-semidefinite covariance matrix. This establishes marginal sharpness, not simultaneous attainability of all separate group comparisons in one joint covariance matrix."
+        },
+        {
+          "p": "At the source10% two-sided level,z=1.644853627. Wald rejection holds iff |delta|>z*sqrt(s20²+s10²−2rho*s20*s10), equivalently rho exceeds the displayed threshold. Black inference depends on covariance; Hispanic and NHWhite reject for every admissible scalar rho. Reservation inference depends on covariance. None is a causal effect estimate. The approximation also ignores rounding ofSEs; borderline conclusions need original precision. pes pp10,13."
+        }
+      ]
+    },
+    {
+      "title": "6. Uncertainty graphic and decision boundary",
+      "blocks": [
+        {
+          "figure": "contrasts"
+        },
+        {
+          "p": "An independence assumption yields a convenient reference calculation but is not established by two different census years. A conservative marginal conclusion uses the maximum admissibleSE; a nonrejection at that bound does not prove absence of change. Multiple testing, demographic-category shifts and nonsampling errors require separate treatment. Request design-based cross-year covariance, original precision and harmonized population definitions before publishing fine rankings."
+        },
+        {
+          "p": "For operational follow-up, prioritize known hard-to-count groups and investigate mechanisms documented by GAO. Do not infer how many congressional seats or dollars should move from this national table. gao pp2–3; pes p8."
+        }
+      ]
+    },
+    {
+      "title": "7. Adjudicating proposed claims",
+      "blocks": [
+        {
+          "issues": true
+        }
+      ]
+    },
+    {
+      "title": "7. Joint inference and the estimator identification boundary",
+      "blocks": [
+        {
+          "table": "family"
+        },
+        {
+          "p": "For four prespecified hypotheses, use a two-sided Bonferroni critical value z=Phi^(-1)(1−0.10/8)=2.241402728. Each contrast has variance no larger than(s20+s10)^2 for every scalar covariance. Under marginal normality, rejecting only when |delta|/(s20+s10)>z controls each marginal error at0.025; the union bound then controls familywise error at0.10 for any dependence between the four test statistics. This is a sufficient conservative procedure, not the unknown sharp joint rejection region or a claim that all worst-case covariances are simultaneously attainable."
+        },
+        {
+          "p": "At the displayed inputs, NHWhite and Hispanic contrasts pass this sufficient familywise test; Black and reservation contrasts do not. Now propagate display rounding: each rate andSE is allowed±0.005, making the smallest absolute contrast |delta|−0.01 and the largest summedSE s20+s10+0.01. NHWhite gives0.80/0.37≈2.162, below2.241, so its apparent familywise rejection is not robust to display precision. Hispanic remains robust. This rounding analysis assumes nearest-hundredth reporting and does not substitute for unrounded estimates. Failure of this sufficient test does not prove no change or establish the optimal joint conclusion. pes pp10,13."
+        },
+        {
+          "p": "Dual-system identification audit: let n11 be individuals captured by both census andPES, n10 census-only, n01 PES-only and n00 neither. Under perfect matching, a closed population and independent captures within the relevant estimation stratum, n00=n10*n01/n11 and N=(n11+n10)*(n11+n01)/n11. This is the elementarycapture-recapture identity, not the exact logistic synthetic estimator used in2020. The2020report states additional imputation, weighting, sex-ratio adjustment and regression modeling; the supplied gross-component totals are not an observed matching contingency table. pes pp8–9,11."
+        },
+        {
+          "p": "Let gamma=(n11*n00)/(n10*n01), the capture association odds ratio in a stratum. Holding the three observed cells fixed, N(gamma)=n11+n10+n01+gamma*n10*n01/n11. Independence sets gamma=1; derivative dN/dgamma=n10*n01/n11. Without a restriction on gamma or additional information, the missing cell and population size are not point identified. The aggregate publishedDSE and its samplingSE do not recover gamma or account for unknown dependence bias. No actual matching cells are fabricated from rounded gross totals."
+        },
+        {
+          "p": "Heterogeneity can invalidate marginal independence even if captures are independent conditionally: with latent groupH, Cov(C,P)=Cov(E[C|H],E[P|H]) when conditional covariance is zero. If groups easy to count in one system are also easy in the other, marginal positive association results. Conversely mobility, matching errors and different response mechanisms can alter both sign and size. Published subgroup balances and gross errors do not identify all these mechanisms. A normal90% interval around the operationalDSE therefore remains conditional on estimator validity rather than a bound on every possible population error. pes pp8–9."
+        },
+        {
+          "p": "Editorial decision: a covariance-robust, rounding-aware Hispanic change can be stated under the marginal normal/design assumptions. A blanket conclusion that all subgroup changes or the entire census are statistically resolved cannot. Request unrounded estimates, cross-year and cross-group covariance, harmonized category definitions, matching/coverage diagnostics and the full synthetic-estimation design before a stronger inference or allocation claim."
+        }
+      ]
+    },
+    {
+      "title": "8. Source log and limitations",
+      "blocks": [
+        {
+          "sources": true
+        },
+        {
+          "p": "Original Table2 denominators, Table4 nested row labels, standard errors, sign convention and disclosure-rounding footnote were visually checked against the PDFs. Derived uncertainty bounds are analyst calculations, not original published confidence intervals. No human expert signature, state allocation analysis, target-agent run or definitive causal explanation is claimed."
+        }
+      ]
+    }
+  ],
+  "handoff": "Edit study.json/build_report.py; bash run.sh rebuilds all outputs offline. Preserve the sign convention, table denominators and distinction between published estimates and derived covariance sensitivity. No expert signoff or target-agent result is claimed."
+}

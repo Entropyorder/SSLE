@@ -1,0 +1,988 @@
+\newcommand{\CellText}[1]{#1}
+\newcommand{\CellPair}[3][]{\CellText{#2}\CellText{#3}#1}
+
+
+\section{The evolution and driving mechanism of education inequality in China: From 2003 to 2020}\label{the-evolution-and-driving-mechanism-of-education-inequality-in-china-from-2003-to-2020}
+
+Yuanzhi Guo, Xuhong Li
+
+1Institute of Geographic Sciences and Natural Resources Research, Chinese Academy of Sciences, Beijing, P.R.China
+
+2Key Laboratory of Regional Sustainable Development Modelling, Chinese Academy of Sciences, Beijing, P.R.China
+
+3University of Chinese Academy of Sciences, Beijing, P.R.China
+
+4National Institute of Demographic Studies: INED, FRANCE
+
+\section{Abstract}\label{abstract}
+
+\section{Abstract}\label{abstract-1}
+
+Although China's education development has made great progress, there are obvious regional differences in China's educational development. A systematic investigation of the regional inequality in China's educational development and its driving factors is of great significance for optimizing the allocation of educational resources and giving full play to the critical role of education in regional development. In addition, the \Wrap{research} on the evolution and internal mechanism of educational development inequality in China can also provide experience and reference for the Global South. Therefore, we construct a comprehensive evaluation index system to measure the level of regional educational development, reveal the regional inequalities in China's educational development, and employ spatial econometric model to dissect the factors influencing the regional inequalities. The results show that China's educational development level continues to increasing from 2003 to 2020, but a significant decrease in its growth rate. In this process, regional differences in education inequality in China have gradually narrowed, which can be confirmed by changes in the Gini coefficient and Theil index. In terms of direct spillover effects, the per capita fiscal expenditure on education and urbanization rate have positive effects. In terms of indirect spillover effects, per capita GDP and per capita fiscal expenditure on education have negative effects, while population density and urbanization rate have positive effects. After replacing the weight matrix and removing the extreme values, the model also passes the robustness test. However, this mechanism is heterogeneous in different regions, therefore, we put forward the corresponding policies and measures according to the regional driving effects of influencing factors.
+
+\section{1. Introduction}\label{introduction}
+
+Education is a human activity that transmits social values and accumulated knowledge {[}1{]}. Through the accumulation of human capital, education promotes the personalization and socialization of individuals and boosts regional development to a higher level. Because of the critical role of education in regional development {[}2, 3{]}, both developing and developed countries have placed great emphasis on educational development {[}4, 5{]}, and have made great efforts to ensure equal access to education for all {[}6{]}. Meanwhile, the connotation of educational development is being deepened and expanded to meet the needs of the transformation and upgrading of people's demand. The Millennium Development Goals (MDGs), introduced in 2000, focus on universal primary education in the field of education, i.e., completion of primary education for both boys and girls {[}7{]}. The Sustainable Development Goals (SDGs) issued in 2015 focus on quality education, that is, ensuring inclusive and equitable quality education and promoting lifelong learning opportunities for all by 2030 {[}8{]}.
+
+In China, education is widely valued and the government has given priority to educational development {[}9{]}. Since the founding of the People's Republic of China (PRC) in 1949, the Chinese government has continued to meet people's growing demand for multi-level and diversified education by increasing the supply of educational resources and improving school conditions. On the other hand, China has also improved its policy system to ensure equity in education. From 1964 to 2020, China's illiteracy rate decreased from 33.58\% to 2.67\%, and the average years of schooling for people aged 15 and above increased from 2.22 to 9.91 years {[}10{]}. Currently, China has built the world's largest educational system and has basically realized the transformation from a country with a large population to a country with a large human capital {[}11{]}. Through effects such as the accumulation of human capital and the improvement of production efficiency, education has become an important driving force for national economic and social development {[}12{]}. According to Zhu et al. (2008), education contributed 6.7\% of China's economic growth in the period of 1999--2003, and the contribution rate of education in the eastern region was significantly greater than that in the central and western regions {[}13{]}. Jamison et al. (2010) also found that the contribution rate of education to China's economic growth ranged from 5\% to 8\% in 1970--2000 {[}14{]}. In the context of demographic transition, the increase in educational attainment has effectively improved the quality of the working-age population, mitigating the negative impact on China's economic growth due to the disappearance of the demographic dividend caused by below-replacement fertility and population aging {[}15{]}.
+
+Currently, China's economic development is in a critical period of transformation and upgrading {[}16, 17{]}. There is an urgent need to transform the economic growth model from factor- and investment-driven to technology- and innovation-driven {[}18{]}. To achieve this goal, the key is to cultivate talents and the foundation is to develop education. due to the regional differences in human and natural conditions, there are obvious disparities in China's educational development. However, there are obvious regional development disparities in China, which leads to the unequal development of education. Regional educational inequality refers to the phenomenon that there are significant differences in educational resources, educational opportunities, educational quality and educational achievements among regions, which damages educational equity. In 2023, the per capita GDP of eastern China will reach 102,700 yuan per person, while that of central China and western China will be 73,100 yuan and 67,100 yuan respectively. In addition, the eastern region is significantly higher than the central and western regions in terms of social security, public service supply and resident income. Although the right to education and the right to access to education opportunities are guaranteed in China through legislative means and the provision of subsidies for compulsory education, there are still large differences between regions in terms of advanced educational hardware and software facilities and quality teachers, and promoting the balanced development of education has become an important issue in Chinese society. Besides, China has a population of more than 1.4 billion people, the huge population size leads to the complexity of its education development. In addition, as the world's largest developing country, China's educational development was also relatively backward. According to the World Bank, the preprimary enrolment rate in China and Kenya in 2003 was 44.86\% and 40.76\%, respectively, but in 2019, that data reached 89.12\% and 65.14\%, respectively. The rapid educational development in China can provide a reference for the Global South, and its emerging inequality can also serve as an early warning for these countries.
+
+Therefore, analyzing regional inequality in China's educational development and its driving factors is of great significance to make up for the shortcomings in education and provide a path to equal development of education for China and the Global South. Employing China's education statistics from 2003 to 2020, this {\renewcommand{\VariantWord}{study}\VariantWord{}} constructs a comprehensive evaluation index system to measure the educational development index (EDI), reveals regional inequalities in China's educational development, and uses a spatial panel model to analyze the factors influencing regional differences in China's educational development. In line with the new situation and problems faced by China's social and economic development, targeted measures are proposed to promote the high-quality development of education.
+
+The rest of the article is organized as follows. Section 2 briefly reviews the relevant literature. Section 3 introduces the material, constructs an index system to evaluate the level of regional educational development, and defines the potential factors influencing the uneven development of regional education along with modelling the relationship between them. Section 4 presents the results, while Section 5 provides discussions on the findings and highlights the potential implications for policy making in the context of social and economic transformation. The study is finally concluded in Section 6.
+
+\section{2. Literature review}\label{literature-review}
+
+Before the reform and opening-up in 1978, the government assumed the primary responsibility for educational provision and funding, and provided a large number of educational opportunities for the children of workers and peasants, which transformed China's educational development from a state of great inequality to one of relative equality {[}19, 20{]}. After that, selecting and training talents for economic development replaced eliminating class differences as the main function of education {[}19{]}. In this context, the Chinese government actively promotes educational reform, decentralizes administration and finance, and privatizes educational costs {[}20--22{]}. Although these measures have mobilized new resources to support educational development, they have also exacerbated regional educational inequality {[}22{]}.
+
+With the market mechanism replacing the government's leading role in resource allocation, educational resources tend to gather in geographically advantageous areas, leading to regional inequalities in education, which are mainly manifested in urban-rural inequalities {[}6, 23--26{]}, coast-inland inequalities {[}6, 20{]}, as well as inequalities between underdeveloped and developed areas {[}26, 27{]}. Driven by social and economic development, urban-rural inequality has gradually replaced coast-inland inequality as the main feature of regional educational inequality {[}6{]}. Through affecting the accumulation of human capital, educational inequality also plays an important role in economic development and is a significant cause of regional economic disparities {[}28, 29{]}. The existing research shows that differences in knowledge capital account for 20\%-30\% of the state variation in per capita GDP in US {[}30{]}. A century of evidence shows that there is a significant positive correlation between income inequality and inequality in access to university education resources in US {[}4{]}, and optimizing the allocation mechanism of university admission places can promote social integration and promote intergenerational mobility {[}31{]}. These studies provide useful reference and enlightenment for the balanced development of Chinese education.
+
+Spatially, the extent of its impact varies by regions. In developed areas, the impact of educational inequality on economic development is limited; while its negative impact is significant in backward areas {[}32{]}. In addition, educational inequality poses a series of problems and challenges to regional development, including social fragmentation and political instability, which is detrimental to regional sustainable development and contrary to the aims of the Chinese government {[}19, 25, 33{]}. As people pay more attention to children's education, educational inequality has also become one of the key factors driving population migration {[}34{]}.
+
+Years of schooling is one of the most used indicators to analyze regional inequalities in China's educational development {[}6, 24--26{]}. In addition, indicators such as enrollment rate {[}23, 25{]}, academic performance {[}35{]}, educational expenditure {[}22, 36{]}, and educational continuation opportunities {[}37{]} are also frequently used. Some studies examined the degree of regional inequality in educational development by calculating the standard deviation, the Gini coefficient, and the Theil index of these indicators {[}6, 26{]}. In terms of data sources, these studies generally use national census data {[}22, 26{]} as well as sample survey data, such as the Chinese General Social Survey (CGSS) {[}25{]}, the China Family Panel Studies Survey (CFPS) {[}38, 39{]}, and the China Health and Nutrition Survey (CHNS) {[}22{]}. Besides, the OECD's Program of International Student Assessment (PISA) also provides important data to understand regional educational inequalities in China {[}40{]}. However, it should be noted that census data are not continuous and there are often biases between sample survey data and the true picture.
+
+China's vast size determines the roots of regional inequality in educational development. Since the distribution of educational resources is the result of human activity, natural conditions play a fundamental role in regional educational inequality {[}41{]}. In the context of educational decentralization and marketization of education services, economic disparities are the direct cause of regional educational inequality {[}20, 22, 42{]}. Irrational policy design is the institutional cause of regional educational inequality {[}43, 44{]}, especially the urban-rural inequality in educational development. Except for the urban-rural differences in physical geography and socio-economic development, the urban-rural dual structure based on household registration (\emph{hukou}) system plays a decisive role in urban-rural educational inequality {[}24--26, 45, 46{]}. Besides, factors such as regional culture {[}47{]} and urban development {[}37, 48{]} are also important causes of regional educational inequality. At the micro level, demographic characteristics such as nationality and occupation, as well as family background such as income and parental education, affect regional inequalities in educational development by influencing individual/family decision-making {[}36, 37{]}.
+
+Regional inequality in educational development is a complex socio-economic phenomenon {[}49{]}. However, most of the existing studies employ a single indicator to investigate this phenomenon and lack a comprehensive understanding of this phenomenon; the {\renewcommand{\Term}[1]{#1}\Wrap{analysis}} of the causes of regional educational inequality is also conducted mainly at the micro level. Therefore, the contribution of this study is twofold. Firstly, the connotation of educational development is explored, and an index system is constructed to measure the level of regional educational development in two dimensions: educational opportunity and educational achievement. The former includes three sub-dimensions of primary school, junior secondary school, and senior secondary school; and the latter includes two sub-dimensions of educational attainment and enrollment rate. Secondly, based on revealing the characteristics of spatial inequality in China's educational development, the spatial panel model is employed to investigate the factors influencing the spatial differences in educational development, and countermeasures for the high-quality development of China's regional education are proposed.
+
+\section{3. Materials and methods}\label{materials-and-methods}
+
+\subsection{3.1. Index system and evaluation}\label{index-system-and-evaluation}
+
+Regional inequality in educational development refers to the disparity in educational development between regions. According to {[}50{]}, educational development consists of three components, i.e., educational right, educational opportunity, and educational achievement. Since the Chinese government has legislated to guarantee equal rights in education {[}51{]}, this study focuses on the latter two aspects of educational opportunity and educational achievement to construct a comprehensive evaluation index system to measure EDI. The former refers to the way in which individuals can acquire certain skills and knowledge, while the latter is about what happens to the population because of educational objectives and outputs. Based on the principles of data availability and systematicity, and with reference to relevant studies {[}22, 36, 41, 48{]}, a comprehensive evaluation index system including 2 dimensions, 5 sub-dimensions and 26 indicators is constructed to measure the level of educational development and analyze the determinants of regional inequality in China's educational development (Table 1).
+
+\begingroup
+\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\caption{Table 1. Comp\-rehe\-nsiv\-e evaluation index system of EDI.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Dimension}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Subd\-imen\-sion}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Indicator}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Weight}
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Dimension}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Subd\-imen\-sion}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Indicator}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Weight}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\multirow{22}{=}{Educ\-atio\-nal oppo\-rtun\-ity} & \multirow{8}{=}{Primary school} & {\renewcommand{\CellPair}[3][]{\CellText{#3}\CellText{#2}#1}\CellPair[]{ent ratio (-)}{Teacher-stud}} & Positive & 0.0368 \\
+& & \CellPair{Class size}{ (Students)} & Negative & 0.0359 \\
+& & {\renewcommand{\CellPair}[3][]{\CellText{#3}\CellText{#2}#1}\CellPair[]{t in the library (Volumes)}{Number of books per studen}} & Positive & 0.0376 \\
+& & \CellPair{Number of computers}{ per student (Sets)} & Positive & 0.0324 \\
+& & {\renewcommand{\CellPair}[3][]{\CellText{#3}\CellText{#2}#1}\CellPair[]{er student (10,000 RMB)}{Value of fixed assets p}} & Positive & 0.0248 \\
+& & Ratio of full-time teachers with bachelor's degree or above (\%) & \CellPair{Posi}{tive} & 0.0457 \\
+& & Ratio of full-time teachers with middle-level or above titles (\%) & {\renewcommand{\CellPair}[3][]{\CellText{#3}\CellText{#2}#1}\CellPair[]{tive}{Posi}} & 0.0359 \\
+& & Ratio of external teaching sites to the number of primary schools (\%) & \CellPair{Nega}{tive} & 0.0387 \\
+& \multirow{7}{=}{Junior secondary school} & Teacher-student ratio (-) & Positive & 0.0378 \\
+& & Class size (Person) & Negative & 0.0446 \\
+& & Number of books per student in the library (Volumes) & Positive & 0.0365 \\
+& & Number of computers per student (Sets) & Positive & 0.0416 \\
+& & Value of fixed assets per student (10,000 RMB) & Positive & 0.0448 \\
+& & Ratio of full-time teachers with bachelor's degree or above (\%) & Positive & 0.0320 \\
+& & Ratio of full-time teachers with middle-level or above titles (\%) & Positive & 0.0379 \\
+& \multirow{7}{=}{Senior secondary school} & Teacher-student ratio (-) & Positive & 0.0356 \\
+& & Class size (Person) & Negative & 0.0383 \\
+& & Number of books per student in the library (Volumes) & Positive & 0.0415 \\
+& & Number of computers per student (Sets) & Positive & 0.0263 \\
+& & Value of fixed assets per student (10,000 RMB) & Positive & 0.0396 \\
+& & Ratio of full-time teachers with bachelor's degree or above (\%) & Positive & 0.0275 \\
+& & Ratio of full-time teachers with middle-level or above titles (\%) & Positive & 0.0437 \\
+\multirow{4}{=}{Educ\-atio\-nal achi\-evem\-ent} & Educ\-atio\-nal attainment & Ratio of population with education level of junior secondary schools and above in population aged 6 and above (\%) & Positive & 0.0504 \\
+& \multirow{3}{=}{Enrollment rate} & Ratio of primary school graduates entering junior secondary schools (\%) & Positive & 0.0364 \\
+& & Ratio of junior high school graduates entering senior secondary schools (\%) & Positive & 0.0472 \\
+& & College entrance exam\-inat\-ion admission rate of ``985'' university (\%) & Positive & 0.0505 \\
+\end{longtable}
+\endgroup
+
+
+In terms of educational opportunity, we select teacher-student ratio and class size to reflect the degree of teacher guidance that each student can receive. Number of books per student in the library, number of computers per student and value of fixed assets per student are selected to represent the school physical education resources supply level. The level of teachers is an important aspect of educational development, thus we include ratio of full-time teachers with bachelor's degree or above and ratio of full-time teachers with middle-level or above titles into the comprehensive evaluation index. School is the most important place for students to obtain education, and when there are abundant educational resources outside the school, it may increase educational inequality. Therefore, we select ratio of external teaching sites to the number of primary schools as a negative indictor. In terms of educational achievement, we select indicators from educational attainment and enrolment rate, including ratio of population with education level of junior secondary schools and above in population aged 6 and above, ratio of primary school graduates entering junior secondary schools, ratio of junior high school graduates entering senior secondary schools and college entrance examination admission rate of ``985'' university.
+
+Since the entropy weighting method only considers the degree of data dispersion when determining the indicator weights {[}52{]}. Its weight design is not affected by subjective will, so it is widely used in the calculation of composite index {[}53{]}. Here, an improved entropy weighting method, which integrates the analytical hierarchy process (AHP) and entropy weighting method, is employed to determine the weights of each indicator {[}54, 55{]}. The calculation steps are as follows:
+
+(1) The min-max normalization is used to normalize \emph{x\textsubscript{ij}}, which is the value of indicator \emph{j} in province \emph{i}. Formulas for the normalization of positive and negative indicators are as follows, respectively:
+
+\(\mathit{y}_{\mathit{ij}} = {\left( {\mathit{x}_{\mathit{ij}} - \min\left( \mathit{x}_{\mathit{j}} \right)} \right)/\left( {\max\left( \mathit{x}_{\mathit{j}} \right) - \min\left( \mathit{x}_{\mathit{j}} \right)} \right)}\) (1)
+
+\(\mathit{y}_{\mathit{ij}} = {\left( {\max\left( \mathit{x}_{\mathit{j}} \right) - \mathit{x}_{\mathit{ij}}} \right)/\left( {\max\left( \mathit{x}_{\mathit{j}} \right) - \min\left( \mathit{x}_{\mathit{j}} \right)} \right)}\) (2)
+
+(2) The entropy of indicator \emph{j} is defined as follows:
+
+\(\mathit{e}_{\mathit{j}} = \RatioWrapper{- {\sum_{\mathit{i} = 1}^{\mathit{m}}{\mathit{p}_{\mathit{ij}}\ln\mathit{p}_{\mathit{ij}}}}}{\ln\mathit{m}}\) (3)
+
+Where \emph{m} is the total number of provinces, \emph{p\textsubscript{ij}}ln\emph{p\textsubscript{ij}} is set as zero if \emph{p\textsubscript{ij}} is equal to zero and
+
+\(\mathit{p}_{\mathit{ij}} = {\mathit{y}_{\mathit{ij}}/{\sum_{\mathit{i} = 1}^{\mathit{m}}\mathit{y}_{\mathit{ij}}}}\mathit{I} = 1,2,\ldots,\mathit{m};\mathit{j} = 1,2,\ldots,\mathit{n}\) (4)
+
+(3) The deviation of indicator \emph{j} is calculated as follows:
+
+\(\mathit{D}_{\mathit{j}} = 1 - \mathit{e}_{\mathit{j}}\) (5)
+
+A large value of \emph{D\textsubscript{j}} indicates a larger variation of indicator \emph{j}, i.e., the greater the influence of indicator \emph{j}.
+
+(4) By using the AHP method, the subjective weight \(\mathit{\omega}_{\mathit{j}}'\) of each indicator is calculated. Please refer to {[}56{]} for detailed steps. Then, the final weight \emph{ω\textsubscript{j}} is calculated:
+
+\(\mathit{\omega}_{\mathit{j}} = {{\mathit{\omega}_{\mathit{j}}'\mathit{D}_{\mathit{j}}}/{\sum_{\mathit{j} = 1}^{\mathit{n}}{\mathit{\omega}_{\mathit{j}}'\mathit{D}_{\mathit{j}}}}}\) (6)
+
+In line with the normalized values and the weights of each indicator, the EDI of province \emph{i} is calculated:
+
+\(\mathit{ED}\mathit{I}_{\mathit{i}} = {\sum_{\mathit{i} = 1}^{\mathit{n}}{\mathit{\omega}_{\mathit{j}}\mathit{y}_{\mathit{ij}}}}\) (7)
+
+\subsection{3.2. Variable selection and model construction}\label{variable-selection-and-model-construction}
+
+Education is a public social activity {[}57{]}, and its development level in a specific region depends on the structural relationship between the supply of educational resources and the demand for educational services. The NEG approach, proposed by Krugman (199l), aims to explain the uneven distribution of economic activity across space driven by factor migration governed by interplay of agglomeration and dispersion forces {[}58, 59{]}. Therefore, when exploring the regional inequality of education, we draw on this theory to select the factors that may lead to the flow of factors, and then reveal their impact on educational inequality. Meanwhile, due to the geospatial barriers, there is an accessibility between educational supply and demand {[}60{]}. Therefore, this study pre-selects six variables from the three dimensions of supply, demand and accessibility to examine the factors influencing regional inequality in China's educational development (Table 2). First, the supply of educational resources reflects the educational opportunities provided to the school-age population by various market players such as the government and enterprises, and is closely related to government policies and regional economic development {[}61{]}). Here, per capita GDP is chosen to represent the level of regional economic development; per capita fiscal expenditure on education is used to characterize government policy support for education. Second, the demand for educational services refers to the educational needs that society and individuals can afford, including two aspects of quantity and level. The former depends on population size, while the latter is closely related to living standards. Here, population density and urbanization rate are employed to feature population size and living standard, respectively. Third, the accessibility of educational resources is closely related to transportation conditions and the natural environment, and can be featured by road density.
+
+\begingroup
+\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}@{}}
+\caption{Table 2. Pre-selection of factors infl\-uenc\-ing the level of regional educ\-atio\-nal deve\-lopm\-ent.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Inde\-pend\-ent variables}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Unit}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Mean}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Standard deviation}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Minimum}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Maximum}
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Inde\-pend\-ent variables}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Unit}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Mean}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Standard deviation}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Minimum}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Maximum}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Per capita GDP (\emph{pgdp}) & 10\textsuperscript{4}Yuan/person & 4.0424 & 2.8332 & 0.3603 & 16.4889 \\
+Per capita fiscal expe\-ndit\-ure on education (\emph{fiscal}) & 10\textsuperscript{4}Yuan/person & 0.1448 & 0.1091 & 0.0133 & 0.7510 \\
+Population density (\emph{popden}) & 10\textsuperscript{4}Person/km\textsuperscript{2} & 0.0428 & 0.0607 & 0.0002 & 0.3673 \\
+Urba\-niza\-tion rate (\emph{urban}) & \% & 52.70 & 15.07 & 20.21 & 89.60 \\
+Road density (\emph{road}) & km/km\textsuperscript{2} & 0.79 & 0.50 & 0.03 & 2.19 \\
+\end{longtable}
+\endgroup
+
+
+The impact mechanism of each influencing factor on EDI exists the following paths (Fig 1). The level of regional economic development has two effects, one is to attract high-quality teachers and students, therefore improve local educational development. However, the increase in income also increases the possibility of attending education in neighboring regions, which may have a negative impact on local education development. Investment in education will improve the local education level, but for neighboring areas, when there is a comparative advantage in the construction of educational infrastructure, there will be a siphon effect on education, resulting in the loss of students in surrounding areas, especially high-quality students, which may lead to backward education. A higher population density will increase the local demand for educational resources, and failure to provide adequate educational resources will force students to flow to neighboring areas for education. On the other hand, in areas with high population density, the pressure of study and employment is also great, which often flows to the surrounding areas, and then has an impact on the surrounding areas. Urbanization reflects the difference between urban and rural population in a region. Generally speaking, urban areas have a higher population concentration, capital concentration and talent concentration, and the level of education development is significantly higher than rural areas. Therefore, a higher urbanization rate means that more people can enjoy high-quality urban education, which will contribute to the overall improvement of education levels in the region. Urbanization is an important indicator to measure the economic and social development and progress of a country or region, increasing inter-regional exchanges and thus affecting neighboring regions. Road density reflects the traffic accessibility of an area. When the road density is large, on the one hand, it will affect the time cost of local access to education, and on the other hand, it will promote the smooth exchange of educational talents between regions. The increase in road accessibility also reduces the cost of students from the region to attend education in other areas, which may have an impact on education in neighboring areas.
+
+\begin{figure}
+\centering
+\includegraphics[width=6.10236in,height=4.42276in]{./media/image1.png}
+\caption{Fig 1. Impact mechanism of influencing factors on EDI.}
+\end{figure}
+
+The results of multicollinearity test show that the Variance Inflation Factors (VIF) of the influencing factors is 3.76, which is less than 10, indicating that there is no high correlation between independent variables, which is suitable for multiple regression analysis.
+
+In traditional econometrics, the research objects are often assumed to be independent. Actually, any phenomenon / thing is spatially correlated {[}62{]}. Therefore, spatial econometrics is gaining more and more popularity among scholars. The spatial effects of regional educational development are mainly manifested as follows: the educational development of neighboring provinces is influenced by each other; variables such as per capita GDP of neighboring provinces have an impact on the educational development of the province; other factors not taken into consideration in the province have an impact on the educational development of neighboring provinces. To avoid possible bias in the non-spatial panel model, the spatial panel model is used to analyze the factors influencing the regional inequality in China's educational development, and the model can be set as follows:
+
+\(\begin{matrix}
+{\mathit{Y}_{\mathit{it}} = \mathit{\alpha}_{\mathit{i}} + \mathit{\rho}{\sum_{\mathit{k} = 1}^{\mathit{N}}{\mathit{W}_{\mathit{ik}}\mathit{Y}_{\mathit{kt}} + \mathit{\beta}\mathit{X}_{\mathit{it}} + \mathit{\varphi}{\sum_{\mathit{k} = 1}^{\mathit{N}}{\mathit{W}_{\mathit{ki}}\mathit{X}_{\mathit{kt}} + \mathit{\varepsilon}_{\mathit{it}}}}}}} \\
+{\mathit{\varepsilon}_{\mathit{it}} = \mathit{\lambda}\mathit{W}\mathit{\varepsilon}_{\mathit{t}} + \mathit{\nu}_{\mathit{it}}}
+\end{matrix}\) (8)
+
+where \emph{i} and \emph{k} represent different regions; \emph{W\textsubscript{ik}} is the spatial weight matrix determined according to the Rook's principle; \emph{X\textsubscript{it}} and \emph{Y\textsubscript{it}} demote the independent variable vector and the dependent variables, respectively; \emph{β} and \emph{φ} are the non-spatial and spatial regression coefficients of the independent variables, respectively; \emph{ρ} is the spatial regression coefficient of the dependent variables; \emph{λ} is the spatial error regression coefficient; \emph{α\textsubscript{i}} is a constant, and \emph{ε\textsubscript{it}} and \emph{v\textsubscript{it}} are the random disturbance term, respectively.
+
+If \emph{ρ} ≠ 0 and \emph{φ} = 0, Formula (8) is a spatially lagged panel data model (SLPDM) that measures the impact of educational development in neighboring provinces on the educational development of the province. If \emph{λ} ≠ 0 and \emph{ρ} = 0, Formula (8) is a spatial error panel data model (SEPDM) that reflects the impact of factors not included in the consideration of a province other than the pre-selected independent variables on the educational development of neighboring provinces. If \emph{ρ} ≠ 0, \emph{φ} ≠ 0 and \emph{λ} = 0, Formula (8) is a spatial Durbin panel data model (SDPDM) that considers the impacts of both the educational development of neighboring provinces and the pre-selected variables of neighboring provinces such as per capita GDP on the educational development of the province.
+
+In the modeling process, the data are first estimated by OLS, and spatial correlation was tested by \emph{LM} test. If there is spatial correlation and the test results support one or both of the spatial lag model and spatial error model, further construction of the spatial Durbin model is required, and the original hypothesis that the spatial Durbin model reduces to a spatial lag model and a spatial error model needs to be tested with the \emph{LR} and \emph{Wald} statistics, respectively. If the test results reject the two original hypotheses, the spatial Durbin model should be chosen. If the former original hypothesis holds and the \emph{LM} test results support the spatial lag model, the spatial lag model is selected. If the latter original hypothesis holds and the \emph{LM} test results support the spatial error model, then the spatial error model is chosen. If the model chosen according to the \emph{LR} test and the \emph{Wald} test is inconsistent with that chosen by the \emph{LM} test, the spatial Dobbin model should also be chosen since it is a general form of spatial lag model and spatial error model. All model analyses are carried out in Stata15.
+
+\subsection{3.3. Data source and processing}\label{data-source-and-processing}
+
+The sample used in this study is the 31 provincial administrative units in mainland China from 2003 to 2020, totaling 558. Data on educational opportunities are obtained from the Educational Statistics Yearbook of China (2003--2020); data on educational achievements are collected from the Internet, as well as the China Population Statistics Yearbook (2004--2006) and China Population \& Employment Statistics Yearbook (2007--2021); and data on resident population, fiscal expenditure on education, urbanization rate, per capita disposable income and road density were derived from the China Statistical Yearbook (2004--2021). In the statistics on the number of schools, senior secondary schools include combined secondary schools, regular secondary schools and 12-year schools; junior secondary schools include regular junior secondary schools, 9-year schools and vocational junior secondary schools; and external teaching sites are included in primary schools. However, in the statistics of teachers, libraries and other educational resources, they are strictly divided according to primary schools, junior secondary schools and senior secondary schools.
+
+\section{4. Results}\label{results}
+
+\subsection{4.1. Measurement of regional inequality in China's educational development}\label{measurement-of-regional-inequality-in-chinas-educational-development}
+
+\subsection{4.1.1. General trend of China's educational development}\label{general-trend-of-chinas-educational-development}
+
+From 2003 to 2020, China has achieved rapid development in education. The national average of provincial EDI increased from 0.271 to 0.541, with an average annual growth rate (AGR) of 4.15\%. The growth rate of the national EDI shows a decreasing trend year by year, from 6.18\% in 2003--2004 to 1.75\% in 2019--2020 (Fig 2), which indicates that the growth rate of EDI continues to decline as the level of educational development increases. Furthermore, this study analyzes the development of educational opportunities and educational achievement. The results show that China's educational opportunity index (EOI) and educational achievement index (EAI) increased from 0.234 and 0.435 in 2003 to 0.530 and 0.590 in 2020, with an AGR of 4.92\% and 1.81\%, respectively. In terms of the trends, EOI shows a similar evolutionary feature as EDI, i.e., the value increases steadily but the growth rate decreases; EAI grows steadily amidst fluctuations, but its growth rate generally shows a downward trend, with negative values in individual years.
+
+\begin{figure}
+\centering
+\includegraphics[width=6.10236in,height=3.73871in]{./media/image2.png}
+\caption{Fig 2. The evolution of China's educational development from 2003 to 2020.}
+\end{figure}
+
+\subsection{4.1.2. China's educational development at provincial level}\label{chinas-educational-development-at-provincial-level}
+
+In 2003, the spatial pattern of EDI in China was featured by a low-level of relative balance (Fig 3). 24 provinces had an EDI below 0.30, with Guizhou, Tibet, Guangxi, Yunnan, Gansu and Henan less than 0.20; only Beijing and Shanghai had an EDI above 0.40, at 0.527 and 0.494, respectively. In 2020, 22 provinces had an EDI between 0.45 and 0.60; provinces with EDI below 0.45 were Henan, Jiangxi and Guangxi, with values of 0.421, 0.422 and 0.436, respectively; the provinces with EDI higher than 0.70 were Shanghai and Beijing, with values of 0.782 and 0.813, respectively. Although the regional pattern of EDI has changed considerably in 2003--2020, the gradient pattern of decreasing from eastern to western China is still evident. Specifically, eastern China is an agglomeration of high-value provinces, especially Beijing, Tianjin and the provinces of Yangtze River Delta, which have significantly higher EDI than other provinces; while western China is an agglomeration of low-value provinces. This distribution is consistent with China's overall level of economic and social development {[}22{]}. Therefore, the development of education is affected by the development of regional economy, and comprehensive measures are needed to promote the improvement of education level.
+
+\begin{figure}
+\centering
+\includegraphics[width=6.10236in,height=6.00775in]{./media/image3.png}
+\caption{Fig 3. Provincial educational development level in China from 2003 to 2020.}
+\end{figure}
+
+In terms of the EOI and EAI, they both show a clear decreasing feature from eastern to western China and from northern to southern China. In 2003, provinces with high EOI and EAI were mainly distributed in east, northeast and north China; while the low-value provinces were mainly distributed in southwest China. Specifically, the provinces with EOI greater than 0.25 were Zhejiang, Heilongjiang, Liaoning, Jilin, Tianjin, Shanghai and Beijing, with values of 0.290, 0.299, 0.307, 0.335, 0.343, 0.432 and 0.488, respectively; while those with EOI less than 0.15 included Guizhou, Gansu and Tibet, with values of 0.136, 0.146 and 0.146, respectively. Tianjin, Beijing and Shanghai were the only three provinces with EAI greater than 0.60, with values of 0.646, 0.701 and 0.769, respectively; and there were four provinces with EAI less than 0.30, namely Yunnan, Tibet, Guizhou and Guangxi, with values of 0.149, 0.217, 0.249 and 0.291, respectively. In 2020, only Jiangxi had an EOI less than 0.40, and the value was 0.399; the provinces with EOI greater than 0.60 were Jiangsu, Liaoning, Tianjin, Zhejiang, Shanghai and Beijing, and the values were 0.602, 0.619, 0.642, 0.667, 0.784 and 0.808, respectively. There were four provinces with EAI less than 0.50, namely Tibet, Guizhou, Yunnan and Henan, with values of 0.386, 0.478, 0.485 and 0.493, respectively; the number of provinces with EAI greater than 0.70 was also four, namely Jilin, Shanghai, Beijing and Tianjin, and their values were 0.730, 0.775, 0.836 and 0.876, respectively. The provinces with low EOI and EAI levels are concentrated in the western region of China, which is the most underdeveloped region in the country. These provinces have complex terrain, low traffic accessibility and lagging economic and social development, so the construction of educational facilities, teacher quality and other insufficient development, restricting the level of regional education development {[}41{]}. It is worth noting that Henan Province has a low EAI value in 2020, but its GDP ranks fifth in the country, and its low EAI value is mainly related to its large population size and lack of higher education resources.
+
+\subsection{4.1.3. Regional inequality of China's educational development}\label{regional-inequality-of-chinas-educational-development}
+
+Here, the ratio of maximum to minimum values is calculated to reveal the dispersion of educational development levels. The continuous decrease in this ratio indicates that the fluctuations in the provincial educational development level are decreasing. Specifically, the ratio of the maximum to minimum provincial EDI decreases from 3.37 in 2003 to 1.93 in 2020, and the values of EOI and EAI respectively decreases from 3.60 and 5.16 to 2.02 and 2.24 over the same period. Additionally, the Gini coefficient and Theil index of education development levels are calculated to analyze the degree of regional inequality in China's educational development. The Gini coefficients of provincial EDI, EOI and EAI decreased from 0.1636, 0.1758 and 0.1547 in 2003 to 0.0895, 0.0951 and 0.0904 in 2020, respectively; and the Theil index dropped from 0.0453, 0.0521, and 0.0428 to 0.0137, 0.0154 and 0.0144, respectively (Fig 4). With the rapid growth of education levels in backward regions, the education gap between different provinces in China has gradually narrowed, as evidenced by the continued decline in the Gini coefficient and Thiel index. This suggests that China has made remarkable achievements in promoting balanced educational development.
+
+\begin{figure}
+\centering
+\includegraphics[width=6.10236in,height=2.03121in]{./media/image4.png}
+\caption{Fig 4. Regional inequality in China's educational development from 2003 to 2020.}
+\end{figure}
+
+According to the geographical division of eastern, central and western China, this study decomposes the Theil index of China's educational development level and analyzes the contribution rate of interregional disparities and intraregional disparities to national regional disparities (Fig 5). In 2003--2020, the contribution rate of intraregional disparities generally gains a small increase. The contribution rates of intraregional disparities of EDI, EOI and EAI increase from 68.08\%, 67.82\% and 77.37\% to 70.96\%, 70.62\% and 80.18\%, respectively, indicating that the regional disparities in China's educational development mainly originate from intraregional disparities, with less contribution from interregional disparities. The intraregional disparities of both EDI and EOI show an evolutionary trend of decreasing and then increasing, with the lowest values being 58.23\% in 2012 and 56.91\% in 2011, respectively, and the highest values appearing in 2020; the intraregional disparities of EAI show a fluctuating increasing trend, with the lowest and highest values being 71.93\% in 2005 and 88.26\% in 2017, respectively. These evolutionary trends suggest that since the second decade of the 21st century, the interregional disparities of EDI and EOI have narrowed, but the intraregional disparities continue to widen; the intraregional disparity of EAI begin to decline after the 19th National Congress of the Communist Party of China, while the interregional disparity continues to widen. These results suggest that despite significant interregional disparity in education levels between eastern, central, and western regions, intraregional disparity between provinces is still dominant, which should be addressed by the Chinese government in the future.
+
+\begin{figure}
+\centering
+\includegraphics[width=6.10236in,height=3.78346in]{./media/image5.png}
+\caption{Fig 5. Decomposition of the regional disparity in China's educational development from 2003 to 2020.}
+\end{figure}
+
+\subsection{4.2. Driving mechanism of China's education inequity}\label{driving-mechanism-of-chinas-education-inequity}
+
+\subsection{4.2.1. Model selection}\label{model-selection}
+
+Spatial econometric analysis presupposes the existence of spatial dependence {[}63{]}. Thus, Moran's \emph{I}, an important index in exploratory spatial data analysis, is employed to examine the spatial auto-correlation of China's educational development. If spatial autocorrelation exists, a spatial econometric model should be chosen to analyze the data. Spatial autocorrelation refers to the phenomenon that the high value tends to cluster with the high value and the low value tends to cluster with the low value. For the calculation of Moran's \emph{I}, please refer to {[}64{]}. In general, the value of Moran's \emph{I} is between -1 and 1. The closer to 1 indicates a stronger spatial positive correlation of provincial educational development; the closer to -1 indicates a stronger spatial negative correlation of provincial educational development; and a value of 0 indicates that no spatial autocorrelation of provincial educational development, i.e., spatially random distribution. As can be seen from Table 3, the Moran's \emph{I} of China's provincial EDI from 2003 to 2020 are all greater than 0 and pass the significance level test of 1\%, indicating that there is a significant positive autocorrelation among China's EDI, i.e., provinces with similar EDIs show a characteristic of spatial clustering. Meanwhile, the Moran's \emph{I} of EOI and EAI in 2003--2020 also indicate that the provinces with similar EOI and EAI show a clustered distribution in space.
+
+\begin{landscape}
+\begingroup
+\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}@{}}
+\caption{Table 3. Moran's I of China's educ\-atio\-nal deve\-lopm\-ent from 2003 to 2020.}\tabularnewline
+\toprule\noalign{}
+\multirow{2}{=}{\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Year}
+\end{minipage}} & \multicolumn{3}{>{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.3750} + 4\tabcolsep}}{%
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Moran's \emph{I}}
+\end{minipage}} & \multirow{2}{=}{\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Year}
+\end{minipage}} & \multicolumn{3}{>{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.3750} + 4\tabcolsep}@{}}{%
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Moran's \emph{I}}
+\end{minipage}} \\
+& \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{EDI}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{EOI}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{EAI}
+\end{minipage} & & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{EDI}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{EOI}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{EAI}
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\multirow{2}{=}{\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Year}
+\end{minipage}} & \multicolumn{3}{>{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.3750} + 4\tabcolsep}}{%
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Moran's \emph{I}}
+\end{minipage}} & \multirow{2}{=}{\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Year}
+\end{minipage}} & \multicolumn{3}{>{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.3750} + 4\tabcolsep}@{}}{%
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Moran's \emph{I}}
+\end{minipage}} \\
+& \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{EDI}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{EOI}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{EAI}
+\end{minipage} & & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{EDI}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{EOI}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{EAI}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+2003 & 0.263\textsuperscript{***} & 0.277\textsuperscript{***} & 0.202\textsuperscript{***} & 2012 & 0.320\textsuperscript{***} & 0.332\textsuperscript{***} & 0.250\textsuperscript{***} \\
+2004 & 0.282\textsuperscript{***} & 0.303\textsuperscript{***} & 0.189\textsuperscript{***} & 2013 & 0.301\textsuperscript{***} & 0.339\textsuperscript{***} & 0.153\textsuperscript{***} \\
+2005 & 0.282\textsuperscript{***} & 0.301\textsuperscript{***} & 0.191\textsuperscript{***} & 2014 & 0.327\textsuperscript{***} & 0.317\textsuperscript{***} & 0.270\textsuperscript{***} \\
+2006 & 0.280\textsuperscript{***} & 0.302\textsuperscript{***} & 0.168\textsuperscript{***} & 2015 & 0.320\textsuperscript{***} & 0.299\textsuperscript{***} & 0.276\textsuperscript{***} \\
+2007 & 0.295\textsuperscript{***} & 0.326\textsuperscript{***} & 0.167\textsuperscript{***} & 2016 & 0.295\textsuperscript{***} & 0.281\textsuperscript{***} & 0.250\textsuperscript{***} \\
+2008 & 0.304\textsuperscript{***} & 0.332\textsuperscript{***} & 0.194\textsuperscript{***} & 2017 & 0.280\textsuperscript{***} & 0.265\textsuperscript{***} & 0.225\textsuperscript{***} \\
+2009 & 0.316\textsuperscript{***} & 0.346\textsuperscript{***} & 0.182\textsuperscript{***} & 2018 & 0.268\textsuperscript{***} & 0.251\textsuperscript{***} & 0.206\textsuperscript{***} \\
+2010 & 0.326\textsuperscript{***} & 0.350\textsuperscript{***} & 0.217\textsuperscript{***} & 2019 & 0.259\textsuperscript{***} & 0.238\textsuperscript{***} & 0.236\textsuperscript{***} \\
+2011 & 0.341\textsuperscript{***} & 0.361\textsuperscript{***} & 0.243\textsuperscript{***} & 2020 & 0.258\textsuperscript{***} & 0.244\textsuperscript{***} & 0.261\textsuperscript{***} \\
+\end{longtable}
+\endgroup
+\end{landscape}
+
+
+Note:
+
+*, ** and *** denote p\textless0.1、p\textless0.05 and p\textless0.01, respectively; and the same applies to the following tables.
+
+It can be seen from the above analysis that China's educational development has a significant spatial correlation. Therefore, it is necessary to employ spatial panel econometric to investigate the factors influencing regional inequality in China's educational development. According to Elhorst (2014), the results of the \emph{LM} test, \emph{LR} test and \emph{Wald} test suggest that SDPDM should be selected to diagnose the influencing factors of China's EDI {[}65{]}. The results of \emph{Hausman} test indicate that the fixed effect model should be chosen. Then we use \emph{LR} test to diagnose the time-period fixed effects model, spatial fixed effects model and two-way fixed effects model, and the results suggest that the two-way fixed effects model should be selected (Table 4).
+
+\begingroup
+\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\caption{Table 4. Results of LM test, LR test, Wald test and Hausman test.}\tabularnewline
+\toprule\noalign{}
+\multicolumn{2}{@{}>{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.5000} + 2\tabcolsep}}{%
+\begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage}} & \multicolumn{2}{>{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.5000} + 2\tabcolsep}@{}}{%
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{EDI}
+\end{minipage}} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\multicolumn{2}{@{}>{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.5000} + 2\tabcolsep}}{%
+\begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage}} & \multicolumn{2}{>{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.5000} + 2\tabcolsep}@{}}{%
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{EDI}
+\end{minipage}} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\multirow{3}{=}{\emph{LM} test} & & Spatial error & Spatial lag \\
+& Lagrange multiplier & 31.418*** & 31.508*** \\
+& Robust Lagrange multiplier & 23.097*** & 23.187*** \\
+\multirow{3}{=}{\emph{LR} test} & & \multicolumn{2}{>{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.5000} + 2\tabcolsep}@{}}{%
+} \\
+& Comparison of SDM and SAR & \multicolumn{2}{>{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.5000} + 2\tabcolsep}@{}}{%
+39.91***} \\
+& Comparison of SDM and SER & \multicolumn{2}{>{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.5000} + 2\tabcolsep}@{}}{%
+40.98***} \\
+\multirow{3}{=}{\emph{Wald} test} & & \multicolumn{2}{>{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.5000} + 2\tabcolsep}@{}}{%
+chi2(5)} \\
+& For spatial lag & \multicolumn{2}{>{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.5000} + 2\tabcolsep}@{}}{%
+41.07****} \\
+& For spatial error & \multicolumn{2}{>{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.5000} + 2\tabcolsep}@{}}{%
+42.15***} \\
+\emph{Hausman} test & Comparison of FE and RE & \multicolumn{2}{>{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.5000} + 2\tabcolsep}@{}}{%
+160.04***} \\
+\emph{LR} test & Comparison of both and ind & \multicolumn{2}{>{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.5000} + 2\tabcolsep}@{}}{%
+187.04***} \\
+& Comparison of both and time & \multicolumn{2}{>{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.5000} + 2\tabcolsep}@{}}{%
+675.42***} \\
+\end{longtable}
+\endgroup
+
+
+\subsection{4.2.2. Model estimation results}\label{model-estimation-results}
+
+Economic development is the result of resource allocation, and the level of regional economic development also determines the regional ability to allocate resources {[}66{]}. In general, a high per capita GDP (\emph{pgdp}) means a high level of regional economic development. In this context, the influx of well-educated people from neighboring areas, driven by economic interests and household needs, will increase the proportion of people with junior secondary school education and above in local total population. Meanwhile, a high level of regional economic development means that it has a greater ability to support a higher-level education for its school-age population. However, the estimation results shows that \emph{pgdp} has a positive direct effect, but it fails passing the significance test (Table 5). On the other hand, the higher level of economic development in the surrounding areas will also attract the inflow of local teachers and other educational resources, therefore, we recognize a significant negative indirect spillover effect on the development of local EDI.
+
+\begingroup
+\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\caption{Table 5. Estimation results of spatial Durbin panel data model.}\tabularnewline
+\toprule\noalign{}
+\multirow{2}{=}{\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Variables}
+\end{minipage}} & \multirow{2}{=}{\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Main}
+\end{minipage}} & \multirow{2}{=}{\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Direct effect}
+\end{minipage}} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Indirect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Total}
+\end{minipage} \\
+& & & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{effect}
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\multirow{2}{=}{\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Variables}
+\end{minipage}} & \multirow{2}{=}{\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Main}
+\end{minipage}} & \multirow{2}{=}{\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Direct effect}
+\end{minipage}} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Indirect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Total}
+\end{minipage} \\
+& & & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{effect}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+pgdp & 0.0006 & 0.0007 & -0.0052*** & -0.0045** \\
+& (0.0012) & (0.0013) & (0.0017) & (0.0019) \\
+fiscal & 0.1570*** & 0.1580*** & -0.1300*** & 0.0280 \\
+& (0.0232) & (0.0226) & (0.0404) & (0.0434) \\
+popden & 0.1171 & 0.1003 & 1.8774*** & 1.9778*** \\
+& (0.1539) & (0.1464) & (0.3577) & (0.3653) \\
+urban & 0.1718*** & 0.1685*** & 0.3186*** & 0.4871*** \\
+& (0.0497) & (0.0498) & (0.0685) & (0.0732) \\
+road & -0.0125 & -0.0123 & -0.0182 & -0.0305*** \\
+& (0.0085) & (0.0083) & (0.0143) & (0.0118) \\
+Obse\-rvat\-ions & 558 & 558 & 558 & 558 \\
+R\textsuperscript{2} & 0.4811 & 0.4811 & 0.4811 & 0.4811 \\
+\end{longtable}
+\endgroup
+
+
+Note: Standard errors in parentheses.
+
+Local per capita fiscal expenditure on education (\emph{fiscal}) has a significant positive direct effect on educational development, while \emph{fiscal} in neighboring areas presents a negative effect on local educational development. Fiscal expenditure on education is the material basis for regional educational development. The increase of per capita fiscal expenditure on education promotes the development of regional education by increasing the supply of regional educational resources. However, the improvement of educational opportunities resulting from the increase of per capita financial expenditure on education in neighboring areas reduces the attractiveness of the local area to the population of the surrounding areas. On the other hand, this will attract local population to the neighboring areas to a certain extent, which has a significant negative indirect spillover effect on local EDI.
+
+In terms of the population density, only the population density of neighboring areas has a significant positive indirect spillover effect on local EDI. This is mainly because high population density means more competition among people, promoting the migration of many well-educated people to neighboring areas and boosting local EDI.
+
+Urbanization is essentially a process of factor agglomeration {[}67, 68{]}. The increase in urbanization rate helps to centralize the allocation of educational resources and enhance the level of local educational development. At the same time, the importance of education in urban civilization requires that people receive a good education and improve their quality to meet the needs of industrialization. On the other hand, the increased level of industrialization brought about by the urbanization of the neighboring areas has created an attraction for local population, which increases local supply of educational opportunities and raises local level of educational development. Therefore, urbanization has a significant direct and indirect positive spillover effects.
+
+Local road density has a significant inhibitory effect on regional educational development in terms of the total spatial spillover effect. This means that a one-unit increase in the density of the road network across the region reduces the local EDI by 0.0305 units. This is mainly due to the fact that the increase in road density increases the availability of educational resources and a given number of educational resources can be accessed by more people. Meanwhile, increased road density allows for a smoother exchange of talent between regions, thereby reducing local EDI.
+
+\subsection{4.2.3. Regional heterogeneity analysis}\label{regional-heterogeneity-analysis}
+
+In this study, China was divided into three regions: eastern, central and western regions, and the heterogeneity of the model was analyzed (Table 6). The per capita GDP has a significant positive direct spillover effect in the eastern region and a significant negative indirect spillover effect in the central region. In the western region, per capita GDP presents a significant negative direct spillover effect and a positive indirect spillover effect. On the whole, per capita GDP in the western region presents a total positive spillover effect.
+
+\begin{landscape}
+\begingroup
+\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 24\tabcolsep) * \real{0.0769}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 24\tabcolsep) * \real{0.0769}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 24\tabcolsep) * \real{0.0769}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 24\tabcolsep) * \real{0.0769}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 24\tabcolsep) * \real{0.0769}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 24\tabcolsep) * \real{0.0769}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 24\tabcolsep) * \real{0.0769}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 24\tabcolsep) * \real{0.0769}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 24\tabcolsep) * \real{0.0769}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 24\tabcolsep) * \real{0.0769}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 24\tabcolsep) * \real{0.0769}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 24\tabcolsep) * \real{0.0769}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 24\tabcolsep) * \real{0.0769}}@{}}
+\caption{Table 6. Estimation results of spatial Durbin panel data model by regions.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage} & \multicolumn{4}{>{\raggedright\arraybackslash}p{(\linewidth - 24\tabcolsep) * \real{0.3077} + 6\tabcolsep}}{%
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Eastern region}
+\end{minipage}} & \multicolumn{4}{>{\raggedright\arraybackslash}p{(\linewidth - 24\tabcolsep) * \real{0.3077} + 6\tabcolsep}}{%
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Central region}
+\end{minipage}} & \multicolumn{4}{>{\raggedright\arraybackslash}p{(\linewidth - 24\tabcolsep) * \real{0.3077} + 6\tabcolsep}@{}}{%
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Western region}
+\end{minipage}} \\
+\begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Main}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Direct effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Indirect effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Total effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Main}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Direct effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Indirect effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Total effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Main}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Direct effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Indirect effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Total effect}
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage} & \multicolumn{4}{>{\raggedright\arraybackslash}p{(\linewidth - 24\tabcolsep) * \real{0.3077} + 6\tabcolsep}}{%
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Eastern region}
+\end{minipage}} & \multicolumn{4}{>{\raggedright\arraybackslash}p{(\linewidth - 24\tabcolsep) * \real{0.3077} + 6\tabcolsep}}{%
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Central region}
+\end{minipage}} & \multicolumn{4}{>{\raggedright\arraybackslash}p{(\linewidth - 24\tabcolsep) * \real{0.3077} + 6\tabcolsep}@{}}{%
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Western region}
+\end{minipage}} \\
+\begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Main}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Direct effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Indirect effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Total effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Main}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Direct effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Indirect effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Total effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Main}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Direct effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Indirect effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Total effect}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+pgdp & 0.0094*** & 0.0095*** & 0.0003 & 0.0097*** & 0.0032 & 0.0065 & -0.0519** & -0.0454 & -0.0024 & -0.0090*** & 0.0274*** & 0.0184*** \\
+& (0.0017) & (0.0018) & (0.0018) & (0.0020) & (0.0090) & (0.0085) & (0.0244) & (0.0302) & (0.0019) & (0.0024) & (0.0038) & (0.0028) \\
+fiscal & -0.1612** & -0.1279* & -0.3166*** & -0.4446*** & -0.0271 & 0.0004 & -0.6573 & -0.6569 & 0.0918*** & 0.1261*** & -0.1454*** & -0.0194 \\
+& (0.0724) & (0.0685) & (0.0751) & (0.1019) & (0.2381) & (0.2181) & (0.4703) & (0.6284) & (0.0216) & (0.0226) & (0.0344) & (0.0304) \\
+popden & 0.4364*** & 0.3436** & 0.9220*** & 1.2656*** & -0.4720 & -0.5092 & 2.3163 & 1.8070 & -1.1599 & -1.5158* & 1.8102 & 0.2944 \\
+& (0.1537) & (0.1411) & (0.2673) & (0.2897) & (1.3536) & (1.2575) & (1.5314) & (2.3519) & (0.7738) & (0.7986) & (1.5150) & (1.4516) \\
+urban & 0.1122* & 0.0717 & 0.3670*** & 0.4387*** & 0.7604** & 0.7309** & 0.5869 & 1.3178* & -0.0564 & 0.0426 & -0.4221*** & -0.3795*** \\
+& (0.0611) & (0.0656) & (0.0632) & (0.0843) & (0.3180) & (0.2844) & (0.5879) & (0.7994) & (0.0879) & (0.0915) & (0.1301) & (0.1344) \\
+road & -0.0230* & -0.0367** & 0.1118*** & 0.0750*** & 0.0314 & 0.0329 & -0.0268 & 0.0061 & -0.0418*** & -0.0688*** & 0.1088*** & 0.0401*** \\
+& (0.0125) & (0.0159) & (0.0209) & (0.0149) & (0.0227) & (0.0206) & (0.0388) & (0.0514) & (0.0092) & (0.0125) & (0.0216) & (0.0148) \\
+Obse\-rvat\-ions & 234 & 234 & 234 & 234 & 108 & 108 & 108 & 108 & 216 & 216 & 216 & 216 \\
+R\textsuperscript{2} & 0.3055 & 0.3055 & 0.3055 & 0.3055 & 0.0062 & 0.0062 & 0.0062 & 0.0062 & 0.0056 & 0.0056 & 0.0056 & 0.0056 \\
+\end{longtable}
+\endgroup
+\end{landscape}
+
+
+Note: Standard errors in parentheses.
+
+The \emph{fiscal} exhibits total negative spillover effect in the eastern region, indicating that when the \emph{fiscal} increase 1 unit, the local educational level will decrease by 0.4446 units. In the central region, the effect of \emph{fiscal} is not significant. In the western region, \emph{fiscal} presents a significant positive direct effect, indicating that 1 unit of \emph{fiscal} increase in the region will increase the local education level by 0.1261 units. However, \emph{fiscal} also presents a significant negative indirect effect, indicating that 1 unit of fiscal increase in neighboring regions will decrease local educational level by 0.1454 units.
+
+\emph{Popden} has significant positive direct and indirect spillover effects in the eastern region, indicating that the increase of population density in the eastern region is conducive to the improvement of the overall regional education level. The effect is not significant in the central region. In the western region, \emph{popden} shows only a significant direct negative effect, indicating that an increase in population density leads to a decrease of 1.5158 units in the level of education. This may be related to the lack of educational resources in the western region.
+
+\emph{Urban} has a significant positive indirect spillover effect in the eastern region, and its total effect is positive, indicating that the improvement of urbanization level in all provinces in this region is conducive to the improvement of local education level. In the central region, the total effect of urbanization is positive, indicating that for every 1 unit increase in the urbanization rate of all provinces in the central region, the local education level increases by 1.3178 units. In the western region, urbanization presents a significant negative indirect effect, and the total effect is negative, indicating that for every 1 unit increase in the urbanization level in all provinces in the western region, the local education level will decrease by 0.3795 units.
+
+\emph{Road} fails passing the significance test in the central region. In the eastern and western regions, road density has a significant negative direct effect and a significant positive indirect effect, and the total effect is positive. This indicates that the improvement of road level will reduce the local educational level, but the improvement of road density in the neighboring provinces will improve the local educational level. From the total effect, the improvement of road density in all provinces will improve the local educational level.
+
+\subsection{4.3. Robustness test}\label{robustness-test}
+
+We choose the inverse distance square as a new weight matrix to calculate the model. In addition, we also choose to exclude Beijing and Shanghai, the two regions with the highest level of educational performance, to test the robustness of the model (Table 7). The results show that \emph{fiscal} and \emph{urban} still have significant positive effects. In the total spatial spillover effect, when the weight matrix is replaced, \emph{pgdp} and \emph{road} show a significant negative spillover effect, while \emph{popden} and \emph{urban} exhibit a significant positive spillover effect, which is consistent with the results of the main model. However, after excluding Beijing and Shanghai, \emph{popden} shows a significant negative effect, which is contrary to the results of the main model, but the regression results of other factors are consistent. On the whole, the model regression results have strong robustness.
+
+\begin{landscape}
+\begingroup
+\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}@{}}
+\caption{Table 7. The results of robust tests.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage} & \multicolumn{4}{>{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.4444} + 6\tabcolsep}}{%
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Repl\-acem\-ent weight matrix}
+\end{minipage}} & \multicolumn{4}{>{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.4444} + 6\tabcolsep}@{}}{%
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Excluding Beijing and Shanghai}
+\end{minipage}} \\
+\multirow{2}{=}{\begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage}} & \multirow{2}{=}{\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Main}
+\end{minipage}} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Direct}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Indirect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Total}
+\end{minipage} & \multirow{2}{=}{\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Main}
+\end{minipage}} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Direct}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Indirect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Total}
+\end{minipage} \\
+& & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{effect}
+\end{minipage} & & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{effect}
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage} & \multicolumn{4}{>{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.4444} + 6\tabcolsep}}{%
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Repl\-acem\-ent weight matrix}
+\end{minipage}} & \multicolumn{4}{>{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.4444} + 6\tabcolsep}@{}}{%
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Excluding Beijing and Shanghai}
+\end{minipage}} \\
+\multirow{2}{=}{\begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage}} & \multirow{2}{=}{\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Main}
+\end{minipage}} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Direct}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Indirect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Total}
+\end{minipage} & \multirow{2}{=}{\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Main}
+\end{minipage}} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Direct}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Indirect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Total}
+\end{minipage} \\
+& & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{effect}
+\end{minipage} & & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{effect}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{effect}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+pgdp & -0.0019 & -0.0017 & -0.0091*** & -0.0108*** & 0.0033** & 0.0034** & -0.0019 & 0.0015 \\
+& (0.0012) & (0.0012) & (0.0031) & (0.0032) & (0.0015) & (0.0015) & (0.0024) & (0.0023) \\
+fiscal & 0.1722*** & 0.1782*** & -0.4025*** & -0.2244** & 0.1867*** & 0.1838*** & -0.2003*** & -0.0165 \\
+& (0.0236) & (0.0239) & (0.0954) & (0.0949) & (0.0231) & (0.0226) & (0.0481) & (0.0526) \\
+popden & 0.4417*** & 0.4058*** & 2.9001*** & 3.3059*** & 0.1918 & 0.1843 & -3.8035*** & -3.6192*** \\
+& (0.1524) & (0.1479) & (0.4383) & (0.4812) & (0.3329) & (0.3217) & (1.0625) & (1.0179) \\
+urban & 0.2703*** & 0.2695*** & 0.2184* & 0.4879*** & 0.1875*** & 0.1917*** & 0.3159*** & 0.5076*** \\
+& (0.0505) & (0.0512) & (0.1288) & (0.1213) & (0.0558) & (0.0556) & (0.0850) & (0.0922) \\
+road & -0.0120* & -0.0114* & -0.0388 & -0.0502** & -0.0340*** & -0.0339*** & 0.0271* & -0.0068 \\
+& (0.0070) & (0.0069) & (0.0263) & (0.0252) & (0.0087) & (0.0084) & (0.0157) & (0.0133) \\
+Obse\-rvat\-ions & 558 & 558 & 558 & 558 & 522 & 522 & 522 & 522 \\
+R\textsuperscript{2} & 0.2237 & 0.2237 & 0.2237 & 0.2237 & 0.3941 & 0.3941 & 0.3941 & 0.3941 \\
+\end{longtable}
+\endgroup
+\end{landscape}
+
+
+Note: Standard errors in parentheses.
+
+\section{5. Discussion}\label{discussion}
+
+\subsection{5.1. Suggestions for China's educational development}\label{suggestions-for-chinas-educational-development}
+
+In the past few decades, the accelerated economic globalization and increasingly fierce international competition have posed enormous challenges to developing countries {[}69{]}. In essence, international competition is a comprehensive national power competition based on economic and scientific strength, the key to which lies in talent {[}70{]}. Therefore, countries and regions around the world attach great importance to educational development and strive to provide quality education for their children and youth to achieve the conversion of human resources to human capital. Meanwhile, the United Nations (UN) has incorporated education as an important content in action plans to guide global development, such as MDGs and SDGs, and has launched global initiatives such as the Global Education First Initiative (GEFI) and the Futures of Education to mobilize broad international supports for education. A comprehensive review of the 17 goals outlined in the 2030 Agenda for Sustainable Development suggests that education is the key to achieving the other goals {[}71, 72{]} and that access to quality education is fundamental to improving livelihood and achieving sustainable development.
+
+As the world's largest developing country, China has long been actively developing education to improve the quality of its people and turn its demographic advantage into a human capital advantage {[}9, 73{]}. From large-scale literacy campaigns to universal nine-year compulsory education, and then to the leapfrogging of higher education, China has gradually established a modern educational system. However, regional inequalities in China's educational development are extremely significant and will persist for a long time due to the \emph{hukou} division given by administrative divisions and the spatial heterogeneity of location. Meanwhile, regional inequality in educational development has become a key factor affecting China's economic inequality since the important role of education in human capital formation {[}22, 74, 75{]}. After more than 70 years of development, China's economic development has now entered a critical period of transformation {[}76, 77{]}. Adapting to the new normal of economic development, active development of education has become an important driving force to help shift the economic growth momentum from factor-driven and investment-driven to innovation-driven. Therefore, some targeted measures need to be taken to narrow the educational development gap between regions and help the high-quality development of China's economy.
+
+First, the government should further strengthen the optimal allocation of factors to promote regional economic development to a higher level since the regional economy is the basis for educational development. Meanwhile, the shortcomings of economic development in the backward areas needs to be filled to build a new pattern of high-quality regional economic development. The results of heterogeneity analysis show that the improvement of economic development level can significantly improve regional education level in eastern and western regions. The eastern region should give full play to its scientific and technological advantages, promote industrial upgrading through innovation, and improve the efficiency of economic development. The western region should rely on the beautiful ecological environment and resources and industries with regional characteristics to develop the ecological economy and improve the resilience of economic development. Second, the government should make education the focus of livelihood protection and increase fiscal investment in education to increase the supply of educational opportunities; at the same time, the government should optimize the fiscal expenditure structure and narrow the gap in regional educational development by strengthening policy support for backward areas such as the central and western regions. Especially in the western region, the improvement of fiscal can significantly promote the development of education in the region, so the proportion of education expenditure should be increased, and the central government should increase the transfer payment to ensure the continuous growth of education investment in the western region, so as to reduce the inequality of regional education development. Third, special attention should be paid to increasing the supply of educational resources in densely populated areas, ensuring equal opportunities for each person to obtain educational services, and promoting balanced regional education development. Fourth, there is an urgent need to promote people-oriented urbanization and improve the level and quality of urbanization, raising the utilization efficiency of educational resources and the level of educational development by bringing into play the scale effect brought by the agglomeration of educational resources. The construction of urbanization will help promote the development of education in the eastern and central regions. The eastern region should focus on improving the quality of urbanization and promoting sustainable and inclusive urbanization. The central region should continue to improve the construction of infrastructure and public services in urban areas, attract rural people to work in urban areas, and promote the further improvement of the level of urbanization. Finally, on the basis of improving regional accessibility, the local government should strengthen the transportation links with the neighboring areas to create conditions for the optimal allocation of interregional educational resources and the free migration of the well-educated population. Road facilities have a significant positive effect on the eastern and western regions as a whole. The eastern region should improve road connectivity and build a road network commensurate with the level of economic development, while the western region should focus on increasing road construction in hilly, mountainous and remote areas to further expand the coverage of the road network.
+
+As a member of the Global South, China has built the world's largest education system on the back of its rapid economic growth. The Chinese government has guaranteed the people's right to education through subsidies and legislation. At the same time, the social atmosphere that the whole people attach great importance to education has greatly promoted the development of education in China. In the other countries of the Global South, the lagging development of education remains an obstacle to comprehensive socioeconomic transformation. There is a need for extensive cooperation, economic support and enhanced role in global knowledge networks to continuously upgrade education in the Global South.
+
+\subsection{5.2. Limitations and future prospects}\label{limitations-and-future-prospects}
+
+With the acceleration of globalization, marketization, industrialization and urbanization as well as changes in migration policies, the size of China's migrant population has increased rapidly over the past four decades {[}78{]}. From 1982 to 2000, the total migrant population increased from 6.57 million to 121 million, and the proportion of the total population increased from 0.6\% to 9.6\%; by 2020, the total migrant population increased to 376 million, with a proportion of 26.6\%. It can be said that China has entered an era of migration and has reached a high level {[}79{]}. However, the existence of the \emph{hukou} system prevents migrant populations from having equal access to local public services such as education, resulting in social separation {[}80--82{]}. Therefore, more attention should be paid to ensuring that the migrant population can enjoy public services equally to promote educational equity. In terms of migration direction, rural-to-urban migration has been dominant, leading to the hollowing of rural educational facilities {[}83, 84{]}. In contrast, problems such as large class sizes and large school sizes are common in cities {[}85, 86{]}. In the case of limited regional fiscal resources, how to coordinate factor inputs to realize optimal allocation of urban and rural educational resources deserves further research. According to the Ministry of Education of the PRC, the enrollment rate of China's compulsory education was close to 100\% in 2020, and more than 95\% of counties had passed the assessment and recognition of basic balanced development of compulsory education {[}87{]}. When the education coverage reaches a certain level, regional inequality of educational development will change from quantitative gaps to qualitative disparities {[}88{]}. Thus, national policies on educational development should focus on the supply of high-quality education and the improvement of educational achievements when the quantitative shortage of educational resources has been effectively addressed.
+
+To investigate the characteristics of inequality in regional educational development, this study constructs a comprehensive evaluation index system from two dimensions of educational opportunity and educational achievement. However, the availability of data made the selection of specific indicators focus on the dimension of educational opportunities and reveal mainly the number of educational opportunities. Insufficient attention has been paid to indicators characterizing the quality of educational opportunities, such as teaching skills and the utilization of educational facilities. Meanwhile, only four indicators were selected to reflect educational achievement, with a lack of systematic consideration on educational achievements such as the competitiveness and ability of graduates. Especially at a time when people are paying more and more attention to education, educational equity, as an important content of educational achievement, deserves to be explored in depth. According to the Education Law of the PRC, China implements the school education system of preschool education, primary education, secondary education and higher education. However, only primary and secondary education are included in this study, resulting in an inevitable bias in the understanding of regional education development.
+
+\section{6. Conclusions}\label{conclusions}
+
+China is a vast country with diverse topography {[}89{]}. The natural and human differences between regions determine the existence of significant regional inequalities in China's educational development. This study explores the connotation of educational development, constructs an evaluation index system, including 2 dimensions, 5 subdimensions and 26 specific indicators, to measure the level of regional educational development, and then investigates the characteristics of regional inequality in China's educational development and its influencing factors. From 2003 to 2020, China's EDI, as well as EOI and EAI, grow steadily, but the evolution of their growth rates shows a downward trend. Spatially, EDI maintains a gradient decreasing pattern from eastern China to western China, and EOI and EAI show a decreasing pattern from the east to the west and from the north to the south. The decreasing Gini coefficient and Thiel index indicates that the regional disparity in China's educational development continues to narrow, and the decomposition of the Thiel index suggests that the regional disparity stems primarily from the intraregional inequalities. In terms of direct spillover effects, per capita fiscal expenditure on education and urbanization rate have positive effects. In terms of indirect spillover effects, per capita GDP and per capita fiscal expenditure on education have negative effects, while population density and urbanization rate have positive effects. In line with needs of socio-economic transformation in the new era, it is necessary to build a new pattern of high-quality regional economic development, strengthen fiscal investment in education in backward areas, actively promote people-oriented urbanization as well as improve intra- and inter-regional transportation conditions, thus giving full play to the important role of education in regional development. In addition, regional heterogeneity analysis provides new insights different from global regression analysis, so it is necessary to formulate differentiated policy measures according to the driving mechanism of impact factors in different regions to improve the efficiency of policy measures.
+
+\section{Data Availability}\label{data-availability}
+
+All data used in this study are available from the figshare database (\url{https://doi.org/10.6084/m9.figshare.27173784.v1}).
+
+\section{Funding Statement}\label{funding-statement}
+
+This work was supported by the National Natural Science Foundation of China (No. 41931293). the funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.
+
+\section{References}\label{references}
+
+1. Ho W C, Law W W. Values, music and education in China{[}J{]}. Music Education Research, 2004, 6(2): 149--167.
+
+2. Neave G. Education and regional development: an overview of a growing controversy{[}J{]}. European Journal of Education, 1979, 14(3): 207--231.
+
+3. Monchar P H. Regional education inequality and political instability{[}J{]}. Comparative Education Review, 1981, 25(1): 1--12.
+
+4. Jackson M, Holzman B. A century of educational inequality in the United States{[}J{]}. Proceedings of the National Academy of Sciences, 2020, 117(32): 19108--19115.
+
+5. Sajjad M, Munir H, Kanwal S, et al. Spatial inequalities in education status and its determinants in Pakistan: A district-level modelling in the context of sustainable development Goal-4{[}J{]}. Applied Geography, 2022, 140: 102665.
+
+6. Qian X, Smyth R. Measuring regional inequality of education in China: widening coast--inland gap or widening rural--urban gap?{[}J{]}. Journal of International Development: The Journal of the Development Studies Association, 2008, 20(2): 132--144.
+
+7. United Nations (UN). United Nations millennium declaration. General Assembly Resolution 55⁄2, 2000.
+
+8. United Nations (UN). Transforming our world: The 2030 agenda for sustainable development{[}M{]}. New York: United Nations, 2015.
+
+9. Yang Y. Concepts and policy innovations in the national education plan{[}J{]}. Chinese Education \& Society, 2017, 50(3): 142--161.
+
+10. National Bureau of Statistics of China (NBS). China Statistical Yearbook 2021. Beijing: China Statistics Press, 2021.
+
+11. State Council of the People's Republic of China. China's all-round well-off society. Xinhua Net, 2021--09.
+
+12. Wang X. Education in China since 1976{[}M{]}. McFarland, 2010.
+
+13. Zhu K, Guo H, Diao F, et al. A better estimate to the contribution rate of education on economic growth in China from 1999 to 2003{[}J{]}. Expert Systems with Applications, 2008, 34(2): 1371--1383.
+
+14. Jamison D T, Lau L J, Wang J. The Contribution of Health and Education to Economic Growth in China{[}M{]}// Investing in Human Capital for Economic Development in China. 2010: 19--41.
+
+15. Zhong S, Zhao Y, Ren J. Research on the substitution of education dividend for demographic divided{[}J{]}. Chinese Journal of Population Science, 2016, 2: 26--34.
+
+16. Gu B, Chen F, Zhang K. The policy effect of green finance in promoting industrial transformation and upgrading efficiency in China: analysis from the perspective of government regulation and public environmental demands{[}J{]}. Environmental Science and Pollution Research, 2021, 28(34): 47474--47491.
+
+17. Guo Y, Liu Y. Poverty alleviation through land assetization and its implications for rural revitalization in China{[}J{]}. Land Use Policy, 2021, 105: 105418.
+
+18. Jin B. Study on the new normal of Chinese economic development{[}J{]}. China Industrial Economics, 2015, 1: 5--18.
+
+19. Li C. Socio-political changes and inequality of educational opportunity{[}J{]}. Social Sciences in China, 2003, 3: 86--98.
+
+20. Mok K H, Wong Y C, Zhang X. When marketisation and privatization clash with socialist ideals: Educational inequality in Urban China{[}J{]}. International Journal of Educational Development, 2009, 29(5): 505--512.
+
+21. Connelly R, Zheng Z. Determinants of school enrollment and completion of 10- to 18-year-olds in China{[}J{]}. Economics of Education Review, 2003, 22(4): 379--388.
+
+22. Hannum E, Wang M. Geography and educational inequality in China{[}J{]}. China Economic Review, 2006, 17(3): 253--265.
+
+23. Hannum E. Political change and the urban-rural gap in basic education in China, 1949--1990{[}J{]}. Comparative Education Review, 1999, 43(2): 193--211.
+
+24. Fu Q, Ren Q. Educational inequality under China's rural-urban divide: The hukou system and return to education{[}J{]}. Environment and Planning A, 2010, 42(3): 592--610.
+
+25. Wu X. The household registration system and rural-urban educational inequality in contemporary China{[}J{]}. Chinese Sociological Review, 2011, 44(2): 31--51.
+
+26. Yang J, Huang X, Liu X. An analysis of education inequality in China{[}J{]}. International Journal of Educational Development, 2014, 37: 2--10.
+
+27. Li W. Education inequality in China: Problems of policies on access to higher education{[}J{]}. Journal of Asian Public Policy, 2008, 1(1): 115--123.
+
+28. Wang Y, Yao Y. Sources of China's economic growth 1952--1999: incorporating human capital accumulation{[}J{]}. China Economic Review, 2003, 14(1): 32--52.
+
+29. Heckman J J, Yi J. Human capital, economic growth, and inequality in China{[}R{]}. National Bureau of Economic Research, Working Paper 18100, 2012.
+
+30. Hanushek E. A, Ruhose J, Woessmann L. Knowledge capital and aggregate income differences: Development accounting for US states{[}J{]}. American Economic Journal: Macroeconomics, 2017, 9(4): 184--224.
+
+31. Chetty R, Friedman J N, Saez E, et al. Income segregation and intergenerational mobility across colleges in the United States{[}J{]}. The Quarterly Journal of Economics, 2020, 135(3): 1567--1633.
+
+32. Song H. Analysis on the influencing factors of educational attainment on regional economic development: An empirical study based on provincial panel data{[}J{]}. Modern Economic Information, 2012, 20: 209--210.
+
+33. Chan W K, Ngok K. Accumulating human capital while increasing educational inequality: A study on higher education policy in China{[}J{]}. Asia Pacific Journal of Education, 2011, 31(3): 293--310.
+
+34. Zhou Y, Guo Y, Liu Y. High-level talent flow and its influence on regional unbalanced development in China{[}J{]}. Applied Geography, 2018, 91: 89--98.
+
+35. Cai W, Wu F. Influence of income disparity on child and adolescent education in China: A literature review{[}J{]}. New Directions for Child and Adolescent Development, 2019, (163): 97--113.
+
+36. Peng H, Qi L, Wan G, et al. Child population, economic development and regional inequality of education resources in China{[}J{]}. Children and Youth Services Review, 2020, 110: 104819.
+
+37. Wu Y. Educational opportunities for rural and urban residents in China, 1978--2008: inequality and evolution{[}J{]}. Social Sciences in China, 2013, 34(3): 58--75.
+
+38. Xie Y, Hu J. An introduction to the China family panel studies (CFPS){[}J{]}. Chinese Sociological Review, 2014, 47(1): 3--29.
+
+39. Song Y, Zhou G. Inequality of opportunity and household education expenditures: Evidence from panel data in China{[}J{]}. China Economic Review, 2019, 55: 85--98.
+
+40. Candido H H D, Granskog A, Tung L C. Fabricating education through PISA? An analysis of the distinct participation of China in PISA{[}J{]}. European Education, 2020, 52(2): 146--165.
+
+41. Guo Y, Zhou Y, Liu Y. The inequality of educational resources and its countermeasures for rural revitalization in southwest China{[}J{]}. Journal of Mountain Science, 2020, 17(2): 304--315.
+
+42. Ngok K. Chinese education policy in the context of decentralization and marketization: Evolution and implications{[}J{]}. Asia Pacific Education Review, 2007, 8(1): 142--157.
+
+43. Zhu C, Wan G. Rising inequality in China and the move to a balanced economy{[}J{]}. China \& World Economy, 2012, 20(1): 83--104.
+
+44. Xiang L, Stillwell J, Burns L, et al. Measuring and assessing regional education inequalities in China under changing policy regimes{[}J{]}. Applied Spatial Analysis and Policy, 2020, 13(1): 91--112.
+
+45. Liu Z. Institution and inequality: the hukou system in China{[}J{]}. Journal of Comparative Economics, 2005, 33(1): 133--157.
+
+46. Zhang H. Opportunity or new poverty trap: Rural-urban education disparity and internal migration in China{[}J{]}. China Economic Review, 2017, 44: 112--124.
+
+47. Deng Z, Treiman D J. The impact of the cultural revolution on trends in educational attainment in the People's Republic of China{[}J{]}. American Journal of Sociology, 1997, 103(2): 391--428.
+
+48. Chen B, Liu D, Lu M. City size, migration and urban inequality in China{[}J{]}. China Economic Review, 2018, 51: 42--58.
+
+49. Somel R N. A relational approach to educational inequality: Theoretical reflections and empirical analysis of a primary education school in Istanbul{[}M{]}. Springer, 2019.
+
+50. Coleman J. The concept of equality of educational opportunity{[}J{]}. Harvard Educational Review, 1968, 38(1): 7--22.
+
+51. Law W W. Legislation and educational change: the struggle for social justice and quality in China's compulsory schooling{[}J{]}. Education and the Law, 2007, 19(3--4): 177--199.
+
+52. Zhe W, Xigang X, Feng Y. An abnormal phenomenon in entropy weight method in the dynamic evaluation of water quality index{[}J{]}. Ecological Indicators, 2021, 131: 108137.
+
+53. Song Q R, Wang Z C, Wu T H. Risk analysis and assessment of water resource carrying capacity based on weighted gray model with improved entropy weighting method in the central plains region of China{[}J{]}. Ecological Indicators, 2024, 160: 111907.
+
+54. You H, Zhou D, Wu S, et al. Social deprivation and rural public health in China: Exploring the relationship using spatial regression{[}J{]}. Social Indicators Research, 2020, 147(3): 843--864.
+
+55. Hou X, Lv T, Xu J, et al. Energy sustainability evaluation of 30 provinces in China using the improved entropy weight-cloud model{[}J{]}. Ecological Indicators, 2021, 126: 107657.
+
+56. Lee G K L, Chan E H W. The analytic hierarchy process (AHP) approach for assessment of urban renewal proposals{[}J{]}. Social Indicators Research, 2008, 89(1): 155--168.
+
+57. Cajete G A, Pueblo S C. Contemporary Indigenous education: A nature-centered American Indian philosophy for a 21st century world{[}J{]}. Futures, 2010, 42(10): 1126--1132.
+
+58. Krugman P. Increasing returns and economic geography{[}J{]}. Journal of Political Economy, 1991, 99: 483--499.
+
+59. Commendatore P, et al. The Economy as a Complex Spatial System: Macro, Meso and Micro Perspectives{[}M{]}. Springer; Cham, 2018.
+
+60. Combes P P, Mayer T, Thisse J F. Economic geography{[}M{]}. Princeton University Press, 2008.
+
+61. Bennett W S. Jr Educational change and economic development{[}J{]}. Sociology of Education, 1967, 40(2): 101--114.
+
+62. Tobler W R. A computer movie simulating urban growth in the Detroit region{[}J{]}. Economic Geography, 1970, 46(sup1): 234--240.
+
+63. LeSage J, Pace R K. Introduction to spatial econometrics{[}M{]}. Chapman and Hall/CRC, 2009.
+
+64. Moran P A P. Notes on continuous stochastic phenomena{[}J{]}. Biometrika, 1950, 37(1/2): 17--23.
+
+65. Elhorst J P. Matlab software for spatial panels{[}J{]}. International Regional Science Review, 2014, 37(3): 389--405.
+
+66. Qiang Q, Jian C. Natural resource endowment, institutional quality and China's regional economic growth{[}J{]}. Resources Policy, 2020, 66: 101644.
+
+67. Liang L, Wang Z, Li J. The effect of urbanization on environmental pollution in rapidly developing urban agglomerations{[}J{]}. Journal of Cleaner Production, 2019, 237: 117649.
+
+68. Huang L, Yang P, Zhang B, et al. Spatio-temporal coupling characteristics and the driving mechanism of population-land-industry urbanization in the Yangtze River Economic Belt{[}J{]}. Land, 2021, 10(4): 400.
+
+69. Walter S. The backlash against globalization{[}J{]}. Annual Review of Political Science, 2021, 24: 421--442.
+
+70. Liu S. On index system and mathematical model for evaluation of scientific and technical strength{[}J{]}. Kybernetes, 2006, 35(7/8): 1256--1264.
+
+71. United Nations Educational, Scientific, and Cultural Organization (UNESCO). Education for sustainable development goals: Learning objectives{[}M{]}. UNESCO Publishing, 2017.
+
+72. Hallinger P, Chatpinyakoop C. A bibliometric review of research on higher education for sustainable development, 1998--2018{[}J{]}. Sustainability, 2019, 11(8): 2401.
+
+73. Yang B, Wang X. Successes and challenges of developing human capital in the People's Republic of China{[}J{]}. Human Resource Development International, 2009, 12(1): 3--14.
+
+74. Fleisher B, Li H, Zhao M. Human capital, economic growth, and regional inequality in China{[}J{]}. Journal of Development Economics, 2010, 92(2): 215--231.
+
+75. Yu N, Yu B, de Jong M, et al. Does inequality in educational attainment matter for China's economic growth?{[}J{]}. International Journal of Educational Development, 2015, 41: 164--173.
+
+76. Wang Y. Changes unseen in a century, high-quality development, and the construction of a new development pattern{[}J{]}. Management World, 2020, 36(12): 1--13.
+
+77. Men H, Xiao X. Report of Strategic Studies in China (2019): Once-in-a-Century Transformation and China's Period of Strategic Opportunity. Singapore: Springer, 2021.
+
+78. Zhu J, Zhu M, Xiao Y. Urbanization for rural development: Spatial paradigm shifts toward inclusive urban-rural integrated development in China{[}J{]}. Journal of Rural Studies, 2019, 71: 94--103.
+
+79. Fan C C. Economic opportunities and internal migration: a case study of Guangdong Province, China{[}J{]}. The Professional Geographer, 1996, 48(1): 28--45.
+
+80. Koo A. Is there any chance to get ahead? Education aspirations and expectations of migrant families in China{[}J{]}. British Journal of Sociology of Education, 2012, 33(4): 547--564. doi: 10.1080/01425692.2012.678755
+
+81. Liu S, Liu F, Yu Y. Educational equality in China: Analyzing educational policies for migrant children in Beijing{[}J{]}. Educational Studies, 2017, 43(2): 210--230.
+
+82. Golley J, Kong S T. Inequality of opportunity in China's educational outcomes{[}J{]}. China Economic Review, 2018, 51: 116--128.
+
+83. Liu Y, Liu Y, Chen Y, et al. The process and driving forces of rural hollowing in China under rapid urbanization{[}J{]}. Journal of Geographical Sciences, 2010, 20(6): 876--888.
+
+84. Ye J. Stayers in China's ``hollowed‐out'' villages: A counter narrative on massive rural-urban migration{[}J{]}. Population, Space and Place, 2018, 24(4): e2128.
+
+85. Jin L, Cortazzi M. Dimensions of dialogue: large classes in China{[}J{]}. International Journal of Educational Research, 1998, 29(8): 739--761.
+
+86. Li J, Wu Z. The types and governance on large-class in compulsory education schools in cities and towns{[}J{]}. Research in Educational Development, 2017, 37(8): 56--61.
+
+87. Ministry of Education of the People's Republic of China (MOE). Overview of China's education: Development of national education in 2020. \url{http://www.moe.gov.cn/jyb_sjzl/s5990/202111/t20211115_579974.html}.
+
+88. Lucas S R. Effectively maintained inequality: Education transitions, track mobility, and social background effects{[}J{]}. American Journal of Sociology, 2001, 106(6): 1642--1690.
+
+89. Liu Y. Research on the urban-rural integration and rural revitalization in the new era in China{[}J{]}. Acta Geographica Sinica, 2018, 73(4): 637--650. doi: 10.11821/dlxb201804004
+

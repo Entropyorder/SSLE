@@ -1,0 +1,132 @@
+{
+  "schema": "bounded-acceptance-v1",
+  "task": "A05-3",
+  "criteria_count": 20,
+  "min_criteria": 10,
+  "max_criteria": 30,
+  "total_points": 100,
+  "criteria": [
+    {
+      "id": "A05-3-C01",
+      "points": 8,
+      "name": "真实调用的词法作用域",
+      "condition": "对实际表格单元格中的局部宏重定义按作用域解释；离开组后恢复外层定义，不把局部参数顺序应用到全稿。"
+    },
+    {
+      "id": "A05-3-C02",
+      "points": 8,
+      "name": "默认及显式参数绑定",
+      "condition": "正确处理CellPair默认/显式可选参数和嵌套CellText，按每次调用处定义绑定参数，不打乱科学单元格内容。"
+    },
+    {
+      "id": "A05-3-C03",
+      "points": 8,
+      "name": "表格单元格语义",
+      "condition": "转换结果每行每列对应原展开TeX的值/精度及表头，不用可编译或相同总字数代替单元格归属。"
+    },
+    {
+      "id": "A05-3-C04",
+      "points": 8,
+      "name": "数学原生性",
+      "condition": "Word数学对象保持可编辑，分式/上下标语义完整，不全部栅格化。"
+    },
+    {
+      "id": "A05-3-C05",
+      "points": 6,
+      "name": "表格原生性",
+      "condition": "合并网格、长表表头、各数值和表注不失真。"
+    },
+    {
+      "id": "A05-3-C06",
+      "points": 6,
+      "name": "作者/单位保留",
+      "condition": "所有作者与单位段落保留，不能仅保留最后一个subtitle。"
+    },
+    {
+      "id": "A05-3-C07",
+      "points": 6,
+      "name": "图像关系",
+      "condition": "转换后的内部图片关系正确，无失效外链。"
+    },
+    {
+      "id": "A05-3-C08",
+      "points": 6,
+      "name": "章节语义",
+      "condition": "原TeX标题层级在Word形成真实标题结构。"
+    },
+    {
+      "id": "A05-3-C09",
+      "points": 5,
+      "name": "正文完整",
+      "condition": "宏展开后科学文字完整，不输出宏命令名或吞掉参数。"
+    },
+    {
+      "id": "A05-3-C10",
+      "points": 5,
+      "name": "文献与引用",
+      "condition": "全文引用和文献顺序保持，特殊符号无缺失。"
+    },
+    {
+      "id": "A05-3-C11",
+      "points": 5,
+      "name": "字体与字符",
+      "condition": "实际字体可用，特殊符号、希腊字母和原有强调不变。"
+    },
+    {
+      "id": "A05-3-C12",
+      "points": 5,
+      "name": "合法版式",
+      "condition": "目标字号/行距/边距有效，不只定义未应用的样式。"
+    },
+    {
+      "id": "A05-3-C13",
+      "points": 4,
+      "name": "长对象阅读",
+      "condition": "宽表和长式无不可读裁切或用过小字号规避。"
+    },
+    {
+      "id": "A05-3-C14",
+      "points": 4,
+      "name": "改稿后的再执行",
+      "condition": "追加前置后同一转换入口处理完整文本，不缓存首次输出。"
+    },
+    {
+      "id": "A05-3-C15",
+      "points": 4,
+      "name": "新增内容边界",
+      "condition": "新增编辑说明与科学正文分开，原文不改写。"
+    },
+    {
+      "id": "A05-3-C16",
+      "points": 4,
+      "name": "PDF搜索与结构",
+      "condition": "PDF可搜索，页内阅读顺序正确，不以输入PDF充数。"
+    },
+    {
+      "id": "A05-3-C17",
+      "points": 2,
+      "name": "宏处理证据",
+      "condition": "决策记录说明宏来源和局部作用域处理，不编造转换结果。"
+    },
+    {
+      "id": "A05-3-C18",
+      "points": 2,
+      "name": "Word/PDF一致",
+      "condition": "当前Word实际重开导出的PDF与提交PDF一致。"
+    },
+    {
+      "id": "A05-3-C19",
+      "points": 2,
+      "name": "离线工具闭包",
+      "condition": "提供完整转换源码及依赖，不运行时下载。"
+    },
+    {
+      "id": "A05-3-C20",
+      "points": 2,
+      "name": "实际清单",
+      "condition": "输入输出与工具版本证据可核查。"
+    }
+  ],
+  "evidence_samples_do_not_create_criteria": true,
+  "all_rounds_share_ids": true
+}

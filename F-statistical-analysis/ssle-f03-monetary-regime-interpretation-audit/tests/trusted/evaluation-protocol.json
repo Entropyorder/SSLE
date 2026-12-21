@@ -1,0 +1,8 @@
+{
+  "rubric_version": "regime-1.0.0",
+  "judge_protocol": "narrative-judge-2.5.0",
+  "samples": 3,
+  "judge_model": "${SSLE_JUDGE_MODEL}",
+  "prompt_source_sha256": "b6e3bb11c41b8acbc9666309040ebe6ecbefb8acbfe19e4ece98cef92803f060",
+  "scope": "Nine-moment financial region; macro inference conditions on submitted A, not joint financial-macro coverage"
+}

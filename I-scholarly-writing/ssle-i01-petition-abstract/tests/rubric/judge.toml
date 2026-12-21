@@ -1,0 +1,166 @@
+[judge]
+judge = "platform"
+files = ["/app/out/abstract.md", "/app/out/results.md", "/app/out/conclusion.md", "/app/materials/paper.md"]
+mode = "batched"
+samples = 3
+reasoning_effort = "low"
+timeout = 360
+prompt_template = "prompt.md"
+
+[scoring]
+aggregation = "weighted-mean"
+
+[[criterion]]
+id = "abstract_design__abstract_redistribution"
+name = "abstract_design__abstract_redistribution"
+type = "rubric"
+weight = 5
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/abstract.md. Explain social information as feedback about others' participation that can reinforce popularity and skew participation, and identify the UK petition homepage redesign as a natural experiment testing that distributional hypothesis, not a randomized individual trial.\nRetained public evidence:\np003: Increasing the ease with which citizens can find the most popular petitions should lead to even more extreme values with a smaller number of petitions capturing an even larger proportion of signatures to all petitions.\np017: This date-range creates a natural experiment on the platform\n\nAssess ONLY /app/out/abstract.md. Contrast no increase in platform-wide daily signatures with increased concentration favoring popular petitions at the expense of less popular ones; do not substitute increased cumulative totals for increased daily participation.\nRetained public evidence:\nFig 2: Contrary to H1, the number of signatures per day did not increase after the introduction of the trending information.\np026: Presumably the trending petitions captured more signatures at the expense of non-trending petitions, but the Gini coefficient cannot measure this directly."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "abstract"
+reference_origin = "withheld_original_passage"
+gate_group = "abstract_complete"
+gate_group_weight = 15
+
+[[criterion]]
+id = "abstract_rank_implication"
+name = "abstract_rank_implication"
+type = "rubric"
+weight = 5
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/abstract.md. Report rank-dependent signature differences and connect design-mediated popularity feedback to possible instability in political mobilization. Treat instability as an interpretation, not independently measured market volatility.\nRetained public evidence:\np029: Fig 6 compares the number of signatures each petition receives above its 18-hour mean for adjacent positions.\np007: leading popular songs to become more popular and unpopular ones less so"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "abstract"
+reference_origin = "withheld_original_passage"
+gate_group = "abstract_complete"
+gate_group_weight = 15
+
+[[criterion]]
+id = "abstract_browsers"
+name = "abstract_browsers"
+type = "rubric"
+weight = 5
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/abstract.md. Infer that some visitors seek a petition rather than arriving committed to a particular issue, making their choices especially open to homepage social cues; present this as suggested behavior, not measured intentions of every visitor. The original abstract states that visitors have not decided their issues in advance and calls them particularly susceptible. These two statements together fully convey the required inference. An explicit comparison sentence naming issue-committed or specific-petition arrivals is NOT required; that comparative detail belongs to other body evidence, not this selected abstract. Do not subtract credit solely because that extra comparison is absent.\nRetained public evidence:\np037: About 44 per cent of the visits starting at the homepage originated from Google and 30 per cent of them were direct visits"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "abstract"
+reference_origin = "withheld_original_passage"
+gate_group = "abstract_complete"
+gate_group_weight = 15
+
+[[criterion]]
+id = "results_aggregate"
+name = "results_aggregate"
+type = "rubric"
+weight = 12
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/results.md. Interpret Fig 2 as a piecewise linear fit to cumulative signatures with a late-March break approximately coinciding with redesign and a lower subsequent daily slope, rejecting H1's predicted daily increase. Approximate graphical magnitudes are acceptable; exact slopes, standard errors and unavailable alternative-window runs are not required.\nRetained public evidence:\nFig 2: A piecewise linear function achieves the best fit with a break point at 26 March 2012 (vertical dashed line), which aligns approximately with the introduction of the trending information on the homepage.\nFig 2: Contrary to H1, the number of signatures per day did not increase after the introduction of the trending information."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "results"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 35
+
+[[criterion]]
+id = "results_inequality"
+name = "results_inequality"
+type = "rubric"
+weight = 12
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/results.md. Interpret weekly Gini measurements and before/after period summaries as increased inequality across petitions, approximately 0.85 to 0.92 (dimensionless), not a rise in total signatures. Exact p-value and test name are optional; Gini alone does not identify which petitions gained.\nRetained public evidence:\nFig 4: The effect of a change in design on the Gini coefficient.\np039: g0 = 0.85\np040: the amount of change in the Gini coefficient that we observed in the signature data (0.07)\np026: the Gini coefficient cannot measure this directly"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "results"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 35
+
+[[criterion]]
+id = "results_adjusted_positions"
+name = "results_adjusted_positions"
+type = "rubric"
+weight = 11
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/results.md. Interpret adjusted adjacent-rank effects as above-baseline signatures rather than raw signature counts: position 1 exceeds position 2 strongly, and position 3 exceeds 4 more modestly, while most remaining adjacent contrasts are not distinguishable from zero. The exact prior-18-hour baseline construction is public method context but not in this selected result paragraph, so explicit reconstruction of the 18-hour subtraction is not required. Equivalent adjusted/above-mean wording qualifies. Accept faithful original rank summary or an evidence-based observation about the borderline 10-to-9 interval.\nRetained public evidence:\np029: first subtracts from each petition its mean number of signatures for the 18 hours prior to trending in order to control for the individual variation of petitions\nFig 6: Comparisons of difference from 18-hour means in adjacent positions.\np027: we only observe trending petitions once an hour while the list is updated continuously in real time"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "results"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 35
+
+[[criterion]]
+id = "closing_design_inference"
+name = "closing_design_inference"
+type = "rubric"
+weight = 9
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/conclusion.md. Synthesize the UK redesign natural experiment as evidence that presentation of others' participation can shape political choices among exposed users, rather than simply reflecting fixed issue preferences. Preserve the distinction between design evidence and universal or randomized causal proof.\nRetained public evidence:\np017: allowing us to examine behaviour before and after the change in a regression discontinuity design\np040: the effects of the local treatment is very strong"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_1"
+gate_group_weight = 17
+
+[[criterion]]
+id = "closing_turbulence"
+name = "closing_turbulence"
+type = "rubric"
+weight = 8
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/conclusion.md. Reason that trending cues amplify popular petitions beyond baseline popularity while diverting scarce attention from less popular petitions, suggesting turbulence in political mobilization analogous to popularity feedback in cultural markets. Do not require specific song-study protocols or claim turbulence was directly measured.\nRetained public evidence:\np026: Presumably the trending petitions captured more signatures at the expense of non-trending petitions\np029: The petition in position one is in that position precisely because it is receiving more signatures than the petition in position 2.\np007: leading popular songs to become more popular and unpopular ones less so"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_1"
+gate_group_weight = 17
+
+[[criterion]]
+id = "closing_low_cost_reasoning"
+name = "closing_low_cost_reasoning"
+type = "rubric"
+weight = 9
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/conclusion.md. Explain why low-cost digital micro-contributions make social-information cues relatively more influential and potentially more prevalent than for larger, resource-intensive offline participation decisions; this is a theoretical expectation, not a directly estimated online/offline effect size.\nRetained public evidence:\np008: As the costs of participation fall, the cost-benefit analysis facing someone deciding whether to participate changes\np008: social information is likely to be proportionately more important an influence when deciding whether to make such a micro-donation, as other influences diminish"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_2"
+gate_group_weight = 17
+
+[[criterion]]
+id = "closing_tiny_acts_significance"
+name = "closing_tiny_acts_significance"
+type = "rubric"
+weight = 8
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/conclusion.md. Explain that low-resource petition signing can include participants not strongly motivated by traditional political interest, making the mechanisms shaping tiny acts important for civic mobilization. Exact demographic examples and later escalation to substantial contributions are optional because surviving evidence does not establish them. Do not claim that this study measured demographic recruitment or proved escalation.\nRetained public evidence:\np008: skilled Internet users do not need to be motivated or interested in politics in order to participate online\np008: they facilitate ‘micro-donations’ of time, effort and money towards political causes"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_2"
+gate_group_weight = 17
+
+[[criterion]]
+id = "closing_generalized_engagement"
+name = "closing_generalized_engagement"
+type = "rubric"
+weight = 16
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/conclusion.md. Distinguish inferred generalized civic browsing from arriving via a particular petition or issue, explaining why the former group's selection is more open to platform cues. Traffic routes support the interpretation but do not establish intentions or susceptibility for every homepage visitor.\nRetained public evidence:\np037: Overall, about 3.5 per cent of all the visits to the website start at the homepage displaying the trending petitions information.\np037: About 44 per cent of the visits starting at the homepage originated from Google and 30 per cent of them were direct visits"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_3"
+gate_group_weight = 16
+

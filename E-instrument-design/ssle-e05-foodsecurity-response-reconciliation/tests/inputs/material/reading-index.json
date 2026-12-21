@@ -1,0 +1,798 @@
+[
+  {
+    "file": "nh_interviewer.pdf",
+    "page_count": 568,
+    "method": "Verbatim PDF text keyword location, not authoritative module boundaries or an answer. Read surrounding pages and actual question IDs.",
+    "hits": [
+      {
+        "pdf_page": 13,
+        "matched_terms": [
+          "children",
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 14,
+        "matched_terms": [
+          "children",
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 19,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 25,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 28,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 36,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 57,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 59,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 60,
+        "matched_terms": [
+          "skip"
+        ]
+      },
+      {
+        "pdf_page": 64,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 69,
+        "matched_terms": [
+          "skip"
+        ]
+      },
+      {
+        "pdf_page": 70,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 72,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 93,
+        "matched_terms": [
+          "skip"
+        ]
+      },
+      {
+        "pdf_page": 100,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 109,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 120,
+        "matched_terms": [
+          "children",
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 132,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 137,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 146,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 152,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 153,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 154,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 164,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 183,
+        "matched_terms": [
+          "skip"
+        ]
+      },
+      {
+        "pdf_page": 207,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 208,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 216,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 217,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 218,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 224,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 225,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 228,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 252,
+        "matched_terms": [
+          "food",
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 254,
+        "matched_terms": [
+          "food",
+          "children",
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 255,
+        "matched_terms": [
+          "children",
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 258,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 259,
+        "matched_terms": [
+          "food",
+          "children",
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 260,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 282,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 310,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 312,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 333,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 334,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 335,
+        "matched_terms": [
+          "children",
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 347,
+        "matched_terms": [
+          "skip"
+        ]
+      },
+      {
+        "pdf_page": 348,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 349,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 352,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 353,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 372,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 375,
+        "matched_terms": [
+          "skip"
+        ]
+      },
+      {
+        "pdf_page": 376,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 402,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 404,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 406,
+        "matched_terms": [
+          "skip"
+        ]
+      },
+      {
+        "pdf_page": 411,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 413,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 414,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 415,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 419,
+        "matched_terms": [
+          "skip"
+        ]
+      },
+      {
+        "pdf_page": 434,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 437,
+        "matched_terms": [
+          "food",
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 438,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 439,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 440,
+        "matched_terms": [
+          "food",
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 441,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 442,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 447,
+        "matched_terms": [
+          "skip"
+        ]
+      },
+      {
+        "pdf_page": 460,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 466,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 472,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 476,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 478,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 497,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 498,
+        "matched_terms": [
+          "food",
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 506,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 507,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 526,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 528,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 529,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 530,
+        "matched_terms": [
+          "food",
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 531,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 532,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 533,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 535,
+        "matched_terms": [
+          "food",
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 536,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 537,
+        "matched_terms": [
+          "food",
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 538,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 539,
+        "matched_terms": [
+          "food",
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 544,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 545,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 546,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 547,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 548,
+        "matched_terms": [
+          "children",
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 549,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 550,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 556,
+        "matched_terms": [
+          "food",
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 557,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 561,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 564,
+        "matched_terms": [
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 565,
+        "matched_terms": [
+          "children",
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 566,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 568,
+        "matched_terms": [
+          "food",
+          "children"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "nhq_food.pdf",
+    "page_count": 21,
+    "method": "Verbatim PDF text keyword location, not authoritative module boundaries or an answer. Read surrounding pages and actual question IDs.",
+    "hits": [
+      {
+        "pdf_page": 1,
+        "matched_terms": [
+          "food",
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 2,
+        "matched_terms": [
+          "food",
+          "skip",
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 3,
+        "matched_terms": [
+          "food",
+          "children",
+          "adult"
+        ]
+      },
+      {
+        "pdf_page": 4,
+        "matched_terms": [
+          "food",
+          "children",
+          "skip"
+        ]
+      },
+      {
+        "pdf_page": 5,
+        "matched_terms": [
+          "food",
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 6,
+        "matched_terms": [
+          "food",
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 7,
+        "matched_terms": [
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 8,
+        "matched_terms": [
+          "food",
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 9,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 10,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 11,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 12,
+        "matched_terms": [
+          "skip"
+        ]
+      },
+      {
+        "pdf_page": 13,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 14,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 15,
+        "matched_terms": [
+          "food",
+          "children"
+        ]
+      },
+      {
+        "pdf_page": 16,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 17,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 18,
+        "matched_terms": [
+          "skip"
+        ]
+      },
+      {
+        "pdf_page": 19,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 20,
+        "matched_terms": [
+          "food"
+        ]
+      },
+      {
+        "pdf_page": 21,
+        "matched_terms": [
+          "food"
+        ]
+      }
+    ]
+  }
+]

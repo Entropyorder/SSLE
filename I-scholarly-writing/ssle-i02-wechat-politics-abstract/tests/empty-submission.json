@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "artifacts": [
+    "/app/out/abstract.md",
+    "/app/out/results.md",
+    "/app/out/discussion.md"
+  ],
+  "rubric_sha256": "44972f5cdfe68019f48c41989c75ff0e7e46893684cf2802175fd82bba20df94"
+}

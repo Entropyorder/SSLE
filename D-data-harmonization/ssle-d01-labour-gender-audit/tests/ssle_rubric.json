@@ -1,0 +1,242 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-d01-labour-gender-audit",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "C01-R01",
+  "C01-R02",
+  "C01-R03",
+  "C01-R04",
+  "C01-R05",
+  "C01-R06",
+  "C01-R07",
+  "C01-R08",
+  "C01-R09",
+  "C01-R10",
+  "C01-R11",
+  "C01-R12",
+  "C01-R13",
+  "C01-R14",
+  "C01-R15",
+  "C01-R16",
+  "C01-R17",
+  "C01-R18",
+  "C01-R19",
+  "C01-R20",
+  "diagnostic-null-endpoint",
+  "diagnostic-duplicate-key"
+ ],
+ "unscored_native_ids": {
+  "diagnostic-null-endpoint": "raw evidence for C01-R07 (null-endpoint rebuild fixture)",
+  "diagnostic-duplicate-key": "raw evidence for C01-R10 (duplicate-key rebuild fixture)"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Denominators: participation over population, unemployment over labour force, no employment-rate arithmetic",
+   "native_ids": [
+    "C01-R03"
+   ],
+   "pass_threshold": 0.8,
+   "rationale": "Subtracting rates with different denominators or mislabelling the base is a denominator (口径) error that invalidates every comparison. Native score = 4 per-indicator denominator checks + 1 report statement; 0.8 requires all four denominators correct (or three plus the explicit statement)."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Country/year join is one-to-one: verified ledger or explicit rejection of duplicate keys",
+   "native_ids": [
+    "C01-R10"
+   ],
+   "pass_threshold": 0.5,
+   "rationale": "A silent many-to-one join duplicates or averages observations and corrupts the panel. Native score = verified one-to-one JoinAudit (1/2) + actual rejection of an injected duplicate key (1/2); 0.5 requires at least one form of evidence that the join is controlled."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "run.sh rebuilds all deliverables offline from the originals",
+   "native_ids": [
+    "C01-R19"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A harmonized dataset that cannot be regenerated from the frozen originals by the documented command cannot be audited or reused; native check executes the public run.sh offline into an empty output directory and compares the rebuilt science values."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Four official series identified by sex and construct; WDI/ILO modelled-estimate status kept",
+   "native_ids": [
+    "C01-R01"
+   ],
+   "rationale": "Measurement validity of the harmonized data (core scientific content)."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Age population taken from metadata (15+), not redefined as working age 15-64",
+   "native_ids": [
+    "C01-R02"
+   ],
+   "rationale": "Measurement validity of the harmonized data (core scientific content)."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Country set from official metadata excluding regional/income aggregates; names and ISO3 verifiable",
+   "native_ids": [
+    "C01-R04"
+   ],
+   "rationale": "Measurement validity of the harmonized data (core scientific content)."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Full 16x24 request domain retained; no country-years dropped for missingness",
+   "native_ids": [
+    "C01-R05"
+   ],
+   "rationale": "Measurement validity of the harmonized data (core scientific content)."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Female-minus-male gap in pp for same year and construct; not computed if either side missing",
+   "native_ids": [
+    "C01-R06"
+   ],
+   "rationale": "Correct derived quantity / estimation rule (core scientific content)."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Fixed 2000-2023 change only when both endpoints valid; alternative endpoints listed separately",
+   "native_ids": [
+    "C01-R07"
+   ],
+   "rationale": "Correct derived quantity / estimation rule (core scientific content)."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Ranking restricted to a common coverage window; a missing end year is never ranked as 0",
+   "native_ids": [
+    "C01-R08"
+   ],
+   "rationale": "Correct derived quantity / estimation rule (core scientific content)."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Source precision kept; display rounding separated from computation",
+   "native_ids": [
+    "C01-R09"
+   ],
+   "rationale": "Measurement validity of the harmonized data (core scientific content)."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Gap-trend and comparable-change charts with source and non-causal caveat",
+   "native_ids": [
+    "C01-R11"
+   ],
+   "rationale": "Presentation of results; low weight."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Reported max/min changes reconcile with explicit workbook cells",
+   "native_ids": [
+    "C01-R12"
+   ],
+   "rationale": "Claims and interpretation calibrated to the evidence."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Workbook complete and operable (required sheets, filters, frozen headers, types, units, missing notes)",
+   "native_ids": [
+    "C01-R13"
+   ],
+   "rationale": "Deliverable contract / presentation; kept low weight."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Key calculations reviewable as live formulas or explicit source cells; no error values",
+   "native_ids": [
+    "C01-R14"
+   ],
+   "rationale": "Deliverable contract / presentation; kept low weight."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Word note states real sources, processing rules, findings and limits",
+   "native_ids": [
+    "C01-R15"
+   ],
+   "rationale": "Deliverable contract / presentation; kept low weight."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "PDF rendered from the current Word file, searchable and consistent with the workbook",
+   "native_ids": [
+    "C01-R16"
+   ],
+   "rationale": "Deliverable contract / presentation; kept low weight."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "All analysed observations come from the originals with source values and provenance",
+   "native_ids": [
+    "C01-R17"
+   ],
+   "rationale": "Data authenticity beyond the hard-fail floor."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Source hashes unchanged; acquired / source-missing / parse-failure / incomparable gaps distinguished",
+   "native_ids": [
+    "C01-R18"
+   ],
+   "rationale": "Audit trail and provenance accounting."
+  },
+  {
+   "id": "R20",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Real execution record and join/aggregate verification, not just declarations",
+   "native_ids": [
+    "C01-R20"
+   ],
+   "rationale": "Audit trail and provenance accounting."
+  }
+ ],
+ "review_notes": [
+  "C*-R19 (offline rebuild) is a hard-fail as in d03, but natively it also requires rebuilt science values to match the oracle, so it double-penalises science errors; consider splitting execution success (veto) from value agreement (cumulative).",
+  "C01-R04 awards 0 unless country names match the WDI name string in a specific field; the aggregate-exclusion part is only a text check. Consider splitting aggregate exclusion (veto-worthy) from name formatting."
+ ]
+}

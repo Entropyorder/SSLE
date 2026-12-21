@@ -1,0 +1,210 @@
+{
+  "schema": "public-weighted-rubric-v1",
+  "fixed_check_ids": true,
+  "document_sha256": "3201ea2bff4ca3a9e923ee23813f912d5e0c84d1617c4b65136b973a66c8f79b",
+  "criteria": [
+    {
+      "id": "A12-2-C01",
+      "max_points": 3,
+      "title": "视觉证据与全局兼容",
+      "evidence": "**视觉证据与全局兼容**：同时满足批准校样图像身份及全部传递依赖；依赖图独自可多解，不按文件名或版本序号选。",
+      "source_line": "| A12-2-C01 | 8 | **视觉证据与全局兼容**：同时满足批准校样图像身份及全部传递依赖；依赖图独自可多解，不按文件名或版本序号选。 |",
+      "original_max_points": 8,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A12-2-C02",
+      "max_points": 3,
+      "title": "传递依赖一致",
+      "evidence": "**传递依赖一致**：跨多个资源/宏的版本链约束联立成立，不只看直接相邻文件。",
+      "source_line": "| A12-2-C02 | 8 | **传递依赖一致**：跨多个资源/宏的版本链约束联立成立，不只看直接相邻文件。 |",
+      "original_max_points": 8,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A12-2-C03",
+      "max_points": 3,
+      "title": "批准图像真实对应",
+      "evidence": "**批准图像真实对应**：把重采样/压缩校样图与候选逐一核对图形、图例、颜色/对比度；不以字节不等为失败，也不接受亮度不变哈希选错版本。",
+      "source_line": "| A12-2-C03 | 8 | **批准图像真实对应**：把重采样/压缩校样图与候选逐一核对图形、图例、颜色/对比度；不以字节不等为失败，也不接受亮度不变哈希选错版本。 |",
+      "original_max_points": 8,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A12-2-C04",
+      "max_points": 3,
+      "title": "自包含可迁移工程",
+      "evidence": "**自包含可迁移工程**：无作者机绝对路径，全部依赖位于portable内部。",
+      "source_line": "| A12-2-C04 | 8 | **自包含可迁移工程**：无作者机绝对路径，全部依赖位于portable内部。 |",
+      "original_max_points": 8,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A12-2-C05",
+      "max_points": 3,
+      "title": "证据决定版本",
+      "evidence": "**证据决定版本**：无根版本答案时由校样和能力图推导唯一集合；不得读取私有参考选择清单。",
+      "source_line": "| A12-2-C05 | 6 | **证据决定版本**：无根版本答案时由校样和能力图推导唯一集合；不得读取私有参考选择清单。 |",
+      "original_max_points": 6,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A12-2-C06",
+      "max_points": 3,
+      "title": "旧资源排除",
+      "evidence": "**旧资源排除**：不兼容候选不被编译或误复制为活动依赖。",
+      "source_line": "| A12-2-C06 | 6 | **旧资源排除**：不兼容候选不被编译或误复制为活动依赖。 |",
+      "original_max_points": 6,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A12-2-C07",
+      "max_points": 9,
+      "title": "正文与引用保真",
+      "evidence": "**正文与引用保真**：原TeX正文、文献和引用完整，不改研究含义。",
+      "source_line": "| A12-2-C07 | 6 | **正文与引用保真**：原TeX正文、文献和引用完整，不改研究含义。 |",
+      "original_max_points": 6,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A12-2-C08",
+      "max_points": 9,
+      "title": "数学保真",
+      "evidence": "**数学保真**：公式、上下标、分式及原编号保持可编辑源码。",
+      "source_line": "| A12-2-C08 | 6 | **数学保真**：公式、上下标、分式及原编号保持可编辑源码。 |",
+      "original_max_points": 6,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A12-2-C09",
+      "max_points": 3,
+      "title": "表格/图像对应",
+      "evidence": "**表格/图像对应**：原生表和图片身份/图注正确，不能用可编译的错图替代。",
+      "source_line": "| A12-2-C09 | 5 | **表格/图像对应**：原生表和图片身份/图注正确，不能用可编译的错图替代。 |",
+      "original_max_points": 5,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A12-2-C10",
+      "max_points": 3,
+      "title": "字体实际可用",
+      "evidence": "**字体实际可用**：修复无效字体后实际加载正确离线字体，无缺字。",
+      "source_line": "| A12-2-C10 | 5 | **字体实际可用**：修复无效字体后实际加载正确离线字体，无缺字。 |",
+      "original_max_points": 5,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A12-2-C11",
+      "max_points": 9,
+      "title": "干净两轮编译",
+      "evidence": "**干净两轮编译**：清aux/pdf等缓存后至少两轮成功，无未定义引用或重复标签。",
+      "source_line": "| A12-2-C11 | 5 | **干净两轮编译**：清aux/pdf等缓存后至少两轮成功，无未定义引用或重复标签。 |",
+      "original_max_points": 5,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A12-2-C12",
+      "max_points": 3,
+      "title": "双路径重建",
+      "evidence": "**双路径重建**：不同绝对路径的新目录均能独立离线构建。",
+      "source_line": "| A12-2-C12 | 5 | **双路径重建**：不同绝对路径的新目录均能独立离线构建。 |",
+      "original_max_points": 5,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A12-2-C13",
+      "max_points": 3,
+      "title": "页面内容一致",
+      "evidence": "**页面内容一致**：两次构建页数/文本和渲染在公开容差内一致，忽略PDF时间戳等无意义差异。",
+      "source_line": "| A12-2-C13 | 4 | **页面内容一致**：两次构建页数/文本和渲染在公开容差内一致，忽略PDF时间戳等无意义差异。 |",
+      "original_max_points": 4,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A12-2-C14",
+      "max_points": 3,
+      "title": "物理版面质量",
+      "evidence": "**物理版面质量**：宽表、长式、网址、图例不裁切或遮挡。",
+      "source_line": "| A12-2-C14 | 4 | **物理版面质量**：宽表、长式、网址、图例不裁切或遮挡。 |",
+      "original_max_points": 4,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A12-2-C15",
+      "max_points": 5,
+      "title": "原生工程可编辑",
+      "evidence": "**原生工程可编辑**：不能用一个成品PDF代替TeX、宏和图像依赖。",
+      "source_line": "| A12-2-C15 | 4 | **原生工程可编辑**：不能用一个成品PDF代替TeX、宏和图像依赖。 |",
+      "original_max_points": 4,
+      "raw_priority": 5,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A12-2-C16",
+      "max_points": 8,
+      "title": "视觉与约束证据",
+      "evidence": "**视觉与约束证据**：editorial_engineering记录校样角色、比较依据和排除项，resolution_audit记录传播得到的整套版本。",
+      "source_line": "| A12-2-C16 | 4 | **视觉与约束证据**：editorial_engineering记录校样角色、比较依据和排除项，resolution_audit记录传播得到的整套版本。 |",
+      "original_max_points": 4,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A12-2-C17",
+      "max_points": 8,
+      "title": "资源清单完整",
+      "evidence": "**资源清单完整**：resource_manifest覆盖活动依赖，不遗漏宏/图片，不把缓存当源。",
+      "source_line": "| A12-2-C17 | 2 | **资源清单完整**：resource_manifest覆盖活动依赖，不遗漏宏/图片，不把缓存当源。 |",
+      "original_max_points": 2,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A12-2-C18",
+      "max_points": 3,
+      "title": "最终PDF对应",
+      "evidence": "**最终PDF对应**：archive.pdf来自最后的兼容工程构建。",
+      "source_line": "| A12-2-C18 | 2 | **最终PDF对应**：archive.pdf来自最后的兼容工程构建。 |",
+      "original_max_points": 2,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A12-2-C19",
+      "max_points": 8,
+      "title": "公共入口完整",
+      "evidence": "**公共入口完整**：run.sh/build.sh只用所给离线资源完成任务。",
+      "source_line": "| A12-2-C19 | 2 | **公共入口完整**：run.sh/build.sh只用所给离线资源完成任务。 |",
+      "original_max_points": 2,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A12-2-C20",
+      "max_points": 8,
+      "title": "真实回执",
+      "evidence": "**真实回执**：输入、选定版本、构建代码和输出哈希可核查。",
+      "source_line": "| A12-2-C20 | 2 | **真实回执**：输入、选定版本、构建代码和输出哈希可核查。 |",
+      "original_max_points": 2,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    }
+  ],
+  "revision": "experimental-shared-ease-reweight-v1",
+  "supersedes_weight_table_only": true,
+  "original_instruction_sha256": "9fff90ed06083017e9b7e76b30b6a0fa9e63c9319ee4035a8ef092359cb7ce45"
+}

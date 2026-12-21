@@ -1,0 +1,129 @@
+{
+  "assessment_values": [
+    "supported",
+    "not-established"
+  ],
+  "meaning": "Assess what the specified retrieved passages establish, not whether a proposition might be true under some other unexamined source. not-established includes contradicted, unidentified, or requiring additional assumptions.",
+  "items": [
+    {
+      "id": "R07-A1",
+      "item_id": "R07",
+      "proposition": "The Framingham happiness study randomly assigned happiness to network members.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.bmj.com/content/bmj/337/bmj.a2338.full.pdf",
+          "physical_page": 1
+        },
+        {
+          "source_url": "https://www.bmj.com/content/bmj/337/bmj.a2338.full.pdf",
+          "physical_page": 2
+        }
+      ]
+    },
+    {
+      "id": "R07-A2",
+      "item_id": "R07",
+      "proposition": "The three-degree association establishes a causal effect that transports to all individuals.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.bmj.com/content/bmj/337/bmj.a2338.full.pdf",
+          "physical_page": 1
+        },
+        {
+          "source_url": "https://www.bmj.com/content/bmj/337/bmj.a2338.full.pdf",
+          "physical_page": 2
+        }
+      ]
+    },
+    {
+      "id": "R09-A1",
+      "item_id": "R09",
+      "proposition": "A cluster visible in a plotted network alone distinguishes contagion from homophily and shared context.",
+      "source_ranges": [
+        {
+          "source_url": "https://humannaturelab.net/sites/default/files/pdf/paper/097-Social-Network-Visualizations-in-Epidemiology1.pdf",
+          "physical_page": 3
+        },
+        {
+          "source_url": "https://humannaturelab.net/sites/default/files/pdf/paper/097-Social-Network-Visualizations-in-Epidemiology1.pdf",
+          "physical_page": 4
+        }
+      ]
+    },
+    {
+      "id": "R09-A2",
+      "item_id": "R09",
+      "proposition": "The review discusses homophily, induction and confounding as possible sources of network clustering.",
+      "source_ranges": [
+        {
+          "source_url": "https://humannaturelab.net/sites/default/files/pdf/paper/097-Social-Network-Visualizations-in-Epidemiology1.pdf",
+          "physical_page": 3
+        },
+        {
+          "source_url": "https://humannaturelab.net/sites/default/files/pdf/paper/097-Social-Network-Visualizations-in-Epidemiology1.pdf",
+          "physical_page": 4
+        }
+      ]
+    },
+    {
+      "id": "R15-A1",
+      "item_id": "R15",
+      "proposition": "Aral and Walker randomized influence-mediating messages in the studied Facebook application.",
+      "source_ranges": [
+        {
+          "source_url": "https://static1.squarespace.com/static/5e680023bf798b61525c7831/t/5ed0fc2daa179d0d0a3bf5ed/1590754350409/identifying-influential-and-susceptible-members-of-social-networks.pdf",
+          "physical_page": 1
+        },
+        {
+          "source_url": "https://static1.squarespace.com/static/5e680023bf798b61525c7831/t/5ed0fc2daa179d0d0a3bf5ed/1590754350409/identifying-influential-and-susceptible-members-of-social-networks.pdf",
+          "physical_page": 2
+        }
+      ]
+    },
+    {
+      "id": "R15-A2",
+      "item_id": "R15",
+      "proposition": "The experiment directly establishes emotional contagion for every online behaviour.",
+      "source_ranges": [
+        {
+          "source_url": "https://static1.squarespace.com/static/5e680023bf798b61525c7831/t/5ed0fc2daa179d0d0a3bf5ed/1590754350409/identifying-influential-and-susceptible-members-of-social-networks.pdf",
+          "physical_page": 1
+        },
+        {
+          "source_url": "https://static1.squarespace.com/static/5e680023bf798b61525c7831/t/5ed0fc2daa179d0d0a3bf5ed/1590754350409/identifying-influential-and-susceptible-members-of-social-networks.pdf",
+          "physical_page": 2
+        }
+      ]
+    },
+    {
+      "id": "R18-A1",
+      "item_id": "R18",
+      "proposition": "The IV article identifies the unrestricted population average treatment effect without monotonicity or compliance restrictions.",
+      "source_ranges": [
+        {
+          "source_url": "https://users.nber.org/~rdehejia/%21%40%24AEM/Topic%2004%20IV/readings/angrist_imbens_rubin_JASA_1996.pdf",
+          "physical_page": 2
+        },
+        {
+          "source_url": "https://users.nber.org/~rdehejia/%21%40%24AEM/Topic%2004%20IV/readings/angrist_imbens_rubin_JASA_1996.pdf",
+          "physical_page": 3
+        }
+      ]
+    },
+    {
+      "id": "R18-A2",
+      "item_id": "R18",
+      "proposition": "Under the stated assumptions, the causal interpretation concerns the compliers rather than an unrestricted population ATE.",
+      "source_ranges": [
+        {
+          "source_url": "https://users.nber.org/~rdehejia/%21%40%24AEM/Topic%2004%20IV/readings/angrist_imbens_rubin_JASA_1996.pdf",
+          "physical_page": 2
+        },
+        {
+          "source_url": "https://users.nber.org/~rdehejia/%21%40%24AEM/Topic%2004%20IV/readings/angrist_imbens_rubin_JASA_1996.pdf",
+          "physical_page": 3
+        }
+      ]
+    }
+  ]
+}

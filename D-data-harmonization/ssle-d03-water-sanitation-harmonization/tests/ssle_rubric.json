@@ -1,0 +1,243 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-d03-water-sanitation-harmonization",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "C04-R01",
+  "C04-R02",
+  "C04-R03",
+  "C04-R04",
+  "C04-R05",
+  "C04-R06",
+  "C04-R07",
+  "C04-R08",
+  "C04-R09",
+  "C04-R10",
+  "C04-R11",
+  "C04-R12",
+  "C04-R13",
+  "C04-R14",
+  "C04-R15",
+  "C04-R16",
+  "C04-R17",
+  "C04-R18",
+  "C04-R19",
+  "C04-R20",
+  "invalid-artifact-diagnostic",
+  "normal-rebuild-diagnostic",
+  "boundary-rebuild-diagnostic"
+ ],
+ "unscored_native_ids": {
+  "invalid-artifact-diagnostic": "verifier self-test (validators reject absent/non-numeric data)",
+  "normal-rebuild-diagnostic": "raw evidence for C04-R19",
+  "boundary-rebuild-diagnostic": "raw evidence for C04-R19"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "data_hallucination",
+   "title": "Missing safely-managed values are neither coded as zero nor substituted by basic service",
+   "native_ids": [
+    "C04-R04"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Coding unobserved coverage as 0% or imputing it from another indicator fabricates observations; the panel and every gap derived from it become unusable."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Country-year domain joined one-to-one with population; regional aggregates excluded",
+   "native_ids": [
+    "C04-R06"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Treating aggregates as countries or mis-joining population changes the unit of analysis and every headcount; this is a wrong-population (口径) error."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "run.sh rebuilds all deliverables offline from the originals",
+   "native_ids": [
+    "C04-R19"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A harmonized panel that cannot be regenerated from the frozen sources cannot be audited or reused."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Service-ladder definitions and total-population denominators extracted from official metadata",
+   "native_ids": [
+    "C04-R01"
+   ],
+   "rationale": "Measurement foundation: every later number depends on the right technical definition."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Constructs kept distinct (basic sanitation is not basic water; safely managed is not a synonym)",
+   "native_ids": [
+    "C04-R02"
+   ],
+   "rationale": "Conceptual validity of the comparison."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Ladder invariant checked on every eligible pair; anomalies kept and reported",
+   "native_ids": [
+    "C04-R03"
+   ],
+   "rationale": "Core data-quality audit that a harmonization study must perform."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Coverage-gap headcounts use the matching country-year population and are labelled derived",
+   "native_ids": [
+    "C04-R05"
+   ],
+   "rationale": "Central derived quantity of the brief."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Fixed comparison years shown separately with transparent gaps",
+   "native_ids": [
+    "C04-R07"
+   ],
+   "rationale": "Required comparison design."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Common-coverage subset separated from each indicator's own valid set",
+   "native_ids": [
+    "C04-R08"
+   ],
+   "rationale": "Prevents silently changing denominators across indicators."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Percentage points and percent change not conflated",
+   "native_ids": [
+    "C04-R09"
+   ],
+   "rationale": "Correct reporting of change."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "No causal claim about sanitation investment and health",
+   "native_ids": [
+    "C04-R10"
+   ],
+   "rationale": "Claim calibration."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Each derived gap traceable to raw value, formula and unit in the workbook",
+   "native_ids": [
+    "C04-R11"
+   ],
+   "rationale": "Auditability of derived numbers."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Brief reports at least three real gaps/anomalies without invented values",
+   "native_ids": [
+    "C04-R12"
+   ],
+   "rationale": "Findings grounded in the data."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Workbook complete and operable",
+   "native_ids": [
+    "C04-R13"
+   ],
+   "rationale": "Deliverable contract."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Key calculations reviewable as live formulas or explicit source cells",
+   "native_ids": [
+    "C04-R14"
+   ],
+   "rationale": "Deliverable auditability."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Word note states sources, rules, findings and limits",
+   "native_ids": [
+    "C04-R15"
+   ],
+   "rationale": "Deliverable contract."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "PDF rendered from the current Word file and consistent with the workbook",
+   "native_ids": [
+    "C04-R16"
+   ],
+   "rationale": "Presentation fidelity."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "All analysed observations come from the originals with source values and provenance",
+   "native_ids": [
+    "C04-R17"
+   ],
+   "rationale": "Data authenticity beyond the missing-value floor."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Source hashes unchanged; four gap types distinguished",
+   "native_ids": [
+    "C04-R18"
+   ],
+   "rationale": "Provenance accounting."
+  },
+  {
+   "id": "R20",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Real execution record and join/aggregate verification, not just declarations",
+   "native_ids": [
+    "C04-R20"
+   ],
+   "rationale": "Audit evidence."
+  }
+ ],
+ "review_notes": [
+  "C04-R06 is evaluated as 'global all required objects' over four sub-conditions; consider splitting the aggregate-exclusion condition (hard-fail) from key uniqueness (cumulative)."
+ ]
+}

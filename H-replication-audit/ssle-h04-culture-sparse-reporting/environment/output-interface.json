@@ -1,0 +1,128 @@
+{
+  "changes.csv": {
+    "columns": [
+      "country",
+      "date",
+      "source_row",
+      "operation",
+      "script_lines",
+      "literal_value",
+      "keyed_value",
+      "reason"
+    ]
+  },
+  "country.csv": {
+    "columns": [
+      "branch",
+      "country",
+      "GDP_ID",
+      "coefficient_country",
+      "merge_status",
+      "slope",
+      "eff_tight",
+      "gdp",
+      "gini",
+      "median_age",
+      "efficiency",
+      "tightness",
+      "included",
+      "exclusion_reason"
+    ]
+  },
+  "daily.csv": {
+    "columns": [
+      "branch",
+      "true_country",
+      "encoded_id",
+      "date",
+      "source_row",
+      "inserted",
+      "original_cases",
+      "total_covid_per_million",
+      "original_gdp",
+      "gdp",
+      "GDP_ID",
+      "threshold_eligible",
+      "time",
+      "selected",
+      "log_outcome"
+    ]
+  },
+  "growth.csv": {
+    "columns": [
+      "branch",
+      "country",
+      "encoded_id",
+      "dummy_sequence",
+      "first_date",
+      "last_date",
+      "selected_count",
+      "n",
+      "intercept",
+      "slope",
+      "slope_SE",
+      "residual_df",
+      "RSS",
+      "R2",
+      "status"
+    ]
+  },
+  "regression.csv": {
+    "columns": [
+      "branch",
+      "term",
+      "estimate",
+      "SE",
+      "t",
+      "df",
+      "p",
+      "CI_lower",
+      "CI_upper"
+    ],
+    "identifiers": {
+      "term": [
+        "eff_tight",
+        "efficiency",
+        "gdp",
+        "gini",
+        "intercept",
+        "median_age",
+        "tightness"
+      ]
+    }
+  },
+  "reporting_l1.json": [
+    {
+      "branch": "literal | keyed",
+      "sign": "-1 | +1",
+      "countries": [
+        "str"
+      ],
+      "slope_delta": [
+        "float"
+      ],
+      "cost": [
+        "positivefloat"
+      ],
+      "subgradient": [
+        "float"
+      ],
+      "dual": "nonnegativefloat",
+      "absolute_error": "nonnegativefloat",
+      "primal": "float",
+      "beta": "float",
+      "SE": "float",
+      "t": "float",
+      "critical": "float",
+      "witness": [
+        {
+          "country": "str",
+          "coefficient_country": "str",
+          "date": "ISOdate",
+          "source_row": "int | null",
+          "log_error": "float"
+        }
+      ]
+    }
+  ]
+}

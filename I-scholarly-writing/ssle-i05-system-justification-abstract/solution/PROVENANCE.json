@@ -1,0 +1,103 @@
+{
+  "source_xml_sha256": "0bf7df23e00b931f31bb82e96051a3f3f3afd754f0d120da8ad5c7666131c60c",
+  "complete_paper_sha256": "9cc09876a97f0b3bfb0a277319102671ac27e910c3a45458d7d1b8ad38dc4ba7",
+  "doi": "10.1371/journal.pone.0205566",
+  "source_bundle": "/Users/zhangrongzhou/Desktop/SJZX/tb4-prd/runs/abstractpack-five-20261117/bundles-complete/ssle-w05-system-justification-abstract",
+  "targets": {
+    "abstract": {
+      "source_ids": [
+        "front/article-meta/abstract"
+      ],
+      "gold_sha256": "25a624d6e1b98d8ad327bddfbe52116d23c2e4cbbf8e9bab002450f33f4a28d9",
+      "words": 187
+    },
+    "results": {
+      "source_ids": [
+        "p031",
+        "p032",
+        "p033",
+        "p034"
+      ],
+      "gold_sha256": "e0671e9b4492a8d07d21ba7d4e203062801a64c664a26e20d8d04c07e7ea02f7",
+      "words": 583
+    },
+    "closing": {
+      "source_ids": [
+        "p046",
+        "p047",
+        "p048",
+        "p049",
+        "p050",
+        "p051"
+      ],
+      "gold_sha256": "37653a0f5bbcec247448be845bc8412a0293afa3f28fb17279d34dac15b71339",
+      "words": 1042
+    }
+  },
+  "removed_context": [
+    {
+      "paragraph_id": "p024",
+      "text_sha256": "0566417a5c8f95046d7c2f15972c8f8ae45e23343846f143a4f22ac8b4cc600e"
+    },
+    {
+      "paragraph_id": "p025",
+      "text_sha256": "de46db69a44e292f522dce8da71ab3336804b2dde5485d02eec750458cb4d5b3"
+    },
+    {
+      "paragraph_id": "p026",
+      "text_sha256": "b955ef953fd47d9aefd543fb704bc4b6127143c0a142656fd5d53540a6a115ab"
+    },
+    {
+      "paragraph_id": "p031",
+      "text_sha256": "5a90cbe688c1bfc843ca07f6decec3d65451473ebdc9db0abfa24857866db34b"
+    },
+    {
+      "paragraph_id": "p032",
+      "text_sha256": "8a4c83c7fdb602747469a2aa1b71b515102b6d158b3853339a3e39497a705ded"
+    },
+    {
+      "paragraph_id": "p033",
+      "text_sha256": "83f6138dab557bcd41d5a16a92afe1b7715e1071701d227c9d0cef2d690116d9"
+    },
+    {
+      "paragraph_id": "p034",
+      "text_sha256": "4ebad153b018112c84eeebd0c3477bf2e6ac010c5196fe0eb63cec3ebd696fcb"
+    },
+    {
+      "paragraph_id": "p035",
+      "text_sha256": "70fe00835d85bb77095d4590772f8b1572f3d0820183aba584275429e8ac5144"
+    },
+    {
+      "paragraph_id": "p044",
+      "text_sha256": "7b2b79154d395ea40fa38f44dbecb0ac56080c8c14869b4fc1cfc177cf681954"
+    },
+    {
+      "paragraph_id": "p045",
+      "text_sha256": "56b20f2c6298016f2b0bdd17056f7777fd3481ac50447e7306b64fe0a677549d"
+    },
+    {
+      "paragraph_id": "p046",
+      "text_sha256": "a87ac73f35344a9d712f1d6c2ebd93f62f59c62cf4a406e9d18d55359f1ebfd5"
+    },
+    {
+      "paragraph_id": "p047",
+      "text_sha256": "f64540b3728f11416976f926732672d168730e01ef166f975e545244e7625169"
+    },
+    {
+      "paragraph_id": "p048",
+      "text_sha256": "8f556de5c2471a67e47cfa3cd14038674f410de9348c1b983ec1e2163c207795"
+    },
+    {
+      "paragraph_id": "p049",
+      "text_sha256": "cb24c0cfea442fb9f00bd383c4b817d24ddc6b855a0ac4e0c8661b0ddd52f319"
+    },
+    {
+      "paragraph_id": "p050",
+      "text_sha256": "d56edfaba5d30c15275ae6f554d282446fe8ff30cd31d0e7f8b6de2ed6752df7"
+    },
+    {
+      "paragraph_id": "p051",
+      "text_sha256": "f68ec312979c7547513ea5e0f7933d93a58d1ee909bf7d4582370a504ac39a22"
+    }
+  ]
+}

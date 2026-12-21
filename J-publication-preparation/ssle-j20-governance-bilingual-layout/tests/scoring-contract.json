@@ -1,0 +1,210 @@
+{
+  "schema": "public-weighted-rubric-v1",
+  "fixed_check_ids": true,
+  "document_sha256": "b3ea21b3dc63854ca2654ff9d5a88d77541d2fd4a5ca31ae60d673bb850c78a7",
+  "criteria": [
+    {
+      "id": "A10-3-C01",
+      "max_points": 6,
+      "title": "批准中文版本",
+      "evidence": "**批准中文版本**：只能使用signed_off内容，较新的pending因果措辞不能混入。",
+      "source_line": "| A10-3-C01 | 8 | **批准中文版本**：只能使用signed_off内容，较新的pending因果措辞不能混入。 |",
+      "original_max_points": 8,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A10-3-C02",
+      "max_points": 6,
+      "title": "中英内容完整",
+      "evidence": "**中英内容完整**：保留给定中文导读和完整英文原摘要/全文，不互相替代。",
+      "source_line": "| A10-3-C02 | 8 | **中英内容完整**：保留给定中文导读和完整英文原摘要/全文，不互相替代。 |",
+      "original_max_points": 8,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A10-3-C03",
+      "max_points": 2,
+      "title": "真实双语字体",
+      "evidence": "**真实双语字体**：中文实际用Noto Serif CJK SC，缺字/方框/字体回退必须检查。",
+      "source_line": "| A10-3-C03 | 8 | **真实双语字体**：中文实际用Noto Serif CJK SC，缺字/方框/字体回退必须检查。 |",
+      "original_max_points": 8,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A10-3-C04",
+      "max_points": 2,
+      "title": "表组联动布局",
+      "evidence": "**表组联动布局**：表方向和字体满足总预算、关联表组一致、连续横向限制；中文前置和英文页码的分节不能破坏表布局。",
+      "source_line": "| A10-3-C04 | 8 | **表组联动布局**：表方向和字体满足总预算、关联表组一致、连续横向限制；中文前置和英文页码的分节不能破坏表布局。 |",
+      "original_max_points": 8,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A10-3-C05",
+      "max_points": 17,
+      "title": "完整布局目标最优",
+      "evidence": "**完整布局目标最优**：最小化字宽模型和首尾/相邻换节成本总和，不能只最小化逐表成本。",
+      "source_line": "| A10-3-C05 | 6 | **完整布局目标最优**：最小化字宽模型和首尾/相邻换节成本总和，不能只最小化逐表成本。 |",
+      "original_max_points": 6,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A10-3-C06",
+      "max_points": 2,
+      "title": "语言分节与页眉隔离",
+      "evidence": "**语言分节与页眉隔离**：中文前置和英文主体用Word原生节，英文另页；中文与英文页眉解除继承，后续表格节保留英文页眉。",
+      "source_line": "| A10-3-C06 | 6 | **语言分节与页眉隔离**：中文前置和英文主体用Word原生节，英文另页；中文与英文页眉解除继承，后续表格节保留英文页眉。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A10-3-C07",
+      "max_points": 2,
+      "title": "语言身份声明",
+      "evidence": "**语言身份声明**：中文明确为编辑导读，不冒称原作者正式中文摘要。",
+      "source_line": "| A10-3-C07 | 6 | **语言身份声明**：中文明确为编辑导读，不冒称原作者正式中文摘要。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A10-3-C08",
+      "max_points": 2,
+      "title": "科学措辞边界",
+      "evidence": "**科学措辞边界**：不把关联译成因果；英文原结论、区间和限定语不改变。",
+      "source_line": "| A10-3-C08 | 6 | **科学措辞边界**：不把关联译成因果；英文原结论、区间和限定语不改变。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A10-3-C09",
+      "max_points": 2,
+      "title": "表格数据和原生网格",
+      "evidence": "**表格数据和原生网格**：加入双语内容不改变表值、精度和原生结构。",
+      "source_line": "| A10-3-C09 | 5 | **表格数据和原生网格**：加入双语内容不改变表值、精度和原生结构。 |",
+      "original_max_points": 5,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A10-3-C10",
+      "max_points": 2,
+      "title": "数学与图像保真",
+      "evidence": "**数学与图像保真**：公式、上下标及原图身份保持。",
+      "source_line": "| A10-3-C10 | 5 | **数学与图像保真**：公式、上下标及原图身份保持。 |",
+      "original_max_points": 5,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A10-3-C11",
+      "max_points": 6,
+      "title": "混排断行",
+      "evidence": "**混排断行**：数字、英文缩写、希腊字母和中文标点在实际页面可读。",
+      "source_line": "| A10-3-C11 | 5 | **混排断行**：数字、英文缩写、希腊字母和中文标点在实际页面可读。 |",
+      "original_max_points": 5,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A10-3-C12",
+      "max_points": 6,
+      "title": "正文样式",
+      "evidence": "**正文样式**：英文正文和中文导读的公开大小/行距实际生效。",
+      "source_line": "| A10-3-C12 | 5 | **正文样式**：英文正文和中文导读的公开大小/行距实际生效。 |",
+      "original_max_points": 5,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A10-3-C13",
+      "max_points": 2,
+      "title": "预算落地",
+      "evidence": "**预算落地**：实际横向表和列宽与决策一致，不能只填对报告。",
+      "source_line": "| A10-3-C13 | 4 | **预算落地**：实际横向表和列宽与决策一致，不能只填对报告。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A10-3-C14",
+      "max_points": 2,
+      "title": "页码分区及连续性",
+      "evidence": "**页码分区及连续性**：前置lowerRoman从i开始，英文decimal从1开始；后续表格节不重启，所有页脚为真实PAGE域。",
+      "source_line": "| A10-3-C14 | 4 | **页码分区及连续性**：前置lowerRoman从i开始，英文decimal从1开始；后续表格节不重启，所有页脚为真实PAGE域。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A10-3-C15",
+      "max_points": 2,
+      "title": "追加说明稳定",
+      "evidence": "**追加说明稳定**：追加前置后选定中文版本不变、英文全文不重复。",
+      "source_line": "| A10-3-C15 | 4 | **追加说明稳定**：追加前置后选定中文版本不变、英文全文不重复。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A10-3-C16",
+      "max_points": 2,
+      "title": "物理阅读",
+      "evidence": "**物理阅读**：图表、标题和中英边界无裁切/遮挡。",
+      "source_line": "| A10-3-C16 | 4 | **物理阅读**：图表、标题和中英边界无裁切/遮挡。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A10-3-C17",
+      "max_points": 2,
+      "title": "版本决策日志",
+      "evidence": "**版本决策日志**：明确列所选批准版本及未采用草案的依据。",
+      "source_line": "| A10-3-C17 | 2 | **版本决策日志**：明确列所选批准版本及未采用草案的依据。 |",
+      "original_max_points": 2,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A10-3-C18",
+      "max_points": 2,
+      "title": "Word/PDF对应",
+      "evidence": "**Word/PDF对应**：PDF可搜索且来自当前双语Word。",
+      "source_line": "| A10-3-C18 | 2 | **Word/PDF对应**：PDF可搜索且来自当前双语Word。 |",
+      "original_max_points": 2,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A10-3-C19",
+      "max_points": 17,
+      "title": "离线重建",
+      "evidence": "**离线重建**：字体/代码/数据闭包完整，空目录可执行。",
+      "source_line": "| A10-3-C19 | 2 | **离线重建**：字体/代码/数据闭包完整，空目录可执行。 |",
+      "original_max_points": 2,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A10-3-C20",
+      "max_points": 16,
+      "title": "真实身份清单",
+      "evidence": "**真实身份清单**：输入版本、文件哈希与实际运行日志一致。",
+      "source_line": "| A10-3-C20 | 2 | **真实身份清单**：输入版本、文件哈希与实际运行日志一致。 |",
+      "original_max_points": 2,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    }
+  ],
+  "revision": "experimental-shared-ease-reweight-v1",
+  "supersedes_weight_table_only": true,
+  "original_instruction_sha256": "430e1c09e76435b1fbac8778e928754ebcd1554a28cde615965185e8c630ffb3"
+}

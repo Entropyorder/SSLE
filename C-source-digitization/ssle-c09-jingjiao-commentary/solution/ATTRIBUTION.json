@@ -1,0 +1,180 @@
+{
+  "materials": [
+    {
+      "file": "page-019.png",
+      "sha256": "a175c4c3c9d399c01bf24db743f18301ced7da6f14428ebc013e5ec9bd198472",
+      "source_url": "https://commons.wikimedia.org/wiki/File:WUL-bunko08_d0414_%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf",
+      "license_evidence": "Commons exact-file metadata marks Public domain; extmetadata and immutable source identity stored in this evidence packet. Selected page raster is converted from downloaded JPEG to PNG without changing decoded RGB pixels. Original full file was not downloaded due HTTP429; original SHA1 is metadata only, not a local original-file verification.",
+      "derived_from": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/WUL-bunko08_d0414_%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf/page19-1920px-WUL-bunko08_d0414_%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_file": "WUL-bunko08 d0414 景教流行中國碑頌正詮.pdf",
+        "source_page": 19,
+        "source_sha1_metadata": "1dc6686d84d6ec095380ed893892b706484441db",
+        "retrieved_at": 1794893147.932888,
+        "bytes": 407817,
+        "sha256": "ca8e8239b6810a00a4ac3ecf837e7a9a36f7e22954118bf955c9c4ffa4571f8b",
+        "type": "Commons generated page raster, not original file download"
+      }
+    },
+    {
+      "file": "page-020.png",
+      "sha256": "d1da16c789a27950ffac241cdd9cc4899cd88f8010081e5f1af944dd0d09a4c1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:WUL-bunko08_d0414_%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf",
+      "license_evidence": "Commons exact-file metadata marks Public domain; extmetadata and immutable source identity stored in this evidence packet. Selected page raster is converted from downloaded JPEG to PNG without changing decoded RGB pixels. Original full file was not downloaded due HTTP429; original SHA1 is metadata only, not a local original-file verification.",
+      "derived_from": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/WUL-bunko08_d0414_%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf/page20-1920px-WUL-bunko08_d0414_%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_file": "WUL-bunko08 d0414 景教流行中國碑頌正詮.pdf",
+        "source_page": 20,
+        "source_sha1_metadata": "1dc6686d84d6ec095380ed893892b706484441db",
+        "retrieved_at": 1794893150.677619,
+        "bytes": 480497,
+        "sha256": "bb6235431af4342df0ee43ea6d1ec39a8116a10af9abd45a5a0aefa3701f5d0e",
+        "type": "Commons generated page raster, not original file download"
+      }
+    }
+  ],
+  "source_file": "WUL-bunko08 d0414 景教流行中國碑頌正詮.pdf",
+  "source_metadata": {
+    "size": 43112776,
+    "width": 5400,
+    "height": 3600,
+    "pagecount": 71,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/WUL-bunko08_d0414_%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionurl": "https://commons.wikimedia.org/wiki/File:WUL-bunko08_d0414_%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf",
+    "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/99013070",
+    "sha1": "1dc6686d84d6ec095380ed893892b706484441db",
+    "extmetadata": {
+      "DateTime": {
+        "value": "2021-01-20 02:56:38",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "<div class=\"fn\">\n<p>景教流行中国碑頌正詮 / 陽瑪諾 註\n</p>\nkeikyō ryūkō chūgoku hiju seisen</div>",
+        "source": "commons-desc-page"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "景教流行中國碑頌正詮|Books with Wikidata item|PD Old|CC-PD-Mark|Scans from the Waseda University Library|PD-old missing SDC copyright status|Books with Wikidata item missing accession number|Artworks digital representation of unclassified work",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Artist": {
+        "value": "<div class=\"fn value\">\nDias, Manuel, -1639</div>",
+        "source": "commons-desc-page"
+      },
+      "ImageDescription": {
+        "value": "<div class=\"description\">\n<p>上海 : 慈母堂, 光緒4[1878]\n</p><p>shanhai : jibodō\n</p>\n 1冊 ; 27cm</div>",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Waseda_University_Library\" class=\"extiw\" title=\"w:en:Waseda University Library\"><span title=\"Japanese university library\">Waseda University Library</span></a>\n</bdi>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Public domain",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Copyrighted": {
+        "value": "False",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "pd",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    }
+  },
+  "source_api_receipt": {
+    "url": "https://commons.wikimedia.org/w/api.php?format=json&formatversion=2&action=query&titles=File%3ACADAL01060126+%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu%7CFile%3ASibu+Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu%7CFile%3A%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf%7CFile%3AWUL-bunko08+d0414+%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf%7CFile%3AKoseinikki+%28%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98%29.pdf&prop=imageinfo&iiprop=url%7Csize%7Csha1%7Cextmetadata",
+    "resolved_url": "https://commons.wikimedia.org/w/api.php?format=json&formatversion=2&action=query&titles=File%3ACADAL01060126+%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu%7CFile%3ASibu+Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu%7CFile%3A%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf%7CFile%3AWUL-bunko08+d0414+%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf%7CFile%3AKoseinikki+%28%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98%29.pdf&prop=imageinfo&iiprop=url%7Csize%7Csha1%7Cextmetadata",
+    "retrieved_at": 1794892150.178724,
+    "bytes": 11158,
+    "sha256": "21876e30faa709310a229e73d73d4540942391f19f829f1673f2926882e95407",
+    "content_type": "application/json; charset=utf-8"
+  },
+  "reference_license": {
+    "batchcomplete": true,
+    "query": {
+      "rightsinfo": {
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.zh",
+        "text": "Creative Commons Attribution-Share Alike 4.0"
+      }
+    }
+  },
+  "reference_revisions": [
+    {
+      "title": "Page:WUL-bunko08 d0414 景教流行中國碑頌正詮.pdf/19",
+      "revid": 2035811,
+      "timestamp": "2021-06-10T05:54:51Z",
+      "quality": 3,
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2035811",
+      "raw_revision": {
+        "revid": 2035811,
+        "parentid": 2035798,
+        "timestamp": "2021-06-10T05:54:51Z",
+        "slots": {
+          "main": {
+            "contentmodel": "proofread-page",
+            "contentformat": "text/x-wiki",
+            "content": "<noinclude><pagequality level=\"3\" user=\"Stevenliuyi\" /></noinclude>{{gap|1em}}凉菴居士。李我存。盥手謹識。\n<section end=\"碑書後\" />\n\n<section begin=\"正詮\" />\n景教流行中國碑頌正詮\n\n{{right|泰西耶穌會士陽瑪諾註}}\n景教。{{*|性家曰、物名指解物性、名義旣明、物性瞭然、因性家欲明解某物之意、立符物意之名首務也、景淨士將述聖教、首立可名曰、聖教、景教也、識景者、光明廣大之義、\n\n古時人多迷信、背忘眞主、妄事土神或認天象、日、月、星辰等無靈之物、從而祭之、不知天象、日、月、星辰等類、統惟天主所造、用之以炤臨下土者耳、}}<noinclude></noinclude>"
+          }
+        }
+      }
+    },
+    {
+      "title": "Page:WUL-bunko08 d0414 景教流行中國碑頌正詮.pdf/20",
+      "revid": 2035970,
+      "timestamp": "2021-06-10T07:45:33Z",
+      "quality": 3,
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2035970",
+      "raw_revision": {
+        "revid": 2035970,
+        "parentid": 2035799,
+        "timestamp": "2021-06-10T07:45:33Z",
+        "slots": {
+          "main": {
+            "contentmodel": "proofread-page",
+            "contentformat": "text/x-wiki",
+            "content": "<noinclude><pagequality level=\"3\" user=\"Stevenliuyi\" /></noinclude>{{*|本無生、無覺、無靈、不祭其造之者、而祭其受造者、正道不明、厥黯至矣、經曰、若太陽西沉、地昏入寐、夜行者、槩多陷仆、旭日旣旦、地昭人寤、出作盡利、昔先知聖人、仰求天主降臨、乃曰、主來鑒茲、下民可憫、久若幽囚、死于冥而弗覺、主教光明、祈主躬臨、解縛昭昏、俾履正道、以肇善行、\n\n又主謂宗徒曰、廣遊普地、敷吾教、從者登、逆者墜、宗徒奉命流行、聖教始周遐遠、經美宗徒曰、厥聲啟口、周地舉充、教通八極、罔少滯壅、主又喻曰、吾教猶網布海、漁諸鱗、迨充物、厥容廣哉、靡鱗弗存、經云、主國、遠總東西之海、廣涵南北之極、靡弗徧焉、旣光明、且廣大、名之景故、}}\n\n流行中國。{{*|據碑考年、當時聖教在唐、約二百載、累朝欽崇、聖堂星布、繇宰官、洎都人士、莫不順旨從風、爰立碑記、用垂永休、迨大明萬厯崇禎間、于閩之泉州、掘土得石、上勒十字聖架之形、又于近地得石亦然、今並豎温陵堂內、自唐距明、旣閱今古、繇閩去陝、又極西東、乃碑刻多証、流行惟舊、于茲益信、}}\n\n碑頌。{{*|碑文具二端、先序後頌、序者、序聖教之宗、自初入華邦、以迄周彌方域、修士冊名、列宗顯號、都邑著方、頌者、頌聖教之奧紀、累朝弘獎、用茲傳徽不朽、太平有本、協和有原、盛美有自、}}{{nop}}<noinclude></noinclude>"
+          }
+        }
+      }
+    }
+  ],
+  "attribution": "Wikisource page contributors, full revisions and editor metadata retained; CC BY-SA terms per stored rightsinfo",
+  "changes": [
+    {
+      "change": "移除非正文wiki模板和链接，保留实际可见文字；标题归类为主代理根据同版图像的结构标注。"
+    }
+  ],
+  "expert_certified": false,
+  "material_group": "stele-same-edition",
+  "image_receipts": "Actual selected page rasters and local hashes are verified; full source SHA1 is Commons metadata only."
+}

@@ -1,0 +1,2859 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Capital-share results field interchange",
+  "description": "Names and types only: no default answers, numeric examples or mandatory optimizer/random stream. Additional fields are accepted; scientific obligations are in the research contract.",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "type": "string"
+    },
+    "quarterly": {
+      "type": "object",
+      "properties": {
+        "25sizebm": {
+          "type": "object",
+          "properties": {
+            "quarters": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "gross_returns": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              }
+            },
+            "rf_gross": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          },
+          "required": [
+            "quarters",
+            "gross_returns",
+            "rf_gross"
+          ],
+          "additionalProperties": true
+        },
+        "longreversal": {
+          "type": "object",
+          "properties": {
+            "quarters": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "gross_returns": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              }
+            },
+            "rf_gross": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          },
+          "required": [
+            "quarters",
+            "gross_returns",
+            "rf_gross"
+          ],
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "25sizebm",
+        "longreversal"
+      ],
+      "additionalProperties": true
+    },
+    "baseline": {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "type": "string"
+        },
+        "workbook_sha256": {
+          "type": "string"
+        },
+        "units": {
+          "type": "object",
+          "properties": {
+            "returns": {
+              "type": "string"
+            },
+            "capital_share": {
+              "type": "string"
+            },
+            "factor": {
+              "type": "string"
+            },
+            "beta": {
+              "type": "string"
+            },
+            "risk_price": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "returns",
+            "capital_share",
+            "factor",
+            "beta",
+            "risk_price"
+          ],
+          "additionalProperties": true
+        },
+        "conventions": {
+          "type": "object",
+          "properties": {
+            "nominal_sample": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "factor": {
+              "type": "string"
+            },
+            "long_excess": {
+              "type": "string"
+            },
+            "pricing_mean_sample": {
+              "type": "string"
+            },
+            "point_estimator": {
+              "type": "string"
+            },
+            "exact_author_table_replication_verified": {
+              "type": "boolean"
+            },
+            "bootstrap_draws": {
+              "type": "integer"
+            },
+            "bootstrap_seed": {
+              "type": "integer"
+            },
+            "rank_p_value": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "nominal_sample",
+            "factor",
+            "long_excess",
+            "pricing_mean_sample",
+            "point_estimator",
+            "exact_author_table_replication_verified",
+            "bootstrap_draws",
+            "bootstrap_seed",
+            "rank_p_value"
+          ],
+          "additionalProperties": true
+        },
+        "baselines": {
+          "type": "object",
+          "properties": {
+            "25sizebm": {
+              "type": "object",
+              "properties": {
+                "4": {
+                  "type": "object",
+                  "properties": {
+                    "horizon_quarters": {
+                      "type": "integer"
+                    },
+                    "asset_names": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "effective_samples": {
+                      "type": "object",
+                      "properties": {
+                        "mean_return_n": {
+                          "type": "integer"
+                        },
+                        "mean_return_first": {
+                          "type": "string"
+                        },
+                        "mean_return_last": {
+                          "type": "string"
+                        },
+                        "first_pass_n": {
+                          "type": "integer"
+                        },
+                        "first_window_origin": {
+                          "type": "string"
+                        },
+                        "first_window_return_quarter": {
+                          "type": "string"
+                        },
+                        "first_window_end": {
+                          "type": "string"
+                        },
+                        "last_window_origin": {
+                          "type": "string"
+                        },
+                        "last_window_end": {
+                          "type": "string"
+                        },
+                        "nonoverlap_phase_counts": {
+                          "type": "array",
+                          "items": {
+                            "type": "integer"
+                          }
+                        },
+                        "note": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "mean_return_n",
+                        "mean_return_first",
+                        "mean_return_last",
+                        "first_pass_n",
+                        "first_window_origin",
+                        "first_window_return_quarter",
+                        "first_window_end",
+                        "last_window_origin",
+                        "last_window_end",
+                        "nonoverlap_phase_counts",
+                        "note"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "first_pass": {
+                      "type": "object",
+                      "properties": {
+                        "intercept": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "beta": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "solver": {
+                          "type": "object",
+                          "properties": {
+                            "rank": {
+                              "type": "integer"
+                            },
+                            "columns": {
+                              "type": "integer"
+                            },
+                            "singular_values": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "relative_rank_cutoff": {
+                              "type": "number"
+                            },
+                            "condition_number": {
+                              "type": "number"
+                            },
+                            "svd_qr_prediction_max_abs_gap": {
+                              "type": "number"
+                            },
+                            "svd_qr_coefficient_max_abs_gap": {
+                              "type": "number"
+                            }
+                          },
+                          "required": [
+                            "rank",
+                            "columns",
+                            "singular_values",
+                            "relative_rank_cutoff",
+                            "condition_number",
+                            "svd_qr_prediction_max_abs_gap",
+                            "svd_qr_coefficient_max_abs_gap"
+                          ],
+                          "additionalProperties": true
+                        },
+                        "factor_mean": {
+                          "type": "number"
+                        },
+                        "factor_variance_ddof0": {
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "intercept",
+                        "beta",
+                        "solver",
+                        "factor_mean",
+                        "factor_variance_ddof0"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "pricing": {
+                      "type": "object",
+                      "properties": {
+                        "identified_numerically": {
+                          "type": "boolean"
+                        },
+                        "intercept": {
+                          "type": "number"
+                        },
+                        "risk_price": {
+                          "type": "number"
+                        },
+                        "mean_quarterly_excess_returns": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "fitted": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "errors": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "r_squared": {
+                          "type": "number"
+                        },
+                        "adjusted_r_squared": {
+                          "type": "number"
+                        },
+                        "rmse": {
+                          "type": "number"
+                        },
+                        "rmse_over_rms_mean_return": {
+                          "type": "number"
+                        },
+                        "solver": {
+                          "type": "object",
+                          "properties": {
+                            "rank": {
+                              "type": "integer"
+                            },
+                            "columns": {
+                              "type": "integer"
+                            },
+                            "singular_values": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "relative_rank_cutoff": {
+                              "type": "number"
+                            },
+                            "condition_number": {
+                              "type": "number"
+                            },
+                            "svd_qr_prediction_max_abs_gap": {
+                              "type": "number"
+                            },
+                            "svd_qr_coefficient_max_abs_gap": {
+                              "type": "number"
+                            }
+                          },
+                          "required": [
+                            "rank",
+                            "columns",
+                            "singular_values",
+                            "relative_rank_cutoff",
+                            "condition_number",
+                            "svd_qr_prediction_max_abs_gap",
+                            "svd_qr_coefficient_max_abs_gap"
+                          ],
+                          "additionalProperties": true
+                        },
+                        "no_intercept_sensitivity": {
+                          "type": "object",
+                          "properties": {
+                            "risk_price": {
+                              "type": "number"
+                            },
+                            "solver": {
+                              "type": "object",
+                              "properties": {
+                                "rank": {
+                                  "type": "integer"
+                                },
+                                "columns": {
+                                  "type": "integer"
+                                },
+                                "singular_values": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                },
+                                "relative_rank_cutoff": {
+                                  "type": "number"
+                                },
+                                "condition_number": {
+                                  "type": "number"
+                                },
+                                "svd_qr_prediction_max_abs_gap": {
+                                  "type": "number"
+                                },
+                                "svd_qr_coefficient_max_abs_gap": {
+                                  "type": "number"
+                                }
+                              },
+                              "required": [
+                                "rank",
+                                "columns",
+                                "singular_values",
+                                "relative_rank_cutoff",
+                                "condition_number",
+                                "svd_qr_prediction_max_abs_gap",
+                                "svd_qr_coefficient_max_abs_gap"
+                              ],
+                              "additionalProperties": true
+                            }
+                          },
+                          "required": [
+                            "risk_price",
+                            "solver"
+                          ],
+                          "additionalProperties": true
+                        }
+                      },
+                      "required": [
+                        "identified_numerically",
+                        "intercept",
+                        "risk_price",
+                        "mean_quarterly_excess_returns",
+                        "fitted",
+                        "errors",
+                        "r_squared",
+                        "adjusted_r_squared",
+                        "rmse",
+                        "rmse_over_rms_mean_return",
+                        "solver",
+                        "no_intercept_sensitivity"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "identification": {
+                      "type": "object",
+                      "properties": {
+                        "beta_mean": {
+                          "type": "number"
+                        },
+                        "beta_centered_norm": {
+                          "type": "number"
+                        },
+                        "beta_cross_section_sd_ddof0": {
+                          "type": "number"
+                        },
+                        "common_beta_energy_fraction": {
+                          "type": "number"
+                        },
+                        "beta_covariance_largest_eigenvalue": {
+                          "type": "number"
+                        },
+                        "beta_covariance_leading_eigenvalue_share": {
+                          "type": "number"
+                        },
+                        "largest_eigenvalue_to_largest_diagonal_ratio": {
+                          "type": "number"
+                        },
+                        "centered_beta_covariance": {
+                          "type": "array",
+                          "items": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          }
+                        },
+                        "rank_bootstrap": {
+                          "type": "object",
+                          "properties": {
+                            "statistic": {
+                              "type": "number"
+                            },
+                            "covariance_rank": {
+                              "type": "integer"
+                            },
+                            "dimension": {
+                              "type": "integer"
+                            },
+                            "covariance_eigenvalues": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "null": {
+                              "type": "string"
+                            },
+                            "method": {
+                              "type": "string"
+                            },
+                            "block_length": {
+                              "type": "integer"
+                            },
+                            "hac_lag": {
+                              "type": "integer"
+                            },
+                            "requested_draws": {
+                              "type": "integer"
+                            },
+                            "p_value": {
+                              "type": [
+                                "number",
+                                "null"
+                              ]
+                            },
+                            "valid_draws": {
+                              "type": "integer"
+                            },
+                            "asymptotic_chi_square_p_value": {
+                              "type": [
+                                "number",
+                                "null"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "statistic",
+                            "covariance_rank",
+                            "dimension",
+                            "covariance_eigenvalues",
+                            "null",
+                            "method",
+                            "block_length",
+                            "hac_lag",
+                            "requested_draws",
+                            "p_value",
+                            "valid_draws",
+                            "asymptotic_chi_square_p_value"
+                          ],
+                          "additionalProperties": true
+                        },
+                        "warning": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "beta_mean",
+                        "beta_centered_norm",
+                        "beta_cross_section_sd_ddof0",
+                        "common_beta_energy_fraction",
+                        "beta_covariance_largest_eigenvalue",
+                        "beta_covariance_leading_eigenvalue_share",
+                        "largest_eigenvalue_to_largest_diagonal_ratio",
+                        "centered_beta_covariance",
+                        "rank_bootstrap",
+                        "warning"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "moments": {
+                      "type": "object",
+                      "properties": {
+                        "first_pass_residual_means": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "first_pass_factor_residual_means": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "pricing_projected_residual_means": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "beta_centered_sum_squares": {
+                          "type": "number"
+                        },
+                        "beta_mean_return_centered_cross_product": {
+                          "type": "number"
+                        },
+                        "factor_return_covariance_ddof0": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "window_origins": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "window_ends": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "factor": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "long_excess_returns": {
+                          "type": "array",
+                          "items": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          }
+                        }
+                      },
+                      "required": [
+                        "first_pass_residual_means",
+                        "first_pass_factor_residual_means",
+                        "pricing_projected_residual_means",
+                        "beta_centered_sum_squares",
+                        "beta_mean_return_centered_cross_product",
+                        "factor_return_covariance_ddof0",
+                        "window_origins",
+                        "window_ends",
+                        "factor",
+                        "long_excess_returns"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "uncertainty": {
+                      "type": "object",
+                      "properties": {
+                        "method": {
+                          "type": "string"
+                        },
+                        "bartlett_weight": {
+                          "type": "string"
+                        },
+                        "hac": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "lag": {
+                                "type": "integer"
+                              },
+                              "beta_covariance": {
+                                "type": "array",
+                                "items": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                }
+                              },
+                              "beta_se": {
+                                "type": "array",
+                                "items": {
+                                  "type": "number"
+                                }
+                              },
+                              "joint_price_covariance": {
+                                "type": "array",
+                                "items": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                }
+                              },
+                              "joint_price_se": {
+                                "type": "array",
+                                "items": {
+                                  "type": "number"
+                                }
+                              },
+                              "fixed_beta_price_covariance": {
+                                "type": "array",
+                                "items": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                }
+                              },
+                              "pricing_covariance_available": {
+                                "type": "boolean"
+                              },
+                              "coverage_certified_under_weak_identification": {
+                                "type": "boolean"
+                              }
+                            },
+                            "required": [
+                              "lag",
+                              "beta_covariance",
+                              "beta_se",
+                              "joint_price_covariance",
+                              "joint_price_se",
+                              "fixed_beta_price_covariance",
+                              "pricing_covariance_available",
+                              "coverage_certified_under_weak_identification"
+                            ],
+                            "additionalProperties": true
+                          }
+                        },
+                        "limitations": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "method",
+                        "bartlett_weight",
+                        "hac",
+                        "limitations"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "contrasts": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "beta_spread": {
+                            "type": "number"
+                          },
+                          "hac_se": {
+                            "type": "number"
+                          },
+                          "unit_sd_factor_spread": {
+                            "type": "number"
+                          },
+                          "quarterly_mean_return_spread": {
+                            "type": "number"
+                          }
+                        },
+                        "required": [
+                          "name",
+                          "beta_spread",
+                          "hac_se",
+                          "unit_sd_factor_spread",
+                          "quarterly_mean_return_spread"
+                        ],
+                        "additionalProperties": true
+                      }
+                    },
+                    "nonoverlap_sensitivity": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "phase": {
+                            "type": "integer"
+                          },
+                          "n": {
+                            "type": "integer"
+                          },
+                          "first_end": {
+                            "type": "string"
+                          },
+                          "last_end": {
+                            "type": "string"
+                          },
+                          "beta": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          },
+                          "price": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          },
+                          "first_pass_rank": {
+                            "type": "integer"
+                          },
+                          "pricing_rank": {
+                            "type": "integer"
+                          }
+                        },
+                        "required": [
+                          "phase",
+                          "n",
+                          "first_end",
+                          "last_end",
+                          "beta",
+                          "price",
+                          "first_pass_rank",
+                          "pricing_rank"
+                        ],
+                        "additionalProperties": true
+                      }
+                    }
+                  },
+                  "required": [
+                    "horizon_quarters",
+                    "asset_names",
+                    "effective_samples",
+                    "first_pass",
+                    "pricing",
+                    "identification",
+                    "moments",
+                    "uncertainty",
+                    "contrasts",
+                    "nonoverlap_sensitivity"
+                  ],
+                  "additionalProperties": true
+                },
+                "8": {
+                  "type": "object",
+                  "properties": {
+                    "horizon_quarters": {
+                      "type": "integer"
+                    },
+                    "asset_names": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "effective_samples": {
+                      "type": "object",
+                      "properties": {
+                        "mean_return_n": {
+                          "type": "integer"
+                        },
+                        "mean_return_first": {
+                          "type": "string"
+                        },
+                        "mean_return_last": {
+                          "type": "string"
+                        },
+                        "first_pass_n": {
+                          "type": "integer"
+                        },
+                        "first_window_origin": {
+                          "type": "string"
+                        },
+                        "first_window_return_quarter": {
+                          "type": "string"
+                        },
+                        "first_window_end": {
+                          "type": "string"
+                        },
+                        "last_window_origin": {
+                          "type": "string"
+                        },
+                        "last_window_end": {
+                          "type": "string"
+                        },
+                        "nonoverlap_phase_counts": {
+                          "type": "array",
+                          "items": {
+                            "type": "integer"
+                          }
+                        },
+                        "note": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "mean_return_n",
+                        "mean_return_first",
+                        "mean_return_last",
+                        "first_pass_n",
+                        "first_window_origin",
+                        "first_window_return_quarter",
+                        "first_window_end",
+                        "last_window_origin",
+                        "last_window_end",
+                        "nonoverlap_phase_counts",
+                        "note"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "first_pass": {
+                      "type": "object",
+                      "properties": {
+                        "intercept": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "beta": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "solver": {
+                          "type": "object",
+                          "properties": {
+                            "rank": {
+                              "type": "integer"
+                            },
+                            "columns": {
+                              "type": "integer"
+                            },
+                            "singular_values": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "relative_rank_cutoff": {
+                              "type": "number"
+                            },
+                            "condition_number": {
+                              "type": "number"
+                            },
+                            "svd_qr_prediction_max_abs_gap": {
+                              "type": "number"
+                            },
+                            "svd_qr_coefficient_max_abs_gap": {
+                              "type": "number"
+                            }
+                          },
+                          "required": [
+                            "rank",
+                            "columns",
+                            "singular_values",
+                            "relative_rank_cutoff",
+                            "condition_number",
+                            "svd_qr_prediction_max_abs_gap",
+                            "svd_qr_coefficient_max_abs_gap"
+                          ],
+                          "additionalProperties": true
+                        },
+                        "factor_mean": {
+                          "type": "number"
+                        },
+                        "factor_variance_ddof0": {
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "intercept",
+                        "beta",
+                        "solver",
+                        "factor_mean",
+                        "factor_variance_ddof0"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "pricing": {
+                      "type": "object",
+                      "properties": {
+                        "identified_numerically": {
+                          "type": "boolean"
+                        },
+                        "intercept": {
+                          "type": "number"
+                        },
+                        "risk_price": {
+                          "type": "number"
+                        },
+                        "mean_quarterly_excess_returns": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "fitted": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "errors": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "r_squared": {
+                          "type": "number"
+                        },
+                        "adjusted_r_squared": {
+                          "type": "number"
+                        },
+                        "rmse": {
+                          "type": "number"
+                        },
+                        "rmse_over_rms_mean_return": {
+                          "type": "number"
+                        },
+                        "solver": {
+                          "type": "object",
+                          "properties": {
+                            "rank": {
+                              "type": "integer"
+                            },
+                            "columns": {
+                              "type": "integer"
+                            },
+                            "singular_values": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "relative_rank_cutoff": {
+                              "type": "number"
+                            },
+                            "condition_number": {
+                              "type": "number"
+                            },
+                            "svd_qr_prediction_max_abs_gap": {
+                              "type": "number"
+                            },
+                            "svd_qr_coefficient_max_abs_gap": {
+                              "type": "number"
+                            }
+                          },
+                          "required": [
+                            "rank",
+                            "columns",
+                            "singular_values",
+                            "relative_rank_cutoff",
+                            "condition_number",
+                            "svd_qr_prediction_max_abs_gap",
+                            "svd_qr_coefficient_max_abs_gap"
+                          ],
+                          "additionalProperties": true
+                        },
+                        "no_intercept_sensitivity": {
+                          "type": "object",
+                          "properties": {
+                            "risk_price": {
+                              "type": "number"
+                            },
+                            "solver": {
+                              "type": "object",
+                              "properties": {
+                                "rank": {
+                                  "type": "integer"
+                                },
+                                "columns": {
+                                  "type": "integer"
+                                },
+                                "singular_values": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                },
+                                "relative_rank_cutoff": {
+                                  "type": "number"
+                                },
+                                "condition_number": {
+                                  "type": "number"
+                                },
+                                "svd_qr_prediction_max_abs_gap": {
+                                  "type": "number"
+                                },
+                                "svd_qr_coefficient_max_abs_gap": {
+                                  "type": "number"
+                                }
+                              },
+                              "required": [
+                                "rank",
+                                "columns",
+                                "singular_values",
+                                "relative_rank_cutoff",
+                                "condition_number",
+                                "svd_qr_prediction_max_abs_gap",
+                                "svd_qr_coefficient_max_abs_gap"
+                              ],
+                              "additionalProperties": true
+                            }
+                          },
+                          "required": [
+                            "risk_price",
+                            "solver"
+                          ],
+                          "additionalProperties": true
+                        }
+                      },
+                      "required": [
+                        "identified_numerically",
+                        "intercept",
+                        "risk_price",
+                        "mean_quarterly_excess_returns",
+                        "fitted",
+                        "errors",
+                        "r_squared",
+                        "adjusted_r_squared",
+                        "rmse",
+                        "rmse_over_rms_mean_return",
+                        "solver",
+                        "no_intercept_sensitivity"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "identification": {
+                      "type": "object",
+                      "properties": {
+                        "beta_mean": {
+                          "type": "number"
+                        },
+                        "beta_centered_norm": {
+                          "type": "number"
+                        },
+                        "beta_cross_section_sd_ddof0": {
+                          "type": "number"
+                        },
+                        "common_beta_energy_fraction": {
+                          "type": "number"
+                        },
+                        "beta_covariance_largest_eigenvalue": {
+                          "type": "number"
+                        },
+                        "beta_covariance_leading_eigenvalue_share": {
+                          "type": "number"
+                        },
+                        "largest_eigenvalue_to_largest_diagonal_ratio": {
+                          "type": "number"
+                        },
+                        "centered_beta_covariance": {
+                          "type": "array",
+                          "items": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          }
+                        },
+                        "rank_bootstrap": {
+                          "type": "object",
+                          "properties": {
+                            "statistic": {
+                              "type": "number"
+                            },
+                            "covariance_rank": {
+                              "type": "integer"
+                            },
+                            "dimension": {
+                              "type": "integer"
+                            },
+                            "covariance_eigenvalues": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "null": {
+                              "type": "string"
+                            },
+                            "method": {
+                              "type": "string"
+                            },
+                            "block_length": {
+                              "type": "integer"
+                            },
+                            "hac_lag": {
+                              "type": "integer"
+                            },
+                            "requested_draws": {
+                              "type": "integer"
+                            },
+                            "p_value": {
+                              "type": [
+                                "number",
+                                "null"
+                              ]
+                            },
+                            "valid_draws": {
+                              "type": "integer"
+                            },
+                            "asymptotic_chi_square_p_value": {
+                              "type": [
+                                "number",
+                                "null"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "statistic",
+                            "covariance_rank",
+                            "dimension",
+                            "covariance_eigenvalues",
+                            "null",
+                            "method",
+                            "block_length",
+                            "hac_lag",
+                            "requested_draws",
+                            "p_value",
+                            "valid_draws",
+                            "asymptotic_chi_square_p_value"
+                          ],
+                          "additionalProperties": true
+                        },
+                        "warning": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "beta_mean",
+                        "beta_centered_norm",
+                        "beta_cross_section_sd_ddof0",
+                        "common_beta_energy_fraction",
+                        "beta_covariance_largest_eigenvalue",
+                        "beta_covariance_leading_eigenvalue_share",
+                        "largest_eigenvalue_to_largest_diagonal_ratio",
+                        "centered_beta_covariance",
+                        "rank_bootstrap",
+                        "warning"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "moments": {
+                      "type": "object",
+                      "properties": {
+                        "first_pass_residual_means": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "first_pass_factor_residual_means": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "pricing_projected_residual_means": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "beta_centered_sum_squares": {
+                          "type": "number"
+                        },
+                        "beta_mean_return_centered_cross_product": {
+                          "type": "number"
+                        },
+                        "factor_return_covariance_ddof0": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "window_origins": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "window_ends": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "factor": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "long_excess_returns": {
+                          "type": "array",
+                          "items": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          }
+                        }
+                      },
+                      "required": [
+                        "first_pass_residual_means",
+                        "first_pass_factor_residual_means",
+                        "pricing_projected_residual_means",
+                        "beta_centered_sum_squares",
+                        "beta_mean_return_centered_cross_product",
+                        "factor_return_covariance_ddof0",
+                        "window_origins",
+                        "window_ends",
+                        "factor",
+                        "long_excess_returns"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "uncertainty": {
+                      "type": "object",
+                      "properties": {
+                        "method": {
+                          "type": "string"
+                        },
+                        "bartlett_weight": {
+                          "type": "string"
+                        },
+                        "hac": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "lag": {
+                                "type": "integer"
+                              },
+                              "beta_covariance": {
+                                "type": "array",
+                                "items": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                }
+                              },
+                              "beta_se": {
+                                "type": "array",
+                                "items": {
+                                  "type": "number"
+                                }
+                              },
+                              "joint_price_covariance": {
+                                "type": "array",
+                                "items": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                }
+                              },
+                              "joint_price_se": {
+                                "type": "array",
+                                "items": {
+                                  "type": "number"
+                                }
+                              },
+                              "fixed_beta_price_covariance": {
+                                "type": "array",
+                                "items": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                }
+                              },
+                              "pricing_covariance_available": {
+                                "type": "boolean"
+                              },
+                              "coverage_certified_under_weak_identification": {
+                                "type": "boolean"
+                              }
+                            },
+                            "required": [
+                              "lag",
+                              "beta_covariance",
+                              "beta_se",
+                              "joint_price_covariance",
+                              "joint_price_se",
+                              "fixed_beta_price_covariance",
+                              "pricing_covariance_available",
+                              "coverage_certified_under_weak_identification"
+                            ],
+                            "additionalProperties": true
+                          }
+                        },
+                        "limitations": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "method",
+                        "bartlett_weight",
+                        "hac",
+                        "limitations"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "contrasts": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "beta_spread": {
+                            "type": "number"
+                          },
+                          "hac_se": {
+                            "type": "number"
+                          },
+                          "unit_sd_factor_spread": {
+                            "type": "number"
+                          },
+                          "quarterly_mean_return_spread": {
+                            "type": "number"
+                          }
+                        },
+                        "required": [
+                          "name",
+                          "beta_spread",
+                          "hac_se",
+                          "unit_sd_factor_spread",
+                          "quarterly_mean_return_spread"
+                        ],
+                        "additionalProperties": true
+                      }
+                    },
+                    "nonoverlap_sensitivity": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "phase": {
+                            "type": "integer"
+                          },
+                          "n": {
+                            "type": "integer"
+                          },
+                          "first_end": {
+                            "type": "string"
+                          },
+                          "last_end": {
+                            "type": "string"
+                          },
+                          "beta": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          },
+                          "price": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          },
+                          "first_pass_rank": {
+                            "type": "integer"
+                          },
+                          "pricing_rank": {
+                            "type": "integer"
+                          }
+                        },
+                        "required": [
+                          "phase",
+                          "n",
+                          "first_end",
+                          "last_end",
+                          "beta",
+                          "price",
+                          "first_pass_rank",
+                          "pricing_rank"
+                        ],
+                        "additionalProperties": true
+                      }
+                    }
+                  },
+                  "required": [
+                    "horizon_quarters",
+                    "asset_names",
+                    "effective_samples",
+                    "first_pass",
+                    "pricing",
+                    "identification",
+                    "moments",
+                    "uncertainty",
+                    "contrasts",
+                    "nonoverlap_sensitivity"
+                  ],
+                  "additionalProperties": true
+                }
+              },
+              "required": [
+                "4",
+                "8"
+              ],
+              "additionalProperties": true
+            },
+            "longreversal": {
+              "type": "object",
+              "properties": {
+                "4": {
+                  "type": "object",
+                  "properties": {
+                    "horizon_quarters": {
+                      "type": "integer"
+                    },
+                    "asset_names": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "effective_samples": {
+                      "type": "object",
+                      "properties": {
+                        "mean_return_n": {
+                          "type": "integer"
+                        },
+                        "mean_return_first": {
+                          "type": "string"
+                        },
+                        "mean_return_last": {
+                          "type": "string"
+                        },
+                        "first_pass_n": {
+                          "type": "integer"
+                        },
+                        "first_window_origin": {
+                          "type": "string"
+                        },
+                        "first_window_return_quarter": {
+                          "type": "string"
+                        },
+                        "first_window_end": {
+                          "type": "string"
+                        },
+                        "last_window_origin": {
+                          "type": "string"
+                        },
+                        "last_window_end": {
+                          "type": "string"
+                        },
+                        "nonoverlap_phase_counts": {
+                          "type": "array",
+                          "items": {
+                            "type": "integer"
+                          }
+                        },
+                        "note": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "mean_return_n",
+                        "mean_return_first",
+                        "mean_return_last",
+                        "first_pass_n",
+                        "first_window_origin",
+                        "first_window_return_quarter",
+                        "first_window_end",
+                        "last_window_origin",
+                        "last_window_end",
+                        "nonoverlap_phase_counts",
+                        "note"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "first_pass": {
+                      "type": "object",
+                      "properties": {
+                        "intercept": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "beta": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "solver": {
+                          "type": "object",
+                          "properties": {
+                            "rank": {
+                              "type": "integer"
+                            },
+                            "columns": {
+                              "type": "integer"
+                            },
+                            "singular_values": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "relative_rank_cutoff": {
+                              "type": "number"
+                            },
+                            "condition_number": {
+                              "type": "number"
+                            },
+                            "svd_qr_prediction_max_abs_gap": {
+                              "type": "number"
+                            },
+                            "svd_qr_coefficient_max_abs_gap": {
+                              "type": "number"
+                            }
+                          },
+                          "required": [
+                            "rank",
+                            "columns",
+                            "singular_values",
+                            "relative_rank_cutoff",
+                            "condition_number",
+                            "svd_qr_prediction_max_abs_gap",
+                            "svd_qr_coefficient_max_abs_gap"
+                          ],
+                          "additionalProperties": true
+                        },
+                        "factor_mean": {
+                          "type": "number"
+                        },
+                        "factor_variance_ddof0": {
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "intercept",
+                        "beta",
+                        "solver",
+                        "factor_mean",
+                        "factor_variance_ddof0"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "pricing": {
+                      "type": "object",
+                      "properties": {
+                        "identified_numerically": {
+                          "type": "boolean"
+                        },
+                        "intercept": {
+                          "type": "number"
+                        },
+                        "risk_price": {
+                          "type": "number"
+                        },
+                        "mean_quarterly_excess_returns": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "fitted": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "errors": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "r_squared": {
+                          "type": "number"
+                        },
+                        "adjusted_r_squared": {
+                          "type": "number"
+                        },
+                        "rmse": {
+                          "type": "number"
+                        },
+                        "rmse_over_rms_mean_return": {
+                          "type": "number"
+                        },
+                        "solver": {
+                          "type": "object",
+                          "properties": {
+                            "rank": {
+                              "type": "integer"
+                            },
+                            "columns": {
+                              "type": "integer"
+                            },
+                            "singular_values": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "relative_rank_cutoff": {
+                              "type": "number"
+                            },
+                            "condition_number": {
+                              "type": "number"
+                            },
+                            "svd_qr_prediction_max_abs_gap": {
+                              "type": "number"
+                            },
+                            "svd_qr_coefficient_max_abs_gap": {
+                              "type": "number"
+                            }
+                          },
+                          "required": [
+                            "rank",
+                            "columns",
+                            "singular_values",
+                            "relative_rank_cutoff",
+                            "condition_number",
+                            "svd_qr_prediction_max_abs_gap",
+                            "svd_qr_coefficient_max_abs_gap"
+                          ],
+                          "additionalProperties": true
+                        },
+                        "no_intercept_sensitivity": {
+                          "type": "object",
+                          "properties": {
+                            "risk_price": {
+                              "type": "number"
+                            },
+                            "solver": {
+                              "type": "object",
+                              "properties": {
+                                "rank": {
+                                  "type": "integer"
+                                },
+                                "columns": {
+                                  "type": "integer"
+                                },
+                                "singular_values": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                },
+                                "relative_rank_cutoff": {
+                                  "type": "number"
+                                },
+                                "condition_number": {
+                                  "type": "number"
+                                },
+                                "svd_qr_prediction_max_abs_gap": {
+                                  "type": "number"
+                                },
+                                "svd_qr_coefficient_max_abs_gap": {
+                                  "type": "number"
+                                }
+                              },
+                              "required": [
+                                "rank",
+                                "columns",
+                                "singular_values",
+                                "relative_rank_cutoff",
+                                "condition_number",
+                                "svd_qr_prediction_max_abs_gap",
+                                "svd_qr_coefficient_max_abs_gap"
+                              ],
+                              "additionalProperties": true
+                            }
+                          },
+                          "required": [
+                            "risk_price",
+                            "solver"
+                          ],
+                          "additionalProperties": true
+                        }
+                      },
+                      "required": [
+                        "identified_numerically",
+                        "intercept",
+                        "risk_price",
+                        "mean_quarterly_excess_returns",
+                        "fitted",
+                        "errors",
+                        "r_squared",
+                        "adjusted_r_squared",
+                        "rmse",
+                        "rmse_over_rms_mean_return",
+                        "solver",
+                        "no_intercept_sensitivity"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "identification": {
+                      "type": "object",
+                      "properties": {
+                        "beta_mean": {
+                          "type": "number"
+                        },
+                        "beta_centered_norm": {
+                          "type": "number"
+                        },
+                        "beta_cross_section_sd_ddof0": {
+                          "type": "number"
+                        },
+                        "common_beta_energy_fraction": {
+                          "type": "number"
+                        },
+                        "beta_covariance_largest_eigenvalue": {
+                          "type": "number"
+                        },
+                        "beta_covariance_leading_eigenvalue_share": {
+                          "type": "number"
+                        },
+                        "largest_eigenvalue_to_largest_diagonal_ratio": {
+                          "type": "number"
+                        },
+                        "centered_beta_covariance": {
+                          "type": "array",
+                          "items": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          }
+                        },
+                        "rank_bootstrap": {
+                          "type": "object",
+                          "properties": {
+                            "statistic": {
+                              "type": "number"
+                            },
+                            "covariance_rank": {
+                              "type": "integer"
+                            },
+                            "dimension": {
+                              "type": "integer"
+                            },
+                            "covariance_eigenvalues": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "null": {
+                              "type": "string"
+                            },
+                            "method": {
+                              "type": "string"
+                            },
+                            "block_length": {
+                              "type": "integer"
+                            },
+                            "hac_lag": {
+                              "type": "integer"
+                            },
+                            "requested_draws": {
+                              "type": "integer"
+                            },
+                            "p_value": {
+                              "type": [
+                                "number",
+                                "null"
+                              ]
+                            },
+                            "valid_draws": {
+                              "type": "integer"
+                            },
+                            "asymptotic_chi_square_p_value": {
+                              "type": [
+                                "number",
+                                "null"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "statistic",
+                            "covariance_rank",
+                            "dimension",
+                            "covariance_eigenvalues",
+                            "null",
+                            "method",
+                            "block_length",
+                            "hac_lag",
+                            "requested_draws",
+                            "p_value",
+                            "valid_draws",
+                            "asymptotic_chi_square_p_value"
+                          ],
+                          "additionalProperties": true
+                        },
+                        "warning": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "beta_mean",
+                        "beta_centered_norm",
+                        "beta_cross_section_sd_ddof0",
+                        "common_beta_energy_fraction",
+                        "beta_covariance_largest_eigenvalue",
+                        "beta_covariance_leading_eigenvalue_share",
+                        "largest_eigenvalue_to_largest_diagonal_ratio",
+                        "centered_beta_covariance",
+                        "rank_bootstrap",
+                        "warning"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "moments": {
+                      "type": "object",
+                      "properties": {
+                        "first_pass_residual_means": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "first_pass_factor_residual_means": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "pricing_projected_residual_means": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "beta_centered_sum_squares": {
+                          "type": "number"
+                        },
+                        "beta_mean_return_centered_cross_product": {
+                          "type": "number"
+                        },
+                        "factor_return_covariance_ddof0": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "window_origins": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "window_ends": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "factor": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "long_excess_returns": {
+                          "type": "array",
+                          "items": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          }
+                        }
+                      },
+                      "required": [
+                        "first_pass_residual_means",
+                        "first_pass_factor_residual_means",
+                        "pricing_projected_residual_means",
+                        "beta_centered_sum_squares",
+                        "beta_mean_return_centered_cross_product",
+                        "factor_return_covariance_ddof0",
+                        "window_origins",
+                        "window_ends",
+                        "factor",
+                        "long_excess_returns"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "uncertainty": {
+                      "type": "object",
+                      "properties": {
+                        "method": {
+                          "type": "string"
+                        },
+                        "bartlett_weight": {
+                          "type": "string"
+                        },
+                        "hac": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "lag": {
+                                "type": "integer"
+                              },
+                              "beta_covariance": {
+                                "type": "array",
+                                "items": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                }
+                              },
+                              "beta_se": {
+                                "type": "array",
+                                "items": {
+                                  "type": "number"
+                                }
+                              },
+                              "joint_price_covariance": {
+                                "type": "array",
+                                "items": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                }
+                              },
+                              "joint_price_se": {
+                                "type": "array",
+                                "items": {
+                                  "type": "number"
+                                }
+                              },
+                              "fixed_beta_price_covariance": {
+                                "type": "array",
+                                "items": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                }
+                              },
+                              "pricing_covariance_available": {
+                                "type": "boolean"
+                              },
+                              "coverage_certified_under_weak_identification": {
+                                "type": "boolean"
+                              }
+                            },
+                            "required": [
+                              "lag",
+                              "beta_covariance",
+                              "beta_se",
+                              "joint_price_covariance",
+                              "joint_price_se",
+                              "fixed_beta_price_covariance",
+                              "pricing_covariance_available",
+                              "coverage_certified_under_weak_identification"
+                            ],
+                            "additionalProperties": true
+                          }
+                        },
+                        "limitations": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "method",
+                        "bartlett_weight",
+                        "hac",
+                        "limitations"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "contrasts": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "beta_spread": {
+                            "type": "number"
+                          },
+                          "hac_se": {
+                            "type": "number"
+                          },
+                          "unit_sd_factor_spread": {
+                            "type": "number"
+                          },
+                          "quarterly_mean_return_spread": {
+                            "type": "number"
+                          }
+                        },
+                        "required": [
+                          "name",
+                          "beta_spread",
+                          "hac_se",
+                          "unit_sd_factor_spread",
+                          "quarterly_mean_return_spread"
+                        ],
+                        "additionalProperties": true
+                      }
+                    },
+                    "nonoverlap_sensitivity": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "phase": {
+                            "type": "integer"
+                          },
+                          "n": {
+                            "type": "integer"
+                          },
+                          "first_end": {
+                            "type": "string"
+                          },
+                          "last_end": {
+                            "type": "string"
+                          },
+                          "beta": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          },
+                          "price": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          },
+                          "first_pass_rank": {
+                            "type": "integer"
+                          },
+                          "pricing_rank": {
+                            "type": "integer"
+                          }
+                        },
+                        "required": [
+                          "phase",
+                          "n",
+                          "first_end",
+                          "last_end",
+                          "beta",
+                          "price",
+                          "first_pass_rank",
+                          "pricing_rank"
+                        ],
+                        "additionalProperties": true
+                      }
+                    }
+                  },
+                  "required": [
+                    "horizon_quarters",
+                    "asset_names",
+                    "effective_samples",
+                    "first_pass",
+                    "pricing",
+                    "identification",
+                    "moments",
+                    "uncertainty",
+                    "contrasts",
+                    "nonoverlap_sensitivity"
+                  ],
+                  "additionalProperties": true
+                },
+                "8": {
+                  "type": "object",
+                  "properties": {
+                    "horizon_quarters": {
+                      "type": "integer"
+                    },
+                    "asset_names": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "effective_samples": {
+                      "type": "object",
+                      "properties": {
+                        "mean_return_n": {
+                          "type": "integer"
+                        },
+                        "mean_return_first": {
+                          "type": "string"
+                        },
+                        "mean_return_last": {
+                          "type": "string"
+                        },
+                        "first_pass_n": {
+                          "type": "integer"
+                        },
+                        "first_window_origin": {
+                          "type": "string"
+                        },
+                        "first_window_return_quarter": {
+                          "type": "string"
+                        },
+                        "first_window_end": {
+                          "type": "string"
+                        },
+                        "last_window_origin": {
+                          "type": "string"
+                        },
+                        "last_window_end": {
+                          "type": "string"
+                        },
+                        "nonoverlap_phase_counts": {
+                          "type": "array",
+                          "items": {
+                            "type": "integer"
+                          }
+                        },
+                        "note": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "mean_return_n",
+                        "mean_return_first",
+                        "mean_return_last",
+                        "first_pass_n",
+                        "first_window_origin",
+                        "first_window_return_quarter",
+                        "first_window_end",
+                        "last_window_origin",
+                        "last_window_end",
+                        "nonoverlap_phase_counts",
+                        "note"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "first_pass": {
+                      "type": "object",
+                      "properties": {
+                        "intercept": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "beta": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "solver": {
+                          "type": "object",
+                          "properties": {
+                            "rank": {
+                              "type": "integer"
+                            },
+                            "columns": {
+                              "type": "integer"
+                            },
+                            "singular_values": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "relative_rank_cutoff": {
+                              "type": "number"
+                            },
+                            "condition_number": {
+                              "type": "number"
+                            },
+                            "svd_qr_prediction_max_abs_gap": {
+                              "type": "number"
+                            },
+                            "svd_qr_coefficient_max_abs_gap": {
+                              "type": "number"
+                            }
+                          },
+                          "required": [
+                            "rank",
+                            "columns",
+                            "singular_values",
+                            "relative_rank_cutoff",
+                            "condition_number",
+                            "svd_qr_prediction_max_abs_gap",
+                            "svd_qr_coefficient_max_abs_gap"
+                          ],
+                          "additionalProperties": true
+                        },
+                        "factor_mean": {
+                          "type": "number"
+                        },
+                        "factor_variance_ddof0": {
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "intercept",
+                        "beta",
+                        "solver",
+                        "factor_mean",
+                        "factor_variance_ddof0"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "pricing": {
+                      "type": "object",
+                      "properties": {
+                        "identified_numerically": {
+                          "type": "boolean"
+                        },
+                        "intercept": {
+                          "type": "number"
+                        },
+                        "risk_price": {
+                          "type": "number"
+                        },
+                        "mean_quarterly_excess_returns": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "fitted": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "errors": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "r_squared": {
+                          "type": "number"
+                        },
+                        "adjusted_r_squared": {
+                          "type": "number"
+                        },
+                        "rmse": {
+                          "type": "number"
+                        },
+                        "rmse_over_rms_mean_return": {
+                          "type": "number"
+                        },
+                        "solver": {
+                          "type": "object",
+                          "properties": {
+                            "rank": {
+                              "type": "integer"
+                            },
+                            "columns": {
+                              "type": "integer"
+                            },
+                            "singular_values": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "relative_rank_cutoff": {
+                              "type": "number"
+                            },
+                            "condition_number": {
+                              "type": "number"
+                            },
+                            "svd_qr_prediction_max_abs_gap": {
+                              "type": "number"
+                            },
+                            "svd_qr_coefficient_max_abs_gap": {
+                              "type": "number"
+                            }
+                          },
+                          "required": [
+                            "rank",
+                            "columns",
+                            "singular_values",
+                            "relative_rank_cutoff",
+                            "condition_number",
+                            "svd_qr_prediction_max_abs_gap",
+                            "svd_qr_coefficient_max_abs_gap"
+                          ],
+                          "additionalProperties": true
+                        },
+                        "no_intercept_sensitivity": {
+                          "type": "object",
+                          "properties": {
+                            "risk_price": {
+                              "type": "number"
+                            },
+                            "solver": {
+                              "type": "object",
+                              "properties": {
+                                "rank": {
+                                  "type": "integer"
+                                },
+                                "columns": {
+                                  "type": "integer"
+                                },
+                                "singular_values": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                },
+                                "relative_rank_cutoff": {
+                                  "type": "number"
+                                },
+                                "condition_number": {
+                                  "type": "number"
+                                },
+                                "svd_qr_prediction_max_abs_gap": {
+                                  "type": "number"
+                                },
+                                "svd_qr_coefficient_max_abs_gap": {
+                                  "type": "number"
+                                }
+                              },
+                              "required": [
+                                "rank",
+                                "columns",
+                                "singular_values",
+                                "relative_rank_cutoff",
+                                "condition_number",
+                                "svd_qr_prediction_max_abs_gap",
+                                "svd_qr_coefficient_max_abs_gap"
+                              ],
+                              "additionalProperties": true
+                            }
+                          },
+                          "required": [
+                            "risk_price",
+                            "solver"
+                          ],
+                          "additionalProperties": true
+                        }
+                      },
+                      "required": [
+                        "identified_numerically",
+                        "intercept",
+                        "risk_price",
+                        "mean_quarterly_excess_returns",
+                        "fitted",
+                        "errors",
+                        "r_squared",
+                        "adjusted_r_squared",
+                        "rmse",
+                        "rmse_over_rms_mean_return",
+                        "solver",
+                        "no_intercept_sensitivity"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "identification": {
+                      "type": "object",
+                      "properties": {
+                        "beta_mean": {
+                          "type": "number"
+                        },
+                        "beta_centered_norm": {
+                          "type": "number"
+                        },
+                        "beta_cross_section_sd_ddof0": {
+                          "type": "number"
+                        },
+                        "common_beta_energy_fraction": {
+                          "type": "number"
+                        },
+                        "beta_covariance_largest_eigenvalue": {
+                          "type": "number"
+                        },
+                        "beta_covariance_leading_eigenvalue_share": {
+                          "type": "number"
+                        },
+                        "largest_eigenvalue_to_largest_diagonal_ratio": {
+                          "type": "number"
+                        },
+                        "centered_beta_covariance": {
+                          "type": "array",
+                          "items": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          }
+                        },
+                        "rank_bootstrap": {
+                          "type": "object",
+                          "properties": {
+                            "statistic": {
+                              "type": "number"
+                            },
+                            "covariance_rank": {
+                              "type": "integer"
+                            },
+                            "dimension": {
+                              "type": "integer"
+                            },
+                            "covariance_eigenvalues": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "null": {
+                              "type": "string"
+                            },
+                            "method": {
+                              "type": "string"
+                            },
+                            "block_length": {
+                              "type": "integer"
+                            },
+                            "hac_lag": {
+                              "type": "integer"
+                            },
+                            "requested_draws": {
+                              "type": "integer"
+                            },
+                            "p_value": {
+                              "type": [
+                                "number",
+                                "null"
+                              ]
+                            },
+                            "valid_draws": {
+                              "type": "integer"
+                            },
+                            "asymptotic_chi_square_p_value": {
+                              "type": [
+                                "number",
+                                "null"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "statistic",
+                            "covariance_rank",
+                            "dimension",
+                            "covariance_eigenvalues",
+                            "null",
+                            "method",
+                            "block_length",
+                            "hac_lag",
+                            "requested_draws",
+                            "p_value",
+                            "valid_draws",
+                            "asymptotic_chi_square_p_value"
+                          ],
+                          "additionalProperties": true
+                        },
+                        "warning": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "beta_mean",
+                        "beta_centered_norm",
+                        "beta_cross_section_sd_ddof0",
+                        "common_beta_energy_fraction",
+                        "beta_covariance_largest_eigenvalue",
+                        "beta_covariance_leading_eigenvalue_share",
+                        "largest_eigenvalue_to_largest_diagonal_ratio",
+                        "centered_beta_covariance",
+                        "rank_bootstrap",
+                        "warning"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "moments": {
+                      "type": "object",
+                      "properties": {
+                        "first_pass_residual_means": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "first_pass_factor_residual_means": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "pricing_projected_residual_means": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "beta_centered_sum_squares": {
+                          "type": "number"
+                        },
+                        "beta_mean_return_centered_cross_product": {
+                          "type": "number"
+                        },
+                        "factor_return_covariance_ddof0": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "window_origins": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "window_ends": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "factor": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "long_excess_returns": {
+                          "type": "array",
+                          "items": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          }
+                        }
+                      },
+                      "required": [
+                        "first_pass_residual_means",
+                        "first_pass_factor_residual_means",
+                        "pricing_projected_residual_means",
+                        "beta_centered_sum_squares",
+                        "beta_mean_return_centered_cross_product",
+                        "factor_return_covariance_ddof0",
+                        "window_origins",
+                        "window_ends",
+                        "factor",
+                        "long_excess_returns"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "uncertainty": {
+                      "type": "object",
+                      "properties": {
+                        "method": {
+                          "type": "string"
+                        },
+                        "bartlett_weight": {
+                          "type": "string"
+                        },
+                        "hac": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "lag": {
+                                "type": "integer"
+                              },
+                              "beta_covariance": {
+                                "type": "array",
+                                "items": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                }
+                              },
+                              "beta_se": {
+                                "type": "array",
+                                "items": {
+                                  "type": "number"
+                                }
+                              },
+                              "joint_price_covariance": {
+                                "type": "array",
+                                "items": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                }
+                              },
+                              "joint_price_se": {
+                                "type": "array",
+                                "items": {
+                                  "type": "number"
+                                }
+                              },
+                              "fixed_beta_price_covariance": {
+                                "type": "array",
+                                "items": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                }
+                              },
+                              "pricing_covariance_available": {
+                                "type": "boolean"
+                              },
+                              "coverage_certified_under_weak_identification": {
+                                "type": "boolean"
+                              }
+                            },
+                            "required": [
+                              "lag",
+                              "beta_covariance",
+                              "beta_se",
+                              "joint_price_covariance",
+                              "joint_price_se",
+                              "fixed_beta_price_covariance",
+                              "pricing_covariance_available",
+                              "coverage_certified_under_weak_identification"
+                            ],
+                            "additionalProperties": true
+                          }
+                        },
+                        "limitations": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "method",
+                        "bartlett_weight",
+                        "hac",
+                        "limitations"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "contrasts": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "beta_spread": {
+                            "type": "number"
+                          },
+                          "hac_se": {
+                            "type": "number"
+                          },
+                          "unit_sd_factor_spread": {
+                            "type": "number"
+                          },
+                          "quarterly_mean_return_spread": {
+                            "type": "number"
+                          }
+                        },
+                        "required": [
+                          "name",
+                          "beta_spread",
+                          "hac_se",
+                          "unit_sd_factor_spread",
+                          "quarterly_mean_return_spread"
+                        ],
+                        "additionalProperties": true
+                      }
+                    },
+                    "nonoverlap_sensitivity": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "phase": {
+                            "type": "integer"
+                          },
+                          "n": {
+                            "type": "integer"
+                          },
+                          "first_end": {
+                            "type": "string"
+                          },
+                          "last_end": {
+                            "type": "string"
+                          },
+                          "beta": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          },
+                          "price": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          },
+                          "first_pass_rank": {
+                            "type": "integer"
+                          },
+                          "pricing_rank": {
+                            "type": "integer"
+                          }
+                        },
+                        "required": [
+                          "phase",
+                          "n",
+                          "first_end",
+                          "last_end",
+                          "beta",
+                          "price",
+                          "first_pass_rank",
+                          "pricing_rank"
+                        ],
+                        "additionalProperties": true
+                      }
+                    }
+                  },
+                  "required": [
+                    "horizon_quarters",
+                    "asset_names",
+                    "effective_samples",
+                    "first_pass",
+                    "pricing",
+                    "identification",
+                    "moments",
+                    "uncertainty",
+                    "contrasts",
+                    "nonoverlap_sensitivity"
+                  ],
+                  "additionalProperties": true
+                }
+              },
+              "required": [
+                "4",
+                "8"
+              ],
+              "additionalProperties": true
+            }
+          },
+          "required": [
+            "25sizebm",
+            "longreversal"
+          ],
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "schema",
+        "workbook_sha256",
+        "units",
+        "conventions",
+        "baselines"
+      ],
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "schema",
+    "quarterly",
+    "baseline"
+  ],
+  "additionalProperties": true
+}

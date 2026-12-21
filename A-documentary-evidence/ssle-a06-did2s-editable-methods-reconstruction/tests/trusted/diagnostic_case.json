@@ -1,0 +1,66 @@
+{
+  "source_kind": "benchmark_authored_method_diagnostic",
+  "disclosure": "Small deterministic mathematical test case, not observed people, research data, or a reproduction of published empirical results. The original PDF remains authoritative and unchanged.",
+  "units": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "times": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "first_treated": [
+    2,
+    2,
+    3,
+    3,
+    null,
+    null
+  ],
+  "outcomes": [
+    [
+      0.2,
+      0.8,
+      3.9,
+      4.6
+    ],
+    [
+      1.0,
+      1.7,
+      4.2,
+      5.6
+    ],
+    [
+      -0.5,
+      0.1,
+      0.9,
+      4.6
+    ],
+    [
+      0.4,
+      1.0,
+      2.0,
+      5.4
+    ],
+    [
+      1.2,
+      2.0,
+      2.7,
+      3.1
+    ],
+    [
+      -1.0,
+      -0.5,
+      0.0,
+      0.9
+    ]
+  ],
+  "design": "Column order: intercept, unit B,C,D,E,F dummies, time1,time2,time3 dummies; X2=D; no covariates.",
+  "inference": "CR0 cluster sandwich with one cluster per unit. No degrees-of-freedom correction; not a calibrated finite-sample confidence statement."
+}

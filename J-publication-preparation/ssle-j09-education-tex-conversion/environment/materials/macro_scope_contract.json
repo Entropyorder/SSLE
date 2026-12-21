@@ -1,0 +1,5 @@
+{
+  "policy": "Expand supplied TeX subset faithfully: optional defaults, explicit optional arguments, nested mandatory groups and local redefinition. Same macro token has scope-dependent argument order inside actual scientific table labels/values. Restore outer definition after group end. Preserve exact cell text, column identity and any original math. Do not globally replace names or flatten tables.",
+  "transformed_table_rows": 8,
+  "local_redefinitions": 4
+}

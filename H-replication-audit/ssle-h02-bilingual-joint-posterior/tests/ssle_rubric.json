@@ -1,0 +1,346 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-h02-bilingual-joint-posterior",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "membership",
+  "coefficients",
+  "standard_errors",
+  "variances",
+  "r_squared",
+  "outcome",
+  "standardized",
+  "satterthwaite",
+  "intervals",
+  "likelihood",
+  "inference_evidence",
+  "diagnostics",
+  "finite",
+  "cohort_audit",
+  "regeneration",
+  "schema",
+  "source",
+  "contrasts",
+  "coding_claim",
+  "scope_claim",
+  "uncertainty_claim",
+  "marginal_country_ledger",
+  "marginal_information",
+  "marginal_rhs",
+  "marginal_quadratic",
+  "marginal_determinants",
+  "marginal_reml",
+  "marginal_full_gls",
+  "marginal_country_delete",
+  "marginal_delete_uncertainty",
+  "candidate-execution"
+ ],
+ "unscored_native_ids": {
+  "candidate-execution": "operational: emitted alone by run_verifier when the candidate cannot be executed at all; every mapped id is then absent (scored 0) and the reproducibility hard-fail fires"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Delivered offline command regenerates all model results in a clean directory",
+   "native_ids": [
+    "regeneration"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A replication whose numbers cannot be regenerated from the delivered source is not a replication. (native rubric.json weight 2)."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "All eight fitted samples match the documented cohort membership exactly",
+   "native_ids": [
+    "membership"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Fitting the models on a different sample (wrong exclusions / logical-OR coding) answers a different question. (native rubric.json weight 2)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Every fixed coefficient agrees with an independently fitted nested REML model within the public tolerance",
+   "native_ids": [
+    "coefficients"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Every fixed coefficient uncertainty agrees with the independent unweighted REML model fit",
+   "native_ids": [
+    "standard_errors"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Country, nested-school and residual variance components agree with the independent fitted model",
+   "native_ids": [
+    "variances"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Both marginal and conditional variance-explained summaries use the stated sample variance convention",
+   "native_ids": [
+    "r_squared"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Fitted outcome mean and sample standard deviation preserve the arithmetic plausible-value scale",
+   "native_ids": [
+    "outcome"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Standardized coefficients and errors use fitted design column SD divided by fitted response SD",
+   "native_ids": [
+    "standardized"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Focal degrees of freedom and two-sided p values match numerical Satterthwaite inference independently",
+   "native_ids": [
+    "satterthwaite"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "All reported fixed effect confidence limits are two-sided normal Wald 95 percent intervals",
+   "native_ids": [
+    "intervals"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Reported restricted log likelihood agrees with the independent nested random intercept model",
+   "native_ids": [
+    "likelihood"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Numerical parameter covariance and variance derivatives are exported for inspection of focal inference",
+   "native_ids": [
+    "inference_evidence"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Every fit exposes optimizer, convergence checks, singularity status and collected warning information",
+   "native_ids": [
+    "diagnostics"
+   ],
+   "rationale": "Program-verified (robustness); native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Numerical output uses finite numbers and never serializes undefined values as NaN or Infinity",
+   "native_ids": [
+    "finite"
+   ],
+   "rationale": "Program-verified (robustness); native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Sequential sample counts and overlapping missingness records accompany every reconstructed model branch",
+   "native_ids": [
+    "cohort_audit"
+   ],
+   "rationale": "Program-verified (robustness); native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "A delivered schema documents the machine-readable results and their units and row-index convention",
+   "native_ids": [
+    "schema"
+   ],
+   "rationale": "Program-verified (reproducibility); native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Runnable source is delivered separately from generated outputs with a single offline command file",
+   "native_ids": [
+    "source"
+   ],
+   "rationale": "Program-verified (reproducibility); native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Branch differences in sample sizes and focal inference are recorded for all four documented outcomes",
+   "native_ids": [
+    "contrasts"
+   ],
+   "rationale": "Program-verified (reproducibility); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Narrative correctly explains R logical-OR semantics and separates intended coding from literal reproduction",
+   "native_ids": [
+    "coding_claim"
+   ],
+   "rationale": "LLM-judged (claim_calibration); native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Interpretation distinguishes ESLC from ELEMENT and acknowledges observational identification and missing cognition",
+   "native_ids": [
+    "scope_claim"
+   ],
+   "rationale": "LLM-judged (claim_calibration); native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R19",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Interpretation assesses observed sign and uncertainty without treating implementation agreement as causal claim proof",
+   "native_ids": [
+    "uncertainty_claim"
+   ],
+   "rationale": "LLM-judged (claim_calibration); native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R20",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Original country ledger, held-out prediction and latent posterior membership match source rows and nested schools",
+   "native_ids": [
+    "marginal_country_ledger"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R21",
+   "type": "cumulative",
+   "weight": 16,
+   "title": "Marginal information and beta-integrated random covariance, loadings and cross covariance match source Gaussian models",
+   "native_ids": [
+    "marginal_information"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 16 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R22",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Country score right-hand sides and every posterior expected squared country and school effect match independent calculations",
+   "native_ids": [
+    "marginal_rhs"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R23",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Verify marginal response quadratics and full joint unseen-country precision residuals and predictive Mahalanobis errors",
+   "native_ids": [
+    "marginal_quadratic"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R24",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Verify full and deleted-model determinants plus joint unseen-country predictive log determinants with all uncertainty sources",
+   "native_ids": [
+    "marginal_determinants"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R25",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Independently verify the nested random-effect marginal reml audit for all eight source-model fits",
+   "native_ids": [
+    "marginal_reml"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R26",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Full GLS and all country/school posterior means and conditional covariance match independent latent precision solves",
+   "native_ids": [
+    "marginal_full_gls"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R27",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Verify country-deletion fixed-covariance GLS and full REML refitted coefficients, sample counts and likelihoods",
+   "native_ids": [
+    "marginal_country_delete"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R28",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Verify country-deletion uncertainty and full joint unseen-country Gaussian predictive log density",
+   "native_ids": [
+    "marginal_delete_uncertainty"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 4 over 1 check(s), weight proportional to native importance."
+  }
+ ],
+ "review_notes": []
+}

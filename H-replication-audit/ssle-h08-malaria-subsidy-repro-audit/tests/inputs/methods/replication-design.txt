@@ -1,0 +1,56 @@
+Source: human SCORE preregistration, sections 8 and 9 (lines 237–290). Methods excerpt; not results.
+
+   ●   Does the preregistration provide sufficient detail about how the data selected for the
+       replication attempt deviates from or is congruent with the data employed in the original
+       study?
+   ●   Does the preregistration describe whether and how ‘original’ and ‘new observations’ are
+       combined together for the replication dataset?
+
+The Cohen (2015) study conducted a randomized control trial in 3 districts of Kenya where
+malaria is endemic. They selected four drug shops in four rural market centers and sampled all
+households in the catchment area (within a 4-kilometer radius) of each of these shops. (p.619)
+There are 2 core treatment arms: (1) vouchers for ACT subsidy and (2) vouchers for ACT and
+rapid diagnostic test (RDT) subsidies. Within each treatment arm, subjects were also distributed
+into 3 subsidy levels. The control group received no subsidy.
+
+The study period is from May to December 2009. A baseline and an endline survey were
+conducted, tracking the same households. The endline survey was conducted four months after
+the vouchers were distributed. The data used for the focal analysis is from the subsample of
+households that received any ACT subsidy only. The unit of analysis is the first illness episode
+with at least one malaria-like symptom that the household experienced following the baseline.
+(p. 627)
+
+The data for the replication attempt is from a randomized controlled trial in 32 community
+clusters in western Kenya. These study areas were selected based on availability of retail
+outlets selling ACTs and the presence of a community health worker (CHW) program. In
+intervention areas, CHWs perform malaria RDTs for any individual 1 year old and above
+experiencing a malaria-like illness. Malaria RDT-positive individuals that get tested through the
+CHWs receive a voucher for subsidized ACT.
+
+The study period is from July 2015 to May 2017. The data for the replication attempt consist of 4
+independent cross-sectional household surveys, conducted at baseline, and at 6, 12, and 20
+months post baseline. In each cross-sectional survey, households in which at least one member
+above 1 year old had a fever or malaria-like illness in the last 1 month were sampled through
+systematic random sampling. The selected random household and sampling interval were
+different in each survey to minimize sampling the same household or febrile individual in
+multiple waves. Only one random fever per sampled household was selected for the analysis.
+
+The data selected for the replication attempt is suitable for several reasons: (1) it also employed
+an experimental design; (2) its study areas are in Western Kenya but in different districts; (3) its
+study period is 6 years after the original study; and (4) the subsidy levels in the original and
+replication data are both priced vis-à-vis the target subsidy levels of the Affordable Medicines
+Facility for malaria (AMFm) program.
+
+The main deviation of the replication data from the original study is that the intervention is a
+combination of a free diagnostic test and an ACT voucher conditional on testing positive. The
+
+focal analysis is the effect of any ACT subsidy on ACT take-up, regardless of whether the illness
+is malaria, and regardless of whether it was tested. The replication data cannot separate the
+effect of the ACT subsidy from the free and positive RDT test. Nonetheless, the data selected
+for the replication attempt can have a valuable contribution to the appreciation of the focal
+analysis as it focuses on a relevant question from a public health perspective, i.e. do individuals
+who have information on their malaria status get induced to buy medicines through subsidies.
+
+
+9. Randomization (free response)
+

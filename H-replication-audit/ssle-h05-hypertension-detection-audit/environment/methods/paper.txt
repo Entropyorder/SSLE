@@ -1,0 +1,592 @@
+                                                                  Social Science & Medicine 150 (2016) 15e22
+
+
+
+                                                              Contents lists available at ScienceDirect
+
+
+                                                           Social Science & Medicine
+                                            journal homepage: www.elsevier.com/locate/socscimed
+
+
+
+
+Education, individual time preferences, and asymptomatic disease
+detection
+Younoh Kim a, Vlad Radoias b, *
+a
+    Department of Economics, Eastern Michigan University, 703 Pray-Harrold, Ypsilanti, MI 48197, USA
+b
+    Department of Economics, Towson University, 8000 York Rd., Stephens 103, Towson, MD 21252, USA
+
+
+
+
+a r t i c l e i n f o                                   a b s t r a c t
+
+Article history:                                        Asymptomatic conditions such as hypertension are generally hard to diagnose, absent routine medical
+Received 21 January 2015                                examinations. This is especially problematic in developing countries, where most citizens do not engage
+Received in revised form                                in routine examinations due to limited economic resources. We study the roles of education and indi-
+24 November 2015
+                                                        vidual time preferences in asymptomatic disease detection and management. Using discrete choice
+Accepted 27 November 2015
+Available online 2 December 2015
+                                                        models on a sample of 4209 hypertensive Indonesian adults surveyed between November 2007 and April
+                                                        2008, we ﬁnd that both education and individual time preferences play important roles. However, the
+                                                        effects are different for people in good health than they are for people in bad health. Education does not
+Keywords:
+Indonesia
+                                                        seem to matter for disease detection when respondents are in good general health, and its effects on
+Hypertension                                            disease management vary largely in magnitudes between these groups. In terms of disease detection,
+Under-diagnosis                                         more educated respondents have a higher probability of being diagnosed, but only conditional on being
+Disease detection                                       in poor general health. Time preferences, on the other hand, matter for respondents in good general
+Education                                               health, but the effect is not signiﬁcant for those in bad health. More impatient respondents that are in
+Health                                                  good health have a higher probability of being under-diagnosed because they are more likely to forgo
+Time preferences                                        routine physicals. The ﬁndings point to two distinct channels through which education can affect health,
+                                                        and suggest that different types of policies need to be implemented, in order to reach the entire pop-
+                                                        ulation. Traditional programs that stimulate education and improve the socio-economic status of in-
+                                                        dividuals in developing countries are helpful, but they do not address the whole problem. Besides its
+                                                        more usual positive effects, education can also negatively affect the health of asymptomatic patients,
+                                                        because it reﬂects a higher opportunity cost of engaging in preventative health screenings.
+                                                                                                                           © 2015 Elsevier Ltd. All rights reserved.
+
+
+
+
+1. Introduction                                                                               Incorporating time preferences into models of health behavior
+                                                                                          traces its roots back to the discounted utility (DU) model of
+    A large body of literature studied the link between health and                        Samuelson (1937) which was later shown to be supported by a set
+socio-economic status (SES). In most of these studies, education has                      of simple axioms by Koopmans (1960). Fishburn (1970) and
+been shown to be the most important determinant of health out-                            Fishburn and Rubinstein (1982) also provided additional, more
+comes. For a comprehensive literature review on the large empir-                          specialized, axiomatic systems for the DU model. One particular
+ical evidence see Grossman (2000, 2006). There are however, large                         criticism against the DU model, which assumes time preferences to
+differences in health outcomes that cannot be accounted by dif-                           be exogenous, was brought by Becker and Mulligan (1997) who
+ferences in SES and there is no consensus regarding the mechanism                         argued that time preferences are actually endogenously deter-
+through which education affects health. Some argue that education                         mined by factors such as wealth, mortality, or addictions. Frederick
+improves health production efﬁciency (Grossman, 1975), while                              et al. (2002) provide a comprehensive literature review of both the
+others point to other unobservable variables, such as time prefer-                        theoretical considerations and the empirical evidence on inter-
+ences, that affect both education and health (Fuchs, 1982).                               temporal choice and elicited time preferences, with a clear dis-
+                                                                                          cussion on the limitations of the existent approaches. Attema
+                                                                                          (2012) also provides a more recent literature review, with a clear
+                                                                                          focus on the intersection between time preferences and health. We
+    * Corresponding author.
+      E-mail address: vradoias@towson.edu (V. Radoias).                                   do not explicitly model time preferences in our paper, nor do we try
+
+http://dx.doi.org/10.1016/j.socscimed.2015.11.051
+0277-9536/© 2015 Elsevier Ltd. All rights reserved.
+16                                             Y. Kim, V. Radoias / Social Science & Medicine 150 (2016) 15e22
+
+
+to estimate new time preference parameters. Rather we use pre-                   preference matter, but their effects are different for healthy versus
+viously elicited proxies of time and risk preferences and study their            unhealthy people. Community characteristics matter for all, as they
+effects on health, speciﬁcally on hypertension under-diagnosis.                  proxy for healthcare access and lower costs of seeking healthcare,
+    As it relates to health, the time preferences hypothesis was                 but disease detection does not only depend on available resources
+clearly supported in papers such as Leigh (1983), Kenkel (1991),                 but also on the willingness of people to use those resources. The
+Farrell and Fuchs (1982), or Van Der Pol (2011), yet the causal ef-              choice of individuals to subject themselves to medical examina-
+fect of education could not be completely eliminated. This causality             tions can be modeled as a discrete choice to go to the doctor or carry
+was proven among others by Lleras-Muney (2005), Adams (2002),                    on their daily productive activities. We argue that education and
+and Arendt (2005). Given the body of evidence, it is likely that                 time preferences might have different effects when it comes to this
+education does have a clear impact on health, but at the same time,              choice. We hypothesize that a generally healthy person might not
+individual time preferences also affect educational attainments and              seek medical care and his disease might go undetected, regardless
+health. The impact of time preferences on health can be both direct              of how educated he is, whereas a person with a poor health status
+and indirect (through education) and these effects should not be                 might seek medical help in spite of a high time preference
+ignored. We also would argue that education can have an additional               parameter. Education however, being correlated with earning po-
+effect on health through the incentives that it creates in people,               tential, represents a measure of opportunity cost of being sick and
+depending on their individual opportunity costs of being sick.                   therefore we would expect people with poor general health status
+    In this paper, we distinguish between two dimensions of health               to be more likely to seek medical care if they have more education.
+e health detection (prevention) and health management e and                      We also hypothesize similarly different effects of education and
+analyze the roles of education and time preferences. Most of the                 time preferences on disease management, once patients are
+previous literature focused on overall health outcomes, and did not              diagnosed.
+address these two separate channels. Among the few papers that                       Analyzing the different effects of education and time preference
+tried to partially address this, Axon et al. (2009) showed that in-              parameters on health detection versus health management is
+dividual time preferences matter in the way people manage their                  extremely important from a policy standpoint. Policies geared to-
+diseases. More patient people checked their health status more                   wards improving health outcomes traditionally addressed
+often and engaged in health promoting activities more often. A                   improving educational attainments or improving access to health
+similar correlation was found with respect to education by                       care. Better educating people and lowering the cost of healthcare is
+Goldman and Smith (2002), with more educated people better                       by all means extremely important. However, when it comes to
+managing their disease and therefore improving more rapidly.                     disease detection and prevention, these traditional policies might
+However, the focus in both of these papers is on people with an                  be inadequate and not able to cope with the realities. The well
+established history of disease. There is a very limited literature that          documented facts regarding the high incidence of hypertension
+focuses on disease detection, which is a major cause of concern                  under-diagnosis in developing countries seem to support this.
+especially in developing countries. This is especially true for                      Using a sample of 4209 hypertensive adults surveyed in the
+asymptomatic conditions, such as hypertension.                                   fourth wave of the Indonesian Family Life Survey (IFLS), we ﬁnd
+    The World Health Organization (WHO) deﬁnes hypertension as                   that the probability of suffering from hypertension but being un-
+having elevated blood pressure of 140 mm Hg systolic/90 mm Hg                    diagnosed is affected by both education and individual time pref-
+diastolic or greater. The most common recommendations for hy-                    erences. However, these effects are different when disegregating
+pertension prevention are maintaining a normal body weight,                      the sample. Time preference does not matter for people with poor
+engaging in moderate physical activity, having a diet rich in fruits,            health, while education is not a factor for people with good health.
+vegetables, and low-fat dairy, and limiting the consumption of                   Also other factors such as income and access to healthcare have
+alcohol, sodium, and saturated fat (Whelton et al., 2002). Severe                different effects for healthy and unhealthy people. Similar results
+hypertension occurs when the blood pressure climbs to 180 mm Hg                  were found for disease management. We conclude that, for
+systolic/110 mm Hg diastolic or higher. Severely elevated blood                  asymptomatic disease detection, it is important that new policies
+pressure can lead to stroke or organ damage and can be classiﬁed as              are designed and implemented. Proactive door to door campaigns
+hypertensive crisis or emergency, when there are clear signs or                  to check vital health statistics, or providing incentives for routine
+symptoms, or as severe asymptomatic hypertension, when there                     medical examinations might address this issue by targeting overall
+are no such symptoms (Kessler and Joudeh, 2010). Overall, most                   healthy people with undiagnosed asymptomatic conditions who
+people with high blood pressure have no signs or symptoms, even                  would otherwise not visit a medical center. Educational campaigns
+when their blood pressure reaches dangerously high levels. This is a             that speciﬁcally address the beneﬁts of routine medical examina-
+serious problem worldwide because patients who suffer from it,                   tions might also prove useful, but in the absence of further in-
+often do not manifest any symptoms and therefore seek no medical                 centives it is unclear whether they could signiﬁcantly reduce the
+help. This is even more problematic in developing countries, where               number of those under-diagnosed.
+people do not engage in routine medical examinations, and
+asymptomatic conditions can go undetected.                                       2. Theoretical framework
+    Strauss et al. (2010) report ﬁgures of 49% hypertension under-
+diagnosis for men in China, and 42% for women. In our sample                         We model the probability of being diagnosed when suffering
+from Indonesia, about 60% of respondents are under-diagnosed,                    from an asymptomatic condition as being 1 if the individual is
+again with larger percentages for men than for women. Witoelar                   undergoing a medical exam, or 0 otherwise. In practice, there are of
+et al. (2012) argue that under-diagnosis is only weakly correlated               course exceptions to this rule. For instance individuals might self-
+with SES and this is supported by Strauss et al. (2010) who ﬁnd that             screen themselves for high blood pressure using personal moni-
+SES attributes such as income and education do not affect hyper-                 toring devices and become aware of their condition without
+tension detection, but community characteristics matter. However,                visiting a doctor. On the other hand, hypertension can be unde-
+they do not consider the role of individual time preferences and                 tected during regular physical exams due to errors in measurement
+their differential impact on healthy versus unhealthy people.                    or faulty machines. However, the probability of these events
+    The purpose of our paper is to argue that, when it comes to                  occurring is very small overall and therefore, for the purpose of this
+asymptomatic disease detection, SES and individual time                          study, we simply assume it to be zero. Hence, the base theoretical
+                                                  Y. Kim, V. Radoias / Social Science & Medicine 150 (2016) 15e22                                       17
+
+
+model that we will test is a discrete choice model of whether in-                   health in general, and this has been documented to be true at the
+dividuals choose to subject themselves to a physical exam. As is the                aggregate level. This negative effect should also be true for ﬁner
+standard in the health literature, for instance when modeling                       dimensions of health such as undergoing regular medical exams
+health demand functions, we assume this decision to depend on                       (which is of outmost importance for detecting asymptomatic con-
+individual social and economic well-being, community infrastruc-                    ditions). However, we argue that for people in poor health, impa-
+ture and access to healthcare, and individual time and risk prefer-                 tience has an additional canceling effect because poor health affects
+ences. Formally, we can write this discrete choice probability                      present earning potential. We therefore expect a positive effect of
+function as:                                                                        impatience on the probability of being under-diagnosed for in-
+                                                                                   dividuals in good health (and also at the aggregate level), and a
+PðdiagnosedjsickÞij ¼ F SESi ; Cj ; Ti ; Ri                                         smaller (possibly zero or negative) effect for individuals in poor
+                                                                                    health.
+where the dependent variable represents the probability of indi-                        To our knowledge, these different effects of education and time
+vidual i living in community j undergoing a physical exam and                       preferences stemming from differences in opportunity costs be-
+hence being diagnosed (given the patient is actually sick). SESi are                tween groups have not been studied elsewhere and we believe they
+social-economic status variables, Cj are community level variables                  are important to be understood. Formally, the reduced form
+that proxy for infrastructure and access to healthcare, Ti is the in-               equations that we will further describe in the methodology section
+dividual time preference parameter, and Ri is the individual risk                   are:
+preference parameter.
+    As is the case in the literature, we focus on Education as the                  PðunderdiagnosedjgoodGHSÞij ¼ bgoodGHS EDUi þ ggoodGHS Ti
+most important SES indicator for health outcomes. Where our pa-                                                        þ dgoodGHS Xij þ εij
+per diverges from the existing literature is in realizing there is an
+additional effect of education on health, which comes from op-
+portunity costs associated with undergoing physical exams. We                       PðunderdiagnosedjpoorGHSÞij ¼ bpoorGHS EDUi þ gpoorGHS Ti
+claim these opportunity costs affect individuals differently,                                                          þ dpoorGHS Xij þ εij
+depending on their general health status. Therefore, we argue that
+education can actually have negative effects on health outcomes,                    where the dependent variables take the value 1 for people suffering
+unlike in the existent literature that only documented the positive                 from hypertension but not being diagnosed by a doctor (condi-
+effects of education. We do not claim that these negative effects                   tioning on belonging to one of the two groups), EDUi represents the
+overcome the positive effects, and therefore we agree with the                      education variable, Ti the time preference parameter, Xij is a vector
+larger body of literature that improvements in educational attain-                  of other individual and community variables that will be detailed in
+ments improve overall health outcomes. We only claim that for the                   the next section, and εij is the error term representing unobserv-
+speciﬁc case of asymptomatic disease detection, improvements in                     ables uncorrelated with the other regressors.
+education might not be sufﬁcient to address the problem.
+    Our main hypothesis is that, while better educated people are
+overall more aware of the importance of undergoing regular                          3. Data and methodology
+medical exams, more education also means higher overall wages
+and hence, higher opportunity costs of undergoing these medical                         We use data from the fourth wave of the Indonesian Family Life
+exams. For individuals suffering from asymptomatic conditions                       Survey (IFLS), which was ﬁelded between November 2007 and
+that are in good general health status and thus their earning po-                   April 2008 by the RAND corporation in collaboration with the
+tential is not affected, these negative effects from education can                  Center for Population and Policy Studies of the University of Gadjah
+completely counteract the positive effects. This can be especially                  Mada and Survey METER. The IFLS is a longitudinal survey which
+problematic in developing countries, where the overall levels of                    tracks down a sample representing over 80% of the Indonesian
+education are low and poverty is high. If, on the other hand, people                population. It surveys individual respondents and their immediate
+are in poor general health status, this affects their earning potential             family members. The IFLS is a publicly available data set and has
+and the opportunity cost of not undergoing a physical is hence                      received IRB approval both at RAND and in Indonesia. A variety of
+directly correlated with education. For these individuals, the two                  socio-economic indicators are collected such as education, health,
+effects are reinforcing each other and education has the usually                    income, community level infrastructure, etc. There are currently
+assumed positive effect on health. According to this hypothesis, we                 four waves of the IFLS that have been ﬁelded in 1993, 1997, 2000,
+should observe signiﬁcantly smaller (possibly zero or even nega-                    and 2007. The latest wave is of particular interest to us, as it con-
+tive) effects of education for generally healthy people than for                    tains a module on elicited risk and time preference parameters.
+unhealthy people. The magnitude of this difference should depend                    Risk and time preferences were elicited by subjecting respondents
+on the overall levels of education and economic well-being, but we                  to a series of questions based on hypothetical lotteries. Speciﬁcally,
+expect a signiﬁcant difference to exist in developing countries such                to elicit risk preferences, the questions were formulated as:
+as Indonesia.                                                                           “Suppose you are given two options of receiving income. In the
+    To test this hypothesis, we estimate two discrete choice models                 ﬁrst option you are guaranteed X rupiah per month. In the second
+corresponding to the two distinct populations: individuals in good                  option you are guaranteed Y or Z rupiah, each with equal chance.
+general health status vs. individuals in poor general health status.                Which option would you choose?”
+We expect to ﬁnd signiﬁcantly different effects of education be-                        Respondents were faced with a sequence of such questions,
+tween these two groups: education should have a clear positive                      where the riskiness of the next uncertain payoff depended on the
+effect for individuals in poor health status (and at the aggregate                  respondent's previous choice. If he picked the sure amount, he
+level), and a smaller (possibly zero or negative) effect for in-                    would then be offered a less risky payoff on the next question. If he
+dividuals in good health status.                                                    picked the uncertain payoff, he would then be offered a higher risk
+    Based on similar theoretical aspects, we also expect to notice                  payoff on the next question. At the end of this sequence, each
+group speciﬁc differences for the effects of the time preference                    respondent could be classiﬁed according to his/her individual
+parameter. Unlike education, impatience generally works against                     attitude towards risk. Eliciting time preferences was done in a
+18                                                    Y. Kim, V. Radoias / Social Science & Medicine 150 (2016) 15e22
+
+
+similar fashion. Each respondent was asked a series of questions                        Traditional health policy was formulated around improving access
+formulated as:                                                                          to healthcare, improving educational attainments, economic
+   “Suppose you have won a prize. How will you choose to be                             development, etc. However, in spite of many programs that were
+paid?”                                                                                  designed and implemented, under-diagnosis remains a prob-
+   Respondents were then given the option between an amount to                          lematic issue.
+be paid today and a larger nominal amount to be paid at a later date.                       We argue that, while socio-economic status matters generally in
+In order to elicit time preferences, the future payoffs were again                      a health context, for disease detection and prevention it might not
+changed in a sequence of questions, depending on respondents'                           be a very good predictor, and especially so in developing countries
+previous choices. If they chose to be paid today, the future payoff on                  and for asymptomatic conditions such as hypertension. The role of
+the next question would be higher; if they chose to be paid later, the                  traditional education in particular might have little to do with
+future payoff on the next question would be smaller. This series of                     people deciding to routinely visit a doctor in the absence of
+adjustments allow us to order respondents according to their in-                        symptoms. A large portion of hypertensive people are in good
+dividual time preferences.                                                              general health, with no obvious health concerns or symptoms. If
+   There is some dispute in the literature regarding survey based                       this proves to be so, then different policies need to be implemented
+methodologies versus experimental methodologies. Experiments                            to reach these individuals. Educational programs need to specif-
+have the advantage of ensuring incentive compatibility by offering                      ically target the importance of routine medical exams, and even
+real money payoffs, but they are often cost prohibitive and cannot                      those might be insufﬁcient if opportunity costs and time prefer-
+be administered on a large scale. Surveys can easily achieve this                       ences are high.
+large scale and elicit parameters from nationally-representative                            To test this hypothesis, we estimate the effects of SES and in-
+samples, but hypothetical lotteries might not be behaviorally                           dividual risk and time preference parameters on the probability of
+valid (Binswanger, 1980; Holt and Laury, 2002). However, some                           being hypertensive, but under-diagnosed. Our dependent variable
+recent evidence showed that survey-elicited risk and time prefer-                       is a dummy equal to one for those respondents who were found to
+ence parameters are consistent with experimentally derived pa-                          be hypertensive during the IFLS screenings, but were not previ-
+rameters, and parameters derived using hypothetical lotteries were                      ously diagnosed by a doctor. We are especially interested in the
+shown to be consistent with those based on real money lotteries                         differential effects that SES and the time and risk preferences
+(Dohmen et al., 2011; Hamoudi, 2006). An additional argument                            might have on people, conditional on their general health status.
+against elicited time and risk preferences is that monetary based                       To this end, we estimate these effects for two separate subsamples
+time preferences might not translate very well into time prefer-                        of individuals: those in good general health and those in poor
+ences related to health outcomes. A paper by Chapman and Coups                          general health. Respondents were asked to evaluate their general
+(1999) showed however, that monetary based time preferences are                         health status (GHS) on a scale from 1 to 4. Depending on the an-
+more likely to affect preventative health behavior than health                          swers provided, we split the sample in two groups: a healthy
+based time preferences. There is no consensus in the literature                         group containing respondents who characterized their general
+regarding measuring time preferences (Chabris et al., 2007), but the                    health status as being either “very healthy” or “somewhat
+IFLS method is the most widely-used.                                                    healthy”, and an unhealthy group containing respondents who
+   Our sample consists of 4209 hypertensive adults (over 45 years                       claimed they were either ”unhealthy” or “somewhat unhealthy”.
+of age in 2007), 1793 men and 2416 women. Some of these in-                             Explanatory variables include respondents' education (measured
+dividuals were documented hypertensive patients, while others                           in years of formal education), respondents' age and age squared
+were not aware that they suffered from it at the time of the survey.                    (to allow for possible non-linear effects), respondents' individual
+As part of the survey, trained nurses measured respondents' blood                       risk and time preferences, the distance from the closest health
+pressure three different times. The ﬁrst measurement was dropped                        center (to proxy for the ease of access to medical care), household
+because many people get nervous at ﬁrst which can cause false high                      per capita expenditures (PCE), and a sex dummy. Per capita ex-
+measurements. We then used the average of the other two mea-                            penditures is used here as a proxy for household income. It has
+surements to construct the hypertension variable. Following WHO                         been shown in Bound and Krueger (1991) that there are system-
+standards, a person is considered hypertensive if his systolic is                       atic measurement errors in household income, and PCE has been
+greater than 140 or his diastolic is greater than 90. IFLS also asked                   since used as a proxy for income in many papers, as it is less prone
+respondents if they had ever been diagnosed with hypertension                           to such measurement errors. These are all commonly used cova-
+before. Therefore, the under-diagnosed respondents were those                           riates for health outcomes that are used to proxy for education,
+who were found to be hypertensive during IFLS survey measure-                           economic well-being, and community infrastructure and access to
+ments, but had not been previously diagnosed by doctors. Table 1                        healthcare. See, for instance, Grossman (2006) for a literature
+presents simple summary statistics of hypertension under-                               review that documents the role of education and Strauss et al.
+diagnosis in the IFLS sample:                                                           (2010) that document the role of community access to health-
+   The table presents a very serious issue that is prevalent in                         care. We have to acknowledge the fact that both education and
+developing countries with more than half of the population being                        time preferences could be endogenous. Becker and Mulligan
+under-diagnosed. In the IFLS sample, 67% of the men and 54% of                          (1997) in particular, argued for the endogenous determination
+the women who were found hypertensive during the ﬁelding of                             of time preferences. Deﬁnitive estimates for the partial effects of
+the survey had not been previously diagnosed by doctors.                                both education and time preferences are extremely hard to
+                                                                                        identify, and to our knowledge no attempt has been made so far in
+                                                                                        the literature. We also tested for multicollinearity following
+Table 1
+                                                                                        Belsley et al. (2005) and found no cause for concern. For the time
+Hypertension under-diagnosis (under-diagnosed respondents out of the total hy-
+pertensive in the sample).
+                                                                                        and risk preference parameters, we follow Ng (2013) and group
+                                                                                        respondents in four distinct groups from the most patient to the
+            Hypertensive   Under-diagnosed    Percentage of under-diagnosed
+                                                                                        most impatient, respectively from the least risk averse to the most
+ Total      4209           2513               59.71                                     risk averse. For all our estimations, we use a probit model and
+ Men        1793           1197               66.76                                     report the marginal effects of the explanatory variables.
+ Women      2416           1316               54.47
+                                                        Y. Kim, V. Radoias / Social Science & Medicine 150 (2016) 15e22                                                   19
+
+
+4. Disease detection results                                                              feel the need to go see a doctor, regardless of their patience or
+                                                                                          ease of access. Their poor health and the hope of ﬁnding a
+    Table 2 contains the probit regression results for the de-                            cure to their problems will force them to go to a health center.
+terminants of hypertension under-diagnosis. The three separate                            During these visits the medical staff will surely discover
+columns represent, in order, the results for the entire sample, the                       asymptomatic conditions such as hypertension. Blood pressure
+results for the subsample consisting of respondents in good general                       measurements are one of the ﬁrst vital checks that every patient
+health, and the results for the subsample consisting of respondents                       is subjected to once they visit a medical center. Education mat-
+in poor general health.                                                                   ters for these people, as more educated persons generally have
+    We are able to conﬁrm previous studies that showed the                                higher opportunity costs of feeling sick and hence value their
+importance, at the aggregate level, of both SES and community                             health higher, which pushes them harder to look for a cure in a
+level characteristics for disease diagnosis. The level of education,                      doctor's ofﬁce.
+household economic resources, and the access to health care all                               These different results make us conjecture that the role of ed-
+matter at the aggregate level. We also conﬁrm that individual time                        ucation on health detection and health in general might be often
+preferences are important for disease detection in the same way                           misinterpreted. Many seem to believe that education affects health
+that they are important for overall health measures, and that ac-                         in the sense that more educated people live better and healthier
+counting for individual time and risk preferences lowers the                              lives because their higher education teaches them how to live
+magnitude of the education coefﬁcient. In a model that does not                           better and healthier lives. Our results seem to suggest that this is
+include time and risk preferences, the impact of an additional year                       not true. If this was true, we would surely ﬁnd education effects for
+of schooling was estimated to reduce the probability of being                             the healthy people as well. In fact, what seems to be the case is that
+under-diagnosed by 0.00354, which is higher than the 0.00333                              more educated people, who generally earn higher wages and are
+effect reported in Table 2. This is in line with Van Der Pol (2011)                       therefore hurt more when they get sick and cannot fully perform
+who reports a similar effect for overall health. This seems to sup-                       their productive activities, respond better to ﬁnding and managing
+port the idea that at least some of the previously documented ef-                         their problems, but only when these problems manifest themselves
+fects of education were in fact confounded time preference effects,                       in a clear, health impairing symptom.
+since time preferences affect the education decision of people. We                            Note that economic resources still play important roles for
+do not ﬁnd risk preferences to matter for disease detection, but we                       everybody. People with better economic endowments are more
+cannot argue against their importance for overall health. In spite of                     likely to be diagnosed, but the magnitude of this effect is smaller for
+all the consistent results, we claim however, that the aggregate                          people in poor health. This further strengthens the idea that a poor
+image does not tell the whole story on disease detection and                              general health status incentivizes individuals to ﬁnd the resources
+prevalence of under-diagnosis, and we prove this by disaggregating                        necessary for medical visits, or have these medical visits in spite of
+the sample into generally healthy versus unhealthy respondents.                           the lack of economic resources. These results paint a profoundly sad
+What we ﬁnd are different effects for healthy and for unhealthy                           picture that the aging population in developing countries is faced
+people, which are consistent with simple economic intuition.                              with. Because of constant economic struggles, and the huge pres-
+    For individuals in good health, the education level does not                          sure to use their time working, in order to have a chance at getting
+matter at all, while for respondents in poor health, the time pref-                       diagnosed for asymptomatic chronic conditions, individuals ﬁrst
+erence parameter and distance to health center do not matter. This                        need to become generally unhealthy to the point where the sheer
+is somehow intuitive. For people in good overall health, the deci-                        need to get help will push them to a medical facility. Education, at
+sion to routinely check their health status and potentially discover                      least traditional education that we measure in years of schooling,
+asymptomatic conditions is simply a time management decision.                             does not seem to be important as long as people feel healthy. Even
+How educated they are bares no weight, and the previously docu-                           more so, under-diagnosis seems to be an especially problematic
+mented effects from education are simply time preference effects                          issue for men, who arguably are heads of household and feel even a
+for these individuals in good health. They might postpone (some-                          higher pressure to worry ﬁrst about time spent on economically
+times indeﬁnitely) their visit to a health post, depending on both                        rewarding activities rather than taking time off to routinely check
+their individual time preference and also on how close these health                       their health status. Even for people in poor health, men are about
+posts are, which speaks to ease of access and smaller time                                11% more likely to ignore their health and remain under-diagnosed,
+expenditures.                                                                             and that is after accounting for SES, access to healthcare, and time
+    On the other hand, people who are in poor overall health will                         preferences.
+
+
+Table 2
+Hypertension under-diagnosis probit regression (Dependent variable: The probability of being under-diagnosed).
+
+                                                  Aggregate sample                           Respondents in good health                        Respondents in poor health
+
+ Years of Education                               0.00333*                                  0.00295                                          0.00867**
+                                                  (0.00188)                                  (0.00206)                                         (0.00420)
+ Log PCE                                          0.04515***                                0.04830***                                       0.03651*
+                                                  (0.01018)                                  (0.01151)                                         (0.02025)
+ Time Preference                                  0.03457***                                 0.02763**                                         0.03429
+                                                  (0.01214)                                  (0.01380)                                         (0.02379)
+ Risk Preference                                  0.00741                                    0.00787                                           0.01870
+                                                  (0.00780)                                  (0.00915)                                         (0.01424)
+ Distance to Health Center                        0.00097**                                  0.00101*                                          0.00119
+                                                  (0.00048)                                  (0.00059)                                         (0.00084)
+ Female                                           0.12970***                                0.12205***                                       0.11808***
+                                                  (0.01549)                                  (0.01742)                                         (0.03149)
+ Sample Size                                      4209                                       3145                                              1064
+
+The table reports marginal effects with standard errors in parentheses. Respondent's age and age squared are included in all regressions. Signiﬁcance levels: *-signiﬁcant at
+10% level **-signiﬁcant at 5% level ***-signiﬁcant at 1% level.
+20                                                  Y. Kim, V. Radoias / Social Science & Medicine 150 (2016) 15e22
+
+
+5. Disease management                                                                   symptoms. This strengthens the idea that education affects health
+                                                                                        through two distinct channels. First, education gives people a better
+    The role of education and time preferences does not stop at                         understanding of what it means to live a healthy lifestyle and of the
+detecting diseases. Another important component of the individual                       importance of properly managing one's disease, regardless of
+health is disease management. Goldman and Smith (2002) docu-                            symptoms. This channel did not seem to be important for disease
+mented links between education and disease management, while                            detection, but it is important for disease management. Individuals
+Axon et al. (2009) showed the importance of time preferences in                         with less education might be more often tempted to skip a step in
+the same context of disease management. To our knowledge                                their recovery if they feel like their condition is overall good, while
+however, there is no study that links both of these two variables                       more educated individuals know better that some diseases are
+with health management and distinguishing between generally                             asymptomatic and they should follow through with their recovery
+healthy and less healthy individuals. Just as with disease detection,                   regimen despite an overall good health status. The second channel
+education and time preferences might have differential impacts.                         through which education affects health, that seems to be important
+For instance, people who feel good might occasionally skip on their                     for both health detection and for health management, but that only
+medication or routine examinations if pressed by other mundane                          works for individuals with more severe symptoms that impairs
+activities. On the other hand, people who do not feel very good                         their day to day activities, is through the opportunity costs of being
+might pay more attention to their lifestyles and follow through                         sick. Individuals with higher education have a higher opportunity
+with their treatment. An additional issue that separates our paper                      cost of being sick and are therefore incentivized further to properly
+from previous research is that we focus on asymptomatic diseases                        address their health and follow their recovery protocols.
+which might yield different results than for diseases such as dia-                          In terms of individual time preferences, they only matter for the
+betes, where the symptoms can be severe enough to force people                          aggregate sample and for the respondents in good health. Re-
+into properly managing their disease.                                                   spondents in poor health check their blood pressure often,
+    There are many parts to disease management: routine follow up                       regardless of their time preference. Their poor health pushes them
+medical exams and tests, medication protocols, changing diets and                       to adopt good, healthy habits. Individuals in good health however,
+lifestyles, etc. In the case of hypertension, one of the most impor-                    are affected by their time preference. The more impatient re-
+tant and at the same time one of the easiest things to do is                            spondents check their blood pressure less often. This implies once
+frequently monitoring your blood pressure. The IFLS collects in-                        again how important it is to implement programs that actively
+formation on the timing of the most recent blood pressure mea-                          push everybody to routine blood pressure testing, designed to both
+surements of respondents. We construct a dummy variable that is                         detect and monitor the detected disease.
+equal to 1 if respondents checked their blood pressure at least once                        Household economic resources matter for those in good health,
+in the month preceding the interview. Disease management does                           perhaps because wealthier people can afford to buy their own
+not apply to individuals who are not aware of having any disease, so                    blood pressure measurement kits. There do not seem to be any
+we restrict our sample to those respondents who were previously                         signiﬁcant effects for disease management caused by risk prefer-
+diagnosed with hypertension. Summary statistics are presented in                        ences, access to healthcare, or sex. However, we cannot reject
+Table 3:                                                                                possible effects of these factors for other measures of health
+    Out of 1696 previously diagnosed respondents, only 406                              management. As mentioned before, measuring blood pressure is
+(23.94%) routinely monitored their blood pressure during the                            only one of the many components that enter health management.
+month preceding the IFLS interview. This picture is even more                           Other components that enter disease prevention and recovery
+troublesome than the under-diagnosis picture was. It shows that                         protocols such as following through with medication, engaging in
+even after being diagnosed with hypertension, more than 75% of                          physical exercise, maintaining a proper diet, or eliminating vice-
+the patients do not engage in the most simple and least expensive                       goods consumption could be affected by risk preferences as well.
+activity that is required for properly managing their condition e                       Most of the lifestyle choices that contribute to a bad management
+frequently monitoring their blood pressure. The ﬁgures are, once                        of hypertension are providing some level of utility to individuals
+again, slightly less favorable for men, although the disparity be-                      and are therefore attractive, but risky from a health perspective.
+tween sexes is not as pronounced as in the case of under-diagnosis.                     Therefore, individuals with different tolerances to risk might
+    We estimate probit models and report the marginal effects of                        respond differently to these types of incentives. The present paper
+the same set of explanatory variables on this disease management                        cannot tackle these questions unfortunately due to data limitations,
+proxy. Table 4 presents the results, with the ﬁrst column repre-                        but we believe more research efforts should be made in this
+senting the whole sample, the second column the respondents in                          direction.
+good general health, and the third column the respondents in poor
+general health.
+    As predicted, we do observe different effects, both in magnitude                    6. Policy considerations
+and signiﬁcance for generally healthy and generally unhealthy re-
+spondents. The level of education matters for all respondents, but                         Health has been a continuous focus of policy makers in devel-
+with different magnitudes. More speciﬁcally, for individuals in                         oping countries where resources are scarce. It is hence important to
+poorer general health, education has a larger impact than for in-                       understand precisely the channels and mechanisms that improve
+dividuals in good health who possess no obvious impairing                               health, in order for resources to be allocated efﬁciently. Many
+                                                                                        developing countries allocate too much of their health budgets to
+
+
+     Table 3
+     Hypertension management (percentage of hypertensive respondents who check their blood pressure regularly).
+
+                                        Hypertensive                              Good management                           Percentage of good management
+
+      Total                             1696                                      406                                       23.94
+      Men                                596                                      136                                       22.82
+      Women                             1100                                      270                                       24.55
+                                                        Y. Kim, V. Radoias / Social Science & Medicine 150 (2016) 15e22                                                   21
+
+Table 4
+Hypertension Management Probit Regression (Dependent Variable: The probability of engaging in good disease management).
+
+                                                  Aggregate sample                           Respondents in good health                        Respondents in poor health
+
+ Years of Education                               0.00816***                                 0.00625**                                         0.01407***
+                                                  (0.00252)                                  (0.00281)                                         (0.00499)
+ Log PCE                                          0.02393*                                   0.03219*                                          0.01633
+                                                  (0.01428)                                  (0.01685)                                         (0.02567)
+ Time Preference                                  0.3689**                                  0.03214*                                         0.03576
+                                                  (0.01585)                                  (0.01841)                                         (0.02893)
+ Risk Preference                                  0.00851                                   0.00545                                          0.02078
+                                                  (0.01128)                                  (0.01404)                                         (0.01894)
+ Distance to Health Center                        0.00012                                    0.00015                                           0.00013
+                                                  (0.00078)                                  (0.00101)                                         (0.00124)
+ Female                                           0.03618                                    0.02359                                           0.04850
+                                                  (0.02279)                                  (0.02597)                                         (0.04308)
+ Sample Size                                      1696                                       1100                                              596
+
+The table reports marginal effects with standard errors in parentheses. Respondent's age and age squared are included in all regressions. Signiﬁcance levels: *-signiﬁcant at
+10% level **-signiﬁcant at 5% level ***-signiﬁcant at 1% level.
+
+
+
+public hospitals that only address the needs of the urban elites,                         argument that better designed programs need to be implemented
+while impoverished villagers suffer or die from conditions that                           to speciﬁcally target the asymptomatic individuals that have a high
+could be easily treated or prevented (Filmer et al., 2000).                               elasticity of demand for health services. These programs, if imple-
+    It has been generally accepted in the health economics literature                     mented efﬁciently, should prove having a large impact. High elas-
+that, in order to improve health outcomes, efforts have to be made                        ticity of demand individuals will respond to incentives better than
+towards increasing the availability and quality of health services,                       low elasticity individuals, and hypertension is generally cheap and
+but also towards providing the population with the right incentives                       easy to manage if detected in its early stages. Since developing
+to use these resources and stimulating the demand for health ser-                         countries like Indonesia have been going through a health transi-
+vices. In that sense, public spending alone will not address the                          tion from infectious diseases to chronic diseases during the past
+whole problem. Issues regarding the low utilization and the inef-                         decades, it is likely that local governments are still too much
+fectiveness of health services such as community health workers                           focused on addressing infectious diseases and early mortality at the
+were documented by Sauerborn et al. (1989) and Berman et al.                              expense of detecting and preventing chronic diseases. While basic
+(1987). However, the low utilization of publicly provided commu-                          investments in community infrastructure and economic well being
+nity services was mainly attributed to quality considerations and                         are the main avenues of combating infectious diseases, they prove
+bypassing (see Akin et al., 1995 or Akin and Hutchinson, 1999).                           inadequate to address one of the most important preventable
+    At the same time, some economists realized that the smaller the                       contributors to disease and death in the modern world. We believe
+elasticity of demand for health services, the smaller the impact of                       policymakers should address this growing problem by targeting
+public spending, thus advocating for demand-side mechanisms to                            the asymptomatic individuals through incentives that encourage
+improve the demand for services such as routine examinations                              routine physical examinations. These could include, but not limited
+(Filmer et al., 2000). This is both good news and bad news for                            to, focused educational programs, conditional cash transfers, or
+addressing the hypertension under-diagnosis problem. The good                             government sponsored medical home visits to screen for
+news comes from the fact that, due to the asymptomatic nature of                          hypertension.
+hypertension, patients suffering from it are likely to be extremely                           At the same time, while the direction of the effects shown by our
+sensitive to price and availability of health services, and therefore                     results paints a clear picture of why current policies failed in
+public spending will have a larger impact. Papers like Cretin et al.                      addressing the problem, we have to acknowledge the limitation of
+(1990) or Gertler and Molyneaux (1996) showed that demand for                             our estimation strategy in regards to the magnitudes of these ef-
+health is less elastic for more serious conditions and symptoms. On                       fects. We encourage future research to try to address the possible
+the other hand however, due to the high elasticity, this population                       endogeneity of education and time preferences simultaneously,
+will not engage is preventative behaviors absent proper incentives                        and possibly consider other omitted variables that could potentially
+to compensate for the opportunity cost of seeking these services.                         be correlated with our regressors and hence bias their magnitudes.
+Our results strengthen this idea, and provide evidence that op-
+portunity costs play important roles in both the early detection and                      7. Conclusions
+the management of hypertension.
+    Indonesia has been going through a series of health reforms over                          This paper presents proof that education and individual time
+the past few decades that emphasized decentralization, health                             preferences clearly affect health through two of its most important
+promotion and prevention, quality and affordability of healthcare,                        components: health detection, and disease management. The focus
+social mobilization and community empowerment, etc. Daly and                              is on asymptomatic chronic conditions that are pervasive in both
+Fane (2002) present a comprehensive review of the economic                                developed and under-developed economies. In particular, we study
+programs implemented in Indonesia since the 1990s and ﬁnd that                            the effects of education and individual time preferences on hy-
+healthcare was the most accurately targeted area. In spite of this                        pertension under-diagnosis and hypertension management in
+however, hypertension under-diagnosis remains unusually high,                             Indonesia. We ﬁnd these effects to be very different, in both mag-
+which suggests that the current strategies are not efﬁcient in this                       nitudes and signiﬁcance, for generally healthy people than they are
+regard. More recent studies have been showing evidence that in-                           for generally unhealthy people. Since hypertension is asymptom-
+centives that speciﬁcally target commitment to healthy behaviors                          atic and does not cause many impairing symptoms in its early
+and routine medical screenings are more effective than generic                            stages, many patients carry it unknowingly for years. Especially in
+programs targeting improvements in overall SES (Thornton, 2008;                           developing countries, where people are faced with severe eco-
+Banerjee et al., 2010). Our present study brings yet another                              nomic challenges, taking time to schedule a routine medical
+22                                                        Y. Kim, V. Radoias / Social Science & Medicine 150 (2016) 15e22
+
+
+examination that could potentially identify the disease is often the                            India. Am. J. Agric. Econ. 62 (3), 395e407.
+                                                                                            Bound, J., Krueger, A., 1991. The extent of measurement error is longitudinal
+last thing that a person thinks of. It is extremely discouraging that
+                                                                                                earnings data: do two wrongs make a right? J. Labor Econ. 12, 345e368.
+many times, in such environments, the only chance that people                               Chabris, C., Laibson, D., Schuldt, J., 2007. Intertemporal choice. In: Durlauf, S.,
+have to being diagnosed is to ﬁrst succumb to other (symptomatic)                               Blume, L. (Eds.), The New Palgrave Dictionary of Economics. Palgrave Macmil-
+maladies that will somehow impair their health and push them                                    lan, London.
+                                                                                            Chapman, B., Coups, E., 1999. Time preferences and preventative health behavior:
+through the doors of a medical center.                                                          acceptance of the inﬂuenza vaccine. Decis. Psychol. 19 (3), 307e314.
+    We ﬁnd that education and other SES, as well as individual time                         Cretin, S., Duan, N., Williams, A., Gu, X., Shi, Y., 1990. Modelling the effect of in-
+preferences matter for disease detection and management, but only                               surance on health expenditures in the People's Republic of China. Health Serv.
+                                                                                                Res. 25 (4), 667e685.
+in the aggregate sample. For respondents in good health, education                          Daly, A., Fane, G., 2002. Anti-poverty programs in Indonesia. Bull. Indonesian Econ.
+is not signiﬁcant for disease detection, while for respondents in bad                           Stud. 38 (3), 309e329.
+health, time preference is not signiﬁcant for both disease detection                        Dohmen, T., Falk, A., Huffman, D., Sunde, U., Schupp, J., Wagner, G., 2011. Individual
+                                                                                                risk attitudes: measurement, determinants, and behavioral consequences.
+and disease management. For disease detection, the problem is                                   J. Eur. Econ. Assoc. 9 (3), 522e550.
+even more severe for men who are heads of households and value                              Filmer, D., Hammer, J., Pritchett, L., 2000. Weak links in the chain: a diagnosis of
+their productive time even higher. We also point at two distinct                                health policy in poor countries. World Bank Res. Observer 15 (2), 199e224.
+                                                                                            Fishburn, P., 1970. Utility Theory and Decision Making. Wiley, NY.
+channels through which education affects health e a direct channel                          Fishburn, P., Rubinstein, A., 1982. Time preference. Int. Econ. Rev. 23 (2), 677e694.
+where education increases respondents' awareness about health,                              Frederick, S., Loewenstein, G., O'Donoghue, T., 2002. Time discounting and time
+and an indirect channel where education affects respondents' at-                                preference: a critical review. J. Econ. Literature 40 (2), 351e401.
+                                                                                            Farrell, P., Fuchs, V.R., 1982. Schooling and health: the cigarette connection. J. Health
+titudes towards health only through earnings effects.
+                                                                                                Econ. 1 (3), 217e230.
+    All our results point to the real cause of the severe under-                            Fuchs, V.R., 1982. Time preference and health: an exploratory study. In: Fuchs, V.R.
+diagnosis problem that persists in developing countries such as                                 (Ed.), Economic Aspects of Health. University of Chicago Press, Chicago, IL,
+Indonesia. While economic resources and SES matter in general,                                  pp. 93e120.
+                                                                                            Gertler, P., Molyneaux, J., 1996. Pricing public health services: results from a social
+they do not address the root of the problem. Traditional programs                               experiment in Indonesia. RAND mimeo.
+and policies targeting education and general economic help can                              Goldman, D.P., Smith, J.P., 2002. Can patient self-management help explain the SES
+improve the overall outcome, but will fall short for a signiﬁcant                               health gradient? Proc. Natl. Acad. Sci. 99 (16), 10929e10934.
+                                                                                            Grossman, M., 1975. The correlation between health and schooling. In:
+portion of the population. Targeted educational programs that                                   Terleckyj, N.E. (Ed.), Household Production and Consumption. Columbia Uni-
+stress the importance of routine examinations, conditional eco-                                 versity Press for the National Bureau of Economic Research, New York,
+nomic incentives that pay speciﬁcally for routine testing, and active                           pp. 147e211.
+                                                                                            Grossman, M., 2000. The human capital model. In: Culyer, A., Newhouse, J. (Eds.),
+early detection programs that test people in the comfort of their                               Handbook of Health Economics. North-Holland, Amsterdam.
+own homes should prove more effective in reaching a larger pop-                             Grossman, M., 2006. Education and nonmarket outcomes. In: Hanushek, E.,
+ulation and reducing the overall level of under-diagnosis, which                                Welch, F. (Eds.), Handbook of the Economics of Education. North-Holland,
+                                                                                                Amsterdam.
+will undoubtedly lead to improving the overall health of the pop-                           Hamoudi, A., 2006. Risk Preferences in Households with Families (Working paper
+ulation in the long run.                                                                        UCLA).
+                                                                                            Holt, C., Laury, S., 2002. Risk aversion and incentive effects. Am. Econ. Rev. 92 (5),
+                                                                                                1644e1655.
+Acknowledgements
+                                                                                            Kenkel, D.S., 1991. Health behavior, health knowledge, and schooling. J. Political
+                                                                                                Econ. 99 (2), 287e305.
+   The authors would like to thank John Strauss, two anonymous                              Kessler, C., Joudeh, Y., 2010. Evaluation and treatment of severe asymptomatic hy-
+reviewers, and the editor Joanna Coast for helpful comments and                                 pertension. Am. Fam. Physician 81 (4), 470e476.
+                                                                                            Koopmans, T.C., 1960. Stationary ordinal utility and impatience. Econometrica 28,
+suggestions. All remaining errors are ours.                                                     287e309.
+                                                                                            Leigh, J.P., 1983. Direct and indirect effects of education on health. Soc. Sci. & Med.
+References                                                                                      17 (4), 227e234.
+                                                                                            Lleras-Muney, A., 2005. The relationship between education and adult mortality in
+                                                                                                the United States. Rev. Econ. Stud. 72 (1), 189e221.
+Adams, S.J., 2002. Educational attainment and health: evidence from a sample of
+                                                                                            Ng, J., 2013. Elicited Risk and Time Preferences: The Role of Demographics, Cogni-
+    older adults. Educ. Econ. 10 (1), 97e109.                                                   tion, and Interviewers. Working paper. University of Southern California.
+Akin, J., Hutchinson, P., 1999. Health-care fcility choice and the phenomenon of
+                                                                                            Samuelson, P., 1937. A note on measurement of utility. Rev. Econ. Stud. 4 (2),
+    bypassing. Health Policy Plan. 14 (2), 135e151.                                             155e161.
+Akin, J., Guilkey, D., Denton, E., 1995. Quality of services and demand for health care     Sauerborn, R., Nougtara, A., Diesfeld, H., 1989. Low utilization of community health
+    in Nigeria: a multinomial probit estimation. Soc. Sci. & Med. 40 (11), 1527e1537.
+                                                                                                workers: results from a household interview survey in Burkina Faso. Soc. Sci. &
+Arendt, J.N., 2005. Does education cause better health? a panel data analysis using             Med. 29 (10), 1163e1174.
+    school reform for identiﬁcation. Econ. Educ. Rev. 24 (2), 149e160.
+                                                                                            Strauss, J., Lei, X., Park, A., Shen, Y., Smith, J.P., Yang, Z., Zhao, Y., 2010. Health out-
+Attema, A., 2012. Developments in time preference and their implications for                    comes and socio-economic status among the elderly in China: evidence from
+    medical decision making. J. Operational Res. Soc. 63, 1388e1399.                            the CHARLS pilot. J. Popul. Ageing 3 (3e4), 111e142.
+Axon, R.N., Bradford, W.D., Egan, B.M., 2009. The role of individual time preferences       Thornton, R.L., 2008. The demand for, and impact of, learning HIV status. Am. Econ.
+    in health behaviors among hypertensive adults: a pilot study. J. Am. Soc.                   Rev. 98 (5), 1829e1863.
+    Hypertens. 3 (1), 35e41.
+                                                                                            Van Der Pol, M., 2011. Health, education and time preference. Health Econ. 20 (8),
+Banerjee, A.V., Duﬂo, E., Glennerster, R., Kothari, D., 2010. Improving immunization            917e929.
+    coverage in rural India: clustered randomized controlled evaluation of immu-
+                                                                                            Whelton, P., He, J., Appel, L., Cutler, J., Havas, S., Kotchen, T., Roccella, E., Stout, R.,
+    nization campaigns with and without incentives. Br. Med. J. 340, c2220.                     Valbona, C., Winston, M., Karimbakas, J., 2002. Primary prevention of hyper-
+Becker, G., Mulligan, C., 1997. The endogenous determination of time preference.                tension: clinical and public health advisory from the national high blood
+    Q. J. Econ. 112 (2), 729e758.
+                                                                                                pressure education program. J. Am. Med. Assoc. 288 (15), 1882e1888.
+Belsley, D., Kuh, E., Welsch, R., 2005. Regression Diagnostics: Identifying Inﬂuential      Witoelar, F., Strauss, J., Sikoki, B., 2012. Socioeconomic success and health in later
+    Data and Sources of Collinearity, vol. 571. John Wiley & Sons.
+                                                                                                life: evidence from the Indonesia family life survey. Aging Asia Find. New
+Berman, P., Gwatkin, D., Burger, S., 1987. Community-based health workers: dead                 Emerg. Data Initiatives 309e341. National Academies Press(US).
+    start or false start towards health for all? Soc. Sci. & Med. 25 (5), 443e459.
+Binswanger, H., 1980. Attitudes toward risk: experimental measurement in rural
+

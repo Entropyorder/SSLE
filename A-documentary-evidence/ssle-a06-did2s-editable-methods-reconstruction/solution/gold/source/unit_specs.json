@@ -1,0 +1,234 @@
+[
+  {
+    "unit_id": "title",
+    "unit_type": "title",
+    "source_page": "1",
+    "source_location": "\\maketitle",
+    "file": "article.tex",
+    "label": "title"
+  },
+  {
+    "unit_id": "abstract",
+    "unit_type": "abstract",
+    "source_page": "1",
+    "source_location": "\\abstract",
+    "file": "article.tex",
+    "label": "abstract"
+  },
+  {
+    "unit_id": "intro",
+    "unit_type": "heading",
+    "source_page": "1",
+    "source_location": "\\subsection{Introduction}\\label{introduction}}",
+    "file": "article.tex",
+    "label": "intro"
+  },
+  {
+    "unit_id": "theory",
+    "unit_type": "heading",
+    "source_page": "1",
+    "source_location": "\\subsection{Difference-in-differences theory}\\label{difference-in-differences-theory}}",
+    "file": "article.tex",
+    "label": "theory"
+  },
+  {
+    "unit_id": "package",
+    "unit_type": "heading",
+    "source_page": "4",
+    "source_location": "\\subsection{\\texorpdfstring{The \\CRANpkg{did2s} package}{The  package}}\\label{the-package}}",
+    "file": "article.tex",
+    "label": "package"
+  },
+  {
+    "unit_id": "conclusion",
+    "unit_type": "heading",
+    "source_page": "11",
+    "source_location": "\\subsection{Conclusion}\\label{conclusion}}",
+    "file": "article.tex",
+    "label": "conclusion"
+  },
+  {
+    "unit_id": "eventstudy",
+    "unit_type": "heading",
+    "source_page": "2",
+    "source_location": "\\subsubsection{Event-study estimates}\\label{event-study-estimates}}",
+    "file": "article.tex",
+    "label": "eventstudy"
+  },
+  {
+    "unit_id": "twostage",
+    "unit_type": "heading",
+    "source_page": "3",
+    "source_location": "\\subsubsection{Two-stage difference-in-differences estimator}\\label{two-stage-difference-in-differen",
+    "file": "article.tex",
+    "label": "twostage"
+  },
+  {
+    "unit_id": "inference",
+    "unit_type": "heading",
+    "source_page": "4",
+    "source_location": "\\subsubsection{Inference}\\label{inference}}",
+    "file": "article.tex",
+    "label": "inference"
+  },
+  {
+    "unit_id": "didcommand",
+    "unit_type": "heading",
+    "source_page": "4",
+    "source_location": "\\subsubsection{\\texorpdfstring{The \\texttt{did2s} command}{The did2s command}}\\label{the-did2s-comma",
+    "file": "article.tex",
+    "label": "didcommand"
+  },
+  {
+    "unit_id": "eventcommand",
+    "unit_type": "heading",
+    "source_page": "8",
+    "source_location": "\\subsubsection{\\texorpdfstring{The \\texttt{event\\_study} and \\texttt{plot\\_event\\_study} command}{Th",
+    "file": "article.tex",
+    "label": "eventcommand"
+  },
+  {
+    "unit_id": "equation-1",
+    "unit_type": "equation",
+    "source_page": "1",
+    "source_location": "\\begin{equation}",
+    "file": "article.tex",
+    "label": "equation-1"
+  },
+  {
+    "unit_id": "equation-2",
+    "unit_type": "equation",
+    "source_page": "2",
+    "source_location": "\\begin{equation}",
+    "file": "article.tex",
+    "label": "equation-2"
+  },
+  {
+    "unit_id": "equation-5",
+    "unit_type": "equation",
+    "source_page": "4",
+    "source_location": "\\begin{equation}",
+    "file": "article.tex",
+    "label": "equation-5"
+  },
+  {
+    "unit_id": "equation-6",
+    "unit_type": "equation",
+    "source_page": "4",
+    "source_location": "\\begin{equation}",
+    "file": "article.tex",
+    "label": "equation-6"
+  },
+  {
+    "unit_id": "equation-3",
+    "unit_type": "equation",
+    "source_page": "4",
+    "source_location": "\\begin{align}",
+    "file": "article.tex",
+    "label": "equations-3-4"
+  },
+  {
+    "unit_id": "figure-1",
+    "unit_type": "figure",
+    "source_page": "5",
+    "source_location": "\\includegraphics[width=1\\linewidth]{RJ-2022-048_files/figure-latex/ex-data-1}",
+    "file": "article.tex",
+    "label": "figure-1"
+  },
+  {
+    "unit_id": "figure-2",
+    "unit_type": "figure",
+    "source_page": "7",
+    "source_location": "\\includegraphics[width=1\\linewidth]{RJ-2022-048_files/figure-latex/dynamic-1}",
+    "file": "article.tex",
+    "label": "figure-2"
+  },
+  {
+    "unit_id": "figure-3",
+    "unit_type": "figure",
+    "source_page": "8",
+    "source_location": "\\includegraphics[width=1\\linewidth]{RJ-2022-048_files/figure-latex/dynamic-w-twfe-1}",
+    "file": "article.tex",
+    "label": "figure-3"
+  },
+  {
+    "unit_id": "figure-4",
+    "unit_type": "figure",
+    "source_page": "11",
+    "source_location": "\\includegraphics[width=1\\linewidth]{RJ-2022-048_files/figure-latex/es-alternatives-1}",
+    "file": "article.tex",
+    "label": "figure-4"
+  },
+  {
+    "unit_id": "table-1",
+    "unit_type": "table",
+    "source_page": "6",
+    "source_location": "\\caption{Estimate of Static TWFE Model}",
+    "file": "article.tex",
+    "label": "table-1"
+  },
+  {
+    "unit_id": "table-2",
+    "unit_type": "table",
+    "source_page": "9",
+    "source_location": "\\caption{Event Study Estimators",
+    "file": "article.tex",
+    "label": "table-2"
+  },
+  {
+    "unit_id": "footnote-1",
+    "unit_type": "footnote",
+    "source_page": "1",
+    "source_location": "footnote 1",
+    "file": "article.tex",
+    "label": "footnote-1"
+  },
+  {
+    "unit_id": "footnote-2",
+    "unit_type": "footnote",
+    "source_page": "2",
+    "source_location": "footnote 2",
+    "file": "article.tex",
+    "label": "footnote-2"
+  },
+  {
+    "unit_id": "footnote-3",
+    "unit_type": "footnote",
+    "source_page": "3",
+    "source_location": "footnote 3",
+    "file": "article.tex",
+    "label": "footnote-3"
+  },
+  {
+    "unit_id": "footnote-4",
+    "unit_type": "footnote",
+    "source_page": "3",
+    "source_location": "footnote 4",
+    "file": "article.tex",
+    "label": "footnote-4"
+  },
+  {
+    "unit_id": "footnote-5",
+    "unit_type": "footnote",
+    "source_page": "10",
+    "source_location": "footnote 5",
+    "file": "article.tex",
+    "label": "footnote-5"
+  },
+  {
+    "unit_id": "footnote-6",
+    "unit_type": "footnote",
+    "source_page": "10",
+    "source_location": "footnote 6",
+    "file": "article.tex",
+    "label": "footnote-6"
+  },
+  {
+    "unit_id": "equation-4",
+    "unit_type": "equation",
+    "source_page": "4",
+    "source_location": "\\begin{align}",
+    "file": "article.tex",
+    "label": "equations-3-4"
+  }
+]

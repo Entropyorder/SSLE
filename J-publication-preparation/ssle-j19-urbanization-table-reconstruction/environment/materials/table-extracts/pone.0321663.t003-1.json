@@ -1,0 +1,113 @@
+{
+  "column_indices": [
+    1,
+    3
+  ],
+  "rows": [
+    {
+      "source_row": 4,
+      "cells": [
+        "Investment in fixed assets",
+        "Total investment in fixed assets/ regional GDP (%)"
+      ]
+    },
+    {
+      "source_row": 10,
+      "cells": [
+        "Social inequality",
+        "The Gini coefficient of rural income"
+      ]
+    },
+    {
+      "source_row": 12,
+      "cells": [
+        "Agricultural economic growth",
+        "The total output value of agriculture, forestry, animal husbandry and fishery (RMB: 100 million yuan)"
+      ]
+    },
+    {
+      "source_row": 11,
+      "cells": [
+        "Rural human capital improvement",
+        "Average rural nominal human capital stock (index)"
+      ]
+    },
+    {
+      "source_row": 8,
+      "cells": [
+        "Population structure",
+        "Elderly dependency ratio=number of population over 65 years old/ number of population of working age (%)"
+      ]
+    },
+    {
+      "source_row": 6,
+      "cells": [
+        "Transportation infrastructure",
+        "Highway mileage/ population size at the end of the year (%)"
+      ]
+    },
+    {
+      "source_row": 5,
+      "cells": [
+        "Scientific and technological progress",
+        "R&D expenditure/ regional GDP (%)"
+      ]
+    },
+    {
+      "source_row": 1,
+      "cells": [
+        "New-type urbanization",
+        "Calculated by CRITIC weight method (index)"
+      ]
+    },
+    {
+      "source_row": 13,
+      "cells": [
+        "Rural industrial structure upgrading",
+        "The number of rural non-agricultural workers/ the number of rural employed persons (%)"
+      ]
+    },
+    {
+      "source_row": 7,
+      "cells": [
+        "Industrial structure upgrading",
+        "The added value of the tertiary industry/ the added value of the secondary industry."
+      ]
+    },
+    {
+      "source_row": 9,
+      "cells": [
+        "Rural poverty",
+        "Rural poverty rate=number of rural poor people/ total number of rural registered population"
+      ]
+    },
+    {
+      "source_row": 0,
+      "cells": [
+        "Variable name",
+        "Indicator description"
+      ]
+    },
+    {
+      "source_row": 3,
+      "cells": [
+        "Degree of openness",
+        "Regional total amounts of imports and exports/ regional GDP (%)"
+      ]
+    },
+    {
+      "source_row": 2,
+      "cells": [
+        "Rural digital economy",
+        "Calculated by Entropy TOPSIS method (index)"
+      ]
+    },
+    {
+      "source_row": 14,
+      "cells": [
+        "Urban-rural market integration",
+        "Index of urban-rural market integration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-h05-hypertension-detection-audit",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "test_outputs::test_models[poor-0-literal-0-False]",
+  "test_outputs::test_models[poor-0-literal-0-True]",
+  "test_outputs::test_models[aggregate-1-literal-0-False]",
+  "test_outputs::test_models[good-1-literal-0-False]",
+  "test_outputs::test_models[poor-1-literal-0-False]",
+  "test_outputs::test_models[poor-1-literal-0-True]",
+  "test_outputs::test_models[poor-0-corrected-0-False]",
+  "test_outputs::test_models[poor-0-corrected-0-True]",
+  "test_outputs::test_models[poor-1-corrected-0-False]",
+  "test_outputs::test_models[poor-1-corrected-0-True]",
+  "test_outputs::test_models[poor-0-literal-1-False]",
+  "test_outputs::test_models[poor-0-literal-1-True]",
+  "test_outputs::test_models[aggregate-1-literal-1-False]",
+  "test_outputs::test_models[good-1-literal-1-False]",
+  "test_outputs::test_models[poor-1-literal-1-False]",
+  "test_outputs::test_models[poor-1-literal-1-True]",
+  "test_outputs::test_models[poor-0-corrected-1-False]",
+  "test_outputs::test_models[poor-0-corrected-1-True]",
+  "test_outputs::test_models[poor-1-corrected-1-False]",
+  "test_outputs::test_models[poor-1-corrected-1-True]",
+  "test_outputs::test_derivation",
+  "test_outputs::test_detection",
+  "test_outputs::test_audit",
+  "test_outputs::test_fresh_cli",
+  "test_outputs::test_invalid_cli",
+  "test_outputs::test_probit_case_influence[scores]",
+  "test_outputs::test_probit_case_influence[information]",
+  "test_outputs::test_probit_case_influence[sandwich]",
+  "test_outputs::test_probit_case_influence[leverage]",
+  "test_outputs::test_probit_case_influence[deletion]",
+  "test_outputs::test_probit_case_influence[cook]",
+  "test_outputs::test_probit_case_influence[exact_refit]",
+  "test_outputs::test_schooling_profile[alignment]",
+  "test_outputs::test_schooling_profile[likelihood]",
+  "test_outputs::test_schooling_profile[score]",
+  "test_outputs::test_schooling_profile[curvature]",
+  "test_outputs::test_schooling_time_joint_region[alignment]",
+  "test_outputs::test_schooling_time_joint_region[boundary]",
+  "test_outputs::test_schooling_time_joint_region[global_certificate]",
+  "test_outputs::test_schooling_time_joint_region[support]"
+ ],
+ "unscored_native_ids": {
+  "test_outputs::test_invalid_cli": "zero-weight operational check (nonexistent input rejected)"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "reproduce.py regenerates all scientific tables identically in a fresh directory",
+   "native_ids": [
+    "test_outputs::test_fresh_cli"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Zero-weight in the legacy policy, but a replication that cannot be rebuilt (or whose delivered tables differ from the rebuild) is unusable. (native score-policy.json weight 0)."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Derived variables and underdiagnosis denominators match the documented coding",
+   "native_ids": [
+    "test_outputs::test_derivation",
+    "test_outputs::test_detection"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Mis-coded hypertension/underdiagnosis, schooling, PCE or wrong detection denominators change the measured population and outcome of every probit. (native score-policy.json weight 4)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 21,
+   "title": "test_models[literal-distance0]: Full sample-specific probit replication including effect uncertainty, intervals and inference",
+   "native_ids": [
+    "test_outputs::test_models[poor-0-literal-0-False]",
+    "test_outputs::test_models[poor-0-literal-0-True]",
+    "test_outputs::test_models[aggregate-1-literal-0-False]",
+    "test_outputs::test_models[good-1-literal-0-False]",
+    "test_outputs::test_models[poor-1-literal-0-False]",
+    "test_outputs::test_models[poor-1-literal-0-True]"
+   ],
+   "rationale": "Program-verified; native weight 24 over 6 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 14,
+   "title": "test_models[corrected-distance0]: Full sample-specific probit replication including effect uncertainty, intervals and inference",
+   "native_ids": [
+    "test_outputs::test_models[poor-0-corrected-0-False]",
+    "test_outputs::test_models[poor-0-corrected-0-True]",
+    "test_outputs::test_models[poor-1-corrected-0-False]",
+    "test_outputs::test_models[poor-1-corrected-0-True]"
+   ],
+   "rationale": "Program-verified; native weight 16 over 4 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 20,
+   "title": "test_models[literal-distance1]: Full sample-specific probit replication including effect uncertainty, intervals and inference",
+   "native_ids": [
+    "test_outputs::test_models[poor-0-literal-1-False]",
+    "test_outputs::test_models[poor-0-literal-1-True]",
+    "test_outputs::test_models[aggregate-1-literal-1-False]",
+    "test_outputs::test_models[good-1-literal-1-False]",
+    "test_outputs::test_models[poor-1-literal-1-False]",
+    "test_outputs::test_models[poor-1-literal-1-True]"
+   ],
+   "rationale": "Program-verified; native weight 24 over 6 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 14,
+   "title": "test_models[corrected-distance1]: Full sample-specific probit replication including effect uncertainty, intervals and inference",
+   "native_ids": [
+    "test_outputs::test_models[poor-0-corrected-1-False]",
+    "test_outputs::test_models[poor-0-corrected-1-True]",
+    "test_outputs::test_models[poor-1-corrected-1-False]",
+    "test_outputs::test_models[poor-1-corrected-1-True]"
+   ],
+   "rationale": "Program-verified; native weight 16 over 4 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "test_audit: Original scientific sample/derivation audit",
+   "native_ids": [
+    "test_outputs::test_audit"
+   ],
+   "rationale": "Program-verified; native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 12,
+   "title": "test_probit_case_influence: Case influence: scores; exact refits and robust uncertainty outweigh elementary derived diagnostics",
+   "native_ids": [
+    "test_outputs::test_probit_case_influence[scores]",
+    "test_outputs::test_probit_case_influence[information]",
+    "test_outputs::test_probit_case_influence[sandwich]",
+    "test_outputs::test_probit_case_influence[leverage]",
+    "test_outputs::test_probit_case_influence[deletion]",
+    "test_outputs::test_probit_case_influence[cook]",
+    "test_outputs::test_probit_case_influence[exact_refit]"
+   ],
+   "rationale": "Program-verified; native weight 14 over 7 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "test_schooling_profile: Constrained likelihood profile audit",
+   "native_ids": [
+    "test_outputs::test_schooling_profile[alignment]",
+    "test_outputs::test_schooling_profile[likelihood]",
+    "test_outputs::test_schooling_profile[score]",
+    "test_outputs::test_schooling_profile[curvature]"
+   ],
+   "rationale": "Program-verified; native weight 8 over 4 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "test_schooling_time_joint_region: Joint likelihood region and global certificate beyond scalar profile",
+   "native_ids": [
+    "test_outputs::test_schooling_time_joint_region[alignment]",
+    "test_outputs::test_schooling_time_joint_region[boundary]",
+    "test_outputs::test_schooling_time_joint_region[global_certificate]",
+    "test_outputs::test_schooling_time_joint_region[support]"
+   ],
+   "rationale": "Program-verified; native weight 12 over 4 check(s), weight proportional to native importance."
+  }
+ ],
+ "review_notes": [
+  "test_fresh_cli had weight 0 in the legacy policy and is promoted to a non_reproducible hard-fail."
+ ]
+}

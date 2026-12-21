@@ -1,0 +1,275 @@
+{
+  "estimates.csv": {
+    "columns": [
+      "term",
+      "coefficient",
+      "coefficient_se",
+      "marginal_effect",
+      "marginal_effect_se",
+      "z",
+      "p",
+      "lower95",
+      "upper95",
+      "model_id"
+    ],
+    "identifiers": {
+      "model_id": [
+        "aggregate_1_literal_0",
+        "aggregate_1_literal_1",
+        "good_1_literal_0",
+        "good_1_literal_1",
+        "poor_0_corrected_0",
+        "poor_0_corrected_0_common",
+        "poor_0_corrected_1",
+        "poor_0_corrected_1_common",
+        "poor_0_literal_0",
+        "poor_0_literal_0_common",
+        "poor_0_literal_1",
+        "poor_0_literal_1_common",
+        "poor_1_corrected_0",
+        "poor_1_corrected_0_common",
+        "poor_1_corrected_1",
+        "poor_1_corrected_1_common",
+        "poor_1_literal_0",
+        "poor_1_literal_0_common",
+        "poor_1_literal_1",
+        "poor_1_literal_1_common"
+      ],
+      "term": [
+        "age",
+        "agesqrt",
+        "distance",
+        "female",
+        "intercept",
+        "log_PCE",
+        "risk_preference",
+        "time_preference",
+        "yrs_school"
+      ]
+    }
+  },
+  "sample_flow.csv": {
+    "columns": [
+      "model_id",
+      "reason",
+      "sequential_excluded",
+      "overlapping_missing",
+      "count"
+    ],
+    "identifiers": {
+      "model_id": [
+        "aggregate_1_literal_0",
+        "aggregate_1_literal_1",
+        "good_1_literal_0",
+        "good_1_literal_1",
+        "poor_0_corrected_0",
+        "poor_0_corrected_0_common",
+        "poor_0_corrected_1",
+        "poor_0_corrected_1_common",
+        "poor_0_literal_0",
+        "poor_0_literal_0_common",
+        "poor_0_literal_1",
+        "poor_0_literal_1_common",
+        "poor_1_corrected_0",
+        "poor_1_corrected_0_common",
+        "poor_1_corrected_1",
+        "poor_1_corrected_1_common",
+        "poor_1_literal_0",
+        "poor_1_literal_0_common",
+        "poor_1_literal_1",
+        "poor_1_literal_1_common"
+      ]
+    }
+  },
+  "detection_summary.csv": {
+    "columns": [
+      "group",
+      "denominator",
+      "underdiagnosed",
+      "percent",
+      "missing_diagnosis",
+      "hypertension_count"
+    ],
+    "identifiers": {
+      "group": [
+        "female",
+        "male",
+        "total"
+      ]
+    }
+  },
+  "membership.csv": {
+    "columns": [
+      "source_file",
+      "source_row",
+      "unique_id",
+      "model_id"
+    ],
+    "identifiers": {
+      "model_id": [
+        "aggregate_1_literal_0",
+        "aggregate_1_literal_1",
+        "good_1_literal_0",
+        "good_1_literal_1",
+        "poor_0_corrected_0",
+        "poor_0_corrected_0_common",
+        "poor_0_corrected_1",
+        "poor_0_corrected_1_common",
+        "poor_0_literal_0",
+        "poor_0_literal_0_common",
+        "poor_0_literal_1",
+        "poor_0_literal_1_common",
+        "poor_1_corrected_0",
+        "poor_1_corrected_0_common",
+        "poor_1_corrected_1",
+        "poor_1_corrected_1_common",
+        "poor_1_literal_0",
+        "poor_1_literal_0_common",
+        "poor_1_literal_1",
+        "poor_1_literal_1_common"
+      ]
+    }
+  },
+  "derived.csv": {
+    "columns": [
+      "source_file",
+      "source_row",
+      "unique_id",
+      "yrs_school",
+      "hypertension",
+      "under_diag",
+      "risk_A",
+      "risk_B",
+      "risk_preference",
+      "time_A",
+      "time_B",
+      "time_preference",
+      "HH_Expenditure",
+      "log_PCE",
+      "age",
+      "agesqrt",
+      "female",
+      "distance",
+      "poor_health",
+      "kk01",
+      "cd05",
+      "proxy",
+      "corrected_PCE",
+      "literal_PCE",
+      "eligible_poor_0_literal_0",
+      "eligible_aggregate_1_literal_0",
+      "eligible_good_1_literal_0",
+      "eligible_poor_1_literal_0",
+      "eligible_poor_0_corrected_0",
+      "eligible_poor_1_corrected_0",
+      "eligible_poor_0_literal_1",
+      "eligible_aggregate_1_literal_1",
+      "eligible_good_1_literal_1",
+      "eligible_poor_1_literal_1",
+      "eligible_poor_0_corrected_1",
+      "eligible_poor_1_corrected_1",
+      "eligible_poor_0_literal_0_common",
+      "eligible_poor_0_corrected_0_common",
+      "eligible_poor_0_literal_1_common",
+      "eligible_poor_0_corrected_1_common",
+      "eligible_poor_1_literal_0_common",
+      "eligible_poor_1_corrected_0_common",
+      "eligible_poor_1_literal_1_common",
+      "eligible_poor_1_corrected_1_common"
+    ]
+  },
+  "models.csv": {
+    "columns": [
+      "n",
+      "events",
+      "log_likelihood",
+      "probability_at_means",
+      "convergence",
+      "maximum_absolute_score",
+      "hessian_condition_number",
+      "dropped_terms",
+      "model_id",
+      "branch",
+      "health_group",
+      "hypertension_restriction",
+      "water_rule",
+      "distance_included",
+      "common_sample_rule"
+    ],
+    "identifiers": {
+      "model_id": [
+        "aggregate_1_literal_0",
+        "aggregate_1_literal_1",
+        "good_1_literal_0",
+        "good_1_literal_1",
+        "poor_0_corrected_0",
+        "poor_0_corrected_0_common",
+        "poor_0_corrected_1",
+        "poor_0_corrected_1_common",
+        "poor_0_literal_0",
+        "poor_0_literal_0_common",
+        "poor_0_literal_1",
+        "poor_0_literal_1_common",
+        "poor_1_corrected_0",
+        "poor_1_corrected_0_common",
+        "poor_1_corrected_1",
+        "poor_1_corrected_1_common",
+        "poor_1_literal_0",
+        "poor_1_literal_0_common",
+        "poor_1_literal_1",
+        "poor_1_literal_1_common"
+      ],
+      "branch": [
+        "audit",
+        "literal",
+        "table2"
+      ]
+    }
+  },
+  "audit_differences.csv": {
+    "columns": [
+      "left_model_id",
+      "right_model_id",
+      "intersection",
+      "only_left",
+      "only_right",
+      "schooling_effect_difference",
+      "schooling_se_difference",
+      "altered_expenditure_count",
+      "altered_missingness_count"
+    ]
+  },
+  "schooling_time_region.json": [
+    {
+      "model_id": "str",
+      "terms": [
+        "str"
+      ],
+      "unique_ids": [
+        "str"
+      ],
+      "scale": [
+        "float"
+      ],
+      "critical": "float",
+      "points": [
+        {
+          "direction_index": "int0..15",
+          "direction": [
+            "float"
+          ],
+          "coefficient": [
+            "float"
+          ],
+          "loglik": "float",
+          "LR": "float",
+          "tau": "positive_float",
+          "scaled_KKT_residual": "nonnegative_float",
+          "support": "float",
+          "wald_support": "float",
+          "support_minus_wald": "float"
+        }
+      ]
+    }
+  ]
+}

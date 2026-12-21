@@ -1,0 +1,26 @@
+{
+  "schema": "capital-conditional-projection-v1",
+  "scope": {
+    "groups": [
+      "25sizebm",
+      "longreversal"
+    ],
+    "horizons": [
+      4,
+      8
+    ],
+    "return_quarters": [
+      "1963Q3",
+      "2013Q4"
+    ]
+  },
+  "estimands": {
+    "original": "OLS projection with unrestricted pricing errors",
+    "conditional": "mu=a*1+lambda*beta_H, free a; C*1=0"
+  },
+  "region": "single joint normal 95% ellipsoid; cutoff chi2(.95,rank Omega)",
+  "covariance": "full-calendar centered joint IF Bartlett HC0, lag H and 2H; covariance of estimates, no extra T multiplier",
+  "units": "workbook portfolio monthly percentages; monthly RF decimal; capital share=1-labor share/100; internal decimal returns",
+  "windows": "separately compound gross asset and riskfree legs; all complete H-return windows within scope; capital-share baseline precedes first return",
+  "reference_scope": "known covariance normal experiment; empirical plug-in HAC is conditional diagnostic only"
+}

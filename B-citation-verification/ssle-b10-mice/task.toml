@@ -1,0 +1,34 @@
+schema_version = "1.4"
+artifacts = ["/app/submission"]
+
+[task]
+name = "entro-ai/b10-mice"
+
+[metadata.ssle]
+id = "ssle-b10-mice"
+domain = "B"
+domain_name = "Citation verification"
+legacy_domain = "B"
+legacy_name = "Documents/b10-mice-reference-audit"
+legacy_dir = "b10-mice-reference-audit"
+scoring = "ssle-rubric-v1"
+
+[agent]
+user = "root"
+timeout_sec = 2400
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 7200
+cpus = 2
+memory_mb = 4096
+
+[verifier]
+timeout_sec = 1800
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "public"
+build_timeout_sec = 7200
+cpus = 2
+memory_mb = 4096

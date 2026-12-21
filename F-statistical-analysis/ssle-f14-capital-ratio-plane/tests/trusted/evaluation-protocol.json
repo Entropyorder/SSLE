@@ -1,0 +1,46 @@
+{
+  "rubric_version": "capital-ratio-plane-1.0.2",
+  "visual_judge_protocol": "rendered-figure-judge-1.4.5",
+  "supporting_text_protocol": "narrative-judge-2.6.0",
+  "diagnosis_judge_protocol": "capital-ratio-plane-diagnosis-1.0.3",
+  "diagnosis_judge_source_sha256": "360363d0f4e54dc6565c8d27f88df96a35e1e4dd66477ee3f458fa3f5586da68",
+  "visual_judge_source_sha256": "55ecb1fcf87d4ce83d44fda3cfa366dfeecdf97f5e9f36c92c27d4e34466beed",
+  "family_source_sha256": "31ddb1037c89564d6c1c5e8bfabd36b3b4c48a5203af82017448c2647be9e455",
+  "samples_per_assessment": 3,
+  "required_stability_repetitions": 8,
+  "visual_batch_size": 1,
+  "compact_visual_audit": true,
+  "visual_comparison_groups": {
+    "source_and_spread": [
+      "joint_uncertainty",
+      "calibration_scope"
+    ],
+    "joint_uncertainty": [
+      "source_and_spread",
+      "calibration_scope"
+    ],
+    "price_plane": [
+      "complete_slices",
+      "area_decomposition"
+    ],
+    "reciprocal_geometry": [
+      "price_plane",
+      "complete_slices"
+    ],
+    "complete_slices": [
+      "price_plane",
+      "reciprocal_geometry"
+    ],
+    "area_decomposition": [
+      "price_plane",
+      "calibration_scope"
+    ],
+    "calibration_scope": [
+      "joint_uncertainty",
+      "area_decomposition"
+    ]
+  },
+  "maximum_visual_protocol_attempts": 2,
+  "model_identity": "Exact platform-configured model and returned fingerprint recorded at runtime",
+  "exact_scientific_values": "Program-graded; never included as gold in visual-judge inputs"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "C20",
+  "scope": "NHANES 2017—March 2020 pre-pandemic；20岁及以上；尿白蛋白/肌酐与生化指标，以实际字段为准。",
+  "research_context": "流行病学团队需获得实验室数据清洗工作簿和限制说明。任务强调原值、单位、比值与临床定义边界，不允许用一次横截面观测宣称慢性疾病持续三个月。",
+  "authorship": "Research assignment composed for this benchmark; official observations and questionnaires are not synthetic. This is not a claim of an actual client commission.",
+  "data_generation_forbidden": true,
+  "analysis_data_available": true,
+  "extension": null,
+  "main_workbook": "nhanes_renal_lab.xlsx",
+  "external_network_at_solve_time": false
+}

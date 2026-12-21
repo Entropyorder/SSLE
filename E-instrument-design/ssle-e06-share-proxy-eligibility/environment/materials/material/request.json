@@ -1,0 +1,11 @@
+{
+  "id": "H18",
+  "scope": "SHARE9主问卷中健康、认知及代理相关指令；仅比较附件国家/语言版本，不声称代表全部欧洲版本。",
+  "research_context": "使用SHARE第9轮真实英文、德国版长问卷及coverscreen，重建代理与本人回答的规则。不能把代理回答的客观信息套用到孤独/幸福等主观题。",
+  "authorship": "Research assignment composed for this benchmark; official observations and questionnaires are not synthetic. This is not a claim of an actual client commission.",
+  "data_generation_forbidden": true,
+  "analysis_data_available": false,
+  "extension": "新增3题记录访问辅助需求、数字联系可及性、本人希望的后续沟通方式；保持本人选择与代理报告分开。",
+  "main_workbook": "share_proxy_eligibility.xlsx",
+  "external_network_at_solve_time": false
+}

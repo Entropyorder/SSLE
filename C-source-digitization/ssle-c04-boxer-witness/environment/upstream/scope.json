@@ -1,0 +1,70 @@
+{
+  "task_id": "ssle-a04-boxer-witness",
+  "title": "拳亂聞見錄",
+  "source_sha256": "00d08f4afd394104dccbf5018927af4345dee27a8e2f6bf3dbb6b16e2687d434",
+  "pages": [
+    {
+      "page_id": "page-002",
+      "file": "page-002.png",
+      "source_file_page": 2,
+      "sha256": "c988ebd9d52b6cfb022171768961dad6c27f054c568d79b5d28378ad42ca94ed"
+    },
+    {
+      "page_id": "page-003",
+      "file": "page-003.png",
+      "source_file_page": 3,
+      "sha256": "1725d2fc456812c202c689b9241e455ec36856eed123f0f5cb4808e03ca2fd1f"
+    },
+    {
+      "page_id": "page-004",
+      "file": "page-004.png",
+      "source_file_page": 4,
+      "sha256": "c732e65e4c2d1d25263dbd21be479af157bbfd71b2bfdd40dababee59ccc5b5e"
+    },
+    {
+      "page_id": "page-005",
+      "file": "page-005.png",
+      "source_file_page": 5,
+      "sha256": "7d569578d6b0bf26df34193c5f901d2dc1def9d3f58a1fdd3c21b0df0c2fc2cc"
+    },
+    {
+      "page_id": "page-006",
+      "file": "page-006.png",
+      "source_file_page": 6,
+      "sha256": "1ec988658291dd23f9ce31ff20ce0814c9d11156a5cd0d65ff2cc4395e256e76"
+    },
+    {
+      "page_id": "page-007",
+      "file": "page-007.png",
+      "source_file_page": 7,
+      "sha256": "3341d7017289e55d596267ea2b75a48af215b9f2c8378f2045154668d9307afb"
+    },
+    {
+      "page_id": "page-008",
+      "file": "page-008.png",
+      "source_file_page": 8,
+      "sha256": "a0729497df4e15f0d7658f9042f7fd765614eececbf97eb2bde40dfcff597c06"
+    },
+    {
+      "page_id": "page-009",
+      "file": "page-009.png",
+      "source_file_page": 9,
+      "sha256": "4b16be3a99c7bc8e79c8dd69a4c0debaa666166086459a622cc2e4c1b7166a90"
+    },
+    {
+      "page_id": "page-010",
+      "file": "page-010.png",
+      "source_file_page": 10,
+      "sha256": "9ccf65ab255d2e4c8e334322ead9164bd3e97112379d3bbc1d903dba0aca7237"
+    },
+    {
+      "page_id": "page-011",
+      "file": "page-011.png",
+      "source_file_page": 11,
+      "sha256": "071d3228297ab9eccee6457b08b399ed1acfff1ebc9490b1e7d9b23774a25278"
+    }
+  ],
+  "scope": "Scored excerpt only, not complete work",
+  "reading_order": "right-to-left columns, top-to-bottom within a column; printed double-line notes inline in their reading order",
+  "hidden_text": "PNG derived from source; no text layer; original DjVu is author-side only"
+}

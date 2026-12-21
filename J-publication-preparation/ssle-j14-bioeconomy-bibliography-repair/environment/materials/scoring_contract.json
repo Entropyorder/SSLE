@@ -1,0 +1,132 @@
+{
+  "schema": "bounded-acceptance-v1",
+  "task": "A07-1",
+  "criteria_count": 20,
+  "min_criteria": 10,
+  "max_criteria": 30,
+  "total_points": 100,
+  "criteria": [
+    {
+      "id": "A07-1-C01",
+      "points": 8,
+      "name": "混合书目库的单射匹配",
+      "condition": "按公开NFKC/casefold/空白规范化合并等价抓取，再求覆盖每条原稿引文的唯一身份单射；允许候选闲置。"
+    },
+    {
+      "id": "A07-1-C02",
+      "points": 8,
+      "name": "局部歧义与未引用项区分",
+      "condition": "用全局唯一性解决原稿片段歧义，不通过把其他论文的全部记录纳入文章消除歧义。"
+    },
+    {
+      "id": "A07-1-C03",
+      "points": 8,
+      "name": "书目字段保真",
+      "condition": "作者、年份、标题、DOI等来自实际记录，不能混合两条相似文献。"
+    },
+    {
+      "id": "A07-1-C04",
+      "points": 8,
+      "name": "原编号与正文引用",
+      "condition": "匹配后保留原编号对应，不能按候选库排序重排列表。"
+    },
+    {
+      "id": "A07-1-C05",
+      "points": 6,
+      "name": "原稿覆盖和身份去重",
+      "condition": "每条原稿文献获得不同身份；重复抓取不是另一篇文献，未引用候选不增加文章书目。"
+    },
+    {
+      "id": "A07-1-C06",
+      "points": 6,
+      "name": "未损坏条目保留",
+      "condition": "完整引文保留而不是被模糊算法误配。"
+    },
+    {
+      "id": "A07-1-C07",
+      "points": 6,
+      "name": "歧义失败边界",
+      "condition": "若给定数据不能唯一分配，应记录未决而不是猜测；不得声称无证据字段已补全。"
+    },
+    {
+      "id": "A07-1-C08",
+      "points": 6,
+      "name": "未提供字段不编造",
+      "condition": "源记录没有的信息保持缺失或声明，不能自行联网或造DOI。"
+    },
+    {
+      "id": "A07-1-C09",
+      "points": 5,
+      "name": "正文保真",
+      "condition": "文献修复不改变正文和研究解释。"
+    },
+    {
+      "id": "A07-1-C10",
+      "points": 5,
+      "name": "原表/图保真",
+      "condition": "各表、图片身份和图注保持。"
+    },
+    {
+      "id": "A07-1-C11",
+      "points": 5,
+      "name": "原数学保真",
+      "condition": "修复文献不抹掉同段上下标/公式。"
+    },
+    {
+      "id": "A07-1-C12",
+      "points": 5,
+      "name": "原生文献样式",
+      "condition": "文献保持可编辑条目，悬挂缩进等格式生效。"
+    },
+    {
+      "id": "A07-1-C13",
+      "points": 4,
+      "name": "引文字符处理",
+      "condition": "标点/Unicode规范化只用于匹配，不擅自改写原出版文字。"
+    },
+    {
+      "id": "A07-1-C14",
+      "points": 4,
+      "name": "长条目版面",
+      "condition": "长URL/DOI和作者列表可读、不裁切、不删字段。"
+    },
+    {
+      "id": "A07-1-C15",
+      "points": 4,
+      "name": "增量版稳定",
+      "condition": "加入前置内容后引用身份和编号不变。"
+    },
+    {
+      "id": "A07-1-C16",
+      "points": 4,
+      "name": "排除证据可复算",
+      "condition": "audit记录候选身份、重复捕获分组、未采用身份与最终匹配；不把记录数量等于条目数作为成功条件。"
+    },
+    {
+      "id": "A07-1-C17",
+      "points": 2,
+      "name": "日志不伪造",
+      "condition": "repair_log前后值与实际文档一致。"
+    },
+    {
+      "id": "A07-1-C18",
+      "points": 2,
+      "name": "PDF与Word一致",
+      "condition": "实际导出文献与所交源稿一致。"
+    },
+    {
+      "id": "A07-1-C19",
+      "points": 2,
+      "name": "离线可运行",
+      "condition": "完整源码仅依公开残留线索和真实候选记录复跑。"
+    },
+    {
+      "id": "A07-1-C20",
+      "points": 2,
+      "name": "来源和哈希",
+      "condition": "来源标识、输入输出哈希及真实执行清单保留。"
+    }
+  ],
+  "evidence_samples_do_not_create_criteria": true,
+  "all_rounds_share_ids": true
+}

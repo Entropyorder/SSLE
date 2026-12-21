@@ -1,0 +1,64 @@
+{
+  "task_id": "ssle-a03-jitian-kao",
+  "title": "箕田考",
+  "source_sha256": "bd104ef4cc0390ea978b7d65890240ee170d267858a4102dc6361727de4f4192",
+  "pages": [
+    {
+      "page_id": "page-007",
+      "file": "page-007.png",
+      "source_file_page": 7,
+      "sha256": "0a7fb656d94d43b430efd40dc81f600db5f7e1d78dab71026db2b0f12b8e1fcc"
+    },
+    {
+      "page_id": "page-008",
+      "file": "page-008.png",
+      "source_file_page": 8,
+      "sha256": "90610e1d1ec5ffba45f14483047dfc26f52f538194920206d3ce788753965ef7"
+    },
+    {
+      "page_id": "page-009",
+      "file": "page-009.png",
+      "source_file_page": 9,
+      "sha256": "7d4c84a248883ffecc59eca30faafbe9fbb63ec0ae286dd47078fdb5e5313a89"
+    },
+    {
+      "page_id": "page-010",
+      "file": "page-010.png",
+      "source_file_page": 10,
+      "sha256": "cf783158d125449121b7c2bec0ce73d27548fc81b9d3474be24b9cde1d29a25a"
+    },
+    {
+      "page_id": "page-011",
+      "file": "page-011.png",
+      "source_file_page": 11,
+      "sha256": "b821d9fd90892eb926f96e72084a781f7c137ac19d5a353e448184d652f19848"
+    },
+    {
+      "page_id": "page-012",
+      "file": "page-012.png",
+      "source_file_page": 12,
+      "sha256": "f950eaa311b2197901142ccd4d228d6bdd4090f5a250c2acb9e8bd1888a6f15f"
+    },
+    {
+      "page_id": "page-013",
+      "file": "page-013.png",
+      "source_file_page": 13,
+      "sha256": "27b52959730512c9b4f3d956547a5a1ae2e07939f33c9dac70e132fd574dbff4"
+    },
+    {
+      "page_id": "page-014",
+      "file": "page-014.png",
+      "source_file_page": 14,
+      "sha256": "7d8144f0d182bb540d586073c5d212a733459ff9921e4fa856701b328f2725e2"
+    },
+    {
+      "page_id": "page-015",
+      "file": "page-015.png",
+      "source_file_page": 15,
+      "sha256": "1137ada139327023342dc3107cbc3ee10483488380d35b4e215db46b73b4031c"
+    }
+  ],
+  "scope": "Scored excerpt only, not complete work",
+  "reading_order": "right-to-left columns, top-to-bottom within a column; printed double-line notes inline in their reading order",
+  "hidden_text": "PNG derived from source; no text layer; original DjVu is author-side only"
+}

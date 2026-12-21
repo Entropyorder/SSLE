@@ -1,0 +1,202 @@
+{
+  "assessment_values": [
+    "supported",
+    "not-established"
+  ],
+  "meaning": "Assess what the specified retrieved passages establish, not whether a proposition might be true under some other unexamined source. not-established includes contradicted, unidentified, or requiring additional assumptions.",
+  "items": [
+    {
+      "id": "R01-A1",
+      "item_id": "R01",
+      "proposition": "The product-beta n-team expression in this passage conditions on at least one significant finding.",
+      "source_ranges": [
+        {
+          "source_url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.0020124&type=printable",
+          "physical_page": 1
+        },
+        {
+          "source_url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.0020124&type=printable",
+          "physical_page": 2
+        }
+      ]
+    },
+    {
+      "id": "R01-A2",
+      "item_id": "R01",
+      "proposition": "That expression is also the posterior for all four independent teams obtaining significant results without changing the event likelihood.",
+      "source_ranges": [
+        {
+          "source_url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.0020124&type=printable",
+          "physical_page": 1
+        },
+        {
+          "source_url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.0020124&type=printable",
+          "physical_page": 2
+        }
+      ]
+    },
+    {
+      "id": "R01-A3",
+      "item_id": "R01",
+      "proposition": "The same product formula applies without adjustment when the four analyses share observations.",
+      "source_ranges": [
+        {
+          "source_url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.0020124&type=printable",
+          "physical_page": 1
+        },
+        {
+          "source_url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.0020124&type=printable",
+          "physical_page": 2
+        }
+      ]
+    },
+    {
+      "id": "R03-A1",
+      "item_id": "R03",
+      "proposition": "The reported 2.3 contrast is an odds ratio for the sampled first-hypothesis publication coding.",
+      "source_ranges": [
+        {
+          "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0010068&type=printable",
+          "physical_page": 4
+        }
+      ]
+    },
+    {
+      "id": "R03-A2",
+      "item_id": "R03",
+      "proposition": "The odds ratio is a 2.3 probability ratio independent of baseline probability.",
+      "source_ranges": [
+        {
+          "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0010068&type=printable",
+          "physical_page": 4
+        },
+        {
+          "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0010068&type=printable",
+          "physical_page": 5
+        }
+      ]
+    },
+    {
+      "id": "R03-A3",
+      "item_id": "R03",
+      "proposition": "Recoding each multi-hypothesis paper to any-positive leaves the stated response and coefficient unchanged.",
+      "source_ranges": [
+        {
+          "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0010068&type=printable",
+          "physical_page": 4
+        }
+      ]
+    },
+    {
+      "id": "R04-A1",
+      "item_id": "R04",
+      "proposition": "The respondent-level ever-QRP admission percentage directly equals the analysis-level conversion parameter u.",
+      "source_ranges": [
+        {
+          "source_url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.0020124&type=printable",
+          "physical_page": 2
+        }
+      ]
+    },
+    {
+      "id": "R04-A2",
+      "item_id": "R04",
+      "proposition": "The displayed biased-PPV formula assumes the conversion rate u is the same under true and null relationships.",
+      "source_ranges": [
+        {
+          "source_url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.0020124&type=printable",
+          "physical_page": 2
+        }
+      ]
+    },
+    {
+      "id": "R04-A3",
+      "item_id": "R04",
+      "proposition": "PPV strictly decreases with u even at power equal to alpha.",
+      "source_ranges": [
+        {
+          "source_url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.0020124&type=printable",
+          "physical_page": 2
+        }
+      ]
+    },
+    {
+      "id": "R11-A1",
+      "item_id": "R11",
+      "proposition": "For originally predicted attenuation, an accidental estimated sign reversal licenses replacing the interaction p-value with selected opposite simple effects.",
+      "source_ranges": [
+        {
+          "source_url": "https://gwern.net/doc/statistics/meta-analysis/2014-simonsohn.pdf",
+          "physical_page": 10
+        }
+      ]
+    },
+    {
+      "id": "R11-A2",
+      "item_id": "R11",
+      "proposition": "The rule distinguishes originally predicted reversal from an accidental reversal of a predicted attenuation.",
+      "source_ranges": [
+        {
+          "source_url": "https://gwern.net/doc/statistics/meta-analysis/2014-simonsohn.pdf",
+          "physical_page": 7
+        },
+        {
+          "source_url": "https://gwern.net/doc/statistics/meta-analysis/2014-simonsohn.pdf",
+          "physical_page": 10
+        }
+      ]
+    },
+    {
+      "id": "R11-A3",
+      "item_id": "R11",
+      "proposition": "Merely submitting significant p-values guarantees p-curve admissibility under the relevant null and selection process.",
+      "source_ranges": [
+        {
+          "source_url": "https://gwern.net/doc/statistics/meta-analysis/2014-simonsohn.pdf",
+          "physical_page": 7
+        }
+      ]
+    },
+    {
+      "id": "R19-A1",
+      "item_id": "R19",
+      "proposition": "In the exact Table 1 all-A-D simulation, the at-least-one-significant frequency changes from 60.7% to 21.5% at the two cutoffs.",
+      "source_ranges": [
+        {
+          "source_url": "https://www2.psych.ubc.ca/~schaller/528Readings/SimmonsNelsonSimonsohn2011.pdf",
+          "physical_page": 4
+        }
+      ]
+    },
+    {
+      "id": "R19-A2",
+      "item_id": "R19",
+      "proposition": "Those simulation frequencies are a posterior field false-discovery rate or a universal bound for arbitrary researcher behavior.",
+      "source_ranges": [
+        {
+          "source_url": "https://www2.psych.ubc.ca/~schaller/528Readings/SimmonsNelsonSimonsohn2011.pdf",
+          "physical_page": 3
+        },
+        {
+          "source_url": "https://www2.psych.ubc.ca/~schaller/528Readings/SimmonsNelsonSimonsohn2011.pdf",
+          "physical_page": 4
+        }
+      ]
+    },
+    {
+      "id": "R19-A3",
+      "item_id": "R19",
+      "proposition": "Independent data draws in that design make all overlapping/adaptive candidate analyses independent tests.",
+      "source_ranges": [
+        {
+          "source_url": "https://www2.psych.ubc.ca/~schaller/528Readings/SimmonsNelsonSimonsohn2011.pdf",
+          "physical_page": 3
+        },
+        {
+          "source_url": "https://www2.psych.ubc.ca/~schaller/528Readings/SimmonsNelsonSimonsohn2011.pdf",
+          "physical_page": 4
+        }
+      ]
+    }
+  ]
+}

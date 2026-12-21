@@ -1,0 +1,34 @@
+schema_version = "1.4"
+artifacts = ["/app/submission"]
+
+[task]
+name = "entro-ai/b06-gsynth"
+
+[metadata.ssle]
+id = "ssle-b06-gsynth"
+domain = "B"
+domain_name = "Citation verification"
+legacy_domain = "B"
+legacy_name = "Documents/b06-gsynth-reference-audit"
+legacy_dir = "b06-gsynth-reference-audit"
+scoring = "ssle-rubric-v1"
+
+[agent]
+user = "root"
+timeout_sec = 7200
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 7200
+cpus = 2
+memory_mb = 4096
+
+[verifier]
+timeout_sec = 1800
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "public"
+build_timeout_sec = 7200
+cpus = 2
+memory_mb = 4096

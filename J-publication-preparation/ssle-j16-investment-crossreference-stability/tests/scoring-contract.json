@@ -1,0 +1,210 @@
+{
+  "schema": "public-weighted-rubric-v1",
+  "fixed_check_ids": true,
+  "document_sha256": "b1ba3987b5431ca0178c2feaf14a496abf46bdea856af9747a7a0cbf2a4055c0",
+  "criteria": [
+    {
+      "id": "A08-1-C01",
+      "max_points": 3,
+      "title": "原生脚注关系",
+      "evidence": "**原生脚注关系**：5条说明为真实Word脚注，锚点和自动编号正确。",
+      "source_line": "| A08-1-C01 | 8 | **原生脚注关系**：5条说明为真实Word脚注，锚点和自动编号正确。 |",
+      "original_max_points": 8,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A08-1-C02",
+      "max_points": 3,
+      "title": "SEQ主表编号",
+      "evidence": "**SEQ主表编号**：主表标题采用真实SEQ，而非写死缓存数字。",
+      "source_line": "| A08-1-C02 | 8 | **SEQ主表编号**：主表标题采用真实SEQ，而非写死缓存数字。 |",
+      "original_max_points": 8,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A08-1-C03",
+      "max_points": 9,
+      "title": "跨对象原生字段",
+      "evidence": "**跨对象原生字段**：表REF绑定表对象，NOTEREF绑定脚注引用标记书签；不能指脚注正文或只填缓存数字。",
+      "source_line": "| A08-1-C03 | 8 | **跨对象原生字段**：表REF绑定表对象，NOTEREF绑定脚注引用标记书签；不能指脚注正文或只填缓存数字。 |",
+      "original_max_points": 8,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A08-1-C04",
+      "max_points": 3,
+      "title": "插入后自动更新",
+      "evidence": "**插入后自动更新**：新增编辑表后原表编号和全部引用加一且语义仍指原对象。",
+      "source_line": "| A08-1-C04 | 8 | **插入后自动更新**：新增编辑表后原表编号和全部引用加一且语义仍指原对象。 |",
+      "original_max_points": 8,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A08-1-C05",
+      "max_points": 3,
+      "title": "移动后再次更新",
+      "evidence": "**移动后再次更新**：把末个原科学表移到首个原表之前后，按新顺序重编号且引用仍绑定原对象。",
+      "source_line": "| A08-1-C05 | 6 | **移动后再次更新**：把末个原科学表移到首个原表之前后，按新顺序重编号且引用仍绑定原对象。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A08-1-C06",
+      "max_points": 3,
+      "title": "表移动内容完整",
+      "evidence": "**表移动内容完整**：移动表连同标题/注释，不改内部行列和数值。",
+      "source_line": "| A08-1-C06 | 6 | **表移动内容完整**：移动表连同标题/注释，不改内部行列和数值。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A08-1-C07",
+      "max_points": 3,
+      "title": "嵌套结构和链接保护",
+      "evidence": "**嵌套结构和链接保护**：创建脚注标记书签与NOTEREF时保留宿主段内已有数学、表REF及run属性；链接真实可定位。",
+      "source_line": "| A08-1-C07 | 6 | **嵌套结构和链接保护**：创建脚注标记书签与NOTEREF时保留宿主段内已有数学、表REF及run属性；链接真实可定位。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A08-1-C08",
+      "max_points": 3,
+      "title": "基线脚注文字",
+      "evidence": "**基线脚注文字**：原手写注释内容完整，不能改成新的科学主张。",
+      "source_line": "| A08-1-C08 | 6 | **基线脚注文字**：原手写注释内容完整，不能改成新的科学主张。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A08-1-C09",
+      "max_points": 3,
+      "title": "重复旧标记清理",
+      "evidence": "**重复旧标记清理**：NOTE/CROSSREF和旧文末重复注释移除，不能误删正文引用。",
+      "source_line": "| A08-1-C09 | 5 | **重复旧标记清理**：NOTE/CROSSREF和旧文末重复注释移除，不能误删正文引用。 |",
+      "original_max_points": 5,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A08-1-C10",
+      "max_points": 15,
+      "title": "三个版本的科学内容",
+      "evidence": "**三个版本的科学内容**：baseline/incremental/reordered科学文字和对象内容相同，只允许工单移动/新增。",
+      "source_line": "| A08-1-C10 | 5 | **三个版本的科学内容**：baseline/incremental/reordered科学文字和对象内容相同，只允许工单移动/新增。 |",
+      "original_max_points": 5,
+      "raw_priority": 5,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A08-1-C11",
+      "max_points": 3,
+      "title": "三版NOTEREF当前值",
+      "evidence": "**三版NOTEREF当前值**：基线/插入/重排的NOTEREF字段均包含超链接开关，缓存序号与各版当前脚注引用顺序一致。",
+      "source_line": "| A08-1-C11 | 5 | **三版NOTEREF当前值**：基线/插入/重排的NOTEREF字段均包含超链接开关，缓存序号与各版当前脚注引用顺序一致。 |",
+      "original_max_points": 5,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A08-1-C12",
+      "max_points": 3,
+      "title": "脚注书签完整性",
+      "evidence": "**脚注书签完整性**：每个脚注标记有唯一匹配开始/结束书签；所有NOTEREF目标存在且包围正确原生引用标记。",
+      "source_line": "| A08-1-C12 | 5 | **脚注书签完整性**：每个脚注标记有唯一匹配开始/结束书签；所有NOTEREF目标存在且包围正确原生引用标记。 |",
+      "original_max_points": 5,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A08-1-C13",
+      "max_points": 9,
+      "title": "PDF引用对应",
+      "evidence": "**PDF引用对应**：三版PDF中的引用数字指向各自正确表标题。",
+      "source_line": "| A08-1-C13 | 4 | **PDF引用对应**：三版PDF中的引用数字指向各自正确表标题。 |",
+      "original_max_points": 4,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A08-1-C14",
+      "max_points": 3,
+      "title": "脚注页内阅读",
+      "evidence": "**脚注页内阅读**：脚注在对应引用页正常呈现，不与页脚/表格遮挡。",
+      "source_line": "| A08-1-C14 | 4 | **脚注页内阅读**：脚注在对应引用页正常呈现，不与页脚/表格遮挡。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A08-1-C15",
+      "max_points": 9,
+      "title": "表格阅读",
+      "evidence": "**表格阅读**：重排后长表标题/表注、重复表头正确且数值完整。",
+      "source_line": "| A08-1-C15 | 4 | **表格阅读**：重排后长表标题/表注、重复表头正确且数值完整。 |",
+      "original_max_points": 4,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A08-1-C16",
+      "max_points": 3,
+      "title": "分页和字体",
+      "evidence": "**分页和字体**：公开字体/边距/字号满足，合法页数差异接受。",
+      "source_line": "| A08-1-C16 | 4 | **分页和字体**：公开字体/边距/字号满足，合法页数差异接受。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A08-1-C17",
+      "max_points": 9,
+      "title": "变更映射证据",
+      "evidence": "**变更映射证据**：link_map及audit明确旧对象到新编号的关系。",
+      "source_line": "| A08-1-C17 | 2 | **变更映射证据**：link_map及audit明确旧对象到新编号的关系。 |",
+      "original_max_points": 2,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A08-1-C18",
+      "max_points": 2,
+      "title": "未新增隐含规则",
+      "evidence": "**未新增隐含规则**：不按私有页数或脚本名称判正确。",
+      "source_line": "| A08-1-C18 | 2 | **未新增隐含规则**：不按私有页数或脚本名称判正确。 |",
+      "original_max_points": 2,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A08-1-C19",
+      "max_points": 9,
+      "title": "同一入口三次处理",
+      "evidence": "**同一入口三次处理**：同一源码执行基线、插入和移动，不能交静态三个样例。",
+      "source_line": "| A08-1-C19 | 2 | **同一入口三次处理**：同一源码执行基线、插入和移动，不能交静态三个样例。 |",
+      "original_max_points": 2,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A08-1-C20",
+      "max_points": 2,
+      "title": "执行身份",
+      "evidence": "**执行身份**：各版本输入/输出清单和实际日志可复核。",
+      "source_line": "| A08-1-C20 | 2 | **执行身份**：各版本输入/输出清单和实际日志可复核。 |",
+      "original_max_points": 2,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    }
+  ],
+  "revision": "experimental-shared-ease-reweight-v1",
+  "supersedes_weight_table_only": true,
+  "original_instruction_sha256": "cc03e5dee65367efcc8e8eea19ad40d432931f244acd296fb912b0605bf851fa"
+}

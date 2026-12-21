@@ -1,0 +1,185 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-a07-flint-water-crisis",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "S01-deliverables",
+  "S02-source-register",
+  "S03-immutable-corpus",
+  "S04-page-evidence",
+  "S05-date-roles",
+  "S06-adjudication-coverage",
+  "S07-regulation-ledger",
+  "S08-household-city-values",
+  "S09-laboratory-table",
+  "S10-filter-chart-extraction",
+  "S11-surveillance-accounting",
+  "S12-blood-comparisons",
+  "S13-editable-visible-evidence",
+  "S14-print-agreement",
+  "S15-offline-rebuild",
+  "candidate-execution"
+ ],
+ "unscored_native_ids": {
+  "candidate-execution": "operational: emitted alone by run_verifier when the submission tree cannot be evaluated; all mapped checks are then absent and score 0"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "source_tampering",
+   "title": "Five original PDFs (131 pages) unchanged",
+   "native_ids": [
+    "S03-immutable-corpus"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Modified scans would make every extracted value and citation untraceable."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Blood-lead surveillance denominators: children vs tests, pre-/post-exclusion counts and elevated results",
+   "native_ids": [
+    "S11-surveillance-accounting"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Confusing tested children with tests, or pre- with post-exclusion records, changes the denominator of every elevated-lead rate (the 'blood-denominators' issue); the comparisons become unusable."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Required deliverables and ledger components present",
+   "native_ids": [
+    "S01-deliverables"
+   ],
+   "rationale": "Deliverable contract."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Source register with fixed editions, hashes and page counts",
+   "native_ids": [
+    "S02-source-register"
+   ],
+   "rationale": "Provenance accounting."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 12,
+   "title": ">=30 claim-level citations to valid physical pages with visible anchors; all sources used",
+   "native_ids": [
+    "S04-page-evidence"
+   ],
+   "rationale": "Citation traceability; bundled with coverage/count conditions, so cumulative."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Chronology retains event/notification/publication date roles and precision",
+   "native_ids": [
+    "S05-date-roles"
+   ],
+   "rationale": "Contemporaneous-knowledge reasoning depends on date roles."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 14,
+   "title": "Nine adjudications (date conflicts, knowledge, regulatory risk, protocol, filters, advice, denominators, odds vs risk, attribution) visible in the report",
+   "native_ids": [
+    "S06-adjudication-coverage"
+   ],
+   "rationale": "Claim calibration."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "LCR action level, PQL, two compliance periods with 90th percentiles, and the order",
+   "native_ids": [
+    "S07-regulation-ledger"
+   ],
+   "rationale": "Regulatory measurement basis."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "City sample dates and lead concentrations with scan-page support and units",
+   "native_ids": [
+    "S08-household-city-values"
+   ],
+   "rationale": "Source value recovery."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Low-flow bottle table plus equal-bottle vs volume-weighted means",
+   "native_ids": [
+    "S09-laboratory-table"
+   ],
+   "rationale": "Transcription and weighting."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Six filter groups: taps, maxima, means, 90th percentiles",
+   "native_ids": [
+    "S10-filter-chart-extraction"
+   ],
+   "rationale": "Chart extraction."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 12,
+   "title": "Four blood-lead windows, published ORs/CIs and independent crude risk difference/ratio/OR",
+   "native_ids": [
+    "S12-blood-comparisons"
+   ],
+   "rationale": "Odds vs risk calibration of the health evidence."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Native tables carry required numbers; embedded graphics; source register visible",
+   "native_ids": [
+    "S13-editable-visible-evidence"
+   ],
+   "rationale": "Native report content."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Print PDF agrees with DOCX and is within page budget",
+   "native_ids": [
+    "S14-print-agreement"
+   ],
+   "rationale": "Presentation."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Offline clean rebuild regenerates ledger and report",
+   "native_ids": [
+    "S15-offline-rebuild"
+   ],
+   "rationale": "Reproducibility; gated."
+  }
+ ],
+ "review_notes": [
+  "S15-offline-rebuild is only executed when every preceding native check passed (otherwise auto-failed with 'prerequisites failed; executable replay not attempted'). It therefore cannot be a hard-fail item without recreating all-required scoring, and its cumulative credit is effectively a completeness bonus. Suggest running the offline rebuild unconditionally so reproducibility is scored independently (and could then become a non_reproducible hard-fail).",
+  "S04-page-evidence checks page range and anchor length only; replay message 'Source quotation is not recoverable on physical page 40' is from an older verifier. Suggest restoring anchor-on-page recoverability as a separate citation_hallucination hard-fail check.",
+  "S11 is an exact-count check; if PI prefers to tolerate a single transcription slip, split the children/tests/exclusion structure (hard-fail) from the individual count values (cumulative)."
+ ]
+}

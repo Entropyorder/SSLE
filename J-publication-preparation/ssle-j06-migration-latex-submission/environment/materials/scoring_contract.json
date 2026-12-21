@@ -1,0 +1,132 @@
+{
+  "schema": "bounded-acceptance-v1",
+  "task": "A04-1",
+  "criteria_count": 20,
+  "min_criteria": 10,
+  "max_criteria": 30,
+  "total_points": 100,
+  "criteria": [
+    {
+      "id": "A04-1-C01",
+      "points": 8,
+      "name": "正文与作者信息完整",
+      "condition": "Word全文及全部作者/单位不得被转换器元数据覆盖而丢失。"
+    },
+    {
+      "id": "A04-1-C02",
+      "points": 8,
+      "name": "原生数学转换",
+      "condition": "公式结构、分式、求和、上下标和标签语义完整，允许等价折行。"
+    },
+    {
+      "id": "A04-1-C03",
+      "points": 8,
+      "name": "双补充命名空间",
+      "condition": "两个补充同名标题/同号对象具有独立稳定标签，主稿不受污染；附录顺序及限定表号符合supplement_assembly。"
+    },
+    {
+      "id": "A04-1-C04",
+      "points": 8,
+      "name": "动态图表引用",
+      "condition": "正文使用真实label/ref，不以原编号硬编码伪装可更新关系。"
+    },
+    {
+      "id": "A04-1-C05",
+      "points": 6,
+      "name": "补充材料保真",
+      "condition": "supplement.docx中的表格或数学摘录完整进入项目，明确为编辑转载。"
+    },
+    {
+      "id": "A04-1-C06",
+      "points": 6,
+      "name": "页引用重排验证",
+      "condition": "导航用真实pageref绑定两份补充入口；前插一页后两处显示页码自动变化且仍指正确入口，不硬编码数字。"
+    },
+    {
+      "id": "A04-1-C07",
+      "points": 6,
+      "name": "新增对象后的更新",
+      "condition": "插入编辑图/表后原对象REF自动更新，科学内容不变。"
+    },
+    {
+      "id": "A04-1-C08",
+      "points": 6,
+      "name": "合并后再次构建",
+      "condition": "补充材料加入后的最终工程在两处新目录均清缓存构建，不引用加入前验收记录。"
+    },
+    {
+      "id": "A04-1-C09",
+      "points": 5,
+      "name": "原生表格合并结构",
+      "condition": "表头、跨行/列和数值精度保持，不能只保留纯文本近似表。"
+    },
+    {
+      "id": "A04-1-C10",
+      "points": 5,
+      "name": "图片与图注身份",
+      "condition": "所有原图及图注绑定正确，不依赖Word宿主路径。"
+    },
+    {
+      "id": "A04-1-C11",
+      "points": 5,
+      "name": "源码资源闭包",
+      "condition": "主文件、include、宏和图片都位于工程内，可从归档独立编译。"
+    },
+    {
+      "id": "A04-1-C12",
+      "points": 5,
+      "name": "无未定义引用",
+      "condition": "最终两轮编译无未定义引用、重复标签和缺字。"
+    },
+    {
+      "id": "A04-1-C13",
+      "points": 4,
+      "name": "长表页面质量",
+      "condition": "长表跨页表头、宽表方向及最右列可读，表体≥9pt。"
+    },
+    {
+      "id": "A04-1-C14",
+      "points": 4,
+      "name": "长式和网址阅读",
+      "condition": "数学及长链接不越界，合法断行不改变字符含义。"
+    },
+    {
+      "id": "A04-1-C15",
+      "points": 4,
+      "name": "文献内容守恒",
+      "condition": "引文/文献列表完整，不在转换中漏掉作者和条目。"
+    },
+    {
+      "id": "A04-1-C16",
+      "points": 4,
+      "name": "两目录内容一致",
+      "condition": "两个干净路径构建的实际页面和文本一致，忽略无意义PDF元数据差异。"
+    },
+    {
+      "id": "A04-1-C17",
+      "points": 2,
+      "name": "动态测试证据",
+      "condition": "报告列出插入前后标签值及同作用域目标，不能只声明通过。"
+    },
+    {
+      "id": "A04-1-C18",
+      "points": 2,
+      "name": "最终PDF对应",
+      "condition": "article.pdf来自最终含补充材料的当前源码。"
+    },
+    {
+      "id": "A04-1-C19",
+      "points": 2,
+      "name": "最终工程双路径编译",
+      "condition": "含两份补充的最终工程在两个新绝对路径清缓存重编译，正文相同；旧版单补充编译记录不能替代。"
+    },
+    {
+      "id": "A04-1-C20",
+      "points": 2,
+      "name": "依赖/哈希记录",
+      "condition": "最终工程、输入及输出的实际清单可追溯。"
+    }
+  ],
+  "evidence_samples_do_not_create_criteria": true,
+  "all_rounds_share_ids": true
+}

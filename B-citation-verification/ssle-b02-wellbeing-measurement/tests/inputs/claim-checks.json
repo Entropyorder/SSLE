@@ -1,0 +1,216 @@
+{
+  "assessment_values": [
+    "supported",
+    "not-established"
+  ],
+  "meaning": "Assess what the specified retrieved passages establish, not whether a proposition might be true under some other unexamined source. not-established includes contradicted, unidentified, or requiring additional assumptions.",
+  "items": [
+    {
+      "id": "R11-A1",
+      "item_id": "R11",
+      "proposition": "Episode-duration weights describe the affective composition of the reconstructed day.",
+      "source_ranges": [
+        {
+          "source_url": "https://joeornstein.github.io/pols-4641/readings/Kahneman%20et%20al.%20-%202004%20-%20A%20Survey%20Method%20for%20Characterizing%20Daily%20Life%20Expe.pdf",
+          "physical_page": 3
+        }
+      ]
+    },
+    {
+      "id": "R11-A2",
+      "item_id": "R11",
+      "proposition": "Those episode weights by themselves make this convenience sample nationally representative.",
+      "source_ranges": [
+        {
+          "source_url": "https://joeornstein.github.io/pols-4641/readings/Kahneman%20et%20al.%20-%202004%20-%20A%20Survey%20Method%20for%20Characterizing%20Daily%20Life%20Expe.pdf",
+          "physical_page": 3
+        },
+        {
+          "source_url": "https://joeornstein.github.io/pols-4641/readings/Kahneman%20et%20al.%20-%202004%20-%20A%20Survey%20Method%20for%20Characterizing%20Daily%20Life%20Expe.pdf",
+          "physical_page": 5
+        },
+        {
+          "source_url": "https://joeornstein.github.io/pols-4641/readings/Kahneman%20et%20al.%20-%202004%20-%20A%20Survey%20Method%20for%20Characterizing%20Daily%20Life%20Expe.pdf",
+          "physical_page": 6
+        }
+      ]
+    },
+    {
+      "id": "R11-A3",
+      "item_id": "R11",
+      "proposition": "The reported .05 net-affect correlation is a within-person causal effect of an income increase.",
+      "source_ranges": [
+        {
+          "source_url": "https://joeornstein.github.io/pols-4641/readings/Kahneman%20et%20al.%20-%202004%20-%20A%20Survey%20Method%20for%20Characterizing%20Daily%20Life%20Expe.pdf",
+          "physical_page": 3
+        },
+        {
+          "source_url": "https://joeornstein.github.io/pols-4641/readings/Kahneman%20et%20al.%20-%202004%20-%20A%20Survey%20Method%20for%20Characterizing%20Daily%20Life%20Expe.pdf",
+          "physical_page": 5
+        },
+        {
+          "source_url": "https://joeornstein.github.io/pols-4641/readings/Kahneman%20et%20al.%20-%202004%20-%20A%20Survey%20Method%20for%20Characterizing%20Daily%20Life%20Expe.pdf",
+          "physical_page": 6
+        }
+      ]
+    },
+    {
+      "id": "R12-A1",
+      "item_id": "R12",
+      "proposition": "Within-sample alpha, retest reliability and a one-factor result establish cross-group scalar measurement invariance.",
+      "source_ranges": [
+        {
+          "source_url": "https://labs.psychology.illinois.edu/~ediener/Documents/Diener-Emmons-Larsen-Griffin_1985.pdf",
+          "physical_page": 2
+        }
+      ]
+    },
+    {
+      "id": "R12-A2",
+      "item_id": "R12",
+      "proposition": "The geriatric-versus-undergraduate raw mean difference alone identifies an age difference on a common latent life-satisfaction metric.",
+      "source_ranges": [
+        {
+          "source_url": "https://labs.psychology.illinois.edu/~ediener/Documents/Diener-Emmons-Larsen-Griffin_1985.pdf",
+          "physical_page": 2
+        },
+        {
+          "source_url": "https://labs.psychology.illinois.edu/~ediener/Documents/Diener-Emmons-Larsen-Griffin_1985.pdf",
+          "physical_page": 3
+        },
+        {
+          "source_url": "https://labs.psychology.illinois.edu/~ediener/Documents/Diener-Emmons-Larsen-Griffin_1985.pdf",
+          "physical_page": 4
+        }
+      ]
+    },
+    {
+      "id": "R13-A1",
+      "item_id": "R13",
+      "proposition": "The reported comparisons support an approximate descriptive emotional-well-being saturation summary while the ladder continues to rise.",
+      "source_ranges": [
+        {
+          "source_url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "physical_page": 2
+        },
+        {
+          "source_url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "physical_page": 3
+        },
+        {
+          "source_url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "physical_page": 4
+        }
+      ]
+    },
+    {
+      "id": "R13-A2",
+      "item_id": "R13",
+      "proposition": "Non-significant top-group t statistics establish equality at a point-identified common $75,000 breakpoint.",
+      "source_ranges": [
+        {
+          "source_url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "physical_page": 2
+        },
+        {
+          "source_url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "physical_page": 3
+        },
+        {
+          "source_url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "physical_page": 4
+        }
+      ]
+    },
+    {
+      "id": "R13-A3",
+      "item_id": "R13",
+      "proposition": "The plotted category midpoints are directly observed household incomes.",
+      "source_ranges": [
+        {
+          "source_url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "physical_page": 2
+        },
+        {
+          "source_url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "physical_page": 3
+        },
+        {
+          "source_url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "physical_page": 4
+        }
+      ]
+    },
+    {
+      "id": "R16-A1",
+      "item_id": "R16",
+      "proposition": "The pooled centered factor model establishes an average-person measurement structure.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.columbia.edu/~nb2229/docs/bolger-davis-rafaeli-arp-2003.pdf?download=1",
+          "physical_page": 30
+        },
+        {
+          "source_url": "https://www.columbia.edu/~nb2229/docs/bolger-davis-rafaeli-arp-2003.pdf?download=1",
+          "physical_page": 31
+        }
+      ]
+    },
+    {
+      "id": "R16-A2",
+      "item_id": "R16",
+      "proposition": "Pooled fit plus between-person reliability validates every participant's common individual lagged-affect scale.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.columbia.edu/~nb2229/docs/bolger-davis-rafaeli-arp-2003.pdf?download=1",
+          "physical_page": 30
+        },
+        {
+          "source_url": "https://www.columbia.edu/~nb2229/docs/bolger-davis-rafaeli-arp-2003.pdf?download=1",
+          "physical_page": 31
+        }
+      ]
+    },
+    {
+      "id": "R19-A1",
+      "item_id": "R19",
+      "proposition": "The self-labeling index adds 18 percentage points of total scale variance after the four mood/personality factors.",
+      "source_ranges": [
+        {
+          "source_url": "https://peplau.psych.ucla.edu/wp-content/uploads/sites/141/2017/07/Russel-Peplau-Cutrona-80.pdf",
+          "physical_page": 7
+        },
+        {
+          "source_url": "https://peplau.psych.ucla.edu/wp-content/uploads/sites/141/2017/07/Russel-Peplau-Cutrona-80.pdf",
+          "physical_page": 8
+        }
+      ]
+    },
+    {
+      "id": "R19-A2",
+      "item_id": "R19",
+      "proposition": "These incremental results establish loneliness is orthogonal to negative affect.",
+      "source_ranges": [
+        {
+          "source_url": "https://peplau.psych.ucla.edu/wp-content/uploads/sites/141/2017/07/Russel-Peplau-Cutrona-80.pdf",
+          "physical_page": 7
+        },
+        {
+          "source_url": "https://peplau.psych.ucla.edu/wp-content/uploads/sites/141/2017/07/Russel-Peplau-Cutrona-80.pdf",
+          "physical_page": 8
+        }
+      ]
+    },
+    {
+      "id": "R19-A3",
+      "item_id": "R19",
+      "proposition": "Adjusted close-friend/time-alone relations remain while the social-activity result is weaker.",
+      "source_ranges": [
+        {
+          "source_url": "https://peplau.psych.ucla.edu/wp-content/uploads/sites/141/2017/07/Russel-Peplau-Cutrona-80.pdf",
+          "physical_page": 8
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "assessment_values": [
+    "supported",
+    "not-established"
+  ],
+  "meaning": "Assess what the specified retrieved passages establish, not whether a proposition might be true under some other unexamined source. not-established includes contradicted, unidentified, or requiring additional assumptions.",
+  "items": [
+    {
+      "id": "R02-A1",
+      "item_id": "R02",
+      "proposition": "Solving the GRF local moment equation or using adaptive weights makes exogeneity optional for causal treatment-effect identification.",
+      "source_ranges": [
+        {
+          "source_url": "https://arxiv.org/pdf/1610.01271",
+          "physical_page": 20
+        }
+      ]
+    },
+    {
+      "id": "R02-A2",
+      "item_id": "R02",
+      "proposition": "The binary-treatment causal interpretation explicitly uses conditional exogeneity/unconfoundedness.",
+      "source_ranges": [
+        {
+          "source_url": "https://arxiv.org/pdf/1610.01271",
+          "physical_page": 20
+        }
+      ]
+    },
+    {
+      "id": "R07-A1",
+      "item_id": "R07",
+      "proposition": "Theorem 8 Gaussian fluctuation around the forest expectation can be substituted for a true-effect-centered interval without a bias condition.",
+      "source_ranges": [
+        {
+          "source_url": "https://arxiv.org/pdf/1510.04342",
+          "physical_page": 17
+        }
+      ]
+    },
+    {
+      "id": "R07-A2",
+      "item_id": "R07",
+      "proposition": "Theorem 1 adds a growth/bias restriction that is not supplied by the upper subsample-size condition alone.",
+      "source_ranges": [
+        {
+          "source_url": "https://arxiv.org/pdf/1510.04342",
+          "physical_page": 13
+        }
+      ]
+    },
+    {
+      "id": "R09-A1",
+      "item_id": "R09",
+      "proposition": "The subsampling correction removes all finite-small-B Monte Carlo variation and general smoothing bias.",
+      "source_ranges": [
+        {
+          "source_url": "https://arxiv.org/pdf/1510.04342",
+          "physical_page": 17
+        }
+      ]
+    },
+    {
+      "id": "R09-A2",
+      "item_id": "R09",
+      "proposition": "The infinitesimal-jackknife analysis assumes enough trees that forest Monte Carlo variation is negligible and addresses training-sample variation.",
+      "source_ranges": [
+        {
+          "source_url": "https://arxiv.org/pdf/1510.04342",
+          "physical_page": 7
+        }
+      ]
+    },
+    {
+      "id": "R14-A1",
+      "item_id": "R14",
+      "proposition": "An observation may serve different split/estimation roles across different resampled trees without violating per-tree honesty.",
+      "source_ranges": [
+        {
+          "source_url": "https://arxiv.org/pdf/1510.04342",
+          "physical_page": 8
+        }
+      ]
+    },
+    {
+      "id": "R14-A2",
+      "item_id": "R14",
+      "proposition": "The same response can be used for both split selection and within-leaf effect estimation in one honest tree merely because subsampling is randomized.",
+      "source_ranges": [
+        {
+          "source_url": "https://arxiv.org/pdf/1510.04342",
+          "physical_page": 8
+        }
+      ]
+    },
+    {
+      "id": "R18-A1",
+      "item_id": "R18",
+      "proposition": "A causal estimation leaf needs only k observations in total, even if the rare treatment arm contributes one observation.",
+      "source_ranges": [
+        {
+          "source_url": "https://arxiv.org/pdf/1510.04342",
+          "physical_page": 18
+        }
+      ]
+    },
+    {
+      "id": "R18-A2",
+      "item_id": "R18",
+      "proposition": "The causal-tree definition requires at least k observations from each treatment group in the estimation leaf.",
+      "source_ranges": [
+        {
+          "source_url": "https://arxiv.org/pdf/1510.04342",
+          "physical_page": 18
+        }
+      ]
+    }
+  ]
+}

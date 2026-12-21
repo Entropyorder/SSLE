@@ -1,0 +1,7 @@
+{
+  "order": [
+    "supplement_B.docx",
+    "supplement.docx"
+  ],
+  "policy": "The two supplements have identical local headings/object labels. Assemble B then original; give each stable independent namespace, alphabetic appendix headings and appendix-qualified table numbering. Add an editorial navigation paragraph containing live pageref to each supplement heading; links must resolve after an extra empty editorial page is inserted ahead of the supplements. Retain main labels. No hardcoded page numbers."
+}

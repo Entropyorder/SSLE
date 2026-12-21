@@ -1,0 +1,242 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-j04-exclusion-pdf-reconstruction",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "A03-2-C01",
+  "A03-2-C02",
+  "A03-2-C03",
+  "A03-2-C04",
+  "A03-2-C05",
+  "A03-2-C06",
+  "A03-2-C07",
+  "A03-2-C08",
+  "A03-2-C09",
+  "A03-2-C10",
+  "A03-2-C11",
+  "A03-2-C12",
+  "A03-2-C13",
+  "A03-2-C14",
+  "A03-2-C15",
+  "A03-2-C16",
+  "A03-2-C17",
+  "A03-2-C18",
+  "A03-2-C19",
+  "A03-2-C20",
+  "public-entry-normal",
+  "repeat-terminal-boundary",
+  "missing-pdf-negative"
+ ],
+ "unscored_native_ids": {
+  "public-entry-normal": "raw evidence for A03-2-C19",
+  "repeat-terminal-boundary": "raw evidence for A03-2-C19/C15",
+  "missing-pdf-negative": "verifier negative-case diagnostic"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Scientific prose from the source PDF recovered completely and in order",
+   "native_ids": [
+    "A03-2-C02"
+   ],
+   "pass_threshold": 0.9,
+   "rationale": "Losing, reordering or importing unprovided scientific text means the reconstructed manuscript no longer represents the research; the check is proportional over text observations; losing more than 10% is disqualifying, smaller gaps tolerate extraction noise."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Native tables reproduce every value, interval, precision and cell ownership",
+   "native_ids": [
+    "A03-2-C03"
+   ],
+   "pass_threshold": 0.8,
+   "rationale": "Wrong or misplaced table numbers corrupt the reported results. The native check is exact per-table/per-row string matching, so up to 20% of objects may fail on normalization artifacts; below 0.8 the numerical content is materially corrupted."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Imposed press-leaf order recovered from visible PRESS LEAF marks",
+   "native_ids": [
+    "A03-2-C01"
+   ],
+   "rationale": "Correct leaf order is the precondition for correct reading order."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 12,
+   "title": "Cross-page table continuations: no dropped or duplicated rows",
+   "native_ids": [
+    "A03-2-C04"
+   ],
+   "rationale": "Dropped/duplicated continuation rows alter the data; scored cumulatively because the check is strict on header-repeat handling."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Multi-level headers and merged-cell spans recovered",
+   "native_ids": [
+    "A03-2-C05"
+   ],
+   "rationale": "Mapped one-to-one from the native public contract criterion; weight reflects its importance for a usable editable reconstruction."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Press marks, line numbers and folios kept out of scientific text",
+   "native_ids": [
+    "A03-2-C06"
+   ],
+   "rationale": "Mapped one-to-one from the native public contract criterion; weight reflects its importance for a usable editable reconstruction."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Heading hierarchy as native Word styles",
+   "native_ids": [
+    "A03-2-C07"
+   ],
+   "rationale": "Mapped one-to-one from the native public contract criterion; weight reflects its importance for a usable editable reconstruction."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Paragraph boundaries rejoined across lines/columns",
+   "native_ids": [
+    "A03-2-C08"
+   ],
+   "rationale": "Mapped one-to-one from the native public contract criterion; weight reflects its importance for a usable editable reconstruction."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Original figures complete (no page screenshots)",
+   "native_ids": [
+    "A03-2-C09"
+   ],
+   "rationale": "Mapped one-to-one from the native public contract criterion; weight reflects its importance for a usable editable reconstruction."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Captions attached to the correct figures",
+   "native_ids": [
+    "A03-2-C10"
+   ],
+   "rationale": "Mapped one-to-one from the native public contract criterion; weight reflects its importance for a usable editable reconstruction."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Emphasis and sub/superscript semantics preserved",
+   "native_ids": [
+    "A03-2-C11"
+   ],
+   "rationale": "Mapped one-to-one from the native public contract criterion; weight reflects its importance for a usable editable reconstruction."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Reference list complete, ordered and contiguous after References",
+   "native_ids": [
+    "A03-2-C12"
+   ],
+   "rationale": "Reference completeness and order; bibliographic loss is serious but the check also penalizes column-interleaving layout."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Text, tables and math are editable (not rasterized)",
+   "native_ids": [
+    "A03-2-C13"
+   ],
+   "rationale": "Mapped one-to-one from the native public contract criterion; weight reflects its importance for a usable editable reconstruction."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Output paper size and single-column scope per target profile",
+   "native_ids": [
+    "A03-2-C14"
+   ],
+   "rationale": "Mapped one-to-one from the native public contract criterion; weight reflects its importance for a usable editable reconstruction."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Late amendment inserted exactly once without loss of recovered content",
+   "native_ids": [
+    "A03-2-C15"
+   ],
+   "rationale": "Mapped one-to-one from the native public contract criterion; weight reflects its importance for a usable editable reconstruction."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Rendered PDF searchable without clipping/overlap",
+   "native_ids": [
+    "A03-2-C16"
+   ],
+   "rationale": "Mapped one-to-one from the native public contract criterion; weight reflects its importance for a usable editable reconstruction."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "De-imposition evidence verifiable from input page marks",
+   "native_ids": [
+    "A03-2-C17"
+   ],
+   "rationale": "Mapped one-to-one from the native public contract criterion; weight reflects its importance for a usable editable reconstruction."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Delivered PDF rendered from the current Word file",
+   "native_ids": [
+    "A03-2-C18"
+   ],
+   "rationale": "Mapped one-to-one from the native public contract criterion; weight reflects its importance for a usable editable reconstruction."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Clean rerun from public inputs only (dependency closure)",
+   "native_ids": [
+    "A03-2-C19"
+   ],
+   "rationale": "Reproducibility of the reconstruction from public inputs only."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Execution record: real input hashes, render logs, output manifest",
+   "native_ids": [
+    "A03-2-C20"
+   ],
+   "rationale": "Mapped one-to-one from the native public contract criterion; weight reflects its importance for a usable editable reconstruction."
+  }
+ ],
+ "review_notes": [
+  "C04 (cross-page table rows not dropped/duplicated) is content-relevant but kept cumulative because it also penalizes header-repeat handling; consider splitting a pure row-conservation check for hard-fail use."
+ ]
+}

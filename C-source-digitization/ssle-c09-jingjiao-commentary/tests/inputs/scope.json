@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "task_id": "ssle-a09-jingjiao-commentary-short",
+  "layout": "continuous",
+  "pages": [
+    {
+      "page_id": "page-019",
+      "image": "page-019.png",
+      "source_page": 1
+    },
+    {
+      "page_id": "page-020",
+      "image": "page-020.png",
+      "source_page": 1
+    }
+  ],
+  "weights": {
+    "characters": 30,
+    "structure": 35,
+    "headings": 15,
+    "index": 10,
+    "markdown": 10
+  },
+  "heading_policy": "书名、卷题、篇题为heading；署名、官衔、正文、原书注释为body，排除重复版心、页码和馆藏章。大字碑文词目与其小字注释都按原位置保留为body，不把每个词目升级为篇题；所选第一页开始的前篇落款也保留。",
+  "materials": {
+    "page-019.png": "a175c4c3c9d399c01bf24db743f18301ced7da6f14428ebc013e5ec9bd198472",
+    "page-020.png": "d1da16c789a27950ffac241cdd9cc4899cd88f8010081e5f1af944dd0d09a4c1"
+  },
+  "sources": [
+    {
+      "file": "page-019.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:WUL-bunko08_d0414_%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf"
+    },
+    {
+      "file": "page-020.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:WUL-bunko08_d0414_%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf"
+    }
+  ]
+}

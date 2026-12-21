@@ -1,0 +1,249 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-j09-education-tex-conversion",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "A05-2-C01",
+  "A05-2-C02",
+  "A05-2-C03",
+  "A05-2-C04",
+  "A05-2-C05",
+  "A05-2-C06",
+  "A05-2-C07",
+  "A05-2-C08",
+  "A05-2-C09",
+  "A05-2-C10",
+  "A05-2-C11",
+  "A05-2-C12",
+  "A05-2-C13",
+  "A05-2-C14",
+  "A05-2-C15",
+  "A05-2-C16",
+  "A05-2-C17",
+  "A05-2-C18",
+  "A05-2-C19",
+  "A05-2-C20",
+  "native-baseline",
+  "native-incremental",
+  "pdf-baseline",
+  "pdf-incremental",
+  "rebuild-normal",
+  "rebuild-boundary",
+  "malformed-native"
+ ],
+ "unscored_native_ids": {
+  "native-baseline": "artifact-load diagnostic (missing DOCX already scores 0 via criteria)",
+  "native-incremental": "artifact-load diagnostic (missing DOCX already scores 0 via criteria)",
+  "pdf-baseline": "artifact-load diagnostic (missing PDF already scores 0 via criteria)",
+  "pdf-incremental": "artifact-load diagnostic (missing PDF already scores 0 via criteria)",
+  "rebuild-normal": "raw execution evidence for C14/C19",
+  "rebuild-boundary": "raw execution evidence for C14/C19",
+  "malformed-native": "verifier self-test (malformed DOCX rejected)"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Every converted table cell carries the value/precision and header of the expanded TeX source",
+   "native_ids": [
+    "A05-2-C03"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Mis-assigning or altering cell values (e.g. from wrong macro argument order) silently corrupts reported results. Threshold 1.0: any lost/altered object is disqualifying."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Macro-expanded scientific text complete; no leaked macro names or swallowed arguments",
+   "native_ids": [
+    "A05-2-C09"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Lost or garbled research prose makes the converted manuscript unusable regardless of styling. Threshold 1.0: any lost/altered object is disqualifying."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Complete offline converter source and dependencies; no runtime downloads",
+   "native_ids": [
+    "A05-2-C19"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A conversion that cannot be rerun offline from the submitted toolchain cannot be audited or reapplied after revisions. Threshold 1.0: any lost/altered object is disqualifying."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Local macro redefinitions in table cells interpreted with correct lexical scope",
+   "native_ids": [
+    "A05-2-C01"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Default and explicit optional macro arguments bound per call site",
+   "native_ids": [
+    "A05-2-C02"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Word math objects native and semantically complete",
+   "native_ids": [
+    "A05-2-C04"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Native tables: merged grid, long-table heads, values and notes",
+   "native_ids": [
+    "A05-2-C05"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "All author and affiliation paragraphs preserved",
+   "native_ids": [
+    "A05-2-C06"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Internal image relationships valid, no dead links",
+   "native_ids": [
+    "A05-2-C07"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "TeX heading hierarchy becomes real Word heading structure",
+   "native_ids": [
+    "A05-2-C08"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Citations and bibliography order preserved with special characters",
+   "native_ids": [
+    "A05-2-C10"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Fonts available; special symbols, Greek letters and emphasis unchanged",
+   "native_ids": [
+    "A05-2-C11"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Target font size/spacing/margins actually applied",
+   "native_ids": [
+    "A05-2-C12"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Wide tables and long equations readable",
+   "native_ids": [
+    "A05-2-C13"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Same entry point reprocesses the amended source without caching",
+   "native_ids": [
+    "A05-2-C14"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Added editorial note kept separate from scientific text",
+   "native_ids": [
+    "A05-2-C15"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "PDF searchable with correct reading order, not the input PDF",
+   "native_ids": [
+    "A05-2-C16"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Decision record documents macro sources and scope handling",
+   "native_ids": [
+    "A05-2-C17"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Submitted PDF matches export of the current Word file",
+   "native_ids": [
+    "A05-2-C18"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R20",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Input/output and tool-version manifest verifiable",
+   "native_ids": [
+    "A05-2-C20"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  }
+ ],
+ "review_notes": []
+}

@@ -1,0 +1,46 @@
+{
+  "rubric_version": "capital-two-spread-1.0.2",
+  "visual_judge_protocol": "rendered-figure-judge-1.4.6",
+  "supporting_text_protocol": "narrative-judge-2.6.0",
+  "diagnosis_judge_protocol": "capital-two-spread-diagnosis-1.0.0",
+  "diagnosis_judge_source_sha256": "908894f20a06583295e3fb3bfad420c0c1f7e6eb2aba50d1f3fd8935bc397b02",
+  "visual_judge_source_sha256": "cb1a8e3e173f2e7748f36c87a6372408e6034ab063fbf5c6c453e47b4b96a2b4",
+  "family_source_sha256": "9191e9745124b32bc4c357cd15f967d0efa65b68d54547cbe591af169b50e711",
+  "samples_per_assessment": 3,
+  "required_stability_repetitions": 8,
+  "visual_batch_size": 1,
+  "compact_visual_audit": true,
+  "visual_comparison_groups": {
+    "source_spreads": [
+      "joint_uncertainty",
+      "geometry_certificate"
+    ],
+    "joint_uncertainty": [
+      "price_surface",
+      "geometry_certificate"
+    ],
+    "price_surface": [
+      "quartic_slices",
+      "area_decomposition"
+    ],
+    "quartic_slices": [
+      "price_surface",
+      "geometry_certificate"
+    ],
+    "confidence_frontier": [
+      "geometry_certificate",
+      "price_surface"
+    ],
+    "area_decomposition": [
+      "price_surface",
+      "confidence_frontier"
+    ],
+    "geometry_certificate": [
+      "confidence_frontier",
+      "joint_uncertainty"
+    ]
+  },
+  "maximum_visual_protocol_attempts": 2,
+  "model_identity": "Exact platform-configured model and returned fingerprint recorded at runtime",
+  "exact_scientific_values": "Program-graded; never included as gold in visual-judge inputs"
+}

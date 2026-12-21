@@ -1,0 +1,14 @@
+{
+  "file": "gaussian-calibration-only.npy",
+  "shape": [
+    2048,
+    80
+  ],
+  "distribution": "iid N(0,1)",
+  "role": "SIMULATED GAUSSIAN CALIBRATION ONLY; NOT CENSUS OBSERVATIONS",
+  "generation": "NumPy default_rng(20261113).standard_normal((2048,80)), saved as float64 NPY",
+  "columns": "WGTP1 through WGTP80, synchronized across every state, group and view",
+  "rows": "draw IDs 0 through 2047; one common direction for the whole process",
+  "sha256": "e1952a67ab3bb66c8b006777245ca4abdec0851fdef3a97d34567fb6d240e64a",
+  "inference": "Known conditional Gaussian-reference process with estimated SDR covariance; finite simulation quantile, not true finite-sample Census coverage"
+}

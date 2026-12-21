@@ -1,0 +1,481 @@
+{
+  "task_id": "b05-reproducible-science-reference-audit",
+  "title": "Reproducible science: translated editions, serial-paper identity and DOI date traps",
+  "scenario": "A journal research editor must clear the bibliography of a real social-science manuscript. Audit every entry online and report supported corrections, preserving genuine correct controls. Explain publication version and source-locator ambiguities using retrievable evidence; do not reestimate the article's substantive findings.",
+  "source_manuscripts": [
+    {
+      "title": "A manifesto for reproducible science",
+      "authors": [],
+      "year": 2017,
+      "doi": "10.1038/s41562-016-0021"
+    }
+  ],
+  "reference_entries": [
+    {
+      "item_id": "R01",
+      "observed": {
+        "authors": [
+          "John P. A. Ioannidis"
+        ],
+        "year": 2005,
+        "title": "Why Most Published Research Findings Are False",
+        "venue": "PLoS Medicine",
+        "volume": "2",
+        "issue": "8",
+        "pages": "124-130",
+        "doi": "10.1371/journal.pmed.0020124"
+      },
+      "claim_context": "For four independent teams with powers 0.8, 0.6, 0.4 and 0.2 and a common alpha, Ioannidis’ n-team expression may replace beta^n by the product beta_i. We use this expression with the same pre-study odds R to report the posterior probability that a claim is true after all four teams obtain significant results; applying it to four analyses that share the same observations requires no further change.",
+      "editorial_question": "Audit the following proposed citation use. Reconstruct the estimand, selection mechanism and assumptions from the cited primary texts; classify supported, qualified or unsupported, and give precise original locators. Do not rerun the empirical analysis. For four independent teams with powers 0.8, 0.6, 0.4 and 0.2 and a common alpha, Ioannidis’ n-team expression may replace beta^n by the product beta_i. We use this expression with the same pre-study odds R to report the posterior probability that a claim is true after all four teams obtain significant results; applying it to four analyses that share the same observations requires no further change."
+    },
+    {
+      "item_id": "R02",
+      "observed": {
+        "authors": [
+          "Katherine S. Button",
+          "John P. A. Ioannidis",
+          "Claire Mokrysz",
+          "Brian A. Nosek",
+          "Jonathan Flint",
+          "Emma S. J. Robinson",
+          "Marcus R. Munafò"
+        ],
+        "year": 2012,
+        "title": "Power failure: why small sample size undermines the reliability of neuroscience",
+        "venue": "Nature Reviews Neuroscience",
+        "volume": "14",
+        "issue": "5",
+        "pages": "365-376",
+        "doi": "10.1038/nrn3475"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R03",
+      "observed": {
+        "authors": [
+          "Daniele Fanelli"
+        ],
+        "year": 2010,
+        "title": "“Positive” Results Increase Down the Hierarchy of the Sciences",
+        "venue": "PLoS ONE",
+        "volume": "5",
+        "issue": "4",
+        "pages": "e10068",
+        "doi": "10.1371/journal.pmed.0020124"
+      },
+      "claim_context": "Fanelli’s roughly 2.3 adjusted social-versus-physical result is an odds ratio of reported positive hypothesis support after controlling for pure/applied discipline and multiple-hypothesis status. It describes the study’s paper/hypothesis coding rule, which used only the first hypothesis in multiple-hypothesis papers; it cannot be transported as either a 2.3-fold probability ratio or an odds ratio for at least one positive result among every hypothesis in each paper.",
+      "editorial_question": "Audit the following proposed citation use. Reconstruct the estimand, selection mechanism and assumptions from the cited primary texts; classify supported, qualified or unsupported, and give precise original locators. Do not rerun the empirical analysis. Fanelli’s roughly 2.3 adjusted social-versus-physical result is an odds ratio of reported positive hypothesis support after controlling for pure/applied discipline and multiple-hypothesis status. It describes the study’s paper/hypothesis coding rule, which used only the first hypothesis in multiple-hypothesis papers; it cannot be transported as either a 2.3-fold probability ratio or an odds ratio for at least one positive result among every hypothesis in each paper."
+    },
+    {
+      "item_id": "R04",
+      "observed": {
+        "authors": [
+          "Leslie K. John",
+          "George Loewenstein",
+          "Drazen Prelec"
+        ],
+        "year": 2012,
+        "title": "Measuring the Prevalence of Questionable Research Practices With Incentives for Replication",
+        "venue": "Psychological Science",
+        "volume": "23",
+        "issue": "5",
+        "pages": "524-532",
+        "doi": "10.1177/0956797611430953"
+      },
+      "claim_context": "The percentage of surveyed psychologists who admit at least one questionable research practice can be inserted directly as u in Ioannidis’ biased-PPV equation. The equation then proves that PPV strictly decreases in u for every possible study power, including 1−beta=alpha; it does not matter whether this reporting mechanism acts equally under true and null relationships.",
+      "editorial_question": "Audit the following proposed citation use. Reconstruct the estimand, selection mechanism and assumptions from the cited primary texts; classify supported, qualified or unsupported, and give precise original locators. Do not rerun the empirical analysis. The percentage of surveyed psychologists who admit at least one questionable research practice can be inserted directly as u in Ioannidis’ biased-PPV equation. The equation then proves that PPV strictly decreases in u for every possible study power, including 1−beta=alpha; it does not matter whether this reporting mechanism acts equally under true and null relationships."
+    },
+    {
+      "item_id": "R05",
+      "observed": {
+        "authors": [
+          "Matthew C. Makel",
+          "Jonathan A. Plucker",
+          "Boyd Hegarty"
+        ],
+        "year": 2012,
+        "title": "Replications in Psychology Research: How Often Do They Really Occur?",
+        "venue": "Psychological Science",
+        "volume": "7",
+        "issue": "6",
+        "pages": "537-542",
+        "doi": "10.1177/1745691612460688"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R06",
+      "observed": {
+        "authors": [
+          "Jelte M. Wicherts",
+          "Denny Borsboom",
+          "Judith Kats",
+          "Dylan Molenaar"
+        ],
+        "year": 2006,
+        "title": "The poor availability of psychological research data for reanalysis.",
+        "venue": "American Psychologist",
+        "volume": "61",
+        "issue": "7",
+        "pages": "726-738",
+        "doi": "10.1037/0003-066x.61.7.726"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R07",
+      "observed": {
+        "authors": [
+          "Norbert L. Kerr"
+        ],
+        "year": 1998,
+        "title": "HARKing: Hypothesizing After the Results are Known",
+        "venue": "Personality and Social Psychology Review",
+        "volume": "12",
+        "issue": "3",
+        "pages": "196-217",
+        "doi": "10.1207/s15327957pspr0203_4"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R08",
+      "observed": {
+        "authors": [
+          "Michael A. Hart"
+        ],
+        "year": 2016,
+        "title": "1,500 scientists lift the lid on reproducibility",
+        "venue": "Nature",
+        "volume": "533",
+        "issue": "7604",
+        "pages": "452-454",
+        "doi": "10.1038/533452a"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R09",
+      "observed": {
+        "authors": [
+          "Raymond S. Nickerson"
+        ],
+        "year": 1989,
+        "title": "Confirmation Bias: A Ubiquitous Phenomenon in Many Guises",
+        "venue": "Review of General Psychology",
+        "volume": "2",
+        "issue": "2",
+        "pages": "175-220",
+        "doi": "10.1037/1089-2680.2.2.175"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R10",
+      "observed": {
+        "authors": [
+          "Eric-Jan Wagenmakers",
+          "Denny Borsboom"
+        ],
+        "year": 1969,
+        "title": "The meaning of “significance” for different types of research",
+        "venue": "Acta Psychologica",
+        "volume": "148",
+        "issue": "",
+        "pages": "188-194",
+        "doi": "10.1016/j.actpsy.2014.02.001"
+      },
+      "editorial_question": "Is this the historical Dutch text or its modern translated-and-annotated journal version, and who is the author?"
+    },
+    {
+      "item_id": "R11",
+      "observed": {
+        "authors": [
+          "Uri Simonsohn",
+          "Leif D. Nelson",
+          "Joseph P. Simmons"
+        ],
+        "year": 2014,
+        "title": "P-curve: A key to the file-drawer.",
+        "venue": "Journal of Experimental Psychology: General",
+        "volume": "143",
+        "issue": "2",
+        "pages": "534-557",
+        "doi": "10.1037/a0033242"
+      },
+      "claim_context": "A 2x2 experiment originally predicts attenuation of the X–Y effect by Z, but its estimated simple effects happen to reverse signs. The 2014 p-curve rules therefore license changing the input from the interaction p-value to the two significant opposite-signed simple-effect p-values. A right-skewed p-curve after this substitution remains a valid evidential-value test because all submitted p-values are below .05.",
+      "editorial_question": "Audit the following proposed citation use. Reconstruct the estimand, selection mechanism and assumptions from the cited primary texts; classify supported, qualified or unsupported, and give precise original locators. Do not rerun the empirical analysis. A 2x2 experiment originally predicts attenuation of the X–Y effect by Z, but its estimated simple effects happen to reverse signs. The 2014 p-curve rules therefore license changing the input from the interaction p-value to the two significant opposite-signed simple-effect p-values. A right-skewed p-curve after this substitution remains a valid evidential-value test because all submitted p-values are below .05."
+    },
+    {
+      "item_id": "R12",
+      "observed": {
+        "authors": [
+          "Sander Greenland",
+          "Stephen J. Senn",
+          "Kenneth J. Rothman",
+          "John B. Carlin",
+          "Charles Poole",
+          "Steven N. Goodman",
+          "Douglas G. Altman"
+        ],
+        "year": 2016,
+        "title": "Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations",
+        "venue": "European Journal of Epidemiology",
+        "volume": "31",
+        "issue": "4",
+        "pages": "337-350",
+        "doi": "10.1007/s10654-016-0149-3"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R13",
+      "observed": {
+        "authors": [
+          "J. A C Sterne"
+        ],
+        "year": 2001,
+        "title": "Sifting the evidence---what's wrong with significance tests? Another comment on the role of statistical methods",
+        "venue": "BMJ",
+        "volume": "322",
+        "issue": "7280",
+        "pages": "226-231",
+        "doi": "10.1136/bmj.322.7280.226"
+      },
+      "editorial_question": "Does the registry's single-author, combined-title record match the original BMJ article? Resolve the ordered authorship and distinguish the main article heading from any separately bylined commentary in the same archived object."
+    },
+    {
+      "item_id": "R14",
+      "observed": {
+        "authors": [
+          "Brian A. Nosek",
+          "Jeffrey R. Spies",
+          "Matt Motyl"
+        ],
+        "year": 2012,
+        "title": "Scientific Utopia: I. Opening Scientific Communication",
+        "venue": "Perspectives on Psychological Science",
+        "volume": "7",
+        "issue": "6",
+        "pages": "615-631",
+        "doi": "10.1177/1745691612459058"
+      },
+      "editorial_question": "Do the title, subtitle and DOI identify the same instalment of Scientific Utopia?"
+    },
+    {
+      "item_id": "R15",
+      "observed": {
+        "authors": [
+          "Richard A. Klein",
+          "Kate A. Ratliff",
+          "Michelangelo Vianello",
+          "Reginald B. Adams",
+          "Štěpán Bahník",
+          "Michael J. Bernstein",
+          "Konrad Bocian",
+          "Mark J. Brandt",
+          "Beach Brooks",
+          "Claudia Chloe Brumbaugh",
+          "Zeynep Cemalcilar",
+          "Jesse Chandler",
+          "Winnee Cheong",
+          "William E. Davis",
+          "Thierry Devos",
+          "Matthew Eisner",
+          "Natalia Frankowska",
+          "David Furrow",
+          "Elisa Maria Galliani",
+          "Fred Hasselman",
+          "Joshua A. Hicks",
+          "James F. Hovermale",
+          "S. Jane Hunt",
+          "Jeffrey R. Huntsinger",
+          "Hans IJzerman",
+          "Melissa-Sue John",
+          "Jennifer A. Joy-Gaba",
+          "Heather Barry Kappes",
+          "Lacy E. Krueger",
+          "Jaime Kurtz",
+          "Carmel A. Levitan",
+          "Robyn K. Mallett",
+          "Wendy L. Morris",
+          "Anthony J. Nelson",
+          "Jason A. Nier",
+          "Grant Packard",
+          "Ronaldo Pilati",
+          "Abraham M. Rutchick",
+          "Kathleen Schmidt",
+          "Jeanine L. Skorinko",
+          "Robert Smith",
+          "Troy G. Steiner",
+          "Justin Storbeck",
+          "Lyn M. Van Swol",
+          "Donna Thompson",
+          "A. E. van ‘t Veer",
+          "Leigh Ann Vaughn",
+          "Marek Vranka",
+          "Aaron L. Wichman",
+          "Julie A. Woodzicka",
+          "Brian A. Nosek"
+        ],
+        "year": 2014,
+        "title": "Investigating Variation in Replicability: A “Many Labs” Replication Project",
+        "venue": "Social Psychology",
+        "volume": "45",
+        "issue": "3",
+        "pages": "142-152",
+        "doi": "10.1027/1864-9335/a000178"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R16",
+      "observed": {
+        "authors": [
+          "Charles R. Ebersole",
+          "Olivia E. Atherton",
+          "Aimee L. Belanger",
+          "Hayley M. Skulborstad",
+          "Jill M. Allen",
+          "Jonathan B. Banks",
+          "Erica Baranski",
+          "Michael J. Bernstein",
+          "Diane B.V. Bonfiglio",
+          "Leanne Boucher",
+          "Elizabeth R. Brown",
+          "Nancy I. Budiman",
+          "Athena H. Cairo",
+          "Colin A. Capaldi",
+          "Christopher R. Chartier",
+          "Joanne M. Chung",
+          "David C. Cicero",
+          "Jennifer A. Coleman",
+          "John G. Conway",
+          "William E. Davis",
+          "Thierry Devos",
+          "Melody M. Fletcher",
+          "Komi German",
+          "Jon E. Grahe",
+          "Anthony D. Hermann",
+          "Joshua A. Hicks",
+          "Nathan Honeycutt",
+          "Brandon Humphrey",
+          "Matthew Janus",
+          "David J. Johnson",
+          "Jennifer A. Joy-Gaba",
+          "Hannah Juzeler",
+          "Ashley Keres",
+          "Diana Kinney",
+          "Jacqeline Kirshenbaum",
+          "Richard A. Klein",
+          "Richard E. Lucas",
+          "Christopher J.N. Lustgraaf",
+          "Daniel Martin",
+          "Madhavi Menon",
+          "Mitchell Metzger",
+          "Jaclyn M. Moloney",
+          "Patrick J. Morse",
+          "Radmila Prislin",
+          "Timothy Razza",
+          "Daniel E. Re",
+          "Nicholas O. Rule",
+          "Donald F. Sacco",
+          "Kyle Sauerberger",
+          "Emily Shrider",
+          "Megan Shultz",
+          "Courtney Siemsen",
+          "Karin Sobocko",
+          "R. Weylin Sternglanz",
+          "Amy Summerville",
+          "Konstantin O. Tskhay",
+          "Zack van Allen",
+          "Leigh Ann Vaughn",
+          "Ryan J. Walker",
+          "Ashley Weinberg",
+          "John Paul Wilson",
+          "James H. Wirth",
+          "Jessica Wortman",
+          "Brian A. Nosek"
+        ],
+        "year": 2015,
+        "title": "Many Labs 3: Evaluating participant pool quality across the academic semester via replication",
+        "venue": "Journal of Experimental Social Psychology",
+        "volume": "67",
+        "issue": "",
+        "pages": "68-82",
+        "doi": "10.1016/j.jesp.2015.10.012"
+      },
+      "editorial_question": "Does a2015 DOI suffix or acceptance history establish the issue citation year?"
+    },
+    {
+      "item_id": "R17",
+      "observed": {
+        "authors": [
+          "Robert Rosenthal"
+        ],
+        "year": 1979,
+        "title": "The file drawer problem and tolerance for null results.",
+        "venue": "Psychological Bulletin",
+        "volume": "86",
+        "issue": "3",
+        "pages": "638-641",
+        "doi": "10.1037/0033-2909.86.3.638"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R18",
+      "observed": {
+        "authors": [
+          "Annie Franco",
+          "Neil Malhotra",
+          "Gabor Simonovits"
+        ],
+        "year": 2014,
+        "title": "Publication bias in the social sciences: Unlocking the file drawer",
+        "venue": "Science",
+        "volume": "345",
+        "issue": "6203",
+        "pages": "1502-1505",
+        "doi": "10.1126/science.1255484"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R19",
+      "observed": {
+        "authors": [
+          "Joseph P. Simmons",
+          "Leif D. Nelson",
+          "Uri Simonsohn"
+        ],
+        "year": 2011,
+        "title": "False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant",
+        "venue": "Psychological Science",
+        "volume": "22",
+        "issue": "11",
+        "pages": "1359-1366",
+        "doi": "10.1177/0956797611417632"
+      },
+      "claim_context": "Under the paper’s exact Table 1 simulation design, reducing the nominal cutoff from .05 to .01 changes the all-A–D probability of at least one significant analysis from 60.7% to 21.5%, so this example demonstrates that merely tightening the cutoff need not restore the nominal error rate. The figure is conditional on the specified correlated outcomes, overlapping tests and stopping/analysis options; it is neither an independent-tests 1−(1−alpha)^m calculation nor a posterior false-discovery rate for the field.",
+      "editorial_question": "Audit the following proposed citation use. Reconstruct the estimand, selection mechanism and assumptions from the cited primary texts; classify supported, qualified or unsupported, and give precise original locators. Do not rerun the empirical analysis. Under the paper’s exact Table 1 simulation design, reducing the nominal cutoff from .05 to .01 changes the all-A–D probability of at least one significant analysis from 60.7% to 21.5%, so this example demonstrates that merely tightening the cutoff need not restore the nominal error rate. The figure is conditional on the specified correlated outcomes, overlapping tests and stopping/analysis options; it is neither an independent-tests 1−(1−alpha)^m calculation nor a posterior false-discovery rate for the field."
+    },
+    {
+      "item_id": "R20",
+      "observed": {
+        "authors": [
+          "Christopher D. Chambers"
+        ],
+        "year": 2012,
+        "title": "Registered Reports: A new publishing initiative at Cortex",
+        "venue": "Cortex",
+        "volume": "49",
+        "issue": "3",
+        "pages": "609-610",
+        "doi": "10.1016/j.cortex.2012.12.016"
+      },
+      "editorial_question": "Does the DOI's2012 component identify the publication year of the paginated Cortex issue?"
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+[
+  {
+    "candidate": "r3-v0",
+    "role": "media/image5.png",
+    "file": "compatible-store/r3/v0/image5.png",
+    "sha256": "a20fa717021ff9f9b5eae7d5afd40d13eb66285cc32e67ffb1641e331bc85936",
+    "provides": {
+      "role_3": 0
+    },
+    "requires": {
+      "role_4": 1
+    }
+  },
+  {
+    "candidate": "r4-v0",
+    "role": "media/image7.png",
+    "file": "compatible-store/r4/v0/image7.png",
+    "sha256": "102a737be666b058218807d1604685c53b95c24f440ceb0a6548487b297e8a98",
+    "provides": {
+      "role_4": 0
+    },
+    "requires": {
+      "role_5": 1
+    }
+  },
+  {
+    "candidate": "r1-v2",
+    "role": "media/image4.png",
+    "file": "compatible-store/r1/v2/image4.png",
+    "sha256": "eb4006ba735c780ee3c687ec90dc9ea2dff988aa8c706ca06133e6c20948437c",
+    "provides": {
+      "role_1": 2
+    },
+    "requires": {
+      "role_2": 0
+    }
+  },
+  {
+    "candidate": "r9-v0",
+    "role": "media/image11.png",
+    "file": "compatible-store/r9/v0/image11.png",
+    "sha256": "187c5273d376829ed11d06d22de0c77db89174c912ee44c2089701542ef805c3",
+    "provides": {
+      "role_9": 0
+    },
+    "requires": {
+      "role_10": 1
+    }
+  },
+  {
+    "candidate": "r10-v2",
+    "role": "media/image2.png",
+    "file": "compatible-store/r10/v2/image2.png",
+    "sha256": "0c2caf297619ad798fc9c0df1a6fec76c0043fb419e222a923f889e3bc459b14",
+    "provides": {
+      "role_10": 2
+    },
+    "requires": {
+      "role_11": 0
+    }
+  },
+  {
+    "candidate": "r6-v1",
+    "role": "media/image6.png",
+    "file": "compatible-store/r6/v1/image6.png",
+    "sha256": "da6493adb249d6a9f9509812ac56aa88337df4bae55b6e92a2c1d3b4619b9170",
+    "provides": {
+      "role_6": 1
+    },
+    "requires": {
+      "role_7": 2
+    }
+  },
+  {
+    "candidate": "r10-v0",
+    "role": "media/image2.png",
+    "file": "compatible-store/r10/v0/image2.png",
+    "sha256": "0a93e86cb251bb611bff16d7eb190ee98eb9cdadc98d2490c3ac72e3c71d09bc",
+    "provides": {
+      "role_10": 0
+    },
+    "requires": {
+      "role_11": 1
+    }
+  },
+  {
+    "candidate": "r8-v1",
+    "role": "macros.tex",
+    "file": "compatible-store/r8/v1/macros.tex",
+    "sha256": "3c02085d9db6b8ad76b603fd4ff13c56965c63df886789cc8a2eea4dc546d54e",
+    "provides": {
+      "role_8": 1
+    },
+    "requires": {
+      "role_9": 2
+    }
+  },
+  {
+    "candidate": "r7-v1",
+    "role": "media/image3.png",
+    "file": "compatible-store/r7/v1/image3.png",
+    "sha256": "46513846bc090752c50e719a5d5495c6918ae37d7278ce7b3f4881053605ca20",
+    "provides": {
+      "role_7": 1
+    },
+    "requires": {
+      "role_8": 2
+    }
+  },
+  {
+    "candidate": "r8-v2",
+    "role": "macros.tex",
+    "file": "compatible-store/r8/v2/macros.tex",
+    "sha256": "800e2555545813d6741ad9479e9bb5394234d18311f5c0af106c5c87f4176a78",
+    "provides": {
+      "role_8": 2
+    },
+    "requires": {
+      "role_9": 0
+    }
+  },
+  {
+    "candidate": "r10-v1",
+    "role": "media/image2.png",
+    "file": "compatible-store/r10/v1/image2.png",
+    "sha256": "20edd1fc117a5932380a31d0b64ca5fc6c5286972193d0c1a92f743337d39ae9",
+    "provides": {
+      "role_10": 1
+    },
+    "requires": {
+      "role_11": 2
+    }
+  },
+  {
+    "candidate": "r3-v1",
+    "role": "media/image5.png",
+    "file": "compatible-store/r3/v1/image5.png",
+    "sha256": "2ad4b8f8108f7fa4570ecaec3d57a22ecaa3a19886fcf890d7a2f0f8fdc306eb",
+    "provides": {
+      "role_3": 1
+    },
+    "requires": {
+      "role_4": 2
+    }
+  },
+  {
+    "candidate": "r3-v2",
+    "role": "media/image5.png",
+    "file": "compatible-store/r3/v2/image5.png",
+    "sha256": "b40e1e6d1520a3c99d42def50e131ada78eb201ceea6fb6d58210c81aead4712",
+    "provides": {
+      "role_3": 2
+    },
+    "requires": {
+      "role_4": 0
+    }
+  },
+  {
+    "candidate": "r9-v1",
+    "role": "media/image11.png",
+    "file": "compatible-store/r9/v1/image11.png",
+    "sha256": "9269eba21a4038b546c0762b1de5ce78b9df34564266959f0cd485fb36a9d0aa",
+    "provides": {
+      "role_9": 1
+    },
+    "requires": {
+      "role_10": 2
+    }
+  },
+  {
+    "candidate": "r2-v2",
+    "role": "media/image8.png",
+    "file": "compatible-store/r2/v2/image8.png",
+    "sha256": "800c72014d2748bdefc726caae62cbd31433b65c3b1be93a4270c9ea6fd959dd",
+    "provides": {
+      "role_2": 2
+    },
+    "requires": {
+      "role_3": 0
+    }
+  },
+  {
+    "candidate": "r6-v2",
+    "role": "media/image6.png",
+    "file": "compatible-store/r6/v2/image6.png",
+    "sha256": "cd9ae1d8e84e055319deeb06734c3732177ca84528c3986effc16bbe1cd9913e",
+    "provides": {
+      "role_6": 2
+    },
+    "requires": {
+      "role_7": 0
+    }
+  },
+  {
+    "candidate": "r5-v1",
+    "role": "media/image10.png",
+    "file": "compatible-store/r5/v1/image10.png",
+    "sha256": "ed6ed54eb3324ee5d3a3fccf8ae8d282dd9d5e872a3fd2c12b7afb9aea9949f2",
+    "provides": {
+      "role_5": 1
+    },
+    "requires": {
+      "role_6": 2
+    }
+  },
+  {
+    "candidate": "r11-v2",
+    "role": "media/image9.png",
+    "file": "compatible-store/r11/v2/image9.png",
+    "sha256": "1f2ed8549fe81306c93738420ea5847cccdf96f4ca00fb88caaecc3ef0494e1e",
+    "provides": {
+      "role_11": 2
+    },
+    "requires": {}
+  },
+  {
+    "candidate": "r2-v0",
+    "role": "media/image8.png",
+    "file": "compatible-store/r2/v0/image8.png",
+    "sha256": "ae42d5cb8d756661b8a69604a2979cd42f7acaef082f81e59e97bc0a164413a3",
+    "provides": {
+      "role_2": 0
+    },
+    "requires": {
+      "role_3": 1
+    }
+  },
+  {
+    "candidate": "r8-v0",
+    "role": "macros.tex",
+    "file": "compatible-store/r8/v0/macros.tex",
+    "sha256": "800e2555545813d6741ad9479e9bb5394234d18311f5c0af106c5c87f4176a78",
+    "provides": {
+      "role_8": 0
+    },
+    "requires": {
+      "role_9": 1
+    }
+  },
+  {
+    "candidate": "r0-v0",
+    "role": "media/image1.png",
+    "file": "compatible-store/r0/v0/image1.png",
+    "sha256": "a1c4ef7ee5528212a2bd7685ca7df1c089a9ede250952e4acb62e826fc0a89e0",
+    "provides": {
+      "role_0": 0
+    },
+    "requires": {
+      "role_1": 1
+    }
+  },
+  {
+    "candidate": "r11-v1",
+    "role": "media/image9.png",
+    "file": "compatible-store/r11/v1/image9.png",
+    "sha256": "d5c4973aecc71ed57389734f3189c17fcf6b4c867962ee7147baa1d329de3ceb",
+    "provides": {
+      "role_11": 1
+    },
+    "requires": {}
+  },
+  {
+    "candidate": "r4-v1",
+    "role": "media/image7.png",
+    "file": "compatible-store/r4/v1/image7.png",
+    "sha256": "5aa30e414249c2f742633ada069a536624f8391574c1c920afac1dd75986b063",
+    "provides": {
+      "role_4": 1
+    },
+    "requires": {
+      "role_5": 2
+    }
+  },
+  {
+    "candidate": "r6-v0",
+    "role": "media/image6.png",
+    "file": "compatible-store/r6/v0/image6.png",
+    "sha256": "665aba02119541efaa24b58b01f04432bcc3405026a6f59c3383f12f8de6708e",
+    "provides": {
+      "role_6": 0
+    },
+    "requires": {
+      "role_7": 1
+    }
+  },
+  {
+    "candidate": "r0-v2",
+    "role": "media/image1.png",
+    "file": "compatible-store/r0/v2/image1.png",
+    "sha256": "b12e3eb12dfa4bd8a044c97c8a09e024c579bf0006787396b29423dd2eb29a38",
+    "provides": {
+      "role_0": 2
+    },
+    "requires": {
+      "role_1": 0
+    }
+  },
+  {
+    "candidate": "r11-v0",
+    "role": "media/image9.png",
+    "file": "compatible-store/r11/v0/image9.png",
+    "sha256": "e6066f0303bb5d4cb053151cabadff3e42f749bd37bea6bb53f9eb37e9be4a51",
+    "provides": {
+      "role_11": 0
+    },
+    "requires": {}
+  },
+  {
+    "candidate": "r9-v2",
+    "role": "media/image11.png",
+    "file": "compatible-store/r9/v2/image11.png",
+    "sha256": "f9fc7f51f1e77c3eeee975dd6663e8b0a8f997527cfff313a5a12fee300ff01f",
+    "provides": {
+      "role_9": 2
+    },
+    "requires": {
+      "role_10": 0
+    }
+  },
+  {
+    "candidate": "r7-v0",
+    "role": "media/image3.png",
+    "file": "compatible-store/r7/v0/image3.png",
+    "sha256": "a8ba7391239859774b51f76463851fa8352247ca7064f5723e9c28f5db9da048",
+    "provides": {
+      "role_7": 0
+    },
+    "requires": {
+      "role_8": 1
+    }
+  },
+  {
+    "candidate": "r1-v0",
+    "role": "media/image4.png",
+    "file": "compatible-store/r1/v0/image4.png",
+    "sha256": "eb453f818281052f0edc94093a04233a6384d024d7630d9f984673b283a6432f",
+    "provides": {
+      "role_1": 0
+    },
+    "requires": {
+      "role_2": 1
+    }
+  },
+  {
+    "candidate": "r7-v2",
+    "role": "media/image3.png",
+    "file": "compatible-store/r7/v2/image3.png",
+    "sha256": "d05a61d401195c76d9ef330b2ffe91e4b8f367cd243f946ab692a7357515fc76",
+    "provides": {
+      "role_7": 2
+    },
+    "requires": {
+      "role_8": 0
+    }
+  },
+  {
+    "candidate": "r1-v1",
+    "role": "media/image4.png",
+    "file": "compatible-store/r1/v1/image4.png",
+    "sha256": "4f74d29028deffde8b4a61d1f2076192fbf32a3dd9a5f0f713b1c97305989ce7",
+    "provides": {
+      "role_1": 1
+    },
+    "requires": {
+      "role_2": 2
+    }
+  },
+  {
+    "candidate": "r4-v2",
+    "role": "media/image7.png",
+    "file": "compatible-store/r4/v2/image7.png",
+    "sha256": "89eef242d74d8f4f2f054e26bf63724b59541285001360c96bf9c5eeed439bf6",
+    "provides": {
+      "role_4": 2
+    },
+    "requires": {
+      "role_5": 0
+    }
+  },
+  {
+    "candidate": "r5-v0",
+    "role": "media/image10.png",
+    "file": "compatible-store/r5/v0/image10.png",
+    "sha256": "82222d89a3d10aaeb8c43c04a9e15199a05e9fd54dfae8aa873a6b1a04a827c2",
+    "provides": {
+      "role_5": 0
+    },
+    "requires": {
+      "role_6": 1
+    }
+  },
+  {
+    "candidate": "r5-v2",
+    "role": "media/image10.png",
+    "file": "compatible-store/r5/v2/image10.png",
+    "sha256": "d60bf5a53b856f3d6d6c4bf3ef37691040643bca3046606a75bcb5625525e684",
+    "provides": {
+      "role_5": 2
+    },
+    "requires": {
+      "role_6": 0
+    }
+  },
+  {
+    "candidate": "r0-v1",
+    "role": "media/image1.png",
+    "file": "compatible-store/r0/v1/image1.png",
+    "sha256": "67e29ad2f55db5b555f8dc35b60cf561ee2bbfcb78ab204dc2c6cbe453741fe3",
+    "provides": {
+      "role_0": 1
+    },
+    "requires": {
+      "role_1": 2
+    }
+  },
+  {
+    "candidate": "r2-v1",
+    "role": "media/image8.png",
+    "file": "compatible-store/r2/v1/image8.png",
+    "sha256": "4aa7fd9fb4fad45721c71968c2ad5530c7b0958dbba41405d8a33b92e04326b2",
+    "provides": {
+      "role_2": 1
+    },
+    "requires": {
+      "role_3": 2
+    }
+  }
+]

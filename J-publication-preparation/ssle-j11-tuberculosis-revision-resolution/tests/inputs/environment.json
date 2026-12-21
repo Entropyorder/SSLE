@@ -1,0 +1,13 @@
+{
+  "image": "tb4-article-workflows:v2-20261117",
+  "platform": "linux/amd64",
+  "network": "none",
+  "font_families": [
+    "DejaVu Serif",
+    "DejaVu Sans",
+    "Noto Serif CJK SC"
+  ],
+  "runtime_installation_allowed": false,
+  "build_context": "material only; never copy golden_solution",
+  "pdf_analysis": "PyMuPDF 1.26.7 with geometric native table inspection"
+}

@@ -1,0 +1,210 @@
+{
+  "schema": "public-weighted-rubric-v1",
+  "fixed_check_ids": true,
+  "document_sha256": "5a63c104af87ca757e09a4179e905f5c694791c70d321b425711caad17876265",
+  "criteria": [
+    {
+      "id": "A06-2-C01",
+      "max_points": 9,
+      "title": "依赖闭包与审批",
+      "evidence": "**依赖闭包与审批**：先按角色/保护计算基础决策，再传播revision_dependencies的拒绝和待定；未决循环不自我授权。",
+      "source_line": "| A06-2-C01 | 8 | **依赖闭包与审批**：先按角色/保护计算基础决策，再传播revision_dependencies的拒绝和待定；未决循环不自我授权。 |",
+      "original_max_points": 8,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A06-2-C02",
+      "max_points": 3,
+      "title": "修订对原子处置",
+      "evidence": "**修订对原子处置**：同一修订的ins/del成对处理；依赖不可满足时不能接受一半，正文和表格中的相关修订均遵守闭包。",
+      "source_line": "| A06-2-C02 | 8 | **修订对原子处置**：同一修订的ins/del成对处理；依赖不可满足时不能接受一半，正文和表格中的相关修订均遵守闭包。 |",
+      "original_max_points": 8,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A06-2-C03",
+      "max_points": 5,
+      "title": "对象级事务合并",
+      "evidence": "**对象级事务合并**：editor_transactions按锚点和属性合并，不以文件/时间最后者通吃。",
+      "source_line": "| A06-2-C03 | 8 | **对象级事务合并**：editor_transactions按锚点和属性合并，不以文件/时间最后者通吃。 |",
+      "original_max_points": 8,
+      "raw_priority": 5,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A06-2-C04",
+      "max_points": 3,
+      "title": "平级冲突处理",
+      "evidence": "**平级冲突处理**：最高权限平级不同值保留基线并报告，不能偷偷任选。",
+      "source_line": "| A06-2-C04 | 8 | **平级冲突处理**：最高权限平级不同值保留基线并报告，不能偷偷任选。 |",
+      "original_max_points": 8,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A06-2-C05",
+      "max_points": 3,
+      "title": "状态过滤",
+      "evidence": "**状态过滤**：pending事务不被当成批准；无作者授权的原生修订保持未决。",
+      "source_line": "| A06-2-C05 | 6 | **状态过滤**：pending事务不被当成批准；无作者授权的原生修订保持未决。 |",
+      "original_max_points": 6,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A06-2-C06",
+      "max_points": 1,
+      "title": "独立属性合并",
+      "evidence": "**独立属性合并**：某个编辑注释冲突不抹掉同一对象的有效分页属性。",
+      "source_line": "| A06-2-C06 | 6 | **独立属性合并**：某个编辑注释冲突不抹掉同一对象的有效分页属性。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A06-2-C07",
+      "max_points": 3,
+      "title": "局部run正确修改",
+      "evidence": "**局部run正确修改**：接受/拒绝仅作用于修订run，邻接数学/字段不丢失。",
+      "source_line": "| A06-2-C07 | 6 | **局部run正确修改**：接受/拒绝仅作用于修订run，邻接数学/字段不丢失。 |",
+      "original_max_points": 6,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A06-2-C08",
+      "max_points": 3,
+      "title": "表格内修订",
+      "evidence": "**表格内修订**：单元格修订动作与对应行列准确，不能整表替换。",
+      "source_line": "| A06-2-C08 | 6 | **表格内修订**：单元格修订动作与对应行列准确，不能整表替换。 |",
+      "original_max_points": 6,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A06-2-C09",
+      "max_points": 9,
+      "title": "清洁稿状态",
+      "evidence": "**清洁稿状态**：clean中批准项采用提案、拒绝/未决项保留原片段，无修订标记。",
+      "source_line": "| A06-2-C09 | 5 | **清洁稿状态**：clean中批准项采用提案、拒绝/未决项保留原片段，无修订标记。 |",
+      "original_max_points": 5,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A06-2-C10",
+      "max_points": 9,
+      "title": "审阅稿未决身份",
+      "evidence": "**审阅稿未决身份**：pending_review保留未决修订的原生ID、作者和正确上下文。",
+      "source_line": "| A06-2-C10 | 5 | **审阅稿未决身份**：pending_review保留未决修订的原生ID、作者和正确上下文。 |",
+      "original_max_points": 5,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A06-2-C11",
+      "max_points": 8,
+      "title": "注释与科学文字隔离",
+      "evidence": "**注释与科学文字隔离**：批准的编辑说明单独成段，不混成原研究结论。",
+      "source_line": "| A06-2-C11 | 5 | **注释与科学文字隔离**：批准的编辑说明单独成段，不混成原研究结论。 |",
+      "original_max_points": 5,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A06-2-C12",
+      "max_points": 8,
+      "title": "未授权内容保真",
+      "evidence": "**未授权内容保真**：其他正文、图表、数学和引文不被处理逻辑改写。",
+      "source_line": "| A06-2-C12 | 5 | **未授权内容保真**：其他正文、图表、数学和引文不被处理逻辑改写。 |",
+      "original_max_points": 5,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A06-2-C13",
+      "max_points": 1,
+      "title": "事务幂等结果",
+      "evidence": "**事务幂等结果**：每个批准注释按锚点只出现一次，不重复插入或全局删同文实例。",
+      "source_line": "| A06-2-C13 | 4 | **事务幂等结果**：每个批准注释按锚点只出现一次，不重复插入或全局删同文实例。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A06-2-C14",
+      "max_points": 1,
+      "title": "两稿语义对应",
+      "evidence": "**两稿语义对应**：除明确的未决状态展示外，两稿科学内容相同。",
+      "source_line": "| A06-2-C14 | 4 | **两稿语义对应**：除明确的未决状态展示外，两稿科学内容相同。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A06-2-C15",
+      "max_points": 8,
+      "title": "追加输入稳定",
+      "evidence": "**追加输入稳定**：late_amendment后同一决策规则仍有效，不能复用基线PDF。",
+      "source_line": "| A06-2-C15 | 4 | **追加输入稳定**：late_amendment后同一决策规则仍有效，不能复用基线PDF。 |",
+      "original_max_points": 4,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A06-2-C16",
+      "max_points": 1,
+      "title": "实际版面",
+      "evidence": "**实际版面**：修订邻接段落、表格和脚注无裁切/遮挡。",
+      "source_line": "| A06-2-C16 | 4 | **实际版面**：修订邻接段落、表格和脚注无裁切/遮挡。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A06-2-C17",
+      "max_points": 8,
+      "title": "完整决策证据",
+      "evidence": "**完整决策证据**：处置表及editorial_engineering同时列基础决策、依赖链和最终决策，不能把自动退回伪称编辑未批准。",
+      "source_line": "| A06-2-C17 | 2 | **完整决策证据**：处置表及editorial_engineering同时列基础决策、依赖链和最终决策，不能把自动退回伪称编辑未批准。 |",
+      "original_max_points": 2,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A06-2-C18",
+      "max_points": 1,
+      "title": "双稿PDF对应",
+      "evidence": "**双稿PDF对应**：clean与review分别由对应DOCX渲染，不能混用。",
+      "source_line": "| A06-2-C18 | 2 | **双稿PDF对应**：clean与review分别由对应DOCX渲染，不能混用。 |",
+      "original_max_points": 2,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A06-2-C19",
+      "max_points": 8,
+      "title": "离线重建",
+      "evidence": "**离线重建**：完整源码从公开输入重建所有输出。",
+      "source_line": "| A06-2-C19 | 2 | **离线重建**：完整源码从公开输入重建所有输出。 |",
+      "original_max_points": 2,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A06-2-C20",
+      "max_points": 8,
+      "title": "真实执行回执",
+      "evidence": "**真实执行回执**：哈希、输入版本和当前运行证据一致。",
+      "source_line": "| A06-2-C20 | 2 | **真实执行回执**：哈希、输入版本和当前运行证据一致。 |",
+      "original_max_points": 2,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    }
+  ],
+  "revision": "experimental-shared-ease-reweight-v1",
+  "supersedes_weight_table_only": true,
+  "original_instruction_sha256": "e93e677ae23021baac6eb83d0221339b8f4e586a031cd6f461554f18e6dcac27"
+}

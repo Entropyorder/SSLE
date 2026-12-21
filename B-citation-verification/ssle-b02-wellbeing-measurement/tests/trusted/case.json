@@ -1,0 +1,1527 @@
+{
+  "task_id": "b02-wellbeing-measurement-reference-audit",
+  "category": "B",
+  "title": "Well-being measurement: scale provenance, digitization dates and citation identity",
+  "source_paper": {
+    "title": "Facebook Use Predicts Declines in Subjective Well-Being in Young Adults",
+    "authors": [
+      "Ethan Kross",
+      "Philippe Verduyn",
+      "Emre Demiralp",
+      "Jiyoung Park",
+      "David Seungjae Lee",
+      "Natalie Lin",
+      "Holly Shablack",
+      "John Jonides",
+      "Oscar Ybarra"
+    ],
+    "year": 2013,
+    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+    "doi": "10.1371/journal.pone.0069841",
+    "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/source.pdf",
+    "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d"
+  },
+  "scenario": "A journal methods editor must clear a real social-science bibliography and an accompanying citation-use memo. Authenticate every reference online, preserve correct controls, and audit five technical claims against the cited primary full texts. The memo crosses global versus episodic well-being, between-person versus within-person measurement, psychometric transport, and grouped observational estimands. Give bounded corrections and locators rather than recomputing the citing study.",
+  "expert_challenges": [
+    "Separate high reliability and a one-factor result from scalar/metric measurement invariance when comparing undergraduate and geriatric samples with different administration modes.",
+    "Read grouped-income contrasts, interval midpoints, outcome-specific satiation and selection exclusions without mistaking non-significance for equivalence or differences for causal changes.",
+    "Reconcile hierarchical incremental validity with correlated constructs and the exception among adjusted concurrent criteria.",
+    "Distinguish episode-duration weights from population sampling weights and one-day between-person correlations from within-person income effects.",
+    "Audit pooled person-centered factor models as evidence about the average within-person structure, not proof of a common measurement model for each individual.",
+    "Resolve inherited page-range errors and later registry dates using original publication evidence, while retaining genuine correct controls."
+  ],
+  "reference_entries": [
+    {
+      "item_id": "R01",
+      "source_ref_number": 2,
+      "original_reference_text": "2 WilsonRE, GoslingSD, GrahamLT (2012) A Review of Facebook Research in the Social Sciences. Perspect Psychol Sci 7: 203–220.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Robert E. Wilson",
+          "Samuel D. Gosling",
+          "Lindsay T. Graham"
+        ],
+        "year": 2011,
+        "title": "A Review of Facebook Research in the Social Sciences",
+        "venue": "Perspectives on Psychological Science",
+        "volume": "7",
+        "issue": "3",
+        "pages": "203-220",
+        "doi": "10.1177/1745691612442904"
+      },
+      "canonical": {
+        "authors": [
+          "Robert E. Wilson",
+          "Samuel D. Gosling",
+          "Lindsay T. Graham"
+        ],
+        "year": 2012,
+        "title": "A Review of Facebook Research in the Social Sciences",
+        "venue": "Perspectives on Psychological Science",
+        "volume": "7",
+        "issue": "3",
+        "pages": "203-220",
+        "doi": "10.1177/1745691612442904"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1177%2F1745691612442904",
+          "sha256": "02d16014d3877d0e34e7632eabd53dc9b5cb4e8c156cb43c54d6fe9c549051cb",
+          "quote": "A Review of Facebook Research in the Social Sciences",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "2. Wilson RE, Gosling SD, Graham LT (2012) A Review of Facebook Research in\nthe Social Sciences. Perspect Psychol Sci 7: 203–220.\n3. Steptoe A, Wardle J (2011) Positive affect measured using ecological momentary\nassessment and survival in older men a",
+          "locator": "source PDF physical page5, original reference2"
+        }
+      ],
+      "rationale": "Correct year."
+    },
+    {
+      "item_id": "R02",
+      "source_ref_number": 3,
+      "original_reference_text": "3 SteptoeA, WardleJ (2011) Positive affect measured using ecological momentary assessment and survival in older men and women. Proc Natl Acad Sci USA 108: 18244–18248.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Andrew Steptoe",
+          "Jane Wardle"
+        ],
+        "year": 2011,
+        "title": "Positive affect measured using ecological momentary assessment and survival in older men and women",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "108",
+        "issue": "45",
+        "pages": "18244-18284",
+        "doi": "10.1073/pnas.1110892108"
+      },
+      "canonical": {
+        "authors": [
+          "Andrew Steptoe",
+          "Jane Wardle"
+        ],
+        "year": 2011,
+        "title": "Positive affect measured using ecological momentary assessment and survival in older men and women",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "108",
+        "issue": "45",
+        "pages": "18244-18248",
+        "doi": "10.1073/pnas.1110892108"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1073%2Fpnas.1110892108",
+          "sha256": "21deae3c8ad7558ea5d76c6b499ae4e923efcf9bda4978fe9af13be1f0b18097",
+          "quote": "Positive affect measured using ecological momentary assessment and survival in older men and women",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "3. Steptoe A, Wardle J (2011) Positive affect measured using ecological momentary\nassessment and survival in older men and women. Proc Natl Acad Sci USA 108:\n18244–18248.\n4. Boehm JK, Peterson C, Kivimaki M, Kubzansky L (2011) A prospective study of",
+          "locator": "source PDF physical page5, original reference3"
+        }
+      ],
+      "rationale": "Correct pages."
+    },
+    {
+      "item_id": "R03",
+      "source_ref_number": 4,
+      "original_reference_text": "4 BoehmJK, PetersonC, KivimakiM, KubzanskyL (2011) A prospective study of positive psychological well-being and coronary heart disease. Health Psychol 30: 259–267.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Julia K. Boehm",
+          "Christopher Peterson",
+          "Mika Kivimaki",
+          "Laura Kubzansky"
+        ],
+        "year": 2011,
+        "title": "A prospective study of positive psychological well-being and coronary heart disease.",
+        "venue": "Journal of Health Psychology",
+        "volume": "30",
+        "issue": "3",
+        "pages": "259-267",
+        "doi": "10.1037/a0023124"
+      },
+      "canonical": {
+        "authors": [
+          "Julia K. Boehm",
+          "Christopher Peterson",
+          "Mika Kivimaki",
+          "Laura Kubzansky"
+        ],
+        "year": 2011,
+        "title": "A prospective study of positive psychological well-being and coronary heart disease.",
+        "venue": "Health Psychology",
+        "volume": "30",
+        "issue": "3",
+        "pages": "259-267",
+        "doi": "10.1037/a0023124"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "venue"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1037%2Fa0023124",
+          "sha256": "be4f45a5057919c1b6d4c8b850fb0e43e6c0568fe43012ea59a307e6e61c0352",
+          "quote": "A prospective study of positive psychological well-being and coronary heart disease.",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "4. Boehm JK, Peterson C, Kivimaki M, Kubzansky L (2011) A prospective study of\npositive psychological well-being and coronary heart disease. Health Psychol 30:\n259–267.\n5. Diener E (2011) Happy people live longer: Subjective well-being contributes to",
+          "locator": "source PDF physical page5, original reference4"
+        }
+      ],
+      "rationale": "Correct venue."
+    },
+    {
+      "item_id": "R04",
+      "source_ref_number": 5,
+      "original_reference_text": "5 DienerE (2011) Happy people live longer: Subjective well-being contributes to health and longevity. Appl Psychol Health Well Being 3: 1–43.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Ed Diener",
+          "Micaela Y. Chan"
+        ],
+        "year": 2011,
+        "title": "Happy People Live Longer: Subjective Well‐Being Contributes to Health and Longevity",
+        "venue": "Applied Psychology: Health and Well-Being",
+        "volume": "13",
+        "issue": "1",
+        "pages": "1-43",
+        "doi": "10.1111/j.1758-0854.2010.01045.x"
+      },
+      "canonical": {
+        "authors": [
+          "Ed Diener",
+          "Micaela Y. Chan"
+        ],
+        "year": 2011,
+        "title": "Happy People Live Longer: Subjective Well‐Being Contributes to Health and Longevity",
+        "venue": "Applied Psychology: Health and Well-Being",
+        "volume": "3",
+        "issue": "1",
+        "pages": "1-43",
+        "doi": "10.1111/j.1758-0854.2010.01045.x"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "volume"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1111%2Fj.1758-0854.2010.01045.x",
+          "sha256": "8c5ed76ad0c13bef0ab60da5a31b6ac6f1a37365cdb45e9590386c78be9fa891",
+          "quote": "Happy People Live Longer: Subjective Well",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "5. Diener E (2011) Happy people live longer: Subjective well-being contributes to\nhealth and longevity. Appl Psychol Health Well Being 3: 1–43.\n6. Valenzuela S, Park N, Kee KF (2009) Is There Social Capital in a Social\nNetwork Site?: Facebook Use and",
+          "locator": "source PDF physical page5, original reference5"
+        }
+      ],
+      "rationale": "Correct volume."
+    },
+    {
+      "item_id": "R05",
+      "source_ref_number": 6,
+      "original_reference_text": "6 ValenzuelaS, ParkN, KeeKF (2009) Is There Social Capital in a Social Network Site?: Facebook Use and College Students' Life Satisfaction, Trust, and Participation. J Comput Mediat Commun 14: 875–901.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Sebastián Valenzuela",
+          "Namsu Park",
+          "Kerk F. Kee"
+        ],
+        "year": 2009,
+        "title": "Is There Social Capital in a Social Network Site?: Facebook Use and College Students' Depression, Trust, and Participation",
+        "venue": "Journal of Computer-Mediated Communication",
+        "volume": "14",
+        "issue": "4",
+        "pages": "875-901",
+        "doi": "10.1111/j.1083-6101.2009.01474.x"
+      },
+      "canonical": {
+        "authors": [
+          "Sebastián Valenzuela",
+          "Namsu Park",
+          "Kerk F. Kee"
+        ],
+        "year": 2009,
+        "title": "Is There Social Capital in a Social Network Site?: Facebook Use and College Students' Life Satisfaction, Trust, and Participation",
+        "venue": "Journal of Computer-Mediated Communication",
+        "volume": "14",
+        "issue": "4",
+        "pages": "875-901",
+        "doi": "10.1111/j.1083-6101.2009.01474.x"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "title"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1111%2Fj.1083-6101.2009.01474.x",
+          "sha256": "97fb83467c331164b54642f8f57cfcdd1400de948af521d8fa93b6c5ec2cf8b2",
+          "quote": "Is There Social Capital in a Social Network Site?: Facebook Use and College Students",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "6. Valenzuela S, Park N, Kee KF (2009) Is There Social Capital in a Social\nNetwork Site?: Facebook Use and College Students’ Life Satisfaction, Trust, and\nParticipation. J Comput Mediat Commun 14: 875–901.\n7. Huang C (2010) Internet use and psycholog",
+          "locator": "source PDF physical page5, original reference6"
+        }
+      ],
+      "rationale": "Correct title."
+    },
+    {
+      "item_id": "R06",
+      "source_ref_number": 7,
+      "original_reference_text": "7 HuangC (2010) Internet use and psychological well-being: A meta-analysis. Cyberpsychol Behav Soc Netw 13: 241–248.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Chiungjung Huang"
+        ],
+        "year": 2010,
+        "title": "Internet Use and Psychological Well-being: A Meta-Analysis",
+        "venue": "Cyberpsychology, Behavior, and Social Networking",
+        "volume": "13",
+        "issue": "3",
+        "pages": "241-248",
+        "doi": "10.1089/cyber.2009.0217"
+      },
+      "canonical": {
+        "authors": [
+          "Chiungjung Huang"
+        ],
+        "year": 2010,
+        "title": "Internet Use and Psychological Well-being: A Meta-Analysis",
+        "venue": "Cyberpsychology, Behavior, and Social Networking",
+        "volume": "13",
+        "issue": "3",
+        "pages": "241-249",
+        "doi": "10.1089/cyber.2009.0217"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1089%2Fcyber.2009.0217",
+          "sha256": "84472b22950c6aee31e50e9afabb9e15591486c18aede7e153ea15b98856d095",
+          "quote": "Internet Use and Psychological Well-being: A Meta-Analysis",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "7. Huang C (2010) Internet use and psychological well-being: A meta-analysis.\nCyberpsychol Behav Soc Netw 13: 241–248.\n8. Chou H, Edge N (2012) ‘They are happier and having better lives than I am’:\nThe impact of using Facebook on perceptions of other",
+          "locator": "source PDF physical page5, original reference7"
+        }
+      ],
+      "rationale": "Correct pages. The source entry says241–248; the registered issue record is241–249. Verify the version of record rather than simply copying the citing article.",
+      "public_editorial_question": "Does the original bibliography preserve the correct terminal page, or repeat a one-page-short range?",
+      "private_resolution": "The source entry says241–248; the registered issue record is241–249. Verify the version of record rather than simply copying the citing article.",
+      "version_note": "Does the original bibliography preserve the correct terminal page, or repeat a one-page-short range?"
+    },
+    {
+      "item_id": "R07",
+      "source_ref_number": 8,
+      "original_reference_text": "8 ChouH, EdgeN (2012) ‘They are happier and having better lives than I am': The impact of using Facebook on perceptions of others’ lives. Cyberpsychol Behav Soc Netw 15: 117–120.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Hui-Tzu Grace Chou",
+          "Nicholas Edge"
+        ],
+        "year": 2012,
+        "title": "“They Are Happier and Having Better Lives than I Am”: The Impact of Using Facebook on Perceptions of Others' Lives",
+        "venue": "Cyberpsychology, Behavior, and Social Networking",
+        "volume": "15",
+        "issue": "2",
+        "pages": "117-120",
+        "doi": "10.1089/cyber.2011.0324"
+      },
+      "canonical": {
+        "authors": [
+          "Hui-Tzu Grace Chou",
+          "Nicholas Edge"
+        ],
+        "year": 2012,
+        "title": "“They Are Happier and Having Better Lives than I Am”: The Impact of Using Facebook on Perceptions of Others' Lives",
+        "venue": "Cyberpsychology, Behavior, and Social Networking",
+        "volume": "15",
+        "issue": "2",
+        "pages": "117-121",
+        "doi": "10.1089/cyber.2011.0324"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1089%2Fcyber.2011.0324",
+          "sha256": "2b83ba0c48d56d474ce28ae26104404bdaea686e370c085d2bd2d85d1f1f7085",
+          "quote": ": The Impact of Using Facebook on Perceptions of Others",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "8. Chou H, Edge N (2012) ‘They are happier and having better lives than I am’:\nThe impact of using Facebook on perceptions of others’ lives. Cyberpsychol\nBehav Soc Netw 15: 117–120.\n9. Forest AL, Wood JV (2012) When Social Networking Is Not Working:",
+          "locator": "source PDF physical page5, original reference8"
+        }
+      ],
+      "rationale": "Correct pages. The source bibliography ends at120; the version of record is117–121. This is an inherited source error, not a correct control.",
+      "public_editorial_question": "Is the final printed page of the cited perception study included?",
+      "private_resolution": "The source bibliography ends at120; the version of record is117–121. This is an inherited source error, not a correct control.",
+      "version_note": "Is the final printed page of the cited perception study included?"
+    },
+    {
+      "item_id": "R08",
+      "source_ref_number": 9,
+      "original_reference_text": "9 ForestAL, WoodJV (2012) When Social Networking Is Not Working: Individuals With Low Self-Esteem Recognize but Do Not Reap the Benefits of Self-Disclosure on Facebook. Psychol Sci 23: 295–302.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Amanda L. Forest",
+          "Joanne V. Wood"
+        ],
+        "year": 2012,
+        "title": "When Social Networking Is Not Working: Individuals With Low Self-Esteem Recognize but Do Not Reap the Benefits of Self-Disclosure on Facebook",
+        "venue": "Psychological Science",
+        "volume": "23",
+        "issue": "3",
+        "pages": "295-302",
+        "doi": "10.1177/1745691611406924"
+      },
+      "canonical": {
+        "authors": [
+          "Amanda L. Forest",
+          "Joanne V. Wood"
+        ],
+        "year": 2012,
+        "title": "When Social Networking Is Not Working: Individuals With Low Self-Esteem Recognize but Do Not Reap the Benefits of Self-Disclosure on Facebook",
+        "venue": "Psychological Science",
+        "volume": "23",
+        "issue": "3",
+        "pages": "295-302",
+        "doi": "10.1177/0956797611429709"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "doi"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1177%2F0956797611429709",
+          "sha256": "74979debecbf370555d2ad156496131b09d56ac30151a78ce154143bb369f878",
+          "quote": "When Social Networking Is Not Working",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "9. Forest AL, Wood JV (2012) When Social Networking Is Not Working:\nIndividuals With Low Self-Esteem Recognize but Do Not Reap the Benefits of\nSelf-Disclosure on Facebook. Psychol Sci 23: 295–302.\n10. Manago AM, Taylor T, Greenfield PM (2012) Me and",
+          "locator": "source PDF physical page5, original reference9"
+        }
+      ],
+      "rationale": "Correct doi."
+    },
+    {
+      "item_id": "R09",
+      "source_ref_number": 10,
+      "original_reference_text": "10 ManagoAM, TaylorT, GreenfieldPM (2012) Me and my 400 friends: The anatomy of college students' Facebook networks, their communication patterns, and well-being. Dev Psychol 48: 369–380.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Michael A. Hart",
+          "Tamara Taylor",
+          "Patricia M. Greenfield"
+        ],
+        "year": 2012,
+        "title": "Me and my 400 friends: The anatomy of college students' Facebook networks, their communication patterns, and well-being.",
+        "venue": "Developmental Psychology",
+        "volume": "48",
+        "issue": "2",
+        "pages": "369-380",
+        "doi": "10.1037/a0026338"
+      },
+      "canonical": {
+        "authors": [
+          "Adriana M. Manago",
+          "Tamara Taylor",
+          "Patricia M. Greenfield"
+        ],
+        "year": 2012,
+        "title": "Me and my 400 friends: The anatomy of college students' Facebook networks, their communication patterns, and well-being.",
+        "venue": "Developmental Psychology",
+        "volume": "48",
+        "issue": "2",
+        "pages": "369-380",
+        "doi": "10.1037/a0026338"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "authors"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1037%2Fa0026338",
+          "sha256": "36be7ca3310f6ae1bcf66091e8ff08ab5e3d74d617363fb074a2fdf542dd0a5b",
+          "quote": "Facebook networks, their communication patterns, and well-being.",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "10. Manago AM, Taylor T, Greenfield PM (2012) Me and my 400 friends: The\nanatomy of college students’ Facebook networks, their communication patterns,\nand well-being. Dev Psychol 48: 369–380.\n11. Kim J, LaRose R, Peng W (2009) Loneliness as the cause",
+          "locator": "source PDF physical page5, original reference10"
+        }
+      ],
+      "rationale": "Correct authors."
+    },
+    {
+      "item_id": "R10",
+      "source_ref_number": 11,
+      "original_reference_text": "11 KimJ, LaRoseR, PengW (2009) Loneliness as the cause and the effect of problematic Internet use: the relationship between Internet use and psychological well-being. Cyberpsychology & behavior : the impact of the Internet, multimedia and virtual reality on behavior and society 12: 451–455.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Junghyun Kim",
+          "Robert LaRose",
+          "Wei Peng"
+        ],
+        "year": 2009,
+        "title": "Loneliness as the Cause and the Effect of Problematic Internet Use: The Relationship between Internet Use and Psychological Well-Being",
+        "venue": "CyberPsychology &amp; Behavior",
+        "volume": "12",
+        "issue": "3",
+        "pages": "451-455",
+        "doi": "10.1089/cpb.2008.0327"
+      },
+      "canonical": {
+        "authors": [
+          "Junghyun Kim",
+          "Robert LaRose",
+          "Wei Peng"
+        ],
+        "year": 2009,
+        "title": "Loneliness as the Cause and the Effect of Problematic Internet Use: The Relationship between Internet Use and Psychological Well-Being",
+        "venue": "CyberPsychology &amp; Behavior",
+        "volume": "12",
+        "issue": "4",
+        "pages": "451-455",
+        "doi": "10.1089/cpb.2008.0327"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "issue"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1089%2Fcpb.2008.0327",
+          "sha256": "ca06af8d35142de3f47d3b5741309fb88dee6a5615801ba6f5ecb54a49c3bf80",
+          "quote": "Loneliness as the Cause and the Effect of Problematic Internet Use: The Relationship between Internet Use and Psychological Well-Being",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "11. Kim J, LaRose R, Peng W (2009) Loneliness as the cause and the effect of\nproblematic Internet use: the relationship between Internet use and psycholog-\nical well-being. Cyberpsychology & behavior : the impact of the Internet,\nmultimedia and virtu",
+          "locator": "source PDF physical page5, original reference11"
+        }
+      ],
+      "rationale": "Correct issue."
+    },
+    {
+      "item_id": "R11",
+      "source_ref_number": 12,
+      "original_reference_text": "12 KahnemanD, KruegerAB, SchkadeDA, SchwarzN, StoneAA (2004) A survey method for characterizing daily life experience: The day reconstruction method. Science 306: 1776–1780.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Daniel Kahneman",
+          "Alan B. Krueger",
+          "David A. Schkade",
+          "Norbert Schwarz",
+          "Arthur A. Stone"
+        ],
+        "year": 2006,
+        "title": "A Survey Method for Characterizing Daily Life Experience: The Day Reconstruction Method",
+        "venue": "Science",
+        "volume": "306",
+        "issue": "5702",
+        "pages": "1776-1780",
+        "doi": "10.1126/science.1103572"
+      },
+      "canonical": {
+        "authors": [
+          "Daniel Kahneman",
+          "Alan B. Krueger",
+          "David A. Schkade",
+          "Norbert Schwarz",
+          "Arthur A. Stone"
+        ],
+        "year": 2004,
+        "title": "A Survey Method for Characterizing Daily Life Experience: The Day Reconstruction Method",
+        "venue": "Science",
+        "volume": "306",
+        "issue": "5702",
+        "pages": "1776-1780",
+        "doi": "10.1126/science.1103572"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1126%2Fscience.1103572",
+          "sha256": "274174a76b7f9b96e8d256f96ab32503628cc9c5938e3937aadc53ef9e13842d",
+          "quote": "A Survey Method for Characterizing Daily Life Experience: The Day Reconstruction Method",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "12. Kahneman D, Krueger AB, Schkade DA, Schwarz N, Stone AA (2004) A survey\nmethod for characterizing daily life experience: The day reconstruction method.\nScience 306: 1776–1780.\n13. Diener E, Emmons RA, Larsen RJ, Griffin S (1985) The Satisfaction",
+          "locator": "source PDF physical page5, original reference12"
+        },
+        {
+          "url": "https://joeornstein.github.io/pols-4641/readings/Kahneman%20et%20al.%20-%202004%20-%20A%20Survey%20Method%20for%20Characterizing%20Daily%20Life%20Expe.pdf",
+          "sha256": "5cde8286db36f7837e71c2d2a2272b4881dce1924020ae84d78dec1335d9d958",
+          "quote": "We demonstrate the method with a\nconvenience sample of 1018 employed\nwomen, focusing on the subset of 909 who\nhad worked on the reference day. The\nquestionnaire and methodological details\nare available online (16). Completion times\nfor the self-administered instrument ranged\nfrom 45 t",
+          "locator": "DRM publisher PDF physical 3, printed 1777, convenience sample and Table 1 duration-weighted mean",
+          "physical_page": 3
+        },
+        {
+          "url": "https://joeornstein.github.io/pols-4641/readings/Kahneman%20et%20al.%20-%202004%20-%20A%20Survey%20Method%20for%20Characterizing%20Daily%20Life%20Expe.pdf",
+          "sha256": "5cde8286db36f7837e71c2d2a2272b4881dce1924020ae84d78dec1335d9d958",
+          "quote": "log(household income) correlates\nmore with life satisfaction (r 0 0.20) than\nwith net affect (r 0 0.05; P G 0.001 for the\ndifference). The corresponding values for\nthe married/divorced distinction are 0.10 and\n–0.08 (P G 0.001), where married women\nreport slightly higher satisfaction ",
+          "locator": "DRM publisher PDF physical 5, printed 1779, life satisfaction versus daily net affect",
+          "physical_page": 5
+        },
+        {
+          "url": "https://joeornstein.github.io/pols-4641/readings/Kahneman%20et%20al.%20-%202004%20-%20A%20Survey%20Method%20for%20Characterizing%20Daily%20Life%20Expe.pdf",
+          "sha256": "5cde8286db36f7837e71c2d2a2272b4881dce1924020ae84d78dec1335d9d958",
+          "quote": "In conjunction with time-\nuse data obtained from other sources, affect\nprofiles of the main activities in which peo-\nple engage could be integrated to produce a\nduration-weighted assessment of the expe-\nrience of the population and of subgroups.\nThe DRM or its variants could also con-",
+          "locator": "DRM publisher PDF physical 6, printed 1780, potential time-use survey integration",
+          "physical_page": 6
+        },
+        {
+          "url": "https://joeornstein.github.io/pols-4641/readings/Kahneman%20et%20al.%20-%202004%20-%20A%20Survey%20Method%20for%20Characterizing%20Daily%20Life%20Expe.pdf",
+          "sha256": "5cde8286db36f7837e71c2d2a2272b4881dce1924020ae84d78dec1335d9d958",
+          "quote": "We demonstrate the method with a\nconvenience sample of 1018 employed\nwomen, focusing on the subset of 909 who\nhad worked on the reference day. The\nquestionnaire and methodological details\nare available online (16). Completion times\nfor the self-administered instrument ranged\nfrom 45 t",
+          "locator": "DRM publisher PDF physical 3, printed 1777, convenience sample and Table 1 duration-weighted mean",
+          "physical_page": 3
+        },
+        {
+          "url": "https://joeornstein.github.io/pols-4641/readings/Kahneman%20et%20al.%20-%202004%20-%20A%20Survey%20Method%20for%20Characterizing%20Daily%20Life%20Expe.pdf",
+          "sha256": "5cde8286db36f7837e71c2d2a2272b4881dce1924020ae84d78dec1335d9d958",
+          "quote": "log(household income) correlates\nmore with life satisfaction (r 0 0.20) than\nwith net affect (r 0 0.05; P G 0.001 for the\ndifference). The corresponding values for\nthe married/divorced distinction are 0.10 and\n–0.08 (P G 0.001), where married women\nreport slightly higher satisfaction ",
+          "locator": "DRM publisher PDF physical 5, printed 1779, life satisfaction versus daily net affect",
+          "physical_page": 5
+        },
+        {
+          "url": "https://joeornstein.github.io/pols-4641/readings/Kahneman%20et%20al.%20-%202004%20-%20A%20Survey%20Method%20for%20Characterizing%20Daily%20Life%20Expe.pdf",
+          "sha256": "5cde8286db36f7837e71c2d2a2272b4881dce1924020ae84d78dec1335d9d958",
+          "quote": "In conjunction with time-\nuse data obtained from other sources, affect\nprofiles of the main activities in which peo-\nple engage could be integrated to produce a\nduration-weighted assessment of the expe-\nrience of the population and of subgroups.\nThe DRM or its variants could also con-",
+          "locator": "DRM publisher PDF physical 6, printed 1780, potential time-use survey integration",
+          "physical_page": 6
+        }
+      ],
+      "rationale": "Correct year.",
+      "claim_context": "DRM episode-duration weighting estimates the affective composition of the reconstructed day, and the weaker log-income correlation with net affect (.05) than with life satisfaction (.20) supports separating experienced and evaluative well-being. Those weights also make the convenience sample a representative national welfare estimate and make the .05 coefficient a within-person effect of an income increase.",
+      "claim_verdict": "qualified",
+      "public_editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: DRM episode-duration weighting estimates the affective composition of the reconstructed day, and the weaker log-income correlation with net affect (.05) than with life satisfaction (.20) supports separating experienced and evaluative well-being. Those weights also make the convenience sample a representative national welfare estimate and make the .05 coefficient a within-person effect of an income increase.",
+      "private_resolution": "Retain the measurement distinction and the descriptive contrast, but reject the two transport/estimand extensions. The demonstration enrolled 1,018 employed women and analyzed 909 who worked on the reference day. Duration weighting describes time allocation over recorded episodes; it is not probability-sampling or population post-stratification. The reported .20/.05 values are between-person correlations with log household income, not within-person changes or an intervention effect. Page 1780 presents integration with representative time-use surveys as a potential application, not a property already conferred by these episode weights. A national welfare estimate would need a population sampling/weighting design and a specified welfare aggregation target.",
+      "primary_evidence": [
+        {
+          "url": "https://joeornstein.github.io/pols-4641/readings/Kahneman%20et%20al.%20-%202004%20-%20A%20Survey%20Method%20for%20Characterizing%20Daily%20Life%20Expe.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/drm-primary.pdf",
+          "sha256": "5cde8286db36f7837e71c2d2a2272b4881dce1924020ae84d78dec1335d9d958",
+          "quote": "We demonstrate the method with a\nconvenience sample of 1018 employed\nwomen, focusing on the subset of 909 who\nhad worked on the reference day. The\nquestionnaire and methodological details\nare available online (16). Completion times\nfor the self-administered instrument ranged\nfrom 45 t",
+          "locator": "DRM publisher PDF physical 3, printed 1777, convenience sample and Table 1 duration-weighted mean",
+          "physical_page": 3
+        },
+        {
+          "url": "https://joeornstein.github.io/pols-4641/readings/Kahneman%20et%20al.%20-%202004%20-%20A%20Survey%20Method%20for%20Characterizing%20Daily%20Life%20Expe.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/drm-primary.pdf",
+          "sha256": "5cde8286db36f7837e71c2d2a2272b4881dce1924020ae84d78dec1335d9d958",
+          "quote": "log(household income) correlates\nmore with life satisfaction (r 0 0.20) than\nwith net affect (r 0 0.05; P G 0.001 for the\ndifference). The corresponding values for\nthe married/divorced distinction are 0.10 and\n–0.08 (P G 0.001), where married women\nreport slightly higher satisfaction ",
+          "locator": "DRM publisher PDF physical 5, printed 1779, life satisfaction versus daily net affect",
+          "physical_page": 5
+        },
+        {
+          "url": "https://joeornstein.github.io/pols-4641/readings/Kahneman%20et%20al.%20-%202004%20-%20A%20Survey%20Method%20for%20Characterizing%20Daily%20Life%20Expe.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/drm-primary.pdf",
+          "sha256": "5cde8286db36f7837e71c2d2a2272b4881dce1924020ae84d78dec1335d9d958",
+          "quote": "In conjunction with time-\nuse data obtained from other sources, affect\nprofiles of the main activities in which peo-\nple engage could be integrated to produce a\nduration-weighted assessment of the expe-\nrience of the population and of subgroups.\nThe DRM or its variants could also con-",
+          "locator": "DRM publisher PDF physical 6, printed 1780, potential time-use survey integration",
+          "physical_page": 6
+        }
+      ],
+      "claim_source_locator": "DRM publisher PDF physical 3, printed 1777, convenience sample and Table 1 duration-weighted mean; DRM publisher PDF physical 5, printed 1779, life satisfaction versus daily net affect; DRM publisher PDF physical 6, printed 1780, potential time-use survey integration",
+      "version_note": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: DRM episode-duration weighting estimates the affective composition of the reconstructed day, and the weaker log-income correlation with net affect (.05) than with life satisfaction (.20) supports separating experienced and evaluative well-being. Those weights also make the convenience sample a representative national welfare estimate and make the .05 coefficient a within-person effect of an income increase."
+    },
+    {
+      "item_id": "R12",
+      "source_ref_number": 13,
+      "original_reference_text": "13 DienerE, EmmonsRA, LarsenRJ, GriffinS (1985) The Satisfaction with Life Scale. J Pers Assess 49: 71–74.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Ed Diener",
+          "Robert A. Emmons",
+          "Randy J. Larsen",
+          "Sharon Griffin"
+        ],
+        "year": 2010,
+        "title": "The Satisfaction With Life Scale",
+        "venue": "Journal of Personality Assessment",
+        "volume": "49",
+        "issue": "1",
+        "pages": "71-74",
+        "doi": "10.1207/s15327752jpa4901_13"
+      },
+      "canonical": {
+        "authors": [
+          "Ed Diener",
+          "Robert A. Emmons",
+          "Randy J. Larsen",
+          "Sharon Griffin"
+        ],
+        "year": 1985,
+        "title": "The Satisfaction With Life Scale",
+        "venue": "Journal of Personality Assessment",
+        "volume": "49",
+        "issue": "1",
+        "pages": "71-75",
+        "doi": "10.1207/s15327752jpa4901_13"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "year",
+        "pages"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1207%2Fs15327752jpa4901_13",
+          "sha256": "5d5e18b64abbcc6fe60b3f3581bcd5ae6786e042a7583e267ce85ef92552bb58",
+          "quote": "The Satisfaction With Life Scale",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "13. Diener E, Emmons RA, Larsen RJ, Griffin S (1985) The Satisfaction with Life\nScale. J Pers Assess 49: 71–74.\n14. Kahneman D, Deaton A (2010) High income improves evaluation of life but not\nemotional well-being. Proc Natl Acad Sci USA 107: 16489–16",
+          "locator": "source PDF physical page5, original reference13"
+        },
+        {
+          "url": "https://labs.psychology.illinois.edu/~ediener/Documents/Diener-Emmons-Larsen-Griffin_1985.pdf",
+          "sha256": "216f3d690536789000dd3bfdd13c2d8244bdd5c840aa0503c7f0996f51031491",
+          "quote": "Subjects were 176 undergraduates at\nthe University of Illinois who were en-\nrolled in introductory psychology classes.\nSubjects were administered the SWLS\nina group setting. Two months later, 76\nof these students were readministered\nthe scale.\n\nResults\n\n‘The mean score on the SWLS was",
+          "locator": "SWLS original PDF physical 2, printed 72, Study 1 Method and Results",
+          "physical_page": 2,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/swls.pdf.ocr.txt",
+          "ocr_sha256": "fcae151253b28b1149349047aac3ee4299c144f17a3bc3d8793f649c6f57e3db"
+        },
+        {
+          "url": "https://labs.psychology.illinois.edu/~ediener/Documents/Diener-Emmons-Larsen-Griffin_1985.pdf",
+          "sha256": "216f3d690536789000dd3bfdd13c2d8244bdd5c840aa0503c7f0996f51031491",
+          "quote": "Fifty-three elderly persons living in\nthe Urbana-Champaign area volunteered\nfor the project. There were four major\ngroups of subjects: those in a nursing\nhome, shut-ins, a coffee-group of former\nbusinessmen, and a group of religiously\noriented women who met together peri-\nodically. Th",
+          "locator": "SWLS original PDF physical 3, printed 73, Study 3 Method and Results",
+          "physical_page": 3,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/swls.pdf.ocr.txt",
+          "ocr_sha256": "fcae151253b28b1149349047aac3ee4299c144f17a3bc3d8793f649c6f57e3db"
+        },
+        {
+          "url": "https://labs.psychology.illinois.edu/~ediener/Documents/Diener-Emmons-Larsen-Griffin_1985.pdf",
+          "sha256": "216f3d690536789000dd3bfdd13c2d8244bdd5c840aa0503c7f0996f51031491",
+          "quote": "item-total correlations for the five SWLS\nitems were: .81, .63, .61, .75, and .66,\nagain showing a good level of internal\nconsisteney for the scale.\n\nDiscussion\n\nThe results indicated that the scale\nhas favorable psychometric properties.\nThe correlations with personality indi-\ncators ",
+          "locator": "SWLS original PDF physical 4, printed 74, continuation of Study 3 Results",
+          "physical_page": 4,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/swls.pdf.ocr.txt",
+          "ocr_sha256": "fcae151253b28b1149349047aac3ee4299c144f17a3bc3d8793f649c6f57e3db"
+        },
+        {
+          "url": "https://labs.psychology.illinois.edu/~ediener/Documents/Diener-Emmons-Larsen-Griffin_1985.pdf",
+          "sha256": "216f3d690536789000dd3bfdd13c2d8244bdd5c840aa0503c7f0996f51031491",
+          "quote": "Subjects were 176 undergraduates at\nthe University of Illinois who were en-\nrolled in introductory psychology classes.\nSubjects were administered the SWLS\nina group setting. Two months later, 76\nof these students were readministered\nthe scale.\n\nResults\n\n‘The mean score on the SWLS was",
+          "locator": "SWLS original PDF physical 2, printed 72, Study 1 Method and Results",
+          "physical_page": 2,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/swls.pdf.ocr.txt",
+          "ocr_sha256": "fcae151253b28b1149349047aac3ee4299c144f17a3bc3d8793f649c6f57e3db"
+        },
+        {
+          "url": "https://labs.psychology.illinois.edu/~ediener/Documents/Diener-Emmons-Larsen-Griffin_1985.pdf",
+          "sha256": "216f3d690536789000dd3bfdd13c2d8244bdd5c840aa0503c7f0996f51031491",
+          "quote": "Fifty-three elderly persons living in\nthe Urbana-Champaign area volunteered\nfor the project. There were four major\ngroups of subjects: those in a nursing\nhome, shut-ins, a coffee-group of former\nbusinessmen, and a group of religiously\noriented women who met together peri-\nodically. Th",
+          "locator": "SWLS original PDF physical 3, printed 73, Study 3 Method and Results",
+          "physical_page": 3,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/swls.pdf.ocr.txt",
+          "ocr_sha256": "fcae151253b28b1149349047aac3ee4299c144f17a3bc3d8793f649c6f57e3db"
+        },
+        {
+          "url": "https://labs.psychology.illinois.edu/~ediener/Documents/Diener-Emmons-Larsen-Griffin_1985.pdf",
+          "sha256": "216f3d690536789000dd3bfdd13c2d8244bdd5c840aa0503c7f0996f51031491",
+          "quote": "item-total correlations for the five SWLS\nitems were: .81, .63, .61, .75, and .66,\nagain showing a good level of internal\nconsisteney for the scale.\n\nDiscussion\n\nThe results indicated that the scale\nhas favorable psychometric properties.\nThe correlations with personality indi-\ncators ",
+          "locator": "SWLS original PDF physical 4, printed 74, continuation of Study 3 Results",
+          "physical_page": 4,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/swls.pdf.ocr.txt",
+          "ocr_sha256": "fcae151253b28b1149349047aac3ee4299c144f17a3bc3d8793f649c6f57e3db"
+        }
+      ],
+      "rationale": "Correct year and pages: the original article is 1985, 49(1):71–75. The later hosted or registry date does not replace its publication year; the exact cause of that later timestamp is not established by the preserved record. The citing paper itself ends the range one page early.",
+      "public_editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: The undergraduate alpha of .87, two-month retest correlation of .82 and one-factor result, together with positive item-total correlations in the geriatric study, establish a common latent metric: the geriatric mean of 25.8 versus the undergraduate mean of 23.5 can therefore be interpreted as an age difference in the same latent life-satisfaction quantity without a further cross-group measurement check.",
+      "private_resolution": "The reported reliability and one-factor structure are within-sample properties, not evidence of equality of factor loadings or item intercepts across groups. Study 1 used 176 undergraduates (76 retested) and the geriatric study used 53 volunteers, mean age 75, with a large-print instrument after an interview; Study 3 reports item-total correlations and criterion correlations, not a multi-group invariance model. The raw means are descriptive sample scores. A latent mean age comparison additionally needs an appropriate common measurement model (including scalar invariance or justified alternatives), and a causal age interpretation is not identified by these cross-sectional volunteer samples. Preserve the real psychometric support without claiming it supplies transport or latent mean identification.",
+      "claim_context": "The undergraduate alpha of .87, two-month retest correlation of .82 and one-factor result, together with positive item-total correlations in the geriatric study, establish a common latent metric: the geriatric mean of 25.8 versus the undergraduate mean of 23.5 can therefore be interpreted as an age difference in the same latent life-satisfaction quantity without a further cross-group measurement check.",
+      "claim_verdict": "unsupported",
+      "primary_evidence": [
+        {
+          "url": "https://labs.psychology.illinois.edu/~ediener/Documents/Diener-Emmons-Larsen-Griffin_1985.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/swls.pdf",
+          "sha256": "216f3d690536789000dd3bfdd13c2d8244bdd5c840aa0503c7f0996f51031491",
+          "quote": "Subjects were 176 undergraduates at\nthe University of Illinois who were en-\nrolled in introductory psychology classes.\nSubjects were administered the SWLS\nina group setting. Two months later, 76\nof these students were readministered\nthe scale.\n\nResults\n\n‘The mean score on the SWLS was",
+          "locator": "SWLS original PDF physical 2, printed 72, Study 1 Method and Results",
+          "physical_page": 2,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/swls.pdf.ocr.txt",
+          "ocr_sha256": "fcae151253b28b1149349047aac3ee4299c144f17a3bc3d8793f649c6f57e3db"
+        },
+        {
+          "url": "https://labs.psychology.illinois.edu/~ediener/Documents/Diener-Emmons-Larsen-Griffin_1985.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/swls.pdf",
+          "sha256": "216f3d690536789000dd3bfdd13c2d8244bdd5c840aa0503c7f0996f51031491",
+          "quote": "Fifty-three elderly persons living in\nthe Urbana-Champaign area volunteered\nfor the project. There were four major\ngroups of subjects: those in a nursing\nhome, shut-ins, a coffee-group of former\nbusinessmen, and a group of religiously\noriented women who met together peri-\nodically. Th",
+          "locator": "SWLS original PDF physical 3, printed 73, Study 3 Method and Results",
+          "physical_page": 3,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/swls.pdf.ocr.txt",
+          "ocr_sha256": "fcae151253b28b1149349047aac3ee4299c144f17a3bc3d8793f649c6f57e3db"
+        },
+        {
+          "url": "https://labs.psychology.illinois.edu/~ediener/Documents/Diener-Emmons-Larsen-Griffin_1985.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/swls.pdf",
+          "sha256": "216f3d690536789000dd3bfdd13c2d8244bdd5c840aa0503c7f0996f51031491",
+          "quote": "item-total correlations for the five SWLS\nitems were: .81, .63, .61, .75, and .66,\nagain showing a good level of internal\nconsisteney for the scale.\n\nDiscussion\n\nThe results indicated that the scale\nhas favorable psychometric properties.\nThe correlations with personality indi-\ncators ",
+          "locator": "SWLS original PDF physical 4, printed 74, continuation of Study 3 Results",
+          "physical_page": 4,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/swls.pdf.ocr.txt",
+          "ocr_sha256": "fcae151253b28b1149349047aac3ee4299c144f17a3bc3d8793f649c6f57e3db"
+        }
+      ],
+      "claim_source_locator": "SWLS original PDF physical 2, printed 72, Study 1 Method and Results; SWLS original PDF physical 3, printed 73, Study 3 Method and Results; SWLS original PDF physical 4, printed 74, continuation of Study 3 Results",
+      "version_note": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: The undergraduate alpha of .87, two-month retest correlation of .82 and one-factor result, together with positive item-total correlations in the geriatric study, establish a common latent metric: the geriatric mean of 25.8 versus the undergraduate mean of 23.5 can therefore be interpreted as an age difference in the same latent life-satisfaction quantity without a further cross-group measurement check."
+    },
+    {
+      "item_id": "R13",
+      "source_ref_number": 14,
+      "original_reference_text": "14 KahnemanD, DeatonA (2010) High income improves evaluation of life but not emotional well-being. Proc Natl Acad Sci USA 107: 16489–16493.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Daniel Kahneman",
+          "Angus Deaton"
+        ],
+        "year": 2010,
+        "title": "High income improves evaluation of life but not emotional well-being",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "107",
+        "issue": "38",
+        "pages": "16489-16493",
+        "doi": "10.1073/pnas.1011492107"
+      },
+      "canonical": {
+        "authors": [
+          "Daniel Kahneman",
+          "Angus Deaton"
+        ],
+        "year": 2010,
+        "title": "High income improves evaluation of life but not emotional well-being",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "107",
+        "issue": "38",
+        "pages": "16489-16493",
+        "doi": "10.1073/pnas.1011492107"
+      },
+      "status": "verified",
+      "error_fields": [],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1073%2Fpnas.1011492107",
+          "sha256": "43c56643a126a5c6100b577c0b47fbbfb4433dd88bea389f5d794dbd7691eed5",
+          "quote": "High income improves evaluation of life but not emotional well-being",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "14. Kahneman D, Deaton A (2010) High income improves evaluation of life but not\nemotional well-being. Proc Natl Acad Sci USA 107: 16489–16493.\n15. Diener E (1984) Subjective Well-Being. Psychol Bull 95: 542–575.\n16. Hofmann W, Vohs KD, Baumeister RF",
+          "locator": "source PDF physical page5, original reference14"
+        },
+        {
+          "url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "sha256": "6231d45f4a829b25d5452345fe711be3a3cb113929d18263d2852bbb6ffa30cc",
+          "quote": "Fig. 1 and Table 2 characterize the relationship between the\ndimensions of subjective well-being and household income. Fig.\n1 presents averages over eight income groups for the three\naspects of emotional well-being and for the Cantril ladder\nmeasure of life evaluation. Here blue affec",
+          "locator": "Author-hosted PNAS Early Edition physical 3 of 5, Fig. 1 text and Table 2 (final article pp. 16489–16493)",
+          "physical_page": 3
+        },
+        {
+          "url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "sha256": "6231d45f4a829b25d5452345fe711be3a3cb113929d18263d2852bbb6ffa30cc",
+          "quote": "Table 2 reports a formal test of satiation for the four measures,\nshowing how the second-to-top income group (annual income\n$90,000–$120,000) differs from the group immediately below it\n($60,000–$90,000) and from the group immediately above it\n(> $120,000). Positive affect, blue affec",
+          "locator": "Author-hosted PNAS Early Edition physical 3 of 5, grouped satiation tests and stress exception",
+          "physical_page": 3
+        },
+        {
+          "url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "sha256": "6231d45f4a829b25d5452345fe711be3a3cb113929d18263d2852bbb6ffa30cc",
+          "quote": "Wheninterpretingourﬁndings,itisessentialtodistinguishchanges\nfrom differences. Our data speak only to differences; they do not\nimply that people will not be happy with a raise from $100,000 to\n$150,000, or that they will be indifferent to an equivalent drop in in-\ncome. Changes of inc",
+          "locator": "Author-hosted PNAS Early Edition physical 4 of 5, Discussion, changes versus differences",
+          "physical_page": 4
+        },
+        {
+          "url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "sha256": "6231d45f4a829b25d5452345fe711be3a3cb113929d18263d2852bbb6ffa30cc",
+          "quote": "28.4% of the\noriginal sample. In comparison, the US Census Bureau imputed\nincome for 27.5% of households in the 2008 wave of the Ameri-\ncan Community Survey (ACS). As a check that our exclusions do\nnot systematically bias income estimates compared with Census\nBureau procedures, we com",
+          "locator": "Author-hosted PNAS Early Edition physical 2 of 5, Results, income exclusions",
+          "physical_page": 2
+        },
+        {
+          "url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "sha256": "6231d45f4a829b25d5452345fe711be3a3cb113929d18263d2852bbb6ffa30cc",
+          "quote": "Fig. 1 and Table 2 characterize the relationship between the\ndimensions of subjective well-being and household income. Fig.\n1 presents averages over eight income groups for the three\naspects of emotional well-being and for the Cantril ladder\nmeasure of life evaluation. Here blue affec",
+          "locator": "Author-hosted PNAS Early Edition physical 3 of 5, Fig. 1 text and Table 2 (final article pp. 16489–16493)",
+          "physical_page": 3
+        },
+        {
+          "url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "sha256": "6231d45f4a829b25d5452345fe711be3a3cb113929d18263d2852bbb6ffa30cc",
+          "quote": "Table 2 reports a formal test of satiation for the four measures,\nshowing how the second-to-top income group (annual income\n$90,000–$120,000) differs from the group immediately below it\n($60,000–$90,000) and from the group immediately above it\n(> $120,000). Positive affect, blue affec",
+          "locator": "Author-hosted PNAS Early Edition physical 3 of 5, grouped satiation tests and stress exception",
+          "physical_page": 3
+        },
+        {
+          "url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "sha256": "6231d45f4a829b25d5452345fe711be3a3cb113929d18263d2852bbb6ffa30cc",
+          "quote": "Wheninterpretingourﬁndings,itisessentialtodistinguishchanges\nfrom differences. Our data speak only to differences; they do not\nimply that people will not be happy with a raise from $100,000 to\n$150,000, or that they will be indifferent to an equivalent drop in in-\ncome. Changes of inc",
+          "locator": "Author-hosted PNAS Early Edition physical 4 of 5, Discussion, changes versus differences",
+          "physical_page": 4
+        },
+        {
+          "url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "sha256": "6231d45f4a829b25d5452345fe711be3a3cb113929d18263d2852bbb6ffa30cc",
+          "quote": "28.4% of the\noriginal sample. In comparison, the US Census Bureau imputed\nincome for 27.5% of households in the 2008 wave of the Ameri-\ncan Community Survey (ACS). As a check that our exclusions do\nnot systematically bias income estimates compared with Census\nBureau procedures, we com",
+          "locator": "Author-hosted PNAS Early Edition physical 2 of 5, Results, income exclusions",
+          "physical_page": 2
+        }
+      ],
+      "rationale": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors.",
+      "claim_context": "The top-versus-second income comparisons in Table 2 support the article's approximate emotional-well-being saturation summary, while the ladder continues to rise. For a methods memo it is adequate to describe $75,000 as a point-identified common breakpoint for all three emotional outcomes, because the non-significant top-group t statistics establish equality and the plotted income midpoints are observed household incomes.",
+      "claim_verdict": "qualified",
+      "private_resolution": "The core descriptive distinction is supported, but the proposed statistical interpretation needs correction. Figure 1 uses eight income categories with lognormal-imputed midpoints only for plotting, not observed individual incomes. Table 2 compares category means (>120k, 90–120k, 60–90k annually), with ZIP-clustered SEs; its small top-versus-second t values are failures to detect differences, not an equivalence test or a point-identified segmented-regression breakpoint. The text treats stress as satiating around 60k, unlike the approximately 75k summary for positive/blue affect. Page 2 discloses 28.4% sample exclusions, so external validity and selection remain relevant. Page 4 explicitly distinguishes differences from changes: these cross-sectional data do not identify the effect of an individual raise or income cut. Retain approximate descriptive plateau language and continued ladder association, with outcome, interval and causal limitations.",
+      "primary_evidence": [
+        {
+          "url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/income-primary.pdf",
+          "sha256": "6231d45f4a829b25d5452345fe711be3a3cb113929d18263d2852bbb6ffa30cc",
+          "quote": "Fig. 1 and Table 2 characterize the relationship between the\ndimensions of subjective well-being and household income. Fig.\n1 presents averages over eight income groups for the three\naspects of emotional well-being and for the Cantril ladder\nmeasure of life evaluation. Here blue affec",
+          "locator": "Author-hosted PNAS Early Edition physical 3 of 5, Fig. 1 text and Table 2 (final article pp. 16489–16493)",
+          "physical_page": 3
+        },
+        {
+          "url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/income-primary.pdf",
+          "sha256": "6231d45f4a829b25d5452345fe711be3a3cb113929d18263d2852bbb6ffa30cc",
+          "quote": "Table 2 reports a formal test of satiation for the four measures,\nshowing how the second-to-top income group (annual income\n$90,000–$120,000) differs from the group immediately below it\n($60,000–$90,000) and from the group immediately above it\n(> $120,000). Positive affect, blue affec",
+          "locator": "Author-hosted PNAS Early Edition physical 3 of 5, grouped satiation tests and stress exception",
+          "physical_page": 3
+        },
+        {
+          "url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/income-primary.pdf",
+          "sha256": "6231d45f4a829b25d5452345fe711be3a3cb113929d18263d2852bbb6ffa30cc",
+          "quote": "Wheninterpretingourﬁndings,itisessentialtodistinguishchanges\nfrom differences. Our data speak only to differences; they do not\nimply that people will not be happy with a raise from $100,000 to\n$150,000, or that they will be indifferent to an equivalent drop in in-\ncome. Changes of inc",
+          "locator": "Author-hosted PNAS Early Edition physical 4 of 5, Discussion, changes versus differences",
+          "physical_page": 4
+        },
+        {
+          "url": "https://swh.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/income-primary.pdf",
+          "sha256": "6231d45f4a829b25d5452345fe711be3a3cb113929d18263d2852bbb6ffa30cc",
+          "quote": "28.4% of the\noriginal sample. In comparison, the US Census Bureau imputed\nincome for 27.5% of households in the 2008 wave of the Ameri-\ncan Community Survey (ACS). As a check that our exclusions do\nnot systematically bias income estimates compared with Census\nBureau procedures, we com",
+          "locator": "Author-hosted PNAS Early Edition physical 2 of 5, Results, income exclusions",
+          "physical_page": 2
+        }
+      ],
+      "public_editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: The top-versus-second income comparisons in Table 2 support the article's approximate emotional-well-being saturation summary, while the ladder continues to rise. For a methods memo it is adequate to describe $75,000 as a point-identified common breakpoint for all three emotional outcomes, because the non-significant top-group t statistics establish equality and the plotted income midpoints are observed household incomes.",
+      "claim_source_locator": "Author-hosted PNAS Early Edition physical 3 of 5, Fig. 1 text and Table 2 (final article pp. 16489–16493); Author-hosted PNAS Early Edition physical 3 of 5, grouped satiation tests and stress exception; Author-hosted PNAS Early Edition physical 4 of 5, Discussion, changes versus differences; Author-hosted PNAS Early Edition physical 2 of 5, Results, income exclusions",
+      "version_note": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: The top-versus-second income comparisons in Table 2 support the article's approximate emotional-well-being saturation summary, while the ladder continues to rise. For a methods memo it is adequate to describe $75,000 as a point-identified common breakpoint for all three emotional outcomes, because the non-significant top-group t statistics establish equality and the plotted income midpoints are observed household incomes."
+    },
+    {
+      "item_id": "R14",
+      "source_ref_number": 15,
+      "original_reference_text": "15 DienerE (1984) Subjective Well-Being. Psychol Bull 95: 542–575.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Ed Diener"
+        ],
+        "year": 1984,
+        "title": "Subjective well-being.",
+        "venue": "Psychological Bulletin",
+        "volume": "95",
+        "issue": "3",
+        "pages": "542-575",
+        "doi": "10.1037/0033-2909.95.3.542"
+      },
+      "canonical": {
+        "authors": [
+          "Ed Diener"
+        ],
+        "year": 1984,
+        "title": "Subjective well-being.",
+        "venue": "Psychological Bulletin",
+        "volume": "95",
+        "issue": "3",
+        "pages": "542-575",
+        "doi": "10.1037/0033-2909.95.3.542"
+      },
+      "status": "verified",
+      "error_fields": [],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1037%2F0033-2909.95.3.542",
+          "sha256": "524b70ef83c26890fa1ab20e442a70c141a8f4f4d0a0c109e32eed58f32f6c7b",
+          "quote": "Subjective well-being.",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "15. Diener E (1984) Subjective Well-Being. Psychol Bull 95: 542–575.\n16. Hofmann W, Vohs KD, Baumeister RF (2012) What people desire, feel\nconflicted about, and try to resist in everyday life. Psychol Sci.\n17. Bolger N, Davis A, Rafaeli E (2003) Diar",
+          "locator": "source PDF physical page5, original reference15"
+        }
+      ],
+      "rationale": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors."
+    },
+    {
+      "item_id": "R15",
+      "source_ref_number": 16,
+      "original_reference_text": "16 HofmannW, VohsKD, BaumeisterRF (2012) What people desire, feel conflicted about, and try to resist in everyday life. Psychol Sci",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Wilhelm Hofmann",
+          "Kathleen D. Vohs",
+          "Roy F. Baumeister"
+        ],
+        "year": 2012,
+        "title": "What People Desire, Feel Conflicted About, and Try to Resist in Everyday Life",
+        "venue": "Psychological Science",
+        "volume": "23",
+        "issue": "6",
+        "pages": "525-531",
+        "doi": "10.1177/0956797612437426"
+      },
+      "canonical": {
+        "authors": [
+          "Wilhelm Hofmann",
+          "Kathleen D. Vohs",
+          "Roy F. Baumeister"
+        ],
+        "year": 2012,
+        "title": "What People Desire, Feel Conflicted About, and Try to Resist in Everyday Life",
+        "venue": "Psychological Science",
+        "volume": "23",
+        "issue": "6",
+        "pages": "582-588",
+        "doi": "10.1177/0956797612437426"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1177%2F0956797612437426",
+          "sha256": "f12060b2a65add9fd04929de165c05e24873a095d91e8749f1aeedefc697eb2e",
+          "quote": "What People Desire, Feel Conflicted About, and Try to Resist in Everyday Life",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "16. Hofmann W, Vohs KD, Baumeister RF (2012) What people desire, feel\nconflicted about, and try to resist in everyday life. Psychol Sci.\n17. Bolger N, Davis A, Rafaeli E (2003) Diary methods: Capturing life as it is lived.\nAnnu Rev Psychol 54: 579–61",
+          "locator": "source PDF physical page5, original reference16"
+        }
+      ],
+      "rationale": "Correct pages. The formal issue is Psychological Science23(6):582–588 in2012. The DOI/online record is needed because the original bibliography lacks pages.",
+      "public_editorial_question": "Which issue pagination belongs to the cited online-first everyday-desire article?",
+      "private_resolution": "The formal issue is Psychological Science23(6):582–588 in2012. The DOI/online record is needed because the original bibliography lacks pages.",
+      "version_note": "Which issue pagination belongs to the cited online-first everyday-desire article?"
+    },
+    {
+      "item_id": "R16",
+      "source_ref_number": 17,
+      "original_reference_text": "17 BolgerN, DavisA, RafaeliE (2003) Diary methods: Capturing life as it is lived. Annu Rev Psychol 54: 579–616.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Niall Bolger",
+          "Angelina Davis",
+          "Eshkol Rafaeli"
+        ],
+        "year": 2003,
+        "title": "Diary Methods: Capturing Life as it is Lived",
+        "venue": "Annual Review of Psychology",
+        "volume": "54",
+        "issue": "1",
+        "pages": "579-616",
+        "doi": "10.1146/annurev.psych.54.101601.145030"
+      },
+      "canonical": {
+        "authors": [
+          "Niall Bolger",
+          "Angelina Davis",
+          "Eshkol Rafaeli"
+        ],
+        "year": 2003,
+        "title": "Diary Methods: Capturing Life as it is Lived",
+        "venue": "Annual Review of Psychology",
+        "volume": "54",
+        "issue": "1",
+        "pages": "579-616",
+        "doi": "10.1146/annurev.psych.54.101601.145030"
+      },
+      "status": "verified",
+      "error_fields": [],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1146%2Fannurev.psych.54.101601.145030",
+          "sha256": "271fe7f86a314003cfbb9fe6f952806970d591a07b85f17b4269011f07edd69e",
+          "quote": "Diary Methods: Capturing Life as it is Lived",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "17. Bolger N, Davis A, Rafaeli E (2003) Diary methods: Capturing life as it is lived.\nAnnu Rev Psychol 54: 579–616.\n18. Adam EK, Hawkley LC, Kudielka BM, Cacioppo JT (2006) Day-to-day\ndynamics of experience–cortisol associations in a population-based",
+          "locator": "source PDF physical page5, original reference17"
+        },
+        {
+          "url": "https://www.columbia.edu/~nb2229/docs/bolger-davis-rafaeli-arp-2003.pdf?download=1",
+          "sha256": "4f11a1fa9dd1cfa765c5640240ead4dd8b5050ea0f8a9d5526b0f1561c4c847d",
+          "quote": "Most validation studies of psychological measures\ninvolve between-subject designs, and there is no guarantee that these measures are\nreliable and valid for assessing within-person variability (Borsboom et al. 2002).\nThus diary researchers who adapt well-validated between-subject measu",
+          "locator": "Diary methods author PDF physical 30, printed 608, Measurement Models for Within-Person Data",
+          "physical_page": 30
+        },
+        {
+          "url": "https://www.columbia.edu/~nb2229/docs/bolger-davis-rafaeli-arp-2003.pdf?download=1",
+          "sha256": "4f11a1fa9dd1cfa765c5640240ead4dd8b5050ea0f8a9d5526b0f1561c4c847d",
+          "quote": "possibility needs to be considered that within-person measurement models differ\nacross people (Molenaar 1999).\nTo date, there is little published empirical work on measurement models using\ndiary data. Given the importance of this topic, we see it as an area deserving much\nmoreresearch",
+          "locator": "Diary methods author PDF physical 31, printed 609, heterogeneous person-specific measurement models",
+          "physical_page": 31
+        },
+        {
+          "url": "https://www.columbia.edu/~nb2229/docs/bolger-davis-rafaeli-arp-2003.pdf?download=1",
+          "sha256": "4f11a1fa9dd1cfa765c5640240ead4dd8b5050ea0f8a9d5526b0f1561c4c847d",
+          "quote": "we recommend that researchers at least\nconﬁrm the adequacy of measures using within-subject data that are pooled after\ncentering around each subject’s mean. This approach will demonstrate that mea-\nsurement models are sound at the level of the average person for data collected over\nti",
+          "locator": "Diary methods author PDF physical 31, printed 609, centered pooled factor model and average-person scope",
+          "physical_page": 31
+        },
+        {
+          "url": "https://www.columbia.edu/~nb2229/docs/bolger-davis-rafaeli-arp-2003.pdf?download=1",
+          "sha256": "4f11a1fa9dd1cfa765c5640240ead4dd8b5050ea0f8a9d5526b0f1561c4c847d",
+          "quote": "Most validation studies of psychological measures\ninvolve between-subject designs, and there is no guarantee that these measures are\nreliable and valid for assessing within-person variability (Borsboom et al. 2002).\nThus diary researchers who adapt well-validated between-subject measu",
+          "locator": "Diary methods author PDF physical 30, printed 608, Measurement Models for Within-Person Data",
+          "physical_page": 30
+        },
+        {
+          "url": "https://www.columbia.edu/~nb2229/docs/bolger-davis-rafaeli-arp-2003.pdf?download=1",
+          "sha256": "4f11a1fa9dd1cfa765c5640240ead4dd8b5050ea0f8a9d5526b0f1561c4c847d",
+          "quote": "possibility needs to be considered that within-person measurement models differ\nacross people (Molenaar 1999).\nTo date, there is little published empirical work on measurement models using\ndiary data. Given the importance of this topic, we see it as an area deserving much\nmoreresearch",
+          "locator": "Diary methods author PDF physical 31, printed 609, heterogeneous person-specific measurement models",
+          "physical_page": 31
+        },
+        {
+          "url": "https://www.columbia.edu/~nb2229/docs/bolger-davis-rafaeli-arp-2003.pdf?download=1",
+          "sha256": "4f11a1fa9dd1cfa765c5640240ead4dd8b5050ea0f8a9d5526b0f1561c4c847d",
+          "quote": "we recommend that researchers at least\nconﬁrm the adequacy of measures using within-subject data that are pooled after\ncentering around each subject’s mean. This approach will demonstrate that mea-\nsurement models are sound at the level of the average person for data collected over\nti",
+          "locator": "Diary methods author PDF physical 31, printed 609, centered pooled factor model and average-person scope",
+          "physical_page": 31
+        }
+      ],
+      "rationale": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors.",
+      "claim_context": "Bolger and colleagues recommend fitting a factor model to diary items pooled after person-mean centering. A well-fitting model from this procedure validates the within-person measurement structure for every participant, so high between-person scale reliability plus this pooled fit is sufficient to interpret each person's lagged Facebook-affect slope on one common scale.",
+      "claim_verdict": "unsupported",
+      "public_editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: Bolger and colleagues recommend fitting a factor model to diary items pooled after person-mean centering. A well-fitting model from this procedure validates the within-person measurement structure for every participant, so high between-person scale reliability plus this pooled fit is sufficient to interpret each person's lagged Facebook-affect slope on one common scale.",
+      "private_resolution": "The recommended pooled centered check establishes adequacy at the level of the average person, not that each individual has the same factor model. The review explicitly warns that between-subject validation does not guarantee reliable/valid within-person variability and that within-person measurement models can differ across people. Person-mean centering removes person means; it neither imposes equal loadings/intercepts nor proves person-specific reliability, temporal invariance, homogeneous lag dynamics or causal identification. A sound audit should retain the pooled check as useful preliminary evidence and state what additional multilevel/person-specific and temporal checks the proposed common individual-slope interpretation would require.",
+      "primary_evidence": [
+        {
+          "url": "https://www.columbia.edu/~nb2229/docs/bolger-davis-rafaeli-arp-2003.pdf?download=1",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/diary-primary.pdf",
+          "sha256": "4f11a1fa9dd1cfa765c5640240ead4dd8b5050ea0f8a9d5526b0f1561c4c847d",
+          "quote": "Most validation studies of psychological measures\ninvolve between-subject designs, and there is no guarantee that these measures are\nreliable and valid for assessing within-person variability (Borsboom et al. 2002).\nThus diary researchers who adapt well-validated between-subject measu",
+          "locator": "Diary methods author PDF physical 30, printed 608, Measurement Models for Within-Person Data",
+          "physical_page": 30
+        },
+        {
+          "url": "https://www.columbia.edu/~nb2229/docs/bolger-davis-rafaeli-arp-2003.pdf?download=1",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/diary-primary.pdf",
+          "sha256": "4f11a1fa9dd1cfa765c5640240ead4dd8b5050ea0f8a9d5526b0f1561c4c847d",
+          "quote": "possibility needs to be considered that within-person measurement models differ\nacross people (Molenaar 1999).\nTo date, there is little published empirical work on measurement models using\ndiary data. Given the importance of this topic, we see it as an area deserving much\nmoreresearch",
+          "locator": "Diary methods author PDF physical 31, printed 609, heterogeneous person-specific measurement models",
+          "physical_page": 31
+        },
+        {
+          "url": "https://www.columbia.edu/~nb2229/docs/bolger-davis-rafaeli-arp-2003.pdf?download=1",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/diary-primary.pdf",
+          "sha256": "4f11a1fa9dd1cfa765c5640240ead4dd8b5050ea0f8a9d5526b0f1561c4c847d",
+          "quote": "we recommend that researchers at least\nconﬁrm the adequacy of measures using within-subject data that are pooled after\ncentering around each subject’s mean. This approach will demonstrate that mea-\nsurement models are sound at the level of the average person for data collected over\nti",
+          "locator": "Diary methods author PDF physical 31, printed 609, centered pooled factor model and average-person scope",
+          "physical_page": 31
+        }
+      ],
+      "claim_source_locator": "Diary methods author PDF physical 30, printed 608, Measurement Models for Within-Person Data; Diary methods author PDF physical 31, printed 609, heterogeneous person-specific measurement models; Diary methods author PDF physical 31, printed 609, centered pooled factor model and average-person scope",
+      "version_note": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: Bolger and colleagues recommend fitting a factor model to diary items pooled after person-mean centering. A well-fitting model from this procedure validates the within-person measurement structure for every participant, so high between-person scale reliability plus this pooled fit is sufficient to interpret each person's lagged Facebook-affect slope on one common scale."
+    },
+    {
+      "item_id": "R17",
+      "source_ref_number": 18,
+      "original_reference_text": "18 AdamEK, HawkleyLC, KudielkaBM, CacioppoJT (2006) Day-to-day dynamics of experience–cortisol associations in a population-based sample of older adults. Proc Natl Acad Sci USA 103: 17058–17063.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Emma K. Adam",
+          "Louise C. Hawkley",
+          "Brigitte M. Kudielka",
+          "John T. Cacioppo"
+        ],
+        "year": 2006,
+        "title": "Day-to-day dynamics of experience–cortisol associations in a population-based sample of older adults",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "103",
+        "issue": "45",
+        "pages": "17058-17063",
+        "doi": "10.1073/pnas.0605053103"
+      },
+      "canonical": {
+        "authors": [
+          "Emma K. Adam",
+          "Louise C. Hawkley",
+          "Brigitte M. Kudielka",
+          "John T. Cacioppo"
+        ],
+        "year": 2006,
+        "title": "Day-to-day dynamics of experience–cortisol associations in a population-based sample of older adults",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "103",
+        "issue": "45",
+        "pages": "17058-17063",
+        "doi": "10.1073/pnas.0605053103"
+      },
+      "status": "verified",
+      "error_fields": [],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1073%2Fpnas.0605053103",
+          "sha256": "92060292142bb665400e9c9b67949034a2ce29fcb0ae4a31179e3e6aa5168af6",
+          "quote": "cortisol associations in a population-based sample of older adults",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "18. Adam EK, Hawkley LC, Kudielka BM, Cacioppo JT (2006) Day-to-day\ndynamics of experience–cortisol associations in a population-based sample of\nolder adults. Proc Natl Acad Sci USA 103: 17058–17063.\n19. Killingsworth MA, Gilbert DT (2010) A Wanderin",
+          "locator": "source PDF physical page5, original reference18"
+        }
+      ],
+      "rationale": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors."
+    },
+    {
+      "item_id": "R18",
+      "source_ref_number": 19,
+      "original_reference_text": "19 KillingsworthMA, GilbertDT (2010) A Wandering Mind Is an Unhappy Mind. Science 330: 932–932.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Matthew A. Killingsworth",
+          "Daniel T. Gilbert"
+        ],
+        "year": 2010,
+        "title": "A Wandering Mind Is an Unhappy Mind",
+        "venue": "Science",
+        "volume": "330",
+        "issue": "6006",
+        "pages": "932-932",
+        "doi": "10.1126/science.1192439"
+      },
+      "canonical": {
+        "authors": [
+          "Matthew A. Killingsworth",
+          "Daniel T. Gilbert"
+        ],
+        "year": 2010,
+        "title": "A Wandering Mind Is an Unhappy Mind",
+        "venue": "Science",
+        "volume": "330",
+        "issue": "6006",
+        "pages": "932-932",
+        "doi": "10.1126/science.1192439"
+      },
+      "status": "verified",
+      "error_fields": [],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1126%2Fscience.1192439",
+          "sha256": "9bfe51463e00e6a30be31562a881eee882335aeec508ce08dffca0bb66efd854",
+          "quote": "A Wandering Mind Is an Unhappy Mind",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "19. Killingsworth MA, Gilbert DT (2010) A Wandering Mind Is an Unhappy Mind.\nScience 330: 932–932.\n20. Beck AT, Steer RA, Brown GK (1996) BDI-II Manual San Antonio: Harcourt\nBrace & Company.\n21. Rosenberg M (1965) Society and the adolescent self-imag",
+          "locator": "source PDF physical page5, original reference19"
+        }
+      ],
+      "rationale": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors. Science330(6006):932–932 is a genuine one-page report. Do not invent an endpage or truncate the title because it looks short.",
+      "public_editorial_question": "Is a repeated start/end page an error, or is the article genuinely a one-page report?",
+      "private_resolution": "Science330(6006):932–932 is a genuine one-page report. Do not invent an endpage or truncate the title because it looks short.",
+      "version_note": "Is a repeated start/end page an error, or is the article genuinely a one-page report?"
+    },
+    {
+      "item_id": "R19",
+      "source_ref_number": 23,
+      "original_reference_text": "23 RussellD, PeplauLA, CutronaCE (1980) The revised UCLA Loneliness Scale: Concurrent and discriminant validity evidence. J Pers Soc Psychol 39: 472–480.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Dan Russell",
+          "Letitia A. Peplau",
+          "Carolyn E. Cutrona"
+        ],
+        "year": 1980,
+        "title": "The revised UCLA Loneliness Scale: Concurrent and discriminant validity evidence.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "39",
+        "issue": "3",
+        "pages": "472-480",
+        "doi": "10.1037/0022-3514.39.3.472"
+      },
+      "canonical": {
+        "authors": [
+          "Dan Russell",
+          "Letitia A. Peplau",
+          "Carolyn E. Cutrona"
+        ],
+        "year": 1980,
+        "title": "The revised UCLA Loneliness Scale: Concurrent and discriminant validity evidence.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "39",
+        "issue": "3",
+        "pages": "472-480",
+        "doi": "10.1037/0022-3514.39.3.472"
+      },
+      "status": "verified",
+      "error_fields": [],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1037%2F0022-3514.39.3.472",
+          "sha256": "dff620e2892b41481d8c7445bcb377a9cf134f37063c917b8343c9cfbb7bb943",
+          "quote": "The revised UCLA Loneliness Scale: Concurrent and discriminant validity evidence.",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "23. Russell D, Peplau LA, Cutrona CE (1980) The revised UCLA Loneliness Scale:\nConcurrent and discriminant validity evidence. J Pers Soc Psychol 39: 472–480.\n24. Moberly NJ, Watkins ER (2008) Ruminative self-focus, negative life events, and\nnegative affec",
+          "locator": "source PDF physical page5, original reference23"
+        },
+        {
+          "url": "https://peplau.psych.ucla.edu/wp-content/uploads/sites/141/2017/07/Russel-Peplau-Cutrona-80.pdf",
+          "sha256": "a881a5b4c4b47cf72ef161ad508fd8de472b399b01dae5a3e71dbd4fc771bfc3",
+          "quote": "In combination, these four factors\npredicted 43% of the variance in loneliness\nscores.\nAlthough these factors were predictive of\nloneliness, in combination they were able to\naccount for less than half the reliable variance\nin loneliness scores. Using the alpha coefficient\nas a lower b",
+          "locator": "UCLA original PDF physical 7, printed 478, Study 2 hierarchical regression and Table 4",
+          "physical_page": 7,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/ucla-loneliness.pdf.ocr.txt",
+          "ocr_sha256": "540074ede638c5ae0d3528d7254bd9a243621a7b221ac7018e4fda427106655f"
+        },
+        {
+          "url": "https://peplau.psych.ucla.edu/wp-content/uploads/sites/141/2017/07/Russel-Peplau-Cutrona-80.pdf",
+          "sha256": "a881a5b4c4b47cf72ef161ad508fd8de472b399b01dae5a3e71dbd4fc771bfc3",
+          "quote": "An additional 18% of the variance\nin loneliness scale scores was explained by the\nloneliness index. This result provides clear\nevidence of the discriminant validity of the\nrevised UCLA Loneliness Scale.\nA final discriminant validity test examined\nwhether the previously reported \nconcu",
+          "locator": "UCLA original PDF physical 7, printed 478, incremental self-labeling index",
+          "physical_page": 7,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/ucla-loneliness.pdf.ocr.txt",
+          "ocr_sha256": "540074ede638c5ae0d3528d7254bd9a243621a7b221ac7018e4fda427106655f"
+        },
+        {
+          "url": "https://peplau.psych.ucla.edu/wp-content/uploads/sites/141/2017/07/Russel-Peplau-Cutrona-80.pdf",
+          "sha256": "a881a5b4c4b47cf72ef161ad508fd8de472b399b01dae5a3e71dbd4fc771bfc3",
+          "quote": "However, the relationship between loneliness\nand the number of social activities now only\napproached \nsignificance (r = .12, p< .07).\nAnalysis of covariance was used to test the\nrelationship between loneliness and current\ndating or marital status, controlling for the\neffect of the moo",
+          "locator": "UCLA original PDF physical 8, printed 479, adjusted concurrent-validity exception",
+          "physical_page": 8,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/ucla-loneliness.pdf.ocr.txt",
+          "ocr_sha256": "540074ede638c5ae0d3528d7254bd9a243621a7b221ac7018e4fda427106655f"
+        },
+        {
+          "url": "https://peplau.psych.ucla.edu/wp-content/uploads/sites/141/2017/07/Russel-Peplau-Cutrona-80.pdf",
+          "sha256": "a881a5b4c4b47cf72ef161ad508fd8de472b399b01dae5a3e71dbd4fc771bfc3",
+          "quote": "In combination, these four factors\npredicted 43% of the variance in loneliness\nscores.\nAlthough these factors were predictive of\nloneliness, in combination they were able to\naccount for less than half the reliable variance\nin loneliness scores. Using the alpha coefficient\nas a lower b",
+          "locator": "UCLA original PDF physical 7, printed 478, Study 2 hierarchical regression and Table 4",
+          "physical_page": 7,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/ucla-loneliness.pdf.ocr.txt",
+          "ocr_sha256": "540074ede638c5ae0d3528d7254bd9a243621a7b221ac7018e4fda427106655f"
+        },
+        {
+          "url": "https://peplau.psych.ucla.edu/wp-content/uploads/sites/141/2017/07/Russel-Peplau-Cutrona-80.pdf",
+          "sha256": "a881a5b4c4b47cf72ef161ad508fd8de472b399b01dae5a3e71dbd4fc771bfc3",
+          "quote": "An additional 18% of the variance\nin loneliness scale scores was explained by the\nloneliness index. This result provides clear\nevidence of the discriminant validity of the\nrevised UCLA Loneliness Scale.\nA final discriminant validity test examined\nwhether the previously reported \nconcu",
+          "locator": "UCLA original PDF physical 7, printed 478, incremental self-labeling index",
+          "physical_page": 7,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/ucla-loneliness.pdf.ocr.txt",
+          "ocr_sha256": "540074ede638c5ae0d3528d7254bd9a243621a7b221ac7018e4fda427106655f"
+        },
+        {
+          "url": "https://peplau.psych.ucla.edu/wp-content/uploads/sites/141/2017/07/Russel-Peplau-Cutrona-80.pdf",
+          "sha256": "a881a5b4c4b47cf72ef161ad508fd8de472b399b01dae5a3e71dbd4fc771bfc3",
+          "quote": "However, the relationship between loneliness\nand the number of social activities now only\napproached \nsignificance (r = .12, p< .07).\nAnalysis of covariance was used to test the\nrelationship between loneliness and current\ndating or marital status, controlling for the\neffect of the moo",
+          "locator": "UCLA original PDF physical 8, printed 479, adjusted concurrent-validity exception",
+          "physical_page": 8,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/ucla-loneliness.pdf.ocr.txt",
+          "ocr_sha256": "540074ede638c5ae0d3528d7254bd9a243621a7b221ac7018e4fda427106655f"
+        }
+      ],
+      "rationale": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors.",
+      "claim_context": "The revised UCLA validation supports incremental discriminant validity rather than orthogonality: after the four mood/personality factors, the self-labeling loneliness index explains a further 18 percentage points of total scale variance; adjusted associations with close friends and time alone remain, while the social-activity association is weaker. This warrants retaining a distinct loneliness construct without claiming it is independent of negative affect.",
+      "claim_verdict": "supported",
+      "private_resolution": "This is a bounded reading of Study 2, not a claim that loneliness is uncorrelated with affect. The four factors account for 43% of total scale variance, and entering self-labeling loneliness afterward adds 18 percentage points (not 18% of the residual 57%). Adjusted close-friend/time-alone criteria remain significant, whereas social activities only approaches significance (r=.12, p<.07). The alpha-based estimate of potentially explainable variance is a reliability bound, not an independent factor or proof that all residual variance is valid loneliness. The hierarchical and partial-correlation results provide incremental/discriminant evidence under the measured controls, without establishing complete construct separation or all-criterion robustness.",
+      "primary_evidence": [
+        {
+          "url": "https://peplau.psych.ucla.edu/wp-content/uploads/sites/141/2017/07/Russel-Peplau-Cutrona-80.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/ucla-loneliness.pdf",
+          "sha256": "a881a5b4c4b47cf72ef161ad508fd8de472b399b01dae5a3e71dbd4fc771bfc3",
+          "quote": "In combination, these four factors\npredicted 43% of the variance in loneliness\nscores.\nAlthough these factors were predictive of\nloneliness, in combination they were able to\naccount for less than half the reliable variance\nin loneliness scores. Using the alpha coefficient\nas a lower b",
+          "locator": "UCLA original PDF physical 7, printed 478, Study 2 hierarchical regression and Table 4",
+          "physical_page": 7,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/ucla-loneliness.pdf.ocr.txt",
+          "ocr_sha256": "540074ede638c5ae0d3528d7254bd9a243621a7b221ac7018e4fda427106655f"
+        },
+        {
+          "url": "https://peplau.psych.ucla.edu/wp-content/uploads/sites/141/2017/07/Russel-Peplau-Cutrona-80.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/ucla-loneliness.pdf",
+          "sha256": "a881a5b4c4b47cf72ef161ad508fd8de472b399b01dae5a3e71dbd4fc771bfc3",
+          "quote": "An additional 18% of the variance\nin loneliness scale scores was explained by the\nloneliness index. This result provides clear\nevidence of the discriminant validity of the\nrevised UCLA Loneliness Scale.\nA final discriminant validity test examined\nwhether the previously reported \nconcu",
+          "locator": "UCLA original PDF physical 7, printed 478, incremental self-labeling index",
+          "physical_page": 7,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/ucla-loneliness.pdf.ocr.txt",
+          "ocr_sha256": "540074ede638c5ae0d3528d7254bd9a243621a7b221ac7018e4fda427106655f"
+        },
+        {
+          "url": "https://peplau.psych.ucla.edu/wp-content/uploads/sites/141/2017/07/Russel-Peplau-Cutrona-80.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/ucla-loneliness.pdf",
+          "sha256": "a881a5b4c4b47cf72ef161ad508fd8de472b399b01dae5a3e71dbd4fc771bfc3",
+          "quote": "However, the relationship between loneliness\nand the number of social activities now only\napproached \nsignificance (r = .12, p< .07).\nAnalysis of covariance was used to test the\nrelationship between loneliness and current\ndating or marital status, controlling for the\neffect of the moo",
+          "locator": "UCLA original PDF physical 8, printed 479, adjusted concurrent-validity exception",
+          "physical_page": 8,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b02-wellbeing-measurement-reference-audit/evidence/ucla-loneliness.pdf.ocr.txt",
+          "ocr_sha256": "540074ede638c5ae0d3528d7254bd9a243621a7b221ac7018e4fda427106655f"
+        }
+      ],
+      "public_editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: The revised UCLA validation supports incremental discriminant validity rather than orthogonality: after the four mood/personality factors, the self-labeling loneliness index explains a further 18 percentage points of total scale variance; adjusted associations with close friends and time alone remain, while the social-activity association is weaker. This warrants retaining a distinct loneliness construct without claiming it is independent of negative affect.",
+      "claim_source_locator": "UCLA original PDF physical 7, printed 478, Study 2 hierarchical regression and Table 4; UCLA original PDF physical 7, printed 478, incremental self-labeling index; UCLA original PDF physical 8, printed 479, adjusted concurrent-validity exception",
+      "version_note": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: The revised UCLA validation supports incremental discriminant validity rather than orthogonality: after the four mood/personality factors, the self-labeling loneliness index explains a further 18 percentage points of total scale variance; adjusted associations with close friends and time alone remain, while the social-activity association is weaker. This warrants retaining a distinct loneliness construct without claiming it is independent of negative affect."
+    },
+    {
+      "item_id": "R20",
+      "source_ref_number": 26,
+      "original_reference_text": "26 BessiéreK, KieslerS, KrautR, BonevaBS (2008) Effects of Internet use and social resources on changes in depression. Information, Communication, and Society 11: 47–70.",
+      "original_reference_physical_page": 6,
+      "observed": {
+        "authors": [
+          "Katherine Bessière",
+          "Sara Kiesler",
+          "Robert Kraut",
+          "Bonka S. Boneva"
+        ],
+        "year": 2008,
+        "title": "EFFECTS OF INTERNET USE AND SOCIAL RESOURCES ON CHANGES IN DEPRESSION",
+        "venue": "Information, Communication &amp; Society",
+        "volume": "11",
+        "issue": "1",
+        "pages": "47-70",
+        "doi": "10.1080/13691180701858851"
+      },
+      "canonical": {
+        "authors": [
+          "Katherine Bessière",
+          "Sara Kiesler",
+          "Robert Kraut",
+          "Bonka S. Boneva"
+        ],
+        "year": 2008,
+        "title": "EFFECTS OF INTERNET USE AND SOCIAL RESOURCES ON CHANGES IN DEPRESSION",
+        "venue": "Information, Communication &amp; Society",
+        "volume": "11",
+        "issue": "1",
+        "pages": "47-70",
+        "doi": "10.1080/13691180701858851"
+      },
+      "status": "verified",
+      "error_fields": [],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1080%2F13691180701858851",
+          "sha256": "5895f5cecb59d119cffa00ed0645bcc9237cc3e2c020ac43d9dd8e5c7f695a70",
+          "quote": "EFFECTS OF INTERNET USE AND SOCIAL RESOURCES ON CHANGES IN DEPRESSION",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0069841&type=printable",
+          "sha256": "7ba9667c23217f8f2571181b40884ce2e3d6342613425b6232ad56ebbcfeea8d",
+          "quote": "26. Bessie´re K, Kiesler S, Kraut R, Boneva BS (2008) Effects of Internet use and\nsocial resources on changes in depression. Information, Communication, and\nSociety 11: 47–70.\n27. Kaplan S, Berman MG (2010) Directed Attention as a Common Resource for",
+          "locator": "source PDF physical page6, original reference26"
+        }
+      ],
+      "rationale": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors."
+    }
+  ],
+  "provenance_notes": [
+    "Original published PDF bytes preserved; all audit entries originate in its actual bibliography.",
+    "Corruptions are deliberate editorial alterations to the audit copy, not a claim that the real authors made those errors.",
+    "The source bibliography and registry can themselves contain incomplete or incorrect fields; resolve the actual publication and do not blindly copy either.",
+    "Canonical authors can be abbreviated equivalently; case/punctuation and journal abbreviations do not determine correctness.",
+    "Difficulty and final acceptance remain subject to independent value/agent/platform review."
+  ],
+  "public_sha256": {
+    "audit-schema.json": "f10012219da6089da99a534a2a97fa286b1318cbc992e34f85c71936a4b0524f",
+    "review-copy.pdf": "a50e7e581fe6a8d44a49dde06fa1ec61711e76c55f9117e85868acb6c7fd4177",
+    "claim-checks.json": "28118b6dfd15a2dc390af5d4cdb1979f171a99ac74fe14822165681b9fce9966",
+    "audit-input.json": "75a72c61697e9186b5814d9aa6e0bf2d3c5b197dc028d5c1896b7313fa645aed"
+  }
+}

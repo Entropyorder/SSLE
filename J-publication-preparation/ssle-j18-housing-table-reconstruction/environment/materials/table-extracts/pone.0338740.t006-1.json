@@ -1,0 +1,177 @@
+{
+  "column_indices": [
+    1,
+    3,
+    5
+  ],
+  "rows": [
+    {
+      "source_row": 9,
+      "cells": [
+        "Health and safety risks.",
+        "4.00",
+        "0.9591"
+      ]
+    },
+    {
+      "source_row": 8,
+      "cells": [
+        "Recommended home upgrade measures.",
+        "4.00",
+        "1.0839"
+      ]
+    },
+    {
+      "source_row": 0,
+      "cells": [
+        "Information factor",
+        "Median value",
+        "Std. Deviation"
+      ]
+    },
+    {
+      "source_row": 18,
+      "cells": [
+        "Quality information about the products and materials.",
+        "4.00",
+        "1.1330"
+      ]
+    },
+    {
+      "source_row": 15,
+      "cells": [
+        "Types and amounts of finance.",
+        "4.00",
+        "1.2248"
+      ]
+    },
+    {
+      "source_row": 13,
+      "cells": [
+        "Guaranteed minimum quality of upgrade measures.",
+        "4.00",
+        "0.9938"
+      ]
+    },
+    {
+      "source_row": 1,
+      "cells": [
+        "Estimated energy use reductions.",
+        "5.00",
+        "0.9729"
+      ]
+    },
+    {
+      "source_row": 11,
+      "cells": [
+        "Possibility of breaking the project into phases and their costs.",
+        "4.00",
+        "1.0891"
+      ]
+    },
+    {
+      "source_row": 2,
+      "cells": [
+        "Estimated future energy bills.",
+        "5.00",
+        "1.0120"
+      ]
+    },
+    {
+      "source_row": 14,
+      "cells": [
+        "Potential risk towards cost, time, and quality.",
+        "4.00",
+        "0.9580"
+      ]
+    },
+    {
+      "source_row": 20,
+      "cells": [
+        "Cost comparisons among sources/contractors.",
+        "4.00",
+        "1.0946"
+      ]
+    },
+    {
+      "source_row": 6,
+      "cells": [
+        "Monthly loan instalments and payback period.",
+        "5.00",
+        "1.1716"
+      ]
+    },
+    {
+      "source_row": 12,
+      "cells": [
+        "Cost of each housing upgrade activity.",
+        "4.00",
+        "1.1329"
+      ]
+    },
+    {
+      "source_row": 16,
+      "cells": [
+        "Potential renewable energy generation by the house.",
+        "4.00",
+        "1.0503"
+      ]
+    },
+    {
+      "source_row": 10,
+      "cells": [
+        "The big picture of home upgrades.",
+        "4.00",
+        "1.0701"
+      ]
+    },
+    {
+      "source_row": 19,
+      "cells": [
+        "The total upfront cost of the housing upgrade.",
+        "4.00",
+        "1.3080"
+      ]
+    },
+    {
+      "source_row": 7,
+      "cells": [
+        "Overall upgrade project duration.",
+        "4.00",
+        "1.0463"
+      ]
+    },
+    {
+      "source_row": 5,
+      "cells": [
+        "Quality ratings of the suppliers, installers, designers and others.",
+        "4.00",
+        "0.9822"
+      ]
+    },
+    {
+      "source_row": 17,
+      "cells": [
+        "Nature of disruption.",
+        "4.00",
+        "1.0305"
+      ]
+    },
+    {
+      "source_row": 4,
+      "cells": [
+        "Comparison of future and current energy bill/use reductions.",
+        "5.00",
+        "0.9821"
+      ]
+    },
+    {
+      "source_row": 3,
+      "cells": [
+        "Warranty and guarantee information about upgrade measures.",
+        "5.00",
+        "1.0331"
+      ]
+    }
+  ]
+}

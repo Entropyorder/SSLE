@@ -1,0 +1,45 @@
+{
+  "column_indices": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "rows": [
+    {
+      "source_row": 1,
+      "cells": [
+        "Cronbach’s Alpha",
+        "0.932",
+        "0.917",
+        "0.931",
+        "0.919",
+        "0.925"
+      ]
+    },
+    {
+      "source_row": 2,
+      "cells": [
+        "Number of items",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5"
+      ]
+    },
+    {
+      "source_row": 0,
+      "cells": [
+        "",
+        "Q2 (Finance)",
+        "Q4 (Time)",
+        "Q6 (Performance)",
+        "Q8 (Options)",
+        "Q10 (Risk)"
+      ]
+    }
+  ]
+}

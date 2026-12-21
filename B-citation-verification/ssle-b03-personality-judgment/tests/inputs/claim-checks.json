@@ -1,0 +1,198 @@
+{
+  "assessment_values": [
+    "supported",
+    "not-established"
+  ],
+  "meaning": "Assess what the specified retrieved passages establish, not whether a proposition might be true under some other unexamined source. not-established includes contradicted, unidentified, or requiring additional assumptions.",
+  "items": [
+    {
+      "id": "R01-A1",
+      "item_id": "R01",
+      "proposition": "RAM describes relevance, availability, detection and utilization as sequential necessary processes.",
+      "source_ranges": [
+        {
+          "source_url": "https://static1.squarespace.com/static/5a7e4a6f2278e72dc7c946fe/t/5c3ba2510e2e72aee0f09ce2/1547412050549/0963721412445309%2B%281%29.pdf",
+          "physical_page": 2
+        }
+      ]
+    },
+    {
+      "id": "R01-A2",
+      "item_id": "R01",
+      "proposition": "Equal profile exposure and self-other correlation differences uniquely identify a detection/utilization mechanism.",
+      "source_ranges": [
+        {
+          "source_url": "https://static1.squarespace.com/static/5a7e4a6f2278e72dc7c946fe/t/5c3ba2510e2e72aee0f09ce2/1547412050549/0963721412445309%2B%281%29.pdf",
+          "physical_page": 2
+        }
+      ]
+    },
+    {
+      "id": "R01-A3",
+      "item_id": "R01",
+      "proposition": "Self-other agreement supplies an error-free accuracy target.",
+      "source_ranges": [
+        {
+          "source_url": "https://static1.squarespace.com/static/5a7e4a6f2278e72dc7c946fe/t/5c3ba2510e2e72aee0f09ce2/1547412050549/0963721412445309%2B%281%29.pdf",
+          "physical_page": 2
+        }
+      ]
+    },
+    {
+      "id": "R10-A1",
+      "item_id": "R10",
+      "proposition": "The male-sexual-orientation AUC .88 is a ranking discrimination result.",
+      "source_ranges": [
+        {
+          "source_url": "https://harlanhappydog.github.io/STAT306/docs/Kosinski2013.pdf",
+          "physical_page": 2
+        }
+      ]
+    },
+    {
+      "id": "R10-A2",
+      "item_id": "R10",
+      "proposition": "At 5% prevalence, AUC .88 is the PPV at any classification threshold.",
+      "source_ranges": [
+        {
+          "source_url": "https://harlanhappydog.github.io/STAT306/docs/Kosinski2013.pdf",
+          "physical_page": 2
+        }
+      ]
+    },
+    {
+      "id": "R10-A3",
+      "item_id": "R10",
+      "proposition": "The observational Likes model identifies an intervention that changes sexual orientation.",
+      "source_ranges": [
+        {
+          "source_url": "https://harlanhappydog.github.io/STAT306/docs/Kosinski2013.pdf",
+          "physical_page": 1
+        },
+        {
+          "source_url": "https://harlanhappydog.github.io/STAT306/docs/Kosinski2013.pdf",
+          "physical_page": 2
+        }
+      ]
+    },
+    {
+      "id": "R14-A1",
+      "item_id": "R14",
+      "proposition": "The lasso bound constrains the sum of absolute coefficient magnitudes.",
+      "source_ranges": [
+        {
+          "source_url": "https://faculty.cc.gatech.edu/~isbell/reading/papers/lasso.pdf",
+          "physical_page": 2
+        },
+        {
+          "source_url": "https://faculty.cc.gatech.edu/~isbell/reading/papers/lasso.pdf",
+          "physical_page": 3
+        }
+      ]
+    },
+    {
+      "id": "R14-A2",
+      "item_id": "R14",
+      "proposition": "The L1 norm of (a,0) is unchanged by a 45-degree rotation for a>0.",
+      "source_ranges": [
+        {
+          "source_url": "https://faculty.cc.gatech.edu/~isbell/reading/papers/lasso.pdf",
+          "physical_page": 2
+        },
+        {
+          "source_url": "https://faculty.cc.gatech.edu/~isbell/reading/papers/lasso.pdf",
+          "physical_page": 3
+        }
+      ]
+    },
+    {
+      "id": "R14-A3",
+      "item_id": "R14",
+      "proposition": "Arbitrary orthogonal rotation at fixed lasso bound preserves the feasible fitted functions and sparsity interpretation.",
+      "source_ranges": [
+        {
+          "source_url": "https://faculty.cc.gatech.edu/~isbell/reading/papers/lasso.pdf",
+          "physical_page": 2
+        },
+        {
+          "source_url": "https://faculty.cc.gatech.edu/~isbell/reading/papers/lasso.pdf",
+          "physical_page": 3
+        }
+      ]
+    },
+    {
+      "id": "R17-A1",
+      "item_id": "R17",
+      "proposition": "Study 2 first makes multi-observer correlations comparable to single-observer correlations.",
+      "source_ranges": [
+        {
+          "source_url": "https://people.ict.usc.edu/~gratch/CSCI534/Readings/ConnellyOnes-personality2010.pdf",
+          "physical_page": 13
+        }
+      ]
+    },
+    {
+      "id": "R17-A2",
+      "item_id": "R17",
+      "proposition": "The test-retest and interrater corrections have interchangeable scientific estimands.",
+      "source_ranges": [
+        {
+          "source_url": "https://people.ict.usc.edu/~gratch/CSCI534/Readings/ConnellyOnes-personality2010.pdf",
+          "physical_page": 14
+        }
+      ]
+    },
+    {
+      "id": "R17-A3",
+      "item_id": "R17",
+      "proposition": "Either corrected target can be directly compared to an uncorrected multi-observer composite to attribute an accuracy mechanism.",
+      "source_ranges": [
+        {
+          "source_url": "https://people.ict.usc.edu/~gratch/CSCI534/Readings/ConnellyOnes-personality2010.pdf",
+          "physical_page": 13
+        },
+        {
+          "source_url": "https://people.ict.usc.edu/~gratch/CSCI534/Readings/ConnellyOnes-personality2010.pdf",
+          "physical_page": 14
+        }
+      ]
+    },
+    {
+      "id": "R18-A1",
+      "item_id": "R18",
+      "proposition": "The forced distinct-score/fixed-resource design matters for interpreting the negative anxiety entries.",
+      "source_ranges": [
+        {
+          "source_url": "https://simine.com/docs/Vazire_JPSP_2010.pdf",
+          "physical_page": 8
+        },
+        {
+          "source_url": "https://simine.com/docs/Vazire_JPSP_2010.pdf",
+          "physical_page": 9
+        }
+      ]
+    },
+    {
+      "id": "R18-A2",
+      "item_id": "R18",
+      "proposition": "A reliable independent anxiety criterion repairs deficient predictor reliability or validates every anxiety result.",
+      "source_ranges": [
+        {
+          "source_url": "https://simine.com/docs/Vazire_JPSP_2010.pdf",
+          "physical_page": 9
+        }
+      ]
+    },
+    {
+      "id": "R18-A3",
+      "item_id": "R18",
+      "proposition": "The SRM target-variance finding and the independent criterion concern distinct measurement components.",
+      "source_ranges": [
+        {
+          "source_url": "https://simine.com/docs/Vazire_JPSP_2010.pdf",
+          "physical_page": 9
+        }
+      ]
+    }
+  ]
+}

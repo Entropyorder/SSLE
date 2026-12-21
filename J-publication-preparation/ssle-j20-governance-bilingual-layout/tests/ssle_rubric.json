@@ -1,0 +1,245 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-j20-governance-bilingual-layout",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "A10-3-C01",
+  "A10-3-C02",
+  "A10-3-C03",
+  "A10-3-C04",
+  "A10-3-C05",
+  "A10-3-C06",
+  "A10-3-C07",
+  "A10-3-C08",
+  "A10-3-C09",
+  "A10-3-C10",
+  "A10-3-C11",
+  "A10-3-C12",
+  "A10-3-C13",
+  "A10-3-C14",
+  "A10-3-C15",
+  "A10-3-C16",
+  "A10-3-C17",
+  "A10-3-C18",
+  "A10-3-C19",
+  "A10-3-C20",
+  "workflow-empty-output-boundary",
+  "workflow-repeat-normal",
+  "invalid-native-and-runlength",
+  "candidate-execution"
+ ],
+ "unscored_native_ids": {
+  "workflow-empty-output-boundary": "raw rebuild evidence for A10-3-C19",
+  "workflow-repeat-normal": "raw rebuild evidence for A10-3-C19/C15",
+  "invalid-native-and-runlength": "verifier self-test (parser/Writer/run-length fixtures rejected)",
+  "candidate-execution": "operational fallback emitted only when the scoring contract is unreadable (replaced by zero-point criteria otherwise)"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Chinese preface and complete English original both preserved",
+   "native_ids": [
+    "A10-3-C02"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "The complete English original must be preserved alongside the Chinese preface; dropping or replacing source paragraphs loses research text."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Scientific wording boundary: association not causation; English conclusions unchanged",
+   "native_ids": [
+    "A10-3-C08"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Translating association as causation or altering English conclusions/intervals changes the scientific claims."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Table values, precision and native grid unchanged",
+   "native_ids": [
+    "A10-3-C09"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Table values, precision and native structure must be unchanged by the bilingual insertion."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Only signed-off Chinese version used",
+   "native_ids": [
+    "A10-3-C01"
+   ],
+   "rationale": "Mixing unapproved pending (causal) wording is a substantive content error, scored strongly but cumulative."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Real bilingual fonts without fallback/tofu",
+   "native_ids": [
+    "A10-3-C03"
+   ],
+   "rationale": "Real CJK font use."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Linked table-group layout constraints",
+   "native_ids": [
+    "A10-3-C04"
+   ],
+   "rationale": "Linked-table layout constraints."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Optimal full-layout objective",
+   "native_ids": [
+    "A10-3-C05"
+   ],
+   "rationale": "Full layout objective optimality."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Language sections and header isolation",
+   "native_ids": [
+    "A10-3-C06"
+   ],
+   "rationale": "Language sectioning and header isolation."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Chinese text declared as editorial guide, not author abstract",
+   "native_ids": [
+    "A10-3-C07"
+   ],
+   "rationale": "Authorship/identity calibration of the Chinese text."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Math and figure fidelity",
+   "native_ids": [
+    "A10-3-C10"
+   ],
+   "rationale": "Math and figure identity are research content."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Mixed-script line breaking readable",
+   "native_ids": [
+    "A10-3-C11"
+   ],
+   "rationale": "Mixed-script readability."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Body styles applied",
+   "native_ids": [
+    "A10-3-C12"
+   ],
+   "rationale": "Styling."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Layout budget actually realised",
+   "native_ids": [
+    "A10-3-C13"
+   ],
+   "rationale": "Layout realisation."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Page-number sections and continuity",
+   "native_ids": [
+    "A10-3-C14"
+   ],
+   "rationale": "Pagination."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Amendment keeps chosen version and English text stable",
+   "native_ids": [
+    "A10-3-C15"
+   ],
+   "rationale": "Stability under amendment."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Physical readability",
+   "native_ids": [
+    "A10-3-C16"
+   ],
+   "rationale": "Physical readability."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Version decision log",
+   "native_ids": [
+    "A10-3-C17"
+   ],
+   "rationale": "Decision log."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "PDF searchable and from current Word file",
+   "native_ids": [
+    "A10-3-C18"
+   ],
+   "rationale": "PDF provenance."
+  },
+  {
+   "id": "R19",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Offline rebuild from empty directory",
+   "native_ids": [
+    "A10-3-C19"
+   ],
+   "rationale": "Offline rebuild; important but not the central obligation of a bilingual-layout task."
+  },
+  {
+   "id": "R20",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Identity manifest consistent with run logs",
+   "native_ids": [
+    "A10-3-C20"
+   ],
+   "rationale": "Identity manifest / receipt."
+  }
+ ],
+ "review_notes": [
+  "A10-3-C02 and A10-3-C08 both require the full English paragraph sequence to be identical, so one English-text defect trips two hard-fail gates (equivalent outcome, but redundant)."
+ ]
+}

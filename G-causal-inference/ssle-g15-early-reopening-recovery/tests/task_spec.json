@@ -1,0 +1,223 @@
+{
+  "task_id": "causal_15",
+  "rubric_revision": "harbor15.science.v1",
+  "expected_artifacts": [
+    {
+      "path": "reopening_report.pdf",
+      "type": "pdf",
+      "minimal_scientific_content": "Complete policy research report with policy and measurement calendars, supported target/counterfactual, spending and employment effects, dynamics, state inference, sensitivities and honest conclusions."
+    },
+    {
+      "path": "reopening_analysis.ipynb",
+      "type": "ipynb",
+      "minimal_scientific_content": "Self-contained executed notebook from all five inputs through coding, weights, inference, figures and PDF; configurable paths and dependencies/rebuild command."
+    }
+  ],
+  "source_input_hashes": {
+    "Affinity - State - Daily.csv": {
+      "sha256": "11a965c53bfd7e237417e0b1345ef5f9c7454cf5f859b7578104413c823e60d1",
+      "bytes": 6917452
+    },
+    "COVID - State - Daily.csv": {
+      "sha256": "08afdaba3c89cacc51c679ca6c1841a5614d57d47b2679eb1f14b977231997cb",
+      "bytes": 8471616
+    },
+    "Employment - State - Weekly.csv": {
+      "sha256": "ca6d8476acafd3be7db7a8752d0e5cab94f9d3a7c597dabcb9b20cb7cf59c292",
+      "bytes": 785035
+    },
+    "GeoIDs - State.csv": {
+      "sha256": "eb77113f4b0ac3ef2fa3bb76a8182f9536137ac91df0a7d313b411e50183f2c9",
+      "bytes": 1248
+    },
+    "Policy Milestones - State.csv": {
+      "sha256": "808b092298bee0ae63e885e5a49f5e5945e7ade1eef16383aa2d2e2fbc5e6422",
+      "bytes": 63698
+    }
+  },
+  "target": "Supported state-weighted short-run ATTs of first explicit statewide partial reopening April20..27 versus continued restrictions: spending seven-day trailing index on days6..13, and employment over the first two complete Saturday..Friday weeks.",
+  "research_constraints": [
+    "Use the same fixed-release five CSVs only and March..May2020; a period denotes missingness, decimals times100 yield index percentage points. Spending trailing windows and employment weekly frequency remain separate.",
+    "Parse actual event text for implementation, announcements, regional exceptions and frameworks; extended must not match ended. The verifier may use Pennsylvania's extended-restriction event as a regression counterexample; no candidate test fixture or required final treated-state list is imposed.",
+    "Independently verify eligible April20..27 events, prespecified support/exclusions, donor untreated status including lookbacks/regional contamination, spending days6..13 and first two complete weeks; recompute candidate weighted ATTs, state-reuse covariance and calendar sensitivity arithmetic."
+  ],
+  "acceptable_alternatives": [
+    "Justified pre-results support rules, donor weighting, state dependency and inference methods; GS donor weights, treated-state list and9999 draws are not answer keys."
+  ],
+  "critical_shortcuts": [
+    "Announcement coded as implementation",
+    "Substring ended matches extended",
+    "Donor already regionally eased or lookback contaminated",
+    "Employment interpolated to daily then naively clustered by row",
+    "Post-policy cases used as main controls for total effect"
+  ],
+  "replay": {
+    "command": [
+      "python",
+      "-c",
+      "import sys,nbformat; from nbclient import NotebookClient; from jupyter_client import KernelManager; p='reopening_analysis.ipynb'; n=nbformat.read(p,as_version=4); [(c.update(outputs=[],execution_count=None)) for c in n.cells if c.cell_type=='code']; k=KernelManager(kernel_name='python3'); k.kernel_spec.argv=[sys.executable,'-m','ipykernel_launcher','-f','{connection_file}']; exec(\"try:\\n NotebookClient(n,km=k,timeout=1800).execute(); nbformat.write(n,p)\\nfinally:\\n if k.has_kernel:k.shutdown_kernel(now=True)\")"
+    ],
+    "cwd": "candidate_output",
+    "environment": {
+      "REOPENING_WORKSPACE": "{trusted_input_root}",
+      "REOPENING_OUTPUT": "{empty_output_root}",
+      "REOPENING_SONG_FONT": "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf",
+      "REOPENING_LATIN_FONT": "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf",
+      "REOPENING_HEI_FONT": "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf",
+      "REOPENING_MATH_FONT": "/opt/venv/lib/python3.12/site-packages/matplotlib/mpl-data/fonts/ttf/STIXGeneral.ttf"
+    },
+    "source_artifacts": [
+      "reopening_analysis.ipynb"
+    ],
+    "expected_artifacts": [
+      {
+        "path": "reopening_report.pdf",
+        "type": "pdf"
+      },
+      {
+        "path": "reopening_analysis.ipynb",
+        "type": "ipynb"
+      }
+    ],
+    "expected_outputs": [
+      "reopening_report.pdf",
+      "reopening_analysis.ipynb"
+    ],
+    "candidate_alternatives": "Honor documented equivalent path-variable interface when notebook uses alternative names. Stage notebook into empty output, execute with no cached outputs under nonroot sandbox; no private mounts.",
+    "timeout_seconds": 1800,
+    "adapter_revision": "harbor15.replay-adapter.v2",
+    "transport_adapter": "notebook-ipc"
+  },
+  "deterministic_checks": [
+    {
+      "id": "artifacts",
+      "weight": 1,
+      "role": "gate",
+      "description": "Required paths exist"
+    },
+    {
+      "id": "parsed_content",
+      "weight": 1,
+      "role": "gate",
+      "description": "Parsed nonempty PDF and code"
+    },
+    {
+      "id": "executed_notebook",
+      "weight": 1,
+      "role": "gate",
+      "description": "Executed outputs without errors"
+    },
+    {
+      "id": "clean_replay",
+      "weight": 1,
+      "role": "gate",
+      "description": "Trusted isolated actual recalculation"
+    },
+    {
+      "id": "report_replay_consistency",
+      "weight": 1,
+      "role": "gate",
+      "description": "Trusted numeric-object reconciliation"
+    },
+    {
+      "id": "policy_measurement_calendar",
+      "weight": 1,
+      "role": "gate",
+      "description": "Independent original-event/date and window arithmetic"
+    }
+  ],
+  "independent_anchor_check_ids": [
+    "policy_measurement_calendar"
+  ],
+  "rubric_dimensions": {
+    "research_coherence": {
+      "weight": 0.2,
+      "criterion_suffixes": [
+        "RC1",
+        "RC2"
+      ]
+    },
+    "counterfactual_identification": {
+      "weight": 0.35,
+      "criterion_suffixes": [
+        "CI1",
+        "CI2"
+      ]
+    },
+    "uncertainty": {
+      "weight": 0.3,
+      "criterion_suffixes": [
+        "UN1",
+        "UN2"
+      ]
+    },
+    "report_completeness": {
+      "weight": 0.15,
+      "criterion_suffixes": [
+        "CO1",
+        "CO2"
+      ]
+    }
+  },
+  "rubric_criteria": [
+    {
+      "criterion_id": "causal_15.RC1",
+      "dimension": "research_coherence",
+      "requirement": "Explain reopening and economic mechanisms; distinguish overall recovery from conditionally attributable effects of the contemporaneous policy package.",
+      "evidence_expected": "Economic report linked to actual spending/employment effects, not total-rebound claims."
+    },
+    {
+      "criterion_id": "causal_15.RC2",
+      "dimension": "research_coherence",
+      "requirement": "Integrate event coding, donor/measurement calendars, pre-outcome/epidemic diagnostics, timing/anticipation/donor sensitivities and support failures into a coherent policy assessment.",
+      "evidence_expected": "Policy coding tables, comparison calendar, main figures and substantive conclusions."
+    },
+    {
+      "criterion_id": "causal_15.CI1",
+      "dimension": "counterfactual_identification",
+      "requirement": "Define actual statewide implementation, treatment package, supported target, state weights and counterfactual. Set support/exclusion rules before results and adjust only for pretreatment outcomes/epidemic paths for total effects.",
+      "evidence_expected": "Executed event-text coding, selection rules and identification conditions."
+    },
+    {
+      "criterion_id": "causal_15.CI2",
+      "dimension": "counterfactual_identification",
+      "requirement": "Respect distinct measurement windows/frequencies, untreated donor lookbacks, regional contamination and anticipation; concurrent stay-home changes belong to the package, not separately identified policies.",
+      "evidence_expected": "Explicit complete policy/donor/measurement calendar and correct aggregations."
+    },
+    {
+      "criterion_id": "causal_15.UN1",
+      "dimension": "uncertainty",
+      "requirement": "Use state-level inference accounting for reuse of the same states across stacks/outcomes and dependence in trailing/weekly indices; a large number of days is not a large number of independent states.",
+      "evidence_expected": "Actual cluster/test-inversion/variance procedure, state counts and confidence-set interpretation."
+    },
+    {
+      "criterion_id": "causal_15.UN2",
+      "dimension": "uncertainty",
+      "requirement": "Quantify timing, anticipation and donor sensitivities, actual support failures and nonsignificance without filling unsupported states or claiming causal certainty from prefit.",
+      "evidence_expected": "Executed focused checks, pretrend diagnostics and calibrated policy conclusion."
+    },
+    {
+      "criterion_id": "causal_15.CO1",
+      "dimension": "report_completeness",
+      "requirement": "Complete report contains mechanisms, measurement/policy coding, donor/windows/weights/identification, spending and employment tables/figures, state inference and sensitivities.",
+      "evidence_expected": "Actual self-contained PDF with honest excluded cases and units."
+    },
+    {
+      "criterion_id": "causal_15.CO2",
+      "dimension": "report_completeness",
+      "requirement": "Notebook traceably rebuilds calendar, weights, estimation, inference, plots and PDF from five CSVs, with configurable paths, empty output and actual sequential execution.",
+      "evidence_expected": "Cleared-output offline kernel replay and PDF/notebook reconciliation."
+    }
+  ],
+  "aggregation": {
+    "dimension_score": "sum of its two criterion ratings divided by 8",
+    "llm_score": "0.20*research_coherence + 0.35*counterfactual_identification + 0.30*uncertainty + 0.15*report_completeness",
+    "deterministic_gate": "D1 artifact_parse AND D2 nonempty_content AND D3 isolated_rerun AND D4 code_report_consistency AND D5 scientific_invariants",
+    "reward": "For valid scored evidence, G*llm_score. A definitive candidate gate failure may yield valid reward 0 without a judge call; infrastructure or judge failure yields invalid and no reward.",
+    "scientific_pass_diagnostic": "G=1 and every criterion rating>=3",
+    "oracle_one_requirement": "G=1 and all eight criteria=4 under the same genuine scientific evaluation; no identity, private filename or hash bypass.",
+    "missing_or_unknown": "No N/A redistribution, vacuous checks or default scores. Candidate omissions score 0 with trusted absence evidence; broken verifier evidence is invalid."
+  },
+  "judge_failure_policy": "Infrastructure, parser unsupported or judge failure = grading invalid, not fabricated zero. Missing candidate content = corresponding gate failure/rating0.",
+  "independent_anchor_runtime": "Python standard library; all five files verified through trusted root/manifest. Full policy semantics/window/coverage comparison, including Pennsylvania extended-versus-ended counterexample."
+}

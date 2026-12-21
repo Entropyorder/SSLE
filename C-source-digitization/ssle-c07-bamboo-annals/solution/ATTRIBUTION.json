@@ -1,0 +1,184 @@
+{
+  "materials": [
+    {
+      "file": "page-004.png",
+      "sha256": "b1abd54a93f5ff1627df1fa20aed0d053ceaf4cb0599f2aaedd489bf9a1f2418",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu",
+      "license_evidence": "Commons exact-file metadata marks Public domain; extmetadata and immutable source identity stored in this evidence packet. Selected page raster is converted from downloaded JPEG to PNG without changing decoded RGB pixels. Original full file was not downloaded due HTTP429; original SHA1 is metadata only, not a local original-file verification.",
+      "derived_from": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Sibu_Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu/page4-1920px-Sibu_Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_file": "Sibu Congkan0086-沈約-竹書紀年-1-1.djvu",
+        "source_page": 4,
+        "source_sha1_metadata": "fcc9d66715da558f2816f2ce5380208b34cc3aad",
+        "retrieved_at": 1794893141.8017879,
+        "bytes": 947909,
+        "sha256": "0b504f2359a9cf4095ffa05fba2c4cfd3a8721628a4dbb9298deba6250cd56a2",
+        "type": "Commons generated page raster, not original file download"
+      }
+    },
+    {
+      "file": "page-005.png",
+      "sha256": "ef57bf4a93796a0272ad86888a8dfd4c89b57396efaf0a0d26d852f263fdfba4",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu",
+      "license_evidence": "Commons exact-file metadata marks Public domain; extmetadata and immutable source identity stored in this evidence packet. Selected page raster is converted from downloaded JPEG to PNG without changing decoded RGB pixels. Original full file was not downloaded due HTTP429; original SHA1 is metadata only, not a local original-file verification.",
+      "derived_from": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Sibu_Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu/page5-1920px-Sibu_Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_file": "Sibu Congkan0086-沈約-竹書紀年-1-1.djvu",
+        "source_page": 5,
+        "source_sha1_metadata": "fcc9d66715da558f2816f2ce5380208b34cc3aad",
+        "retrieved_at": 1794893143.3011498,
+        "bytes": 946003,
+        "sha256": "f9980e8240eb877288a17ecfd2b3f6b4a07faf466cdf33dc96781b31d39e9248",
+        "type": "Commons generated page raster, not original file download"
+      }
+    }
+  ],
+  "source_file": "Sibu Congkan0086-沈約-竹書紀年-1-1.djvu",
+  "source_metadata": {
+    "size": 5790698,
+    "width": 2648,
+    "height": 4678,
+    "pagecount": 146,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Sibu_Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu",
+    "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/58559157",
+    "sha1": "fcc9d66715da558f2816f2ce5380208b34cc3aad",
+    "extmetadata": {
+      "DateTime": {
+        "value": "2017-05-07 01:50:26",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Sibu Congkan0086-沈約-竹書紀年-1-1",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "PD-old-100-expired|PD-scan (PD-old-100-expired)|CC-PD-Mark|四部叢刊初編|Books DjVu files|四部叢刊史部|Bamboo Annals",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "​梁 沈約 注 景上海涵芬樓藏明天一閣刊本",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2017-05-01",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "Sibu Congkan",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Shen_Yue\" class=\"extiw\" title=\"w:en:Shen Yue\"><span title=\"Chinese poet, statesman, and historian (441–513)\">Shen Yue</span></a></bdi>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Public domain",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Copyrighted": {
+        "value": "False",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "pd",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    }
+  },
+  "source_api_receipt": {
+    "url": "https://commons.wikimedia.org/w/api.php?format=json&formatversion=2&action=query&titles=File%3ACADAL01060126+%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu%7CFile%3ASibu+Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu%7CFile%3A%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf%7CFile%3AWUL-bunko08+d0414+%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf%7CFile%3AKoseinikki+%28%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98%29.pdf&prop=imageinfo&iiprop=url%7Csize%7Csha1%7Cextmetadata",
+    "resolved_url": "https://commons.wikimedia.org/w/api.php?format=json&formatversion=2&action=query&titles=File%3ACADAL01060126+%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu%7CFile%3ASibu+Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu%7CFile%3A%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf%7CFile%3AWUL-bunko08+d0414+%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf%7CFile%3AKoseinikki+%28%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98%29.pdf&prop=imageinfo&iiprop=url%7Csize%7Csha1%7Cextmetadata",
+    "retrieved_at": 1794892150.178724,
+    "bytes": 11158,
+    "sha256": "21876e30faa709310a229e73d73d4540942391f19f829f1673f2926882e95407",
+    "content_type": "application/json; charset=utf-8"
+  },
+  "reference_license": {
+    "batchcomplete": true,
+    "query": {
+      "rightsinfo": {
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.zh",
+        "text": "Creative Commons Attribution-Share Alike 4.0"
+      }
+    }
+  },
+  "reference_revisions": [
+    {
+      "title": "Page:Sibu Congkan0086-沈約-竹書紀年-1-1.djvu/4",
+      "revid": 1513799,
+      "timestamp": "2018-11-16T02:28:01Z",
+      "quality": 3,
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1513799",
+      "raw_revision": {
+        "revid": 1513799,
+        "parentid": 1144411,
+        "timestamp": "2018-11-16T02:28:01Z",
+        "slots": {
+          "main": {
+            "contentmodel": "proofread-page",
+            "contentformat": "text/x-wiki",
+            "content": "<noinclude><pagequality level=\"3\" user=\"S M Lee\" />{{Vtext2Start}}</noinclude>\n\n竹書紀年卷上\n\n　　　　　　　　　　　　　梁沈約附註\n\n　　　　　　　　　　　　　明-{范}-欽訂\n\n黃帝軒轅氏\n\n　毋曰附寳見大電繞北斗樞星光照郊野感\n\n　而孕二十五月而生帝於壽丘弱而能言龍\n\n　顏有聖德劾百神朝而使之應龍攻蚩尤戰\n\n　虎豹熊羆四獸之力以女魃止淫雨天下旣\n\n　定聖德光被羣瑞畢臻有屈軼之草生於庭<noinclude>{{SKQS footer}}</noinclude>"
+          }
+        }
+      }
+    },
+    {
+      "title": "Page:Sibu Congkan0086-沈約-竹書紀年-1-1.djvu/5",
+      "revid": 1513800,
+      "timestamp": "2018-11-16T02:32:58Z",
+      "quality": 3,
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=1513800",
+      "raw_revision": {
+        "revid": 1513800,
+        "parentid": 1144412,
+        "timestamp": "2018-11-16T02:32:58Z",
+        "slots": {
+          "main": {
+            "contentmodel": "proofread-page",
+            "contentformat": "text/x-wiki",
+            "content": "<noinclude><pagequality level=\"3\" user=\"S M Lee\" />{{Vtext2Start}}</noinclude>\n\n　佞人入朝則草指之是以佞人不敢進\n\n元年帝卽位居有熊○初制冕服\n\n二十年景雲見以雲紀官\n\n　有景雲之瑞赤方氣與靑方氣相連赤方中\n\n　有兩星靑方中有一星凡三星皆黃色以天\n\n　淸明時見於攝提名曰景星帝黃服齋-{于}-中\n\n　宮坐-{于}-玄扈洛水之上有鳳凰集不食生蟲\n\n　不履生草或止帝之東園或巢於阿閣或鳴\n\n　於庭其雄自歌其雌自舞麒麟在囿神鳥來<noinclude>{{SKQS footer}}</noinclude>"
+          }
+        }
+      }
+    }
+  ],
+  "attribution": "Wikisource page contributors, full revisions and editor metadata retained; CC BY-SA terms per stored rightsinfo",
+  "changes": [
+    {
+      "change": "移除非正文wiki模板和链接，保留实际可见文字；标题归类为主代理根据同版图像的结构标注。"
+    }
+  ],
+  "expert_certified": false,
+  "material_group": "bamboo-same-edition",
+  "image_receipts": "Actual selected page rasters and local hashes are verified; full source SHA1 is Commons metadata only."
+}

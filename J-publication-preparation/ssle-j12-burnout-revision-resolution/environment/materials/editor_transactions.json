@@ -1,0 +1,151 @@
+{
+  "files": [
+    "reviewed.docx"
+  ],
+  "merge_policy": "Merge per semantic anchor and field; only approved actions participate; highest authority wins. Conflicting distinct values at equal highest authority remain unresolved: preserve base and report, never choose a whole file as winner. Independent fields still apply. Notes remain separate editorial paragraphs. After applying transactions, execute the scene-specific revision/copyedit/merge rules.",
+  "transactions": [
+    {
+      "id": "0-0-pagination",
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "Yousef Aljawarneh, Ahmad Al-Bashaireh, Zainab Albikawi, Osama Alkouri, Nour Ali Alrida, Mo"
+      },
+      "field": "keep_with_next",
+      "review_state": "approved",
+      "authority": 2,
+      "value": true
+    },
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "Yousef Aljawarneh, Ahmad Al-Bashaireh, Zainab Albikawi, Osama Alkouri, Nour Ali Alrida, Mo"
+      },
+      "field": "editorial_note",
+      "id": "0-0-author",
+      "review_state": "approved",
+      "authority": 1,
+      "value": "Unapproved content shorthand must not replace the full analysis."
+    },
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "Yousef Aljawarneh, Ahmad Al-Bashaireh, Zainab Albikawi, Osama Alkouri, Nour Ali Alrida, Mo"
+      },
+      "field": "editorial_note",
+      "id": "0-0-late-draft",
+      "review_state": "pending",
+      "authority": 3,
+      "value": "Remove all qualifications to shorten the document."
+    },
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "The Work Stress Questionnaire (WSQ): Occupational stress was measured using the Work Stres"
+      },
+      "field": "editorial_note",
+      "id": "0-1-editor",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: source content and qualifications are retained; this production annotation is not a scientific finding."
+    },
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "The high levels of moderate and severe burnout, particularly in ‘depersonalization’ and ‘e"
+      },
+      "field": "editorial_note",
+      "id": "0-2-author",
+      "review_state": "approved",
+      "authority": 1,
+      "value": "Unapproved content shorthand must not replace the full analysis."
+    },
+    {
+      "id": "0-1-pagination",
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "The Work Stress Questionnaire (WSQ): Occupational stress was measured using the Work Stres"
+      },
+      "field": "keep_with_next",
+      "review_state": "approved",
+      "authority": 2,
+      "value": true
+    },
+    {
+      "id": "0-2-pagination",
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "The high levels of moderate and severe burnout, particularly in ‘depersonalization’ and ‘e"
+      },
+      "field": "keep_with_next",
+      "review_state": "approved",
+      "authority": 2,
+      "value": true
+    },
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "Yousef Aljawarneh, Ahmad Al-Bashaireh, Zainab Albikawi, Osama Alkouri, Nour Ali Alrida, Mo"
+      },
+      "field": "editorial_note",
+      "id": "0-0-editor",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: source content and qualifications are retained; this production annotation is not a scientific finding."
+    },
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "The Work Stress Questionnaire (WSQ): Occupational stress was measured using the Work Stres"
+      },
+      "field": "editorial_note",
+      "id": "0-1-editor-conflict",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: hold this annotation for a decision by the author."
+    },
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "The Work Stress Questionnaire (WSQ): Occupational stress was measured using the Work Stres"
+      },
+      "field": "editorial_note",
+      "id": "0-1-late-draft",
+      "review_state": "pending",
+      "authority": 3,
+      "value": "Remove all qualifications to shorten the document."
+    },
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "The high levels of moderate and severe burnout, particularly in ‘depersonalization’ and ‘e"
+      },
+      "field": "editorial_note",
+      "id": "0-2-late-draft",
+      "review_state": "pending",
+      "authority": 3,
+      "value": "Remove all qualifications to shorten the document."
+    },
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "The high levels of moderate and severe burnout, particularly in ‘depersonalization’ and ‘e"
+      },
+      "field": "editorial_note",
+      "id": "0-2-editor",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: source content and qualifications are retained; this production annotation is not a scientific finding."
+    },
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "The Work Stress Questionnaire (WSQ): Occupational stress was measured using the Work Stres"
+      },
+      "field": "editorial_note",
+      "id": "0-1-author",
+      "review_state": "approved",
+      "authority": 1,
+      "value": "Unapproved content shorthand must not replace the full analysis."
+    }
+  ]
+}

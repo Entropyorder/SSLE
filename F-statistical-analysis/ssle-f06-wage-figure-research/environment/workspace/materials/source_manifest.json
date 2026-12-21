@@ -1,0 +1,23 @@
+{
+  "csv_pdc.zip": {
+    "url": "https://www2.census.gov/programs-surveys/acs/data/pums/2024/1-Year/csv_pdc.zip",
+    "bytes": 1267545,
+    "sha256": "8e7e51aae5f3ddb7b63aae56eaadcfcdfb3fe2b15bcbdc0f1b8c78a6a76b8631"
+  },
+  "PUMS_Data_Dictionary_2024.txt": {
+    "url": "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/data_dict/PUMS_Data_Dictionary_2024.txt",
+    "bytes": 306867,
+    "sha256": "9a98282277aa7f2dafb12b0bdf38b258689d3a1a9c2abbd9b5e2c1ddde6f7b32"
+  },
+  "2024AccuracyPUMS.pdf": {
+    "url": "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/accuracy/2024AccuracyPUMS.pdf",
+    "bytes": 382948,
+    "sha256": "bbf08e33f99272f1d014b4d0e5cd9ac8c5258bf172aacd2eeb5f1008f377ce26"
+  },
+  "psam_p11.csv": {
+    "url": "https://www2.census.gov/programs-surveys/acs/data/pums/2024/1-Year/csv_pdc.zip",
+    "member": "psam_p11.csv",
+    "bytes": 4670143,
+    "sha256": "50d60ef14b248da2bc1cc9a9df3be4aa51a0b385fcec7c6a962e76d26f1c0788"
+  }
+}

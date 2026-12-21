@@ -1,0 +1,414 @@
+{
+  "coefficients.csv": {
+    "columns": [
+      "model",
+      "term",
+      "estimate",
+      "se",
+      "t"
+    ],
+    "identifiers": {
+      "model": [
+        "full_unweighted",
+        "full_weighted",
+        "imp1_unweighted",
+        "imp1_weighted",
+        "imp2_unweighted",
+        "imp2_weighted",
+        "imp3_unweighted",
+        "imp3_weighted",
+        "imp4_unweighted",
+        "imp4_weighted",
+        "imp5_unweighted",
+        "imp5_weighted",
+        "small_unweighted",
+        "small_weighted"
+      ],
+      "term": [
+        "(Intercept)",
+        "agea",
+        "distrust_soc",
+        "educ",
+        "female",
+        "gdppc",
+        "happy_rev",
+        "hhinc_std",
+        "hincfel",
+        "imm_concern",
+        "lrscale",
+        "lt_imm_cntry",
+        "sclmeet_rev",
+        "socexp",
+        "stfeco_rev",
+        "stfedu_rev",
+        "stfhlth_rev",
+        "stflife_rev",
+        "unemp",
+        "vote_frparty1",
+        "vote_gov1",
+        "vote_share_fr",
+        "wgi"
+      ]
+    }
+  },
+  "completion_integrity.csv": {
+    "columns": [
+      "imputation",
+      "variable",
+      "mismatches",
+      "observed_changes",
+      "filled",
+      "unresolved",
+      "class",
+      "levels"
+    ]
+  },
+  "contrasts.csv": {
+    "columns": [
+      "comparison",
+      "term",
+      "difference"
+    ],
+    "identifiers": {
+      "term": [
+        "(Intercept)",
+        "agea",
+        "distrust_soc",
+        "educ",
+        "female",
+        "gdppc",
+        "happy_rev",
+        "hhinc_std",
+        "hincfel",
+        "imm_concern",
+        "lrscale",
+        "lt_imm_cntry",
+        "sclmeet_rev",
+        "socexp",
+        "stfeco_rev",
+        "stfedu_rev",
+        "stfhlth_rev",
+        "stflife_rev",
+        "unemp",
+        "vote_frparty1",
+        "vote_gov1",
+        "vote_share_fr",
+        "wgi"
+      ]
+    }
+  },
+  "country_samples.csv": {
+    "columns": [
+      "model",
+      "stage",
+      "country",
+      "n",
+      "weight_n",
+      "weight_sum",
+      "weight_min",
+      "weight_max"
+    ],
+    "identifiers": {
+      "model": [
+        "full_unweighted",
+        "full_weighted",
+        "imp1_unweighted",
+        "imp1_weighted",
+        "imp2_unweighted",
+        "imp2_weighted",
+        "imp3_unweighted",
+        "imp3_weighted",
+        "imp4_unweighted",
+        "imp4_weighted",
+        "imp5_unweighted",
+        "imp5_weighted",
+        "small_unweighted",
+        "small_weighted"
+      ],
+      "stage": [
+        "after",
+        "before"
+      ]
+    }
+  },
+  "covariances.csv": {
+    "columns": [
+      "term",
+      "term2",
+      "value",
+      "model",
+      "kind"
+    ],
+    "identifiers": {
+      "model": [
+        "full_unweighted",
+        "full_weighted",
+        "imp1_unweighted",
+        "imp1_weighted",
+        "imp2_unweighted",
+        "imp2_weighted",
+        "imp3_unweighted",
+        "imp3_weighted",
+        "imp4_unweighted",
+        "imp4_weighted",
+        "imp5_unweighted",
+        "imp5_weighted",
+        "small_unweighted",
+        "small_weighted"
+      ],
+      "kind": [
+        "block_reconstruction",
+        "fit"
+      ],
+      "term": [
+        "(Intercept)",
+        "agea",
+        "distrust_soc",
+        "educ",
+        "female",
+        "gdppc",
+        "happy_rev",
+        "hhinc_std",
+        "hincfel",
+        "imm_concern",
+        "lrscale",
+        "lt_imm_cntry",
+        "sclmeet_rev",
+        "socexp",
+        "stfeco_rev",
+        "stfedu_rev",
+        "stfhlth_rev",
+        "stflife_rev",
+        "unemp",
+        "vote_frparty1",
+        "vote_gov1",
+        "vote_share_fr",
+        "wgi"
+      ]
+    }
+  },
+  "fits.csv": {
+    "columns": [
+      "model",
+      "n",
+      "countries",
+      "sigma2",
+      "tau2",
+      "reml",
+      "dfcom",
+      "singular",
+      "convergence",
+      "gradient_max"
+    ],
+    "identifiers": {
+      "model": [
+        "full_unweighted",
+        "full_weighted",
+        "imp1_unweighted",
+        "imp1_weighted",
+        "imp2_unweighted",
+        "imp2_weighted",
+        "imp3_unweighted",
+        "imp3_weighted",
+        "imp4_unweighted",
+        "imp4_weighted",
+        "imp5_unweighted",
+        "imp5_weighted",
+        "small_unweighted",
+        "small_weighted"
+      ]
+    }
+  },
+  "likelihood.csv": {
+    "columns": [
+      "model",
+      "logdetV",
+      "logdetXtViX",
+      "quadratic",
+      "constant",
+      "reconstructed_REML",
+      "fit_REML",
+      "criterion_error",
+      "max_beta_error",
+      "max_cov_error",
+      "tau_zero"
+    ],
+    "identifiers": {
+      "model": [
+        "full_unweighted",
+        "full_weighted",
+        "imp1_unweighted",
+        "imp1_weighted",
+        "imp2_unweighted",
+        "imp2_weighted",
+        "imp3_unweighted",
+        "imp3_weighted",
+        "imp4_unweighted",
+        "imp4_weighted",
+        "imp5_unweighted",
+        "imp5_weighted",
+        "small_unweighted",
+        "small_weighted"
+      ]
+    }
+  },
+  "lineage.csv": {
+    "columns": [
+      "dataset",
+      "row",
+      "key",
+      "matches",
+      "reference_row",
+      "duplicate_source"
+    ]
+  },
+  "missingness.csv": {
+    "columns": [
+      "model",
+      "variable",
+      "missing"
+    ],
+    "identifiers": {
+      "model": [
+        "full_unweighted",
+        "full_weighted",
+        "imp1_unweighted",
+        "imp1_weighted",
+        "imp2_unweighted",
+        "imp2_weighted",
+        "imp3_unweighted",
+        "imp3_weighted",
+        "imp4_unweighted",
+        "imp4_weighted",
+        "imp5_unweighted",
+        "imp5_weighted",
+        "small_unweighted",
+        "small_weighted"
+      ]
+    }
+  },
+  "pool_covariances.csv": {
+    "columns": [
+      "term",
+      "term2",
+      "value",
+      "model",
+      "kind"
+    ],
+    "identifiers": {
+      "model": [
+        "unweighted",
+        "weighted"
+      ],
+      "kind": [
+        "B",
+        "T",
+        "U"
+      ],
+      "term": [
+        "(Intercept)",
+        "agea",
+        "distrust_soc",
+        "educ",
+        "female",
+        "gdppc",
+        "happy_rev",
+        "hhinc_std",
+        "hincfel",
+        "imm_concern",
+        "lrscale",
+        "lt_imm_cntry",
+        "sclmeet_rev",
+        "socexp",
+        "stfeco_rev",
+        "stfedu_rev",
+        "stfhlth_rev",
+        "stflife_rev",
+        "unemp",
+        "vote_frparty1",
+        "vote_gov1",
+        "vote_share_fr",
+        "wgi"
+      ]
+    }
+  },
+  "pooled.csv": {
+    "columns": [
+      "model",
+      "convention",
+      "term",
+      "estimate",
+      "se",
+      "riv",
+      "lambda",
+      "fmi",
+      "df",
+      "df_status",
+      "dfcom",
+      "p",
+      "lower",
+      "upper"
+    ],
+    "identifiers": {
+      "model": [
+        "unweighted",
+        "weighted"
+      ],
+      "convention": [
+        "finite",
+        "large"
+      ],
+      "term": [
+        "(Intercept)",
+        "agea",
+        "distrust_soc",
+        "educ",
+        "female",
+        "gdppc",
+        "happy_rev",
+        "hhinc_std",
+        "hincfel",
+        "imm_concern",
+        "lrscale",
+        "lt_imm_cntry",
+        "sclmeet_rev",
+        "socexp",
+        "stfeco_rev",
+        "stfedu_rev",
+        "stfhlth_rev",
+        "stflife_rev",
+        "unemp",
+        "vote_frparty1",
+        "vote_gov1",
+        "vote_share_fr",
+        "wgi"
+      ]
+    }
+  },
+  "selection.csv": {
+    "columns": [
+      "model",
+      "row",
+      "selected",
+      "key"
+    ],
+    "identifiers": {
+      "model": [
+        "full_unweighted",
+        "full_weighted",
+        "imp1_unweighted",
+        "imp1_weighted",
+        "imp2_unweighted",
+        "imp2_weighted",
+        "imp3_unweighted",
+        "imp3_weighted",
+        "imp4_unweighted",
+        "imp4_weighted",
+        "imp5_unweighted",
+        "imp5_weighted",
+        "small_unweighted",
+        "small_weighted"
+      ]
+    }
+  }
+}

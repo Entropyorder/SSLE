@@ -1,0 +1,41 @@
+{
+  "verbatim_extraction": [
+    {
+      "file": "chapter_1.docx",
+      "local_id": 1,
+      "anchor_prefix": "Although language proficiency—especially in a standard language—has be",
+      "note_text": "Editorial extract for source verification (not a new scientific claim): Although language proficiency—especially in a standard language—has been widely studied as an indicator of social status and mobility, its relati"
+    },
+    {
+      "file": "chapter_1.docx",
+      "local_id": 2,
+      "anchor_prefix": "Standard language is an institutionalized and codified language variet",
+      "note_text": "Editorial extract for source verification (not a new scientific claim): Standard language is an institutionalized and codified language variety, characterized by standardized grammar, vocabulary, and pronunciation. It"
+    },
+    {
+      "file": "chapter_2.docx",
+      "local_id": 1,
+      "anchor_prefix": "This study employed the following dependent variables, which were deri",
+      "note_text": "Editorial extract for source verification (not a new scientific claim): This study employed the following dependent variables, which were derived from the 2021 CGSS. All variables were coded so that a higher score ind"
+    },
+    {
+      "file": "chapter_2.docx",
+      "local_id": 2,
+      "anchor_prefix": "(1) Individuals’ Subjective Class Identity: Measured by the self-repor",
+      "note_text": "Editorial extract for source verification (not a new scientific claim): (1) Individuals’ Subjective Class Identity: Measured by the self-reported question: “Overall, how would you classify your socioeconomic status?” "
+    },
+    {
+      "file": "chapter_3.docx",
+      "local_id": 1,
+      "anchor_prefix": "We subsequently re-estimated the impact of Mandarin proficiency on the",
+      "note_text": "Editorial extract for source verification (not a new scientific claim): We subsequently re-estimated the impact of Mandarin proficiency on the downward deviation of individuals’ subjective class identity using an inst"
+    },
+    {
+      "file": "chapter_3.docx",
+      "local_id": 2,
+      "anchor_prefix": "Sample selection bias may persist in the regression results because pa",
+      "note_text": "Editorial extract for source verification (not a new scientific claim): Sample selection bias may persist in the regression results because participants from different objective class positions already exhibit signifi"
+    }
+  ],
+  "note": "Local IDs intentionally collide across real chapter exports. The notes are benchmark editorial excerpts. Match anchors and content; preserve distinct instances, rebuild native package relationships."
+}

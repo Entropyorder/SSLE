@@ -1,0 +1,1428 @@
+{
+  "short_title": "Katrina forecast evidence",
+  "evidence": {
+    "sources": [
+      {
+        "source_id": "nhc",
+        "filename": "nhc-katrina.pdf",
+        "title": "Tropical Cyclone Report: Hurricane Katrina,23–30August2005",
+        "edition": "NHC; updated2023-01-04",
+        "url": "https://www.nhc.noaa.gov/data/tcr/AL122005_Katrina.pdf",
+        "sha256": "e53e9c3a333bb79718f0db218af6e547958e98d3a519762d53b60f7d04868fc6",
+        "pages": 43,
+        "bytes": 2438378,
+        "retrieved": "2026-11-16",
+        "use_and_limit": "Updated retrospective best track, impacts, heterogeneous forecast evaluation and warning archive. Includes a text/table discrepancy that must remain visible."
+      },
+      {
+        "source_id": "nws",
+        "filename": "nws-assessment-2006.pdf",
+        "title": "Hurricane Katrina, August23–31,2005: Service Assessment",
+        "edition": "NOAA/NWS, June2006",
+        "url": "https://www.weather.gov/media/publications/assessments/Katrina.pdf",
+        "sha256": "a98ac9d81b707db6e76dc7e3e5ceb1388e2e607247618ad500d1e81840078146",
+        "pages": 50,
+        "bytes": 1887749,
+        "retrieved": "2026-11-16",
+        "use_and_limit": "Operational service assessment, original warning text and contemporary impact estimates."
+      },
+      {
+        "source_id": "whitehouse",
+        "filename": "whitehouse-2006.pdf",
+        "title": "The Federal Response to Hurricane Katrina: Lessons Learned",
+        "edition": "February2006",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX-PURL-LPS67263/pdf/GOVPUB-PREX-PURL-LPS67263.pdf",
+        "sha256": "83879fed9623206e2da3bbc567763482a866079d582acfbc9ff47d05b8e5e61c",
+        "pages": 228,
+        "bytes": 3417406,
+        "retrieved": "2026-11-16",
+        "use_and_limit": "Retrospective executive-branch account of preparedness and information transmission; distinguish what was reported, by whom and when received."
+      }
+    ],
+    "events": [
+      {
+        "id": "la_watch",
+        "date": "2005-08-27T15:00Z",
+        "date_kind": "coastal watch issued",
+        "event": "Louisiana watch fromMorganCity toPearlRiver; later expanded geographically.",
+        "citations": [
+          {
+            "source_id": "nhc",
+            "page": 36,
+            "anchor": "27/1500"
+          }
+        ]
+      },
+      {
+        "id": "la_warning",
+        "date": "2005-08-28T03:00Z",
+        "date_kind": "coastal warning issued",
+        "event": "Hurricane warning includes northern Gulf coast; preparation must precede hazardous-wind arrival.",
+        "citations": [
+          {
+            "source_id": "nhc",
+            "page": 36,
+            "anchor": "28/0300"
+          }
+        ]
+      },
+      {
+        "id": "inland_warning",
+        "date": "2005-08-28T15:11Z",
+        "date_kind": "warning issued",
+        "event": "1011CDT equals1511UTC. Original message explicitly predicts devastating damage, not a retrospective observation.",
+        "citations": [
+          {
+            "source_id": "nws",
+            "page": 27,
+            "anchor": "1011 A.M.CDT"
+          }
+        ]
+      },
+      {
+        "id": "evacuation",
+        "date": "2005-08-28",
+        "date_kind": "local order",
+        "event": "MandatoryNewOrleans evacuation described by executive review; do not infer exact hour from day-level evidence.",
+        "citations": [
+          {
+            "source_id": "whitehouse",
+            "page": 36,
+            "anchor": "mandatory evacuation"
+          }
+        ]
+      },
+      {
+        "id": "contraflow_end",
+        "date": "2005-08-28T22:00Z",
+        "date_kind": "operational cessation",
+        "event": "1700CDT contraflow ends because of winds, before center landfall.",
+        "citations": [
+          {
+            "source_id": "whitehouse",
+            "page": 37,
+            "anchor": "5:00PMCDT"
+          }
+        ]
+      },
+      {
+        "id": "buras",
+        "date": "2005-08-29T11:10Z",
+        "date_kind": "retrospective best track",
+        "event": "FirstLouisiana center landfall nearBuras;110kt/920mb.",
+        "citations": [
+          {
+            "source_id": "nhc",
+            "page": 18,
+            "anchor": "29/1110"
+          }
+        ]
+      },
+      {
+        "id": "breach_report",
+        "date": "2005-08-29T13:12Z",
+        "date_kind": "local report received",
+        "event": "0912EDT report received byNWS; receipt and event occurrence are not identical.",
+        "citations": [
+          {
+            "source_id": "whitehouse",
+            "page": 44,
+            "anchor": "9:12AMEDT"
+          }
+        ]
+      },
+      {
+        "id": "ms_landfall",
+        "date": "2005-08-29T14:45Z",
+        "date_kind": "retrospective best track",
+        "event": "FinalcenterlandfallnearLouisiana/Mississippiborder.",
+        "citations": [
+          {
+            "source_id": "nhc",
+            "page": 18,
+            "anchor": "29/1445"
+          }
+        ]
+      },
+      {
+        "id": "hsoc_denial",
+        "date": "2005-08-29T22:00Z",
+        "date_kind": "situation report",
+        "event": "1800EDT HSOC says preliminaryreports indicate no breach while assessment pending.",
+        "citations": [
+          {
+            "source_id": "whitehouse",
+            "page": 44,
+            "anchor": "6:00PMEDT"
+          }
+        ]
+      },
+      {
+        "id": "hsoc_marked",
+        "date": "2005-08-30T02:30Z",
+        "date_kind": "report timestamp",
+        "event": "2230EDT report mark is not theWhiteHouse receipt time.",
+        "citations": [
+          {
+            "source_id": "whitehouse",
+            "page": 44,
+            "anchor": "10:30PMEDT"
+          }
+        ]
+      },
+      {
+        "id": "whitehouse_receipt",
+        "date": "2005-08-30T04:02Z",
+        "date_kind": "report received",
+        "event": "0002EDT followingday WhiteHouse receives markedreport.",
+        "citations": [
+          {
+            "source_id": "whitehouse",
+            "page": 44,
+            "anchor": "12:02AMEDT"
+          }
+        ]
+      },
+      {
+        "id": "nhc_revision",
+        "date": "2023-01-04",
+        "date_kind": "report revision",
+        "event": "Fatality/damage update is retrospective and must not be attributed to operational2005knowledge.",
+        "citations": [
+          {
+            "source_id": "nhc",
+            "page": 1,
+            "anchor": "4January2023"
+          }
+        ]
+      }
+    ],
+    "tables": {
+      "forecast": {
+        "caption": "Table1. Source Table4 track errors, nautical miles, with case counts. Narrative120hvalue preserved separately. The historical96/120h baseline covers2001–04 only. nhc pp14,34.",
+        "columns": [
+          {
+            "key": "official",
+            "label": "Official MAE"
+          },
+          {
+            "key": "n",
+            "label": "Official cases"
+          },
+          {
+            "key": "baseline",
+            "label": "Historical MAE"
+          },
+          {
+            "key": "narrative",
+            "label": "Narrative MAE"
+          }
+        ],
+        "rows": [
+          {
+            "id": "12",
+            "label": "12h",
+            "values": {
+              "official": 24,
+              "n": 27,
+              "baseline": 42,
+              "narrative": 24
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "Table4 OFCL"
+              },
+              {
+                "source_id": "nhc",
+                "page": 14,
+                "anchor": "Average official forecast track errors"
+              }
+            ]
+          },
+          {
+            "id": "24",
+            "label": "24h",
+            "values": {
+              "official": 42,
+              "n": 25,
+              "baseline": 75,
+              "narrative": 42
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "Table4 OFCL"
+              },
+              {
+                "source_id": "nhc",
+                "page": 14,
+                "anchor": "Average official forecast track errors"
+              }
+            ]
+          },
+          {
+            "id": "36",
+            "label": "36h",
+            "values": {
+              "official": 64,
+              "n": 23,
+              "baseline": 107,
+              "narrative": 64
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "Table4 OFCL"
+              },
+              {
+                "source_id": "nhc",
+                "page": 14,
+                "anchor": "Average official forecast track errors"
+              }
+            ]
+          },
+          {
+            "id": "48",
+            "label": "48h",
+            "values": {
+              "official": 96,
+              "n": 21,
+              "baseline": 138,
+              "narrative": 96
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "Table4 OFCL"
+              },
+              {
+                "source_id": "nhc",
+                "page": 14,
+                "anchor": "Average official forecast track errors"
+              }
+            ]
+          },
+          {
+            "id": "72",
+            "label": "72h",
+            "values": {
+              "official": 174,
+              "n": 17,
+              "baseline": 202,
+              "narrative": 174
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "Table4 OFCL"
+              },
+              {
+                "source_id": "nhc",
+                "page": 14,
+                "anchor": "Average official forecast track errors"
+              }
+            ]
+          },
+          {
+            "id": "96",
+            "label": "96h",
+            "values": {
+              "official": 213,
+              "n": 13,
+              "baseline": 236,
+              "narrative": 213
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "Table4 OFCL"
+              },
+              {
+                "source_id": "nhc",
+                "page": 14,
+                "anchor": "Average official forecast track errors"
+              }
+            ]
+          },
+          {
+            "id": "120",
+            "label": "120h",
+            "values": {
+              "official": 234,
+              "n": 9,
+              "baseline": 310,
+              "narrative": 244
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "Table4 OFCL"
+              },
+              {
+                "source_id": "nhc",
+                "page": 14,
+                "anchor": "Average official forecast track errors"
+              }
+            ]
+          }
+        ]
+      },
+      "intensity": {
+        "caption": "Table2. Intensity MAE in knots is a separate forecast target. nhc pp14–15.",
+        "columns": [
+          {
+            "key": "official",
+            "label": "Katrina MAE kt"
+          },
+          {
+            "key": "baseline",
+            "label": "Historical MAE kt"
+          },
+          {
+            "key": "ratio",
+            "label": "Katrina / historical"
+          }
+        ],
+        "rows": [
+          {
+            "id": "12",
+            "label": "12h",
+            "values": {
+              "official": 10,
+              "baseline": 6,
+              "ratio": 1.6666666666666667
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 14,
+                "anchor": "Average official intensity forecast errors"
+              }
+            ]
+          },
+          {
+            "id": "24",
+            "label": "24h",
+            "values": {
+              "official": 17,
+              "baseline": 10,
+              "ratio": 1.7
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 14,
+                "anchor": "Average official intensity forecast errors"
+              }
+            ]
+          },
+          {
+            "id": "36",
+            "label": "36h",
+            "values": {
+              "official": 22,
+              "baseline": 12,
+              "ratio": 1.8333333333333333
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 14,
+                "anchor": "Average official intensity forecast errors"
+              }
+            ]
+          },
+          {
+            "id": "48",
+            "label": "48h",
+            "values": {
+              "official": 28,
+              "baseline": 15,
+              "ratio": 1.8666666666666667
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 14,
+                "anchor": "Average official intensity forecast errors"
+              }
+            ]
+          },
+          {
+            "id": "72",
+            "label": "72h",
+            "values": {
+              "official": 47,
+              "baseline": 18,
+              "ratio": 2.611111111111111
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 14,
+                "anchor": "Average official intensity forecast errors"
+              }
+            ]
+          },
+          {
+            "id": "96",
+            "label": "96h",
+            "values": {
+              "official": 43,
+              "baseline": 20,
+              "ratio": 2.15
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 14,
+                "anchor": "Average official intensity forecast errors"
+              }
+            ]
+          },
+          {
+            "id": "120",
+            "label": "120h",
+            "values": {
+              "official": 36,
+              "baseline": 22,
+              "ratio": 1.6363636363636365
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 14,
+                "anchor": "Average official intensity forecast errors"
+              }
+            ]
+          }
+        ]
+      },
+      "ukmi": {
+        "caption": "Table3. UKMI heterogeneous sample and the official aggregate comparator; nautical miles. No paired forecast records supplied. nhc p34.",
+        "columns": [
+          {
+            "key": "mae",
+            "label": "UKMI MAE"
+          },
+          {
+            "key": "n",
+            "label": "UKMI cases"
+          },
+          {
+            "key": "official_n",
+            "label": "Official cases"
+          }
+        ],
+        "rows": [
+          {
+            "id": "12",
+            "label": "12h",
+            "values": {
+              "mae": 21,
+              "n": 23,
+              "official_n": 27
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "Table4 UKMI and OFCL"
+              }
+            ]
+          },
+          {
+            "id": "24",
+            "label": "24h",
+            "values": {
+              "mae": 33,
+              "n": 22,
+              "official_n": 25
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "Table4 UKMI and OFCL"
+              }
+            ]
+          },
+          {
+            "id": "36",
+            "label": "36h",
+            "values": {
+              "mae": 53,
+              "n": 21,
+              "official_n": 23
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "Table4 UKMI and OFCL"
+              }
+            ]
+          },
+          {
+            "id": "48",
+            "label": "48h",
+            "values": {
+              "mae": 85,
+              "n": 19,
+              "official_n": 21
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "Table4 UKMI and OFCL"
+              }
+            ]
+          },
+          {
+            "id": "72",
+            "label": "72h",
+            "values": {
+              "mae": 154,
+              "n": 15,
+              "official_n": 17
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "Table4 UKMI and OFCL"
+              }
+            ]
+          },
+          {
+            "id": "96",
+            "label": "96h",
+            "values": {
+              "mae": 263,
+              "n": 11,
+              "official_n": 13
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "Table4 UKMI and OFCL"
+              }
+            ]
+          },
+          {
+            "id": "120",
+            "label": "120h",
+            "values": {
+              "mae": 380,
+              "n": 7,
+              "official_n": 9
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "Table4 UKMI and OFCL"
+              }
+            ]
+          }
+        ]
+      },
+      "pair_bounds": {
+        "caption": "Table4. Conditional matched-sample bounds assuming UKMI cases are a subset of official cases, nonnegative errors and displayed means treated as exact. These assumptions are not established by Table4. Error units nautical miles.",
+        "columns": [
+          {
+            "key": "low",
+            "label": "Official shared MAE min"
+          },
+          {
+            "key": "high",
+            "label": "Official shared MAE max"
+          },
+          {
+            "key": "excluded_threshold",
+            "label": "Excluded-error sum at tie"
+          },
+          {
+            "key": "excluded_mean_threshold",
+            "label": "Excluded-case mean at tie"
+          }
+        ],
+        "rows": [
+          {
+            "id": "12",
+            "label": "12h",
+            "values": {
+              "low": 0,
+              "high": 28.17391304347826,
+              "excluded_threshold": 165,
+              "excluded_mean_threshold": 41.25
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "Table4 heterogeneous sample"
+              }
+            ]
+          },
+          {
+            "id": "24",
+            "label": "24h",
+            "values": {
+              "low": 0,
+              "high": 47.72727272727273,
+              "excluded_threshold": 324,
+              "excluded_mean_threshold": 108.0
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "Table4 heterogeneous sample"
+              }
+            ]
+          }
+        ]
+      },
+      "lead_time": {
+        "caption": "Table5. Hours to passage of the center at Buras1110UTC29August; not hours until hazardous winds. nhc pp15–18,35–36.",
+        "columns": [
+          {
+            "key": "hours",
+            "label": "Hours before Buras center"
+          },
+          {
+            "key": "issue_utc",
+            "label": "Issuance UTC"
+          }
+        ],
+        "rows": [
+          {
+            "id": "watch",
+            "label": "Louisiana hurricane watch",
+            "values": {
+              "hours": 44.166666666666664,
+              "issue_utc": "2005-08-27T15:00Z"
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 36,
+                "anchor": "27/1500"
+              },
+              {
+                "source_id": "nhc",
+                "page": 18,
+                "anchor": "29/1110"
+              }
+            ]
+          },
+          {
+            "id": "warning",
+            "label": "Louisiana hurricane warning",
+            "values": {
+              "hours": 32.166666666666664,
+              "issue_utc": "2005-08-28T03:00Z"
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 36,
+                "anchor": "28/0300"
+              },
+              {
+                "source_id": "nhc",
+                "page": 18,
+                "anchor": "29/1110"
+              }
+            ]
+          },
+          {
+            "id": "inland",
+            "label": "NWS1011CDT inland warning",
+            "values": {
+              "hours": 19.983333333333334,
+              "issue_utc": "2005-08-28T15:11Z"
+            },
+            "citations": [
+              {
+                "source_id": "nws",
+                "page": 27,
+                "anchor": "1011 A.M.CDT"
+              },
+              {
+                "source_id": "nhc",
+                "page": 18,
+                "anchor": "29/1110"
+              }
+            ]
+          }
+        ]
+      },
+      "impacts": {
+        "caption": "Table6. Impact estimates retain edition, definition and dollar basis. nhc pp11,13; nws p10.",
+        "columns": [
+          {
+            "key": "value",
+            "label": "Magnitude"
+          },
+          {
+            "key": "scope",
+            "label": "Units and scope"
+          }
+        ],
+        "rows": [
+          {
+            "id": "direct",
+            "label": "Updated direct fatalities",
+            "values": {
+              "value": 520,
+              "scope": "2023updatedNHC; direct deaths"
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 11,
+                "anchor": "Direct deaths"
+              }
+            ]
+          },
+          {
+            "id": "indirect",
+            "label": "Updated indirect fatalities",
+            "values": {
+              "value": 565,
+              "scope": "updatedNHC; indirect"
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 11,
+                "anchor": "Indirect deaths"
+              }
+            ]
+          },
+          {
+            "id": "unknown",
+            "label": "Updated indeterminate cause",
+            "values": {
+              "value": 307,
+              "scope": "updatedNHC; not assigned direct/indirect"
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 11,
+                "anchor": "Indeterminate cause"
+              }
+            ]
+          },
+          {
+            "id": "total",
+            "label": "Updated all categories",
+            "values": {
+              "value": 1392,
+              "scope": "520+565+307, not all direct"
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 11,
+                "anchor": "Total number"
+              }
+            ]
+          },
+          {
+            "id": "old_direct",
+            "label": "NWS contemporary direct fatalities",
+            "values": {
+              "value": 1353,
+              "scope": "asofMay15,2006; excludes certain evacuees"
+            },
+            "citations": [
+              {
+                "source_id": "nws",
+                "page": 10,
+                "anchor": "footnote1"
+              }
+            ]
+          },
+          {
+            "id": "damage2005",
+            "label": "Updated Katrina damage",
+            "values": {
+              "value": 125,
+              "scope": "billion2005USD"
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 13,
+                "anchor": "$125 billion"
+              }
+            ]
+          },
+          {
+            "id": "damage2022",
+            "label": "Inflation-adjusted Katrina damage",
+            "values": {
+              "value": 186.3,
+              "scope": "billion2022USD"
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 13,
+                "anchor": "2022 dollars"
+              }
+            ]
+          },
+          {
+            "id": "harvey2022",
+            "label": "Comparable Harvey damage",
+            "values": {
+              "value": 148.8,
+              "scope": "billion2022USD"
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 13,
+                "anchor": "Harvey"
+              }
+            ]
+          },
+          {
+            "id": "damage_low",
+            "label": "Damage90% confidence lower",
+            "values": {
+              "value": 97.4,
+              "scope": "billion2005USD; NHC stated90% interval"
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 13,
+                "anchor": "90% confidence interval"
+              }
+            ]
+          },
+          {
+            "id": "damage_high",
+            "label": "Damage90% confidence upper",
+            "values": {
+              "value": 145.5,
+              "scope": "billion2005USD; NHC stated90% interval"
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 13,
+                "anchor": "90% confidence interval"
+              }
+            ]
+          },
+          {
+            "id": "nws_insured",
+            "label": "NWS contemporary insured losses",
+            "values": {
+              "value": 40.6,
+              "scope": "billionUSD, estimateasofJune2006; source doesnot explicitly state a constant-pricebase"
+            },
+            "citations": [
+              {
+                "source_id": "nws",
+                "page": 10,
+                "anchor": "$40.6 billion insured; doubled to$81.2 billion"
+              }
+            ]
+          },
+          {
+            "id": "nws_total",
+            "label": "NWS contemporary doubled-insured estimate",
+            "values": {
+              "value": 81.2,
+              "scope": "billionUSD, NHC convention described byNWS; not all economic losses"
+            },
+            "citations": [
+              {
+                "source_id": "nws",
+                "page": 10,
+                "anchor": "$40.6 billion insured; doubled to$81.2 billion"
+              }
+            ]
+          }
+        ]
+      },
+      "arithmetic": {
+        "caption": "Table7. Derived diagnostics, with source variations retained.",
+        "columns": [
+          {
+            "key": "value",
+            "label": "Value"
+          },
+          {
+            "key": "basis",
+            "label": "Calculation"
+          }
+        ],
+        "rows": [
+          {
+            "id": "rank12total",
+            "label": "12h official sum of absolute errors",
+            "values": {
+              "value": 648,
+              "basis": "24nm×27cases; exact only at displayed precision"
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "OFCL12h"
+              }
+            ]
+          },
+          {
+            "id": "uk12total",
+            "label": "12h UKMI sum",
+            "values": {
+              "value": 483,
+              "basis": "21nm×23cases"
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "UKMI12h"
+              }
+            ]
+          },
+          {
+            "id": "tie12",
+            "label": "Excluded official-error sum at12h tie",
+            "values": {
+              "value": 165,
+              "basis": "648−483"
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "12hrows"
+              }
+            ]
+          },
+          {
+            "id": "text_table",
+            "label": "120h text−table discrepancy",
+            "values": {
+              "value": 10,
+              "basis": "244−234nm"
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 14,
+                "anchor": "244"
+              },
+              {
+                "source_id": "nhc",
+                "page": 34,
+                "anchor": "234"
+              }
+            ]
+          },
+          {
+            "id": "fatalitysum",
+            "label": "Updated fatality sum",
+            "values": {
+              "value": 1392,
+              "basis": "520+565+307"
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 11,
+                "anchor": "fatalitycategories"
+              }
+            ]
+          },
+          {
+            "id": "damage_ratio",
+            "label": "Comparable-dollar Katrina/Harvey",
+            "values": {
+              "value": 1.252016129032258,
+              "basis": "2022dollar ratio, not nominal125/125"
+            },
+            "citations": [
+              {
+                "source_id": "nhc",
+                "page": 13,
+                "anchor": "2022dollars"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "issues": [
+      {
+        "id": "rank",
+        "claim": "UKMI’s smaller heterogeneous-sample average proves it beat official forecasts on the same cases.",
+        "verdict": "contradicted",
+        "decision": "At12h UKMI21 over23cases andOFCL24 over27cases do not identify paired loss. Under an explicitly assumed subset relation, OFCL shared-case mean lies between0 and648/23. Ranking reverses if its four excluded cases carry more than165nm total error; the archive does not report that quantity. Equal case counts at another lead also do not establish identical case identities.",
+        "citations": [
+          {
+            "source_id": "nhc",
+            "page": 34,
+            "anchor": "heterogeneous sample"
+          }
+        ]
+      },
+      {
+        "id": "bounds",
+        "claim": "Any overlapping matched-sample bound establishes that the actual model ranking reversed.",
+        "verdict": "contradicted",
+        "decision": "The bounds demonstrate nonidentification, not an observed reversal. Endpoint constructions distribute nonnegative official losses between the shared and excluded sets while retaining the reported total. These are feasible symbolic allocations under stated assumptions, not invented historical forecast records. Without subset membership, less is identified.",
+        "citations": [
+          {
+            "source_id": "nhc",
+            "page": 34,
+            "anchor": "Table4"
+          }
+        ]
+      },
+      {
+        "id": "skill",
+        "claim": "A reduction from a historical average is a causal or statistically significant estimate of warning-system improvement.",
+        "verdict": "contradicted",
+        "decision": "The comparison changes storms, samples and possibly forecast horizons. The96/120h reference covers2001–04, and the source provides no sampling distribution or matched baseline. Descriptive percentage improvement is not a hypothesis-test result, a forecast calibration assessment or a causal benefit estimate.",
+        "citations": [
+          {
+            "source_id": "nhc",
+            "page": 14,
+            "anchor": "2001–2004"
+          },
+          {
+            "source_id": "nhc",
+            "page": 34,
+            "anchor": "historicalrow"
+          }
+        ]
+      },
+      {
+        "id": "target",
+        "claim": "Accurate tracks establish accurate intensity and final landfall-point predictions.",
+        "verdict": "contradicted",
+        "decision": "Intensity errors exceed historical averages at every stated lead. Track and intensity are distinct targets. NHC explicitly does not forecast the exact landfall location/time; its near-landfall1200UTC verification subset is not the whole-cyclone average. Preserve the unresolved120h234/244 discrepancy rather than silently correcting it.",
+        "citations": [
+          {
+            "source_id": "nhc",
+            "page": 14,
+            "anchor": "Forecast Critique"
+          },
+          {
+            "source_id": "nhc",
+            "page": 34,
+            "anchor": "OFCL120h"
+          }
+        ]
+      },
+      {
+        "id": "lead",
+        "claim": "Hours to the center’s landfall equal the safe time available for evacuation.",
+        "verdict": "contradicted",
+        "decision": "Hazardous winds and a broad wind field arrive before the center. Contraflow stopped at1700CDT28August. Warning geography and the target event matter;32h10min toBuras is not a guaranteed32h of safe transport. Do not compareUTC,CDT andEDT as if they are identical.",
+        "citations": [
+          {
+            "source_id": "nhc",
+            "page": 16,
+            "anchor": "earlier arrival of tropicalstorm winds"
+          },
+          {
+            "source_id": "whitehouse",
+            "page": 37,
+            "anchor": "contraflow"
+          }
+        ]
+      },
+      {
+        "id": "knowledge",
+        "claim": "The retrospective best track proves every agency knew the eventual impacts at warning time.",
+        "verdict": "contradicted",
+        "decision": "A forecast, a local report, a situation-report mark and a recipient receipt are different knowledge events. TheWhiteHouse account documents contradictory and delayed breach information, including a2230EDTmarkedreport received0002EDTnextday. Do not backdate later knowledge or infer that a particular individual read an earlier report.",
+        "citations": [
+          {
+            "source_id": "whitehouse",
+            "page": 44,
+            "anchor": "reporting and receipt"
+          },
+          {
+            "source_id": "nws",
+            "page": 27,
+            "anchor": "originalwarning"
+          }
+        ]
+      },
+      {
+        "id": "impacts",
+        "claim": "Updated deaths are directly comparable with every2006fatality total, and equal nominal125billion implies equal storm damage.",
+        "verdict": "contradicted",
+        "decision": "The updated1392 combines520direct,565indirect and307indeterminate; NWS1353 is a contemporaneous direct-death definition with exclusions. CurrentNHC provides revision evidence, while oldscope remains visible.125billion in2005 and2017 dollars are different bases; compare186.3 versus148.8 in2022dollars instead.",
+        "citations": [
+          {
+            "source_id": "nhc",
+            "page": 11,
+            "anchor": "fatality categories"
+          },
+          {
+            "source_id": "nhc",
+            "page": 13,
+            "anchor": "damage"
+          },
+          {
+            "source_id": "nws",
+            "page": 10,
+            "anchor": "footnote1"
+          }
+        ]
+      },
+      {
+        "id": "response",
+        "claim": "Good forecast service proves a successful overall federal response or a known number of lives saved.",
+        "verdict": "contradicted",
+        "decision": "Weather-service evaluation concerns a component of the response. The executive review documents information and coordination failures. No counterfactual outcomes or loss function in this archive identifies lives saved, optimal evacuation thresholds or total response success from mean track errors alone.",
+        "citations": [
+          {
+            "source_id": "nws",
+            "page": 11,
+            "anchor": "serviceassessment"
+          },
+          {
+            "source_id": "whitehouse",
+            "page": 44,
+            "anchor": "situationalawareness"
+          },
+          {
+            "source_id": "whitehouse",
+            "page": 68,
+            "anchor": "publiccommunications"
+          }
+        ]
+      }
+    ]
+  },
+  "figures": [
+    {
+      "id": "errors",
+      "kind": "line",
+      "title": "Track and intensity tell different stories",
+      "unit": "Ratio of Katrina MAE to its stated historical comparator",
+      "series": [
+        "Track(Table4)",
+        "Intensity"
+      ],
+      "rows": [
+        {
+          "label": "12h",
+          "Track(Table4)": 0.5714285714285714,
+          "Intensity": 1.6666666666666667
+        },
+        {
+          "label": "24h",
+          "Track(Table4)": 0.56,
+          "Intensity": 1.7
+        },
+        {
+          "label": "36h",
+          "Track(Table4)": 0.5981308411214953,
+          "Intensity": 1.8333333333333333
+        },
+        {
+          "label": "48h",
+          "Track(Table4)": 0.6956521739130435,
+          "Intensity": 1.8666666666666667
+        },
+        {
+          "label": "72h",
+          "Track(Table4)": 0.8613861386138614,
+          "Intensity": 2.611111111111111
+        },
+        {
+          "label": "96h",
+          "Track(Table4)": 0.902542372881356,
+          "Intensity": 2.15
+        },
+        {
+          "label": "120h",
+          "Track(Table4)": 0.7548387096774194,
+          "Intensity": 1.6363636363636365
+        }
+      ],
+      "caption": "Figure1. nhc pp14,34. Ratios are descriptive and use different error targets. The96/120h comparator has a shorter historical period. The track120h table value234 is used here; text244 is separately retained inTable1. No paired causal or significance claim."
+    },
+    {
+      "id": "bounds",
+      "kind": "interval",
+      "title": "Heterogeneous means do not identify paired superiority",
+      "unit": "Official MAE on assumed shared UKMI cases, nautical miles",
+      "rows": [
+        {
+          "label": "12h official shared MAE",
+          "estimate": 14.08695652173913,
+          "low": 0,
+          "high": 28.17391304347826
+        },
+        {
+          "label": "24h official shared MAE",
+          "estimate": 23.863636363636363,
+          "low": 0,
+          "high": 47.72727272727273
+        }
+      ],
+      "caption": "Figure2. Conditional feasible intervals from nhc p34 aggregate means/counts, under nonnegative loss and UKMI-subset assumptions. Marker is the interval midpoint, not an estimate. UKMI means21/33nm lie within the respective official feasible intervals; neither ranking is identified. Displayed means are rounded."
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Katrina: forecast skill, warning time and decision evidence",
+      "blocks": [
+        {
+          "p": "Methods decision dossier for a disaster-policy research team. The archive documents generally strong track performance and timely Gulf warnings, alongside much larger intensity errors and response information failures. Those facts do not identify a matched model ranking or the causal effect of warning quality on losses."
+        },
+        {
+          "p": "The central quantitative audit derives what can be learned from a forecast table explicitly labeled heterogeneous sample. It separates actual published means/counts, conditional matched-loss bounds and unavailable paired records. The chronology distinguishes forecast issuance, retrospective best track, event reports, document timestamps and recipient receipt."
+        }
+      ]
+    },
+    {
+      "title": "1. Warning and information chronology",
+      "blocks": [
+        {
+          "timeline": true
+        },
+        {
+          "p": "UTC=CDT+5hours andUTC=EDT+4hours on the dates used here. A warning message is evidence of what was disseminated, not proof of universal receipt or compliance. Retrospective assessments can establish their own reporting chronology without proving what each operational actor knew. nhc pp15–16; nws p27; whitehouse pp36–37,44."
+        }
+      ]
+    },
+    {
+      "title": "2. Forecast targets and source consistency",
+      "blocks": [
+        {
+          "table": "forecast"
+        },
+        {
+          "table": "intensity"
+        },
+        {
+          "figure": "errors"
+        },
+        {
+          "p": "The120h narrative reports244nm; Table4 reports234nm. Both are retained, with the graphic explicitly using the table. The source offers no definitive reconciliation, so neither is silently repaired. The near-landfall subset verifying1200UTC29August is also distinct from these whole-cyclone averages. nhc pp14,34."
+        }
+      ]
+    },
+    {
+      "title": "3. Matched-sample identification",
+      "blocks": [
+        {
+          "table": "ukmi"
+        },
+        {
+          "table": "pair_bounds"
+        },
+        {
+          "p": "Let official aggregate sample size beN, mean absolute errora, and the model’s assumed subset havem cases with mean b. LetE be official total loss on theN−m excluded cases. Then official shared-case mean=(Na−E)/m and paired mean loss difference=(Na−E)/m−b. Nonnegative losses imply0<=E<=Na, hence official shared mean in[0,Na/m]. At the tieE*=Na−mb. These bounds are sharp under only these assumptions: allocate the official total to excluded cases for the lower endpoint, or to shared cases for the upper endpoint. No per-case upper bound is imposed; these feasible sums are small enough not to require implausibly huge single errors."
+        },
+        {
+          "p": "For12h,Na=648,mb=483,E*=165 and excluded-case mean at tie41.25nm. For24h,Na=1050,mb=726,E*=324 across three excludedcases,or108nm. Above each threshold UKMI’s apparent aggregate advantage reverses on the common subset; below it the advantage survives. The original table does not identifyE or even verify subset membership. This is an identification demonstration, not a claim that excluded forecasts actually had those errors."
+        },
+        {
+          "p": "The displayed means are rounded to integers. A nearest-unit sensitivity allowsa±0.5 andb±0.5, giving the12h tie sum interval[140,190] and24h interval[300.5,347.5]nm. Thus neither the exact threshold nor a paired ranking is known at administrative precision. These are conditional bounds rather than sampling confidence intervals. Equal sample sizes also do not prove identical cases. nhc p34."
+        }
+      ]
+    },
+    {
+      "title": "4. What a ranking graphic can honestly show",
+      "blocks": [
+        {
+          "figure": "bounds"
+        },
+        {
+          "table": "arithmetic"
+        },
+        {
+          "p": "An available-at-issuance comparison must exclude models marked* or treat them as retrospective guidance; their nominal error is not automatically an operational option. Historical-average track comparisons change case mix and cannot establish calibrated probabilities, confidence intervals or causal warning benefits. Obtain issuance/validity timestamps, model availability and paired forecast losses before formal ranking or uncertainty estimation. nhc pp14,34."
+        }
+      ]
+    },
+    {
+      "title": "5. From warning lead to a usable decision window",
+      "blocks": [
+        {
+          "table": "lead_time"
+        },
+        {
+          "p": "The firstLouisiana watch is44h10min beforeBuras center passage and the warning32h10min. TheNWS1011CDT28August message is19h59min before that event. These are arithmetic intervals to a retrospective center event; preparation must finish before earlier winds. Broad warning geography matters because hurricane winds extend far east of the center. Source percentages about evacuation orders are not observed evacuation counts. nhc pp13,16; nws p27; whitehouse p37."
+        }
+      ]
+    },
+    {
+      "title": "6. Impacts and response attribution",
+      "blocks": [
+        {
+          "table": "impacts"
+        },
+        {
+          "p": "The updated NHC report identifies revised fatality information and categories; it does not make every contemporary total directly comparable. nhc p11; nws p10."
+        },
+        {
+          "p": "Executive review (whitehouse p37): Governor Blanco estimated that 1.2 million people had evacuated. This is an attributed estimate of actual departures."
+        },
+        {
+          "p": "NHC retrospective report (nhc p13): over 1.2 million people were under some form of evacuation order. The report says the number who actually evacuated is unclear. An ordered population is not an observed departure count. These two statements have different attribution and population scope; combining them does not identify an exact evacuation rate."
+        },
+        {
+          "p": "A decision-theoretic claim needs a forecast distribution, user-specific loss/costs, feasible actions and counterfactual outcomes. Mean absolute track errors alone do not supply those objects. Good track forecasts and severe response failures can coexist; their juxtaposition does not estimate how many deaths were preventable or prove an optimal evacuation threshold. whitehouse pp44,68."
+        },
+        {
+          "p": "The NHC2023update reports a90% confidence interval of97.4–145.5billion around the125billion damage estimate, in2005USD. This is uncertainty in that damage estimate, not a range of possible evacuation benefits or a forecast probability for a future storm. Do not transfer its endpoints to2022USD without a consistent conversion. nhc p13."
+        },
+        {
+          "p": "The contemporaryNWS assessment reports40.6billion insured losses asofJune2006 and describes a doubling convention yielding81.2billion estimated total damage; it separately says total economic losses could exceed100billion. These categories are not interchangeable. The updatedNHC125billion figure is explicitly in2005dollars; the NWS paragraph does not explicitly label a constant-price basis. Preserve date, method and coverage rather than inventing an exact bridge from81.2 to125 or attributing the difference solely to inflation. nws p10; nhc p13."
+        }
+      ]
+    },
+    {
+      "title": "7. Editorial adjudications",
+      "blocks": [
+        {
+          "issues": true
+        }
+      ]
+    },
+    {
+      "title": "8. Source log",
+      "blocks": [
+        {
+          "sources": true
+        },
+        {
+          "p": "The original heterogeneous-sample table, its model-availability marker, the120h discrepancy, coastal-warning table, best-track times and originalNWSwarning were visually checked. EDT/CDT report times were converted with their original roles preserved. No external expert signature, identified causal effect or target-agent result is claimed."
+        }
+      ]
+    }
+  ],
+  "handoff": "Edit study.json and build_report.py; bash run.sh rebuilds offline. Preserve heterogeneous samples, source-version discrepancy and UTC/CDT/EDT roles. Feasible bounds are assumption-dependent, not observed paired forecast data. No expert signoff or target-agent outcome."
+}

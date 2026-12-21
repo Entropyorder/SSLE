@@ -1,0 +1,257 @@
+[
+  {
+    "file": "wb_es2024.pdf",
+    "page_count": 67,
+    "method": "Verbatim PDF text keyword location, not authoritative module boundaries or an answer. Read surrounding pages and actual question IDs.",
+    "hits": [
+      {
+        "pdf_page": 18,
+        "matched_terms": [
+          "finance"
+        ]
+      },
+      {
+        "pdf_page": 20,
+        "matched_terms": [
+          "finance"
+        ]
+      },
+      {
+        "pdf_page": 39,
+        "matched_terms": [
+          "credit",
+          "finance"
+        ]
+      },
+      {
+        "pdf_page": 40,
+        "matched_terms": [
+          "credit",
+          "finance"
+        ]
+      },
+      {
+        "pdf_page": 41,
+        "matched_terms": [
+          "loan",
+          "credit"
+        ]
+      },
+      {
+        "pdf_page": 42,
+        "matched_terms": [
+          "loan",
+          "credit",
+          "collateral"
+        ]
+      },
+      {
+        "pdf_page": 43,
+        "matched_terms": [
+          "loan",
+          "credit",
+          "finance",
+          "collateral"
+        ]
+      },
+      {
+        "pdf_page": 44,
+        "matched_terms": [
+          "loan",
+          "credit"
+        ]
+      },
+      {
+        "pdf_page": 45,
+        "matched_terms": [
+          "credit"
+        ]
+      },
+      {
+        "pdf_page": 46,
+        "matched_terms": [
+          "credit"
+        ]
+      },
+      {
+        "pdf_page": 47,
+        "matched_terms": [
+          "finance"
+        ]
+      },
+      {
+        "pdf_page": 62,
+        "matched_terms": [
+          "finance"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "wb_es2025.pdf",
+    "page_count": 63,
+    "method": "Verbatim PDF text keyword location, not authoritative module boundaries or an answer. Read surrounding pages and actual question IDs.",
+    "hits": [
+      {
+        "pdf_page": 16,
+        "matched_terms": [
+          "finance"
+        ]
+      },
+      {
+        "pdf_page": 18,
+        "matched_terms": [
+          "finance"
+        ]
+      },
+      {
+        "pdf_page": 31,
+        "matched_terms": [
+          "credit",
+          "finance"
+        ]
+      },
+      {
+        "pdf_page": 32,
+        "matched_terms": [
+          "credit",
+          "finance"
+        ]
+      },
+      {
+        "pdf_page": 33,
+        "matched_terms": [
+          "loan",
+          "credit",
+          "finance"
+        ]
+      },
+      {
+        "pdf_page": 34,
+        "matched_terms": [
+          "loan",
+          "credit",
+          "collateral"
+        ]
+      },
+      {
+        "pdf_page": 35,
+        "matched_terms": [
+          "loan",
+          "finance",
+          "collateral"
+        ]
+      },
+      {
+        "pdf_page": 36,
+        "matched_terms": [
+          "loan",
+          "credit",
+          "collateral"
+        ]
+      },
+      {
+        "pdf_page": 37,
+        "matched_terms": [
+          "loan",
+          "credit"
+        ]
+      },
+      {
+        "pdf_page": 38,
+        "matched_terms": [
+          "credit"
+        ]
+      },
+      {
+        "pdf_page": 47,
+        "matched_terms": [
+          "finance"
+        ]
+      },
+      {
+        "pdf_page": 48,
+        "matched_terms": [
+          "finance"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "wb_esmanual.pdf",
+    "page_count": 30,
+    "method": "Verbatim PDF text keyword location, not authoritative module boundaries or an answer. Read surrounding pages and actual question IDs.",
+    "hits": [
+      {
+        "pdf_page": 2,
+        "matched_terms": [
+          "credit",
+          "finance"
+        ]
+      },
+      {
+        "pdf_page": 4,
+        "matched_terms": [
+          "loan",
+          "credit",
+          "collateral"
+        ]
+      },
+      {
+        "pdf_page": 18,
+        "matched_terms": [
+          "credit"
+        ]
+      },
+      {
+        "pdf_page": 20,
+        "matched_terms": [
+          "finance"
+        ]
+      },
+      {
+        "pdf_page": 21,
+        "matched_terms": [
+          "finance"
+        ]
+      },
+      {
+        "pdf_page": 22,
+        "matched_terms": [
+          "loan",
+          "credit",
+          "finance",
+          "collateral"
+        ]
+      },
+      {
+        "pdf_page": 23,
+        "matched_terms": [
+          "loan",
+          "credit",
+          "finance",
+          "collateral"
+        ]
+      },
+      {
+        "pdf_page": 25,
+        "matched_terms": [
+          "credit"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "wb_sampling.pdf",
+    "page_count": 13,
+    "method": "Verbatim PDF text keyword location, not authoritative module boundaries or an answer. Read surrounding pages and actual question IDs.",
+    "hits": [
+      {
+        "pdf_page": 8,
+        "matched_terms": [
+          "finance"
+        ]
+      }
+    ]
+  }
+]

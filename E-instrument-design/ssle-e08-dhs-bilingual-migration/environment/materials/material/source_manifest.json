@@ -1,0 +1,76 @@
+{
+  "task": "H20",
+  "files": [
+    {
+      "id": "dhs8_woman",
+      "filename": "dhs8_woman.pdf",
+      "upstream_url": "https://dhsprogram.com/pubs/pdf/DHSQ8/DHS8_Womans_QRE_EN_14Feb2023_DHSQ8.pdf",
+      "final_url": "https://dhsprogram.com/pubs/pdf/DHSQ8/DHS8_Womans_QRE_EN_14Feb2023_DHSQ8.pdf",
+      "bytes": 391213,
+      "sha256": "c6e16e23fa7413d48d2313c6da8311e7fa05374e75d38985ec1ef3382eb55cc7",
+      "retrieved_at_utc": "2026-11-17T07:14:33.958836+00:00",
+      "format": "pdf",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "pages": 71,
+      "text_characters": 186971,
+      "document_title": "DHS8_Womans_QRE_EN_14Feb2023_DHSQ8.xlsx"
+    },
+    {
+      "id": "dhs8_woman_fr",
+      "filename": "dhs8_woman_fr.pdf",
+      "upstream_url": "https://dhsprogram.com/pubs/pdf/DHSQ8/DHS8_Womans_QRE_FR_14feb2023_DHSQ8.pdf",
+      "final_url": "https://dhsprogram.com/pubs/pdf/DHSQ8/DHS8_Womans_QRE_FR_14feb2023_DHSQ8.pdf",
+      "bytes": 427648,
+      "sha256": "0a8342fd507a52bf222c14f3a5ba29392b986fbef75c7450d298fafe979e4322",
+      "retrieved_at_utc": "2026-11-17T07:26:36.194876+00:00",
+      "format": "pdf",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "pages": 77,
+      "text_characters": 198226,
+      "document_title": "DHS8_Womans_QRE_FR_03feb2023_DHSQ8.xlsx"
+    },
+    {
+      "id": "dhs8_household",
+      "filename": "dhs8_household.pdf",
+      "upstream_url": "https://dhsprogram.com/pubs/pdf/DHSQ8/DHS8_Household_QRE_EN_03Feb2023_DHSQ8.pdf",
+      "final_url": "https://dhsprogram.com/pubs/pdf/DHSQ8/DHS8_Household_QRE_EN_03Feb2023_DHSQ8.pdf",
+      "bytes": 125535,
+      "sha256": "538349e69191a14494117a68923e23cf422585d236140063030953a79b3b12b1",
+      "retrieved_at_utc": "2026-11-17T07:14:33.957934+00:00",
+      "format": "pdf",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "pages": 17,
+      "text_characters": 35192,
+      "document_title": "DHS8_Household_QRE_EN_03Feb2023_DHSQ8.xlsx"
+    },
+    {
+      "id": "dhs_sampling",
+      "filename": "dhs_sampling.pdf",
+      "upstream_url": "https://dhsprogram.com/pubs/pdf/DHSM4/DHS6_Sampling_Manual_Sept2012_DHSM4.pdf",
+      "final_url": "https://dhsprogram.com/pubs/pdf/DHSM4/DHS6_Sampling_Manual_Sept2012_DHSM4.pdf",
+      "bytes": 4453150,
+      "sha256": "b4cb1008a14b36067c3a4383c550b1107197d17cf422c647ca4e1c67964e39c1",
+      "retrieved_at_utc": "2026-11-17T07:14:33.960897+00:00",
+      "format": "pdf",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "pages": 109,
+      "text_characters": 251041,
+      "document_title": "Sampling and Household Listing Manual [DHSM4]"
+    }
+  ],
+  "raw_bytes_unmodified": true,
+  "acquired": true,
+  "status": "format_and_content_profile_verified_not_full_task_oracle",
+  "derivative_files": [
+    "source_manifest.json",
+    "reading-index.json"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": "identity-existing-scientific-weights-v26",
+  "provenance": "Retrospective scientific-importance revision authorized after observing historical v16 answer; fixed check-ID weights apply to all scored answers. Not an independent difficulty estimate.",
+  "weights": {
+    "test_outputs::test_regeneration": 0,
+    "test_outputs::test_models[first]": 4,
+    "test_outputs::test_models[second]": 4,
+    "test_outputs::test_models[pooled]": 4,
+    "test_outputs::test_boundary_and_audit[first-1688-422]": 1,
+    "test_outputs::test_boundary_and_audit[second-2980-745]": 1,
+    "test_outputs::test_boundary_and_audit[pooled-4668-1167]": 1,
+    "test_outputs::test_invalid_and_provenance": 1,
+    "test_outputs::test_treatment_profile_likelihood[sample]": 1,
+    "test_outputs::test_treatment_profile_likelihood[nuisance]": 3,
+    "test_outputs::test_treatment_profile_likelihood[likelihood]": 3,
+    "test_outputs::test_treatment_profile_likelihood[interval]": 3,
+    "test_outputs::test_treatment_profile_likelihood[null_test]": 3,
+    "test_outputs::test_subject_cluster_deletion[cluster_scores]": 2,
+    "test_outputs::test_subject_cluster_deletion[observed_information]": 8,
+    "test_outputs::test_subject_cluster_deletion[deletion_ranking]": 8,
+    "test_outputs::test_subject_cluster_deletion[exact_refits]": 6
+  },
+  "reasons": {
+    "test_outputs::test_regeneration": "Operational regeneration remains executed but has no separate scientific points",
+    "test_outputs::test_models[first]": "Complete source model replication with likelihood, model/cluster uncertainty and inferential consistency",
+    "test_outputs::test_models[second]": "Complete source model replication with likelihood, model/cluster uncertainty and inferential consistency",
+    "test_outputs::test_models[pooled]": "Complete source model replication with likelihood, model/cluster uncertainty and inferential consistency",
+    "test_outputs::test_boundary_and_audit[first-1688-422]": "Source sample counts and boundary provenance",
+    "test_outputs::test_boundary_and_audit[second-2980-745]": "Source sample counts and boundary provenance",
+    "test_outputs::test_boundary_and_audit[pooled-4668-1167]": "Source sample counts and boundary provenance",
+    "test_outputs::test_invalid_and_provenance": "Input/provenance audit",
+    "test_outputs::test_treatment_profile_likelihood[sample]": "Likelihood profiling and certified endpoint evidence",
+    "test_outputs::test_treatment_profile_likelihood[nuisance]": "Likelihood profiling and certified endpoint evidence",
+    "test_outputs::test_treatment_profile_likelihood[likelihood]": "Likelihood profiling and certified endpoint evidence",
+    "test_outputs::test_treatment_profile_likelihood[interval]": "Likelihood profiling and certified endpoint evidence",
+    "test_outputs::test_treatment_profile_likelihood[null_test]": "Likelihood profiling and certified endpoint evidence",
+    "test_outputs::test_subject_cluster_deletion[cluster_scores]": "Subject aggregation and source-score lineage",
+    "test_outputs::test_subject_cluster_deletion[observed_information]": "Full observed information including beta/log-scale cross derivatives",
+    "test_outputs::test_subject_cluster_deletion[deletion_ranking]": "Inverse-information perturbation and influential-subject ranking",
+    "test_outputs::test_subject_cluster_deletion[exact_refits]": "Independent exact refits and clustered uncertainty"
+  }
+}

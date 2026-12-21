@@ -1,0 +1,40 @@
+{
+  "id": "A02-3",
+  "scene": 2,
+  "variant": 3,
+  "title": "Standard language proficiency as social capital: Impacts on subjective socioeconomic status in China",
+  "doi": "10.1371/journal.pone.0334861",
+  "target_profile": {
+    "font": "DejaVu Serif",
+    "body_pt": 12,
+    "spacing": 2,
+    "margin_mm": 28,
+    "page_cm": [
+      21,
+      29.7
+    ],
+    "line_numbers": true
+  },
+  "source_group": "doi:10.1371/journal.pone.0334861",
+  "required_outputs": [
+    "merged.docx",
+    "merged.pdf",
+    "merge_report.json",
+    "execution_report.json",
+    "decisions.json",
+    "resolution_audit.json",
+    "editorial_engineering.json"
+  ],
+  "source_is_real": true,
+  "editorial_orders_are_benchmark_authored": true,
+  "edition": "2026-11-17-v4",
+  "incremental_required": true,
+  "scoring_contract": {
+    "independent_criteria": 20,
+    "maximum_criteria": 30,
+    "minimum_criteria": 10,
+    "total_points": 100,
+    "all_test_cases_including_incremental_and_negative_controls_share_criterion_ids": true
+  },
+  "v4_contract": "分稿现在含真正的Word脚注，各分稿重复使用局部footnote ID，但注释内容和锚点不同。合稿需重建包关系与全局ID，不能只拼document.xml、用旧ID覆盖另一分稿或把脚注转正文。原书目去重、图片关系与并发编辑事务仍需完成。"
+}

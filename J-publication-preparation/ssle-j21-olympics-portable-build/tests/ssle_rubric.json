@@ -1,0 +1,244 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-j21-olympics-portable-build",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "A12-2-C01",
+  "A12-2-C02",
+  "A12-2-C03",
+  "A12-2-C04",
+  "A12-2-C05",
+  "A12-2-C06",
+  "A12-2-C07",
+  "A12-2-C08",
+  "A12-2-C09",
+  "A12-2-C10",
+  "A12-2-C11",
+  "A12-2-C12",
+  "A12-2-C13",
+  "A12-2-C14",
+  "A12-2-C15",
+  "A12-2-C16",
+  "A12-2-C17",
+  "A12-2-C18",
+  "A12-2-C19",
+  "A12-2-C20",
+  "diagnostic-invalid-input",
+  "diagnostic-native-writer",
+  "candidate-execution"
+ ],
+ "unscored_native_ids": {
+  "diagnostic-invalid-input": "verifier self-test (missing-macro fixture must fail)",
+  "diagnostic-native-writer": "raw evidence for native-document reopen (supports C15/C09)",
+  "candidate-execution": "operational fallback emitted only when the scoring contract is unreadable (replaced by zero-point criteria otherwise)"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Original TeX prose, bibliography and citations preserved",
+   "native_ids": [
+    "A12-2-C07"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Original prose, bibliography and citations must survive the repair unchanged; altered research text is disqualifying."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Mathematics preserved as editable source with original numbering",
+   "native_ids": [
+    "A12-2-C08"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Equations, sub/superscripts and numbering are research content; any changed math object corrupts the manuscript."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Public run.sh/build.sh entry completes offline",
+   "native_ids": [
+    "A12-2-C19"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "The central deliverable is a portable build: if the documented public entry cannot rebuild the archive offline, the project is not portable."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Visual evidence and global compatibility select the version set",
+   "native_ids": [
+    "A12-2-C01"
+   ],
+   "rationale": "Version selection from visual + dependency evidence."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Transitive dependency constraints jointly satisfied",
+   "native_ids": [
+    "A12-2-C02"
+   ],
+   "rationale": "Transitive dependency consistency."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Approved image identity matched against proof",
+   "native_ids": [
+    "A12-2-C03"
+   ],
+   "rationale": "Wrong approved image would misrepresent the figure."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Self-contained relocatable project",
+   "native_ids": [
+    "A12-2-C04"
+   ],
+   "rationale": "Portability of the project."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Evidence-determined version set (no private answer)",
+   "native_ids": [
+    "A12-2-C05"
+   ],
+   "rationale": "Evidence-based version determination."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Incompatible resources excluded",
+   "native_ids": [
+    "A12-2-C06"
+   ],
+   "rationale": "Exclusion of incompatible resources."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Tables/figures and captions correspond to originals",
+   "native_ids": [
+    "A12-2-C09"
+   ],
+   "rationale": "Table/figure identity and captions."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Correct offline fonts actually load",
+   "native_ids": [
+    "A12-2-C10"
+   ],
+   "rationale": "Fonts actually available."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Clean two-pass compile without undefined/duplicate refs",
+   "native_ids": [
+    "A12-2-C11"
+   ],
+   "rationale": "Clean two-pass compilation."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Independent offline builds in two absolute paths",
+   "native_ids": [
+    "A12-2-C12"
+   ],
+   "rationale": "Relocated independent builds."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Two builds consistent in pages/text/render",
+   "native_ids": [
+    "A12-2-C13"
+   ],
+   "rationale": "Build-to-build consistency."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Physical layout quality",
+   "native_ids": [
+    "A12-2-C14"
+   ],
+   "rationale": "Presentation: physical layout."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Native editable project, not a PDF substitute",
+   "native_ids": [
+    "A12-2-C15"
+   ],
+   "rationale": "Native editable project."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Visual and constraint evidence documented",
+   "native_ids": [
+    "A12-2-C16"
+   ],
+   "rationale": "Documentation of evidence."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Resource manifest complete",
+   "native_ids": [
+    "A12-2-C17"
+   ],
+   "rationale": "Resource manifest."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Final PDF from last compatible build",
+   "native_ids": [
+    "A12-2-C18"
+   ],
+   "rationale": "Final PDF provenance."
+  },
+  {
+   "id": "R20",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Verifiable receipt of inputs, versions, code and outputs",
+   "native_ids": [
+    "A12-2-C20"
+   ],
+   "rationale": "Receipt."
+  }
+ ],
+ "review_notes": [
+  "Both recorded replays crash in submission/run.sh (A12-2-C19=0) and are zeroed by the non_reproducible gate; the deepseek run otherwise built correctly via build.sh (C12=1), so the gate is strict but matches the portable-build obligation.",
+  "A12-2-C08 is proportional over math objects; threshold 1.0 treats any changed equation as corruption."
+ ]
+}

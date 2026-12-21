@@ -1,0 +1,76 @@
+{
+  "task": "H11",
+  "files": [
+    {
+      "id": "wb_es2024",
+      "filename": "wb_es2024.pdf",
+      "upstream_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/methodology/ES_B-READY%202024%20Questionnaire.pdf",
+      "final_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/methodology/ES_B-READY%202024%20Questionnaire.pdf",
+      "bytes": 1083638,
+      "sha256": "0aed90e1453c13d2a4cf9b7d3530ecea80c5479f9b461346f5b36e4ca719f8b2",
+      "retrieved_at_utc": "2026-11-17T07:17:48.986305+00:00",
+      "format": "pdf",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "pages": 67,
+      "text_characters": 76464,
+      "document_title": ""
+    },
+    {
+      "id": "wb_es2025",
+      "filename": "wb_es2025.pdf",
+      "upstream_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/methodology/ES_B-READY%202025%20Questionnaire.pdf",
+      "final_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/methodology/ES_B-READY%202025%20Questionnaire.pdf",
+      "bytes": 1195383,
+      "sha256": "65f5edd286364ea73d8e8f6e7d1ddd87b60595e6399ffbe19a2f1eb4193d59e6",
+      "retrieved_at_utc": "2026-11-17T07:17:49.255343+00:00",
+      "format": "pdf",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "pages": 63,
+      "text_characters": 87366,
+      "document_title": ""
+    },
+    {
+      "id": "wb_esmanual",
+      "filename": "wb_esmanual.pdf",
+      "upstream_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/methodology/ES_QuestionnaireManual_2019.pdf",
+      "final_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/methodology/ES_QuestionnaireManual_2019.pdf",
+      "bytes": 512331,
+      "sha256": "9983cab78bfc3fef920303de1bdd7fa6bd0fc579683781e35301626802b5457d",
+      "retrieved_at_utc": "2026-11-17T07:17:49.381176+00:00",
+      "format": "pdf",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "pages": 30,
+      "text_characters": 68529,
+      "document_title": ""
+    },
+    {
+      "id": "wb_sampling",
+      "filename": "wb_sampling.pdf",
+      "upstream_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/methodology/Sampling_Note-Consolidated-2-16-22.pdf",
+      "final_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/methodology/Sampling_Note-Consolidated-2-16-22.pdf",
+      "bytes": 434649,
+      "sha256": "199b37eac44a700146e2f75ec84e2afc79eda52fb48fd2a2059e50ac9df8fa74",
+      "retrieved_at_utc": "2026-11-17T07:17:49.581903+00:00",
+      "format": "pdf",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "pages": 13,
+      "text_characters": 31997,
+      "document_title": ""
+    }
+  ],
+  "raw_bytes_unmodified": true,
+  "acquired": true,
+  "status": "format_and_content_profile_verified_not_full_task_oracle",
+  "derivative_files": [
+    "source_manifest.json",
+    "reading-index.json"
+  ]
+}

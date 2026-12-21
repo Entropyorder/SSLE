@@ -1,0 +1,764 @@
+{
+  "title": "From enactment to monthly payment: United States old-age social insurance, 1934–1940",
+  "scope": "Institutional and source-critical historical dossier; not current law or financial advice",
+  "events": [
+    {
+      "id": "T01",
+      "date": "1934-06-08",
+      "precision": "day",
+      "phase": "proposal",
+      "claim": "Roosevelt recommended federal economic-security legislation; this was an announced programme of work, not enacted insurance or payment authority.",
+      "citations": [
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 22,
+          "anchor": "06/08/34: Federal legislation to promote economic security was recommended in President Roosevelt’s Message to Congress. 06/29/34: President Roosevelt"
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "date": "1934-06-29",
+      "precision": "day",
+      "phase": "design",
+      "claim": "The Committee on Economic Security was created to investigate economic insecurity and recommend legislation.",
+      "citations": [
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 22,
+          "anchor": "06/29/34: President Roosevelt created the Committee on Economic Security to study the problems related to economic security and"
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "date": "1935-01-17",
+      "precision": "day",
+      "phase": "introduction",
+      "claim": "The Committee recommendations entered the 74th Congress; introduction still preceded chamber passage and enactment.",
+      "citations": [
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 22,
+          "anchor": "01/17/35: The Committee on Economic Security’s recommendations were introduced in the 74th Congress. 04/19/35: The Social Security Act"
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "date": "1935-04-19",
+      "precision": "day",
+      "phase": "passage",
+      "claim": "The House passed the Social Security bill, 372 to 33. This was chamber passage, not the final presidential signature.",
+      "citations": [
+        {
+          "source_id": "crs-2001",
+          "pdf_page": 13,
+          "anchor": "On April 19, 1935, the House passed the Social Security bill by a vote of 372 (77-R, 288D,"
+        },
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 22,
+          "anchor": "04/19/35: The Social Security Act was passed in the House of Representatives, 372 to 33. 06/19/35: The Social"
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "date": "1935-06-19",
+      "precision": "day",
+      "phase": "passage",
+      "claim": "The Senate passed the bill, 77 to 6; conference differences, including the Clark amendment, still had to be settled.",
+      "citations": [
+        {
+          "source_id": "crs-2001",
+          "pdf_page": 14,
+          "anchor": "The Senate passed the bill on June 19, 1935 by a vote of 77 (15-R, 60-D, 2-1) to"
+        },
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 22,
+          "anchor": "06/19/35: The Social Security Act was passed in the Senate by a vote of 77 to 6. 08/14/35:"
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "date": "1935-08-14",
+      "precision": "day",
+      "phase": "enactment",
+      "claim": "The Social Security Act became law. Title I assistance and Title II federal old-age benefits were different programmes; the insurance monthly start was still deferred.",
+      "citations": [
+        {
+          "source_id": "1935-act",
+          "pdf_page": 29,
+          "anchor": "Approved, August 14, 1935. [CHAPTER 532.] AN ACT To amend the Packers and Stockyards Act. Be it enacted"
+        },
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 22,
+          "anchor": "08/14/35: The Social Security Act became law with President Roosevelt’s signature. 08/23/35: The Senate confirmed the President’s nomination"
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "date": "1936-11-24",
+      "precision": "day",
+      "phase": "administration",
+      "claim": "The Post Office began distributing applications for account numbers. Registration was an administrative prerequisite, not a monthly-benefit payment.",
+      "citations": [
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 22,
+          "anchor": "11/24/36: Applications for Social Security account numbers were first distributed by the Post Office. 20 Here is a"
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "date": "1937-01-01",
+      "precision": "day",
+      "phase": "contributions",
+      "claim": "Covered workers began accumulating wage credits and payroll taxes began. Employee and employer rates were each one percent under the original schedule.",
+      "citations": [
+        {
+          "source_id": "1935-act",
+          "pdf_page": 17,
+          "anchor": "calendar years 1937, 1938, and 1939, the rate shall be 1 per centum. (2) With respect to employment"
+        },
+        {
+          "source_id": "1935-act",
+          "pdf_page": 18,
+          "anchor": "calendar years 1937, 1938, and 1939, the rate shall be 1 per centum. (2) With respect to employment"
+        },
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 23,
+          "anchor": "01/01/37: Workers began to acquire credits toward old-age insurance benefits — payroll taxes collected for the first time."
+        }
+      ]
+    },
+    {
+      "id": "T09",
+      "date": "1937-01",
+      "precision": "month",
+      "phase": "application",
+      "claim": "The pamphlet dates first benefit applications to January 1937 and names Ackerman among applicants. It does not establish his actual payment on the day he retired.",
+      "citations": [
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 23,
+          "anchor": "First applications for benefits filed. Ernest Ackerman, a retired Cleveland motorman, was among the first to apply. 03/11/37:"
+        }
+      ]
+    },
+    {
+      "id": "T10",
+      "date": "1937-03-11",
+      "precision": "day",
+      "phase": "payment",
+      "claim": "The pamphlet chronology records first benefits paid as a one-time payment. This is not the later first monthly retirement cheque.",
+      "citations": [
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 23,
+          "anchor": "03/11/37: First Social Security benefits paid (one-time payment only). 07/01/39: Under the Federal Reorganization Act of 1939, the"
+        }
+      ]
+    },
+    {
+      "id": "T11",
+      "date": "1937-05-24",
+      "precision": "day",
+      "phase": "judgment",
+      "claim": "Helvering v. Davis upheld the federal old-age scheme and related employer tax; Steward Machine addressed Title IX unemployment-tax/state-credit machinery. Neither judgment itself began monthly payments.",
+      "citations": [
+        {
+          "source_id": "helvering-davis",
+          "pdf_page": 1,
+          "anchor": "Decided May 24, 1937. 1. The Court abstains from dismissing, sua sponte, as not properly within equity jurisdiction,"
+        },
+        {
+          "source_id": "helvering-davis",
+          "pdf_page": 2,
+          "anchor": "Title II being valid, there is no occasion to inquire whether Title VIII must fall if Title II"
+        },
+        {
+          "source_id": "steward-machine",
+          "pdf_page": 1,
+          "anchor": "Decided May 24, 1937. 1. The tax imposed by Title IX of the Social Security Act of August"
+        }
+      ]
+    },
+    {
+      "id": "T12",
+      "date": "1939-04-25",
+      "precision": "day",
+      "phase": "reorganization-proposed",
+      "claim": "Reorganization Plan I was transmitted to Congress; its distinct effective date must not be confused with transmission.",
+      "citations": [
+        {
+          "source_id": "1939-reorganization",
+          "pdf_page": 1,
+          "anchor": "transmitted to the Senate and the House of Representatives in Congress assembled, April 25, 1939, pursuant to the"
+        }
+      ]
+    },
+    {
+      "id": "T13",
+      "date": "1939-07-01",
+      "precision": "day",
+      "phase": "reorganization-effective",
+      "claim": "The plan took effect, placing the Social Security Board within the Federal Security Agency. This changed administrative location rather than enacting new family benefits.",
+      "citations": [
+        {
+          "source_id": "1939-reorganization",
+          "pdf_page": 1,
+          "anchor": "Effective July 1, 1939; ante, p. 813. Ante, p. 561. Bureau of the Budget. Central Statistical Board. Central"
+        },
+        {
+          "source_id": "1939-reorganization",
+          "pdf_page": 3,
+          "anchor": "Social Security Board.—The Social Security Board and its functions shall be administered as a part of the Federal"
+        },
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 23,
+          "anchor": "07/01/39: Under the Federal Reorganization Act of 1939, the Social Security Board was made part of the newly"
+        }
+      ]
+    },
+    {
+      "id": "T14",
+      "date": "1939-08-10",
+      "precision": "day",
+      "phase": "enactment",
+      "claim": "The 1939 amendments became law, revising Title II for old-age and survivors insurance and retaining one-percent employee and employer rates through 1942. Some transitional provisions acted on enactment, while the rewritten Title II took effect later.",
+      "citations": [
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 43,
+          "anchor": "Approved, August 10, 1939."
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 23,
+          "anchor": "calendar years 1939, 1940, 1941, and 1942, the rate shall be 1 per centum. “(2) With respect to"
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 3,
+          "anchor": "Effective January 1, 1940, title II of such Act is amended to read as follows: “TITLE II—FEDERAL OLD-AGE"
+        }
+      ]
+    },
+    {
+      "id": "T15",
+      "date": "1940-01-01",
+      "precision": "day",
+      "phase": "entitlement-effective",
+      "claim": "The rewritten Title II and trust fund took effect. Primary monthly benefits required insured status, age and application; monthly benefits became payable from this period, earlier than the original 1942 plan.",
+      "citations": [
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 3,
+          "anchor": "Effective January 1, 1940, title II of such Act is amended to read as follows: “TITLE II—FEDERAL OLD-AGE"
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 4,
+          "anchor": "Every individual, who (1) is a fully insured individual (as defined in section 209 (g)) after December 31,"
+        },
+        {
+          "source_id": "crs-2001",
+          "pdf_page": 15,
+          "anchor": "The starting date for monthly benefits was accelerated to January 1, 1940, instead of January 1, 1942. Also,"
+        }
+      ]
+    },
+    {
+      "id": "T16",
+      "date": "1940-01-31",
+      "precision": "day",
+      "phase": "payment",
+      "claim": "The first monthly retirement cheque, for $22.54, was issued to Ida May Fuller. Issue date differs from the start of monthly entitlement.",
+      "citations": [
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 8,
+          "anchor": "January 31, 1940, the first monthly retirement check was issued to a retired legal secretary, Ida May Fuller,"
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "P01",
+      "topic": "Programme boundary",
+      "original": "Title I means-tested state old-age assistance was distinct from contributory Title II old-age benefits. Assistance is not the same programme as the monthly insurance series.",
+      "revised": "The 1939 replacement Title II added family-based old-age and survivors insurance. Calling all 1935 Act payments one unified retirement insurance obscures programme scope.",
+      "citations": [
+        {
+          "source_id": "1935-act",
+          "pdf_page": 1,
+          "anchor": "For the purpose of enabling each State to furnish financial assistance, as far as practicable under the conditions"
+        },
+        {
+          "source_id": "1935-act",
+          "pdf_page": 3,
+          "anchor": "TITLE II—FEDERAL OLD-AGE BENEFITS OLD-AGE RESERVE ACCOUNT Sec ti on 201. (a) There is hereby created an account"
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 3,
+          "anchor": "FEDERAL OLD-AGE AND SURVIVORS INSURANCE BENEFITS “fed eral old -age AND SURVIVORS INSURANCE TRUST FUND “Seo . 201."
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "topic": "Monthly start and insured status",
+      "original": "Original section 202 deferred monthly benefits until January 1, 1942 or age 65, whichever later. Section 210 required age 65, at least $2,000 post-1936 covered wages before 65, and wages on a day in each of five different calendar years.",
+      "revised": "The replacement was effective January 1, 1940. Section 202 required fully insured status, age 65 and application. Fully insured status used quarters of coverage: generally one for each two elapsed quarters, at least six, or forty total; a coverage quarter generally required $50 of wages.",
+      "citations": [
+        {
+          "source_id": "1935-act",
+          "pdf_page": 4,
+          "anchor": "Every qualified individual (as defined in section 210) shall be entitled to receive, with respect to the period"
+        },
+        {
+          "source_id": "1935-act",
+          "pdf_page": 6,
+          "anchor": "qualified individual ” means any individual with respect to whom it appears to the satisfaction of the Board"
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 4,
+          "anchor": "Every individual, who (1) is a fully insured individual (as defined in section 209 (g)) after December 31,"
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 17,
+          "anchor": "fully insured individual’ means any individual with respect to whom it appears to the satisfaction of the Board"
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 18,
+          "anchor": "quarter of coverage’ means a calendar quarter in which the individual has been paid not less than $50"
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "topic": "Benefit base and family protection",
+      "original": "1935 benefits used cumulative covered wages with a progressive monthly rate and a maximum of $85; section 203 provided estate/death payments rather than the later monthly survivors structure.",
+      "revised": "1939 used average monthly wages and a service increment. Qualifying aged wives and children were assigned half a primary benefit; aged widows three quarters, with additional conditions and family caps. The family programme was gendered and conditional, not universal coverage.",
+      "citations": [
+        {
+          "source_id": "1935-act",
+          "pdf_page": 4,
+          "anchor": "If the total wages (as defined in section 210) determined by the Board to have been paid to"
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 17,
+          "anchor": "Primary insurance benefit.” “Average monthly wage.” “Fully insured indi- vidual.” “Quarter”; “calen- dar quarter.” PUBLIC LAWS—CH. 666—AUG. 10,"
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 5,
+          "anchor": "one-half of a primary insurance benefit of her husband, shall be entitled to receive a wife’s insurance benefit"
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 6,
+          "anchor": "three-fourths of a primary insurance benefit of her husband, shall be entitled to receive a widow’s insurance benefit"
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "topic": "Scheduled tax versus amended tax",
+      "original": "The 1935 employee and employer schedule specified 1 percent in 1937–39 and 1.5 percent in 1940–42; the initial taxable wage ceiling was $3,000 per employer-year. A future schedule is not evidence that the later rate was collected.",
+      "revised": "The 1939 amendments kept each rate at 1 percent for 1939–42. Report the employer and employee rates separately; do not describe a one-percent combined tax or an implemented 1940 rise to 1.5 percent.",
+      "citations": [
+        {
+          "source_id": "1935-act",
+          "pdf_page": 17,
+          "anchor": "calendar years 1940, 1941, and 1942, the rate shall be 1 1/2 per centum. (3) With respect to"
+        },
+        {
+          "source_id": "1935-act",
+          "pdf_page": 18,
+          "anchor": "calendar years 1940, 1941, and 1942, the rate shall be 1 1/2 per centum. (3) With respect to"
+        },
+        {
+          "source_id": "1935-act",
+          "pdf_page": 20,
+          "anchor": "remuneration equal to $3,000 has been paid to an individual by an employer with respect to employ- ment"
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 23,
+          "anchor": "calendar years 1939, 1940, 1941, and 1942, the rate shall be 1 per centum. “(2) With respect to"
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 24,
+          "anchor": "calendar years 1939, 1940,1941, and 1942, the rate shall be 1 per centum. “(2) With respect to wages"
+        }
+      ]
+    },
+    {
+      "id": "P05",
+      "topic": "Lump sums and transition",
+      "original": "Original section 204 permitted a 3.5-percent wage-based lump sum for an age-65 worker not qualified for monthly benefits. OCR renders the fraction inconsistently, so the printed image controls.",
+      "revised": "Section 902(g) barred section 204 payments after enactment, except to estates of individuals dying before January 1, 1940. This did not abolish all lump-sum death payments: replacement section 202(g) retained a different residual lump-sum route where qualifying monthly survivors were absent.",
+      "citations": [
+        {
+          "source_id": "1935-act",
+          "pdf_page": 5,
+          "anchor": "There shall be paid in a lump sum to any individual who, upon attaining the age of sixty-five,"
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 41,
+          "anchor": "No lump-sum payment shall be made under the provisions of section 204 of the Social Security Act after"
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 7,
+          "anchor": "Lump-sum death payments. Amount of pay- ment. Persons entitled to benefits. “Parent’s Insurance Benefit “(f) (1) Every parent"
+        }
+      ]
+    },
+    {
+      "id": "P06",
+      "topic": "Court holdings and coverage",
+      "original": "Helvering v. Davis concerns Titles II and VIII; Steward Machine concerns Title IX and its state unemployment-compensation credit. Federal and state assistance, unemployment and old-age insurance must not be collapsed.",
+      "revised": "The decisions upheld distinct mechanisms. Original Title II section 210(b) excluded agricultural labor, domestic service in a private home, casual labor outside the employer business, vessel crews, government service and specified nonprofit employment. Title VIII section 811(b)(4) also excepted service after age 65. Later coverage changed, including the 1939 treatment of age-65 service; these are historical boundaries, not a description of present-day coverage. Neither judgment itself removed exclusions, created family benefits or decided current entitlements.",
+      "citations": [
+        {
+          "source_id": "helvering-davis",
+          "pdf_page": 2,
+          "anchor": "Title II of the Social Security Act provides for “Federal Old-Age Benefits” for persons who have attained the"
+        },
+        {
+          "source_id": "helvering-davis",
+          "pdf_page": 27,
+          "anchor": "Title II being valid, there is no occasion to in- quire whether Title VIII would have to fall"
+        },
+        {
+          "source_id": "steward-machine",
+          "pdf_page": 1,
+          "anchor": "The tax imposed by Title IX of the Social Security Act of August 14, 1935, upon the employer"
+        },
+        {
+          "source_id": "1935-act",
+          "pdf_page": 6,
+          "anchor": "Agricultural labor; (2) Domestic service in a private home; (3) Casual labor not in the course of the"
+        },
+        {
+          "source_id": "1935-act",
+          "pdf_page": 20,
+          "anchor": "Agricultural labor; (2) Domestic service in a private home; (3) Casual labor not in the course of the"
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 41,
+          "anchor": "No service performed at any time during the cal- endar year 1939 by any individual shall, by reason"
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "I01",
+      "issue": "Several meanings of first",
+      "finding": "January 1937 applications, March 11 one-time benefits, January 1940 monthly entitlement and January 31 first monthly cheque are different milestones. The Ackerman narrative does not prove a cheque on his retirement day.",
+      "resolution": "Keep the month precision for the application record. Use phase labels and the chronological entry for actual first payment; do not invent an exact January application day.",
+      "citations": [
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 7,
+          "anchor": "earliest reported applicant for a lump-sum refund was a retired Cleveland motorman named Ernest Ackerman, who retired one"
+        },
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 23,
+          "anchor": "First applications for benefits filed. Ernest Ackerman, a retired Cleveland motorman, was among the first to apply. 03/11/37:"
+        },
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 23,
+          "anchor": "03/11/37: First Social Security benefits paid (one-time payment only). 07/01/39: Under the Federal Reorganization Act of 1939, the"
+        },
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 8,
+          "anchor": "January 31, 1940, the first monthly retirement check was issued to a retired legal secretary, Ida May Fuller,"
+        }
+      ]
+    },
+    {
+      "id": "I02",
+      "issue": "Age eligibility versus deductions",
+      "finding": "CRS compresses the child rule as under 16, or under 18 if at school. The statute grants section 202(c) entitlement to an unmarried dependent child under 18 subject to other conditions, while section 203(d)(2) separately deducts benefits for a child over 16 who fails regular attendance when attendance is feasible.",
+      "resolution": "This is a legal-stage distinction, not simply a false date. A 17-year-old not at school is not automatically outside the under-18 entitlement definition; check the feasibility finding and deduction provision. Preserve source phrasing and prefer the enacted text for the precise rule.",
+      "citations": [
+        {
+          "source_id": "crs-2001",
+          "pdf_page": 15,
+          "anchor": "a child under 16 (under 18 if attending school), a widowed mother caring for an eligible child, an"
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 5,
+          "anchor": "had not attained the age of 18, and (C) was dependent upon such individual at the time such"
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 8,
+          "anchor": "failed to attend school regularly and the Board finds that attendance was feasible; or “(3) if a widow"
+        }
+      ]
+    },
+    {
+      "id": "I03",
+      "issue": "Earnings threshold and the meaning of deduction",
+      "finding": "CRS uses the shorthand dollar-for-dollar deductions for months with at least $15 earnings. Section 203(d)(1) instead directs deductions totaling the benefit for any month in which the services/wage threshold is met, with timing under Board rules.",
+      "resolution": "Do not infer a modern earnings-test slope or subtract only $15 from a cheque. At exactly $15 of covered wage services the statutory threshold is met; explain that the subject is monthly benefit withholding and do not adjudicate a real claimant.",
+      "citations": [
+        {
+          "source_id": "crs-2001",
+          "pdf_page": 15,
+          "anchor": "dollar- for-dollar deductions were to be made for any month in which the recipient earned $15 or more"
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 8,
+          "anchor": "until the total of such deductions equals such individual’s benefit or benefits for any month in which such"
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 8,
+          "anchor": "wages of not less than $15; or “(2) if a child under eighteen and over sixteen years of"
+        }
+      ]
+    },
+    {
+      "id": "I04",
+      "issue": "The 1940 financial numbers are different series",
+      "finding": "Trustees table 2 labels a fiscal-year-ended-1940 column but footnote 1 limits it to January–June 1940; benefit payments are $9.9 million, total disbursements $22.2 million and include administration. Footnote 3 bases benefits on checks cashed and returned to Treasury. Administrative reimbursements are reimbursement accounting rather than a direct measure of service-year expenditure. Footnote 4 qualifies the marked 1944 amount as including some reimbursements applicable to outlays in other fiscal years, and footnote 5 qualifies the marked 1945 amount as adjusted for prior overreimbursements. Those marked later-year adjustments must not be silently assigned to the unmarked 1940 amount. The 2005 table gives year-label 1940 dollars of $35 million as benefit payments only, without specifying an identical timing/accounting basis.",
+      "resolution": "Display both numbers with their own scope. Do not assert an error, derive an unsupported July–December residual, annualize 9.9, or divide one by the other as a valid growth rate. The supplied table does not settle all timing/basis differences.",
+      "citations": [
+        {
+          "source_id": "trustees-1947",
+          "pdf_page": 10,
+          "anchor": "Operations of the old-age and survivors insurance trust fund by specified ‘period, January 1, 1940, to June 30,"
+        },
+        {
+          "source_id": "trustees-1947",
+          "pdf_page": 10,
+          "anchor": "January-June 1940, fund having been established in place of old-age reserve account on Jan. 1, 1940. 2 Totals"
+        },
+        {
+          "source_id": "trustees-1947",
+          "pdf_page": 10,
+          "anchor": "Based on checks cashed and returned to Treasury. 4 Includes some reimbursements applicable to outlays in other fiscal"
+        },
+        {
+          "source_id": "trustees-1947",
+          "pdf_page": 10,
+          "anchor": "Includes some reimbursements applicable to outlays in other fiscal years. 5 Adjusted for overreimbursements in prior years. The"
+        },
+        {
+          "source_id": "trustees-1947",
+          "pdf_page": 10,
+          "anchor": "Adjusted for overreimbursements in prior years. The distribution of benefit payments by type of benefit in fiscal years"
+        },
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 21,
+          "anchor": "Benefit payments only. c. Recipients of federally administered payments only. d. Includes both federal payment and federally administered"
+        }
+      ]
+    },
+    {
+      "id": "I05",
+      "issue": "Count discontinuity around monthly introduction",
+      "finding": "The pamphlet lists 1937–39 beneficiaries as recipients of one-time lump sums, whereas the 1940 count marks monthly retirement benefits. Counting each as the same type of beneficiary creates a false homogeneous trend.",
+      "resolution": "Retain 53,236; 213,670; 174,839 and 222,488 as source counts but label payment type. Use separate panels or an explicit regime break, not an unqualified connected beneficiary growth line.",
+      "citations": [
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 21,
+          "anchor": "Recipients of one-time lump-sum payments. b. Benefit payments only. c. Recipients of federally administered payments only. d. Includes"
+        },
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 21,
+          "anchor": "Start of monthly retirement benefits under Social Security; prior years are single lump-sum payouts only. 19 1937 53,236"
+        }
+      ]
+    },
+    {
+      "id": "I06",
+      "issue": "Enactment did not give every provision one date",
+      "finding": "The amendments were approved August 10, 1939; replacement Title II had a January 1, 1940 effective date; section 902(g) stopped most old section 204 lump sums on enactment. Administrative reorganization had its own April transmission and July effective dates.",
+      "resolution": "Give events legal stages. The broad phrase 1939 reform is an interpretation, not a license to assign August 10 as the first monthly cheque or January 1 as the effective date for every transition clause.",
+      "citations": [
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 43,
+          "anchor": "Approved, August 10, 1939."
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 3,
+          "anchor": "Effective January 1, 1940, title II of such Act is amended to read as follows: “TITLE II—FEDERAL OLD-AGE"
+        },
+        {
+          "source_id": "1939-amendments",
+          "pdf_page": 41,
+          "anchor": "after the date of enactment of this Act, except to the estate of an individual who dies prior"
+        },
+        {
+          "source_id": "1939-reorganization",
+          "pdf_page": 1,
+          "anchor": "Effective July 1, 1939; ante, p. 813. Ante, p. 561. Bureau of the Budget. Central Statistical Board. Central"
+        }
+      ]
+    }
+  ],
+  "series": [
+    {
+      "year": 1937,
+      "beneficiaries": 53236,
+      "benefit_dollars": 1278000,
+      "payment_type": "one-time lump sums",
+      "period": "year label 1937",
+      "accounting": "benefit payments only; exact accounting basis not stated",
+      "citations": [
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 21,
+          "anchor": "1937 53,236 (a) $1,278,000 1974 3,996,064 $5,096,813,000"
+        }
+      ]
+    },
+    {
+      "year": 1938,
+      "beneficiaries": 213670,
+      "benefit_dollars": 10478000,
+      "payment_type": "one-time lump sums",
+      "period": "year label 1938",
+      "accounting": "benefit payments only; exact accounting basis not stated",
+      "citations": [
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 21,
+          "anchor": "1938 213,670 (a) $10,478,000 1975 4,314,275 $5,716,072,000"
+        }
+      ]
+    },
+    {
+      "year": 1939,
+      "beneficiaries": 174839,
+      "benefit_dollars": 13896000,
+      "payment_type": "one-time lump sums",
+      "period": "year label 1939",
+      "accounting": "benefit payments only; exact accounting basis not stated",
+      "citations": [
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 21,
+          "anchor": "1939 174,839 (a) $13,896,000 1980 4,142,017 $7,714,640,000"
+        }
+      ]
+    },
+    {
+      "year": 1940,
+      "beneficiaries": 222488,
+      "benefit_dollars": 35000000,
+      "payment_type": "monthly regime introduced",
+      "period": "year label 1940; period convention not stated on table",
+      "accounting": "benefit payments only; exact accounting basis not stated",
+      "citations": [
+        {
+          "source_id": "ssa-history-2005",
+          "pdf_page": 21,
+          "anchor": "1940(e) 222,488 $35,000,000 1985 4,138,021 $10,749,938,000 1950"
+        }
+      ]
+    }
+  ],
+  "finance": {
+    "source_id": "trustees-1947",
+    "pdf_page": 10,
+    "period_start": "1940-01-01",
+    "period_end": "1940-06-30",
+    "units": "USD millions",
+    "benefit_payments": 9.9,
+    "administration": 12.3,
+    "total_disbursements": 22.2,
+    "benefit_accounting": "checks cashed and returned to Treasury",
+    "administration_accounting": "Reimbursements, not an assumed service-year expense series. Footnote 4 qualifies the marked 1944 amount as including outlays in other fiscal years; footnote 5 qualifies the marked 1945 amount as adjusted for prior overreimbursements. Neither footnote explicitly marks the 1940 amount.",
+    "comparability": "not established with the 2005 year-label 1940 series",
+    "citations": [
+      {
+        "source_id": "trustees-1947",
+        "pdf_page": 10,
+        "anchor": "January-June 1940, fund having been established in place of old-age reserve account on Jan. 1, 1940. 2 Totals"
+      },
+      {
+        "source_id": "trustees-1947",
+        "pdf_page": 10,
+        "anchor": "Based on checks cashed and returned to Treasury. 4 Includes some reimbursements applicable to outlays in other fiscal"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "1935-act",
+      "sha256": "5296895a2ffc7ded77892a07776be42ccab20f64d3cac65b48dea4b97c31d7d2",
+      "filename": "1935-act.pdf"
+    },
+    {
+      "source_id": "1939-amendments",
+      "sha256": "ce3ab6a4e192225682d36c0d3ff1482104738b4ac7d6b8fbf998027e2e61048c",
+      "filename": "1939-amendments.pdf"
+    },
+    {
+      "source_id": "1939-reorganization",
+      "sha256": "b21affc331593730112daddf22cb936f57730ba9fd96ed49d141bc44dea2c525",
+      "filename": "1939-reorganization.pdf"
+    },
+    {
+      "source_id": "helvering-davis",
+      "sha256": "5b2855f703466cb1d08f0a1da8ae2e4691cdc95e1cf576690c7a65aea63e1ccb",
+      "filename": "helvering-davis.pdf"
+    },
+    {
+      "source_id": "steward-machine",
+      "sha256": "f1d8e6a256065b42bc6d4328d6c5f331f982dbb243083b791b677d407e4b22be",
+      "filename": "steward-machine.pdf"
+    },
+    {
+      "source_id": "ssa-history-2005",
+      "sha256": "21c275b62f9316d60aaf108b12276b8cab6af902dc293deac3915fa3c20cee68",
+      "filename": "ssa-history-2005.pdf"
+    },
+    {
+      "source_id": "crs-2001",
+      "sha256": "f19da1ee5ee796c24fc237265766058e1d6a2e9116514d8f97576547aa36887e",
+      "filename": "crs-2001.pdf"
+    },
+    {
+      "source_id": "trustees-1947",
+      "sha256": "09d0e8f5e6906d5b18e1b8ca89fe587d19f7362c784b15639ddc24842a0f642e",
+      "filename": "trustees-1947.pdf"
+    }
+  ]
+}

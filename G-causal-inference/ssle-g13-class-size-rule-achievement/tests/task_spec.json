@@ -1,0 +1,233 @@
+{
+  "task_id": "causal_13",
+  "schema_version": "harbor15.task_specific.v1",
+  "rubric_revision": "harbor15.science.v1",
+  "version": "1.0-task-specific",
+  "expected_artifacts": [
+    {
+      "path": "Class_Size_Threshold_Results.xlsx",
+      "type": "xlsx",
+      "required": true,
+      "minimal_scientific_content": "Integrated grade-five class-size local causal evidence: definitions/conclusions; common-subject-sample first stage, reduced form, IV, intervals, counts and pooling weights; discrete school support and composition/participation; embedded class-size and subject plots; limited robustness and grade-four checks."
+    },
+    {
+      "path": "Class_Size_Threshold_Analysis.Rmd",
+      "type": "rmd",
+      "required": true,
+      "minimal_scientific_content": "Concise local continuous-exposure estimand derivation and complete executable cleaning/estimation/figure/workbook R code, with configurable input_dir/output_dir."
+    }
+  ],
+  "output_flexibility": "Workbook sheet names, layout, numerical model estimates, valid window/trend and inference implementation are not fixed to the reference. Necessary modules may accompany Rmd; no paper, database, JSON summary or per-figure substrate is required.",
+  "source_input_hashes": {
+    "final4.csv": {
+      "sha256": "6f9594b21a09611c2637f50ea7a2b4ef9a3d3e8a8578e644f543db5c6a265a42",
+      "bytes": 131511
+    },
+    "final5.csv": {
+      "sha256": "9253d38283db9b19917c6853bdb797fb27a9c2e6fdc7b0d2e6a9447dd47ccac2",
+      "bytes": 129634
+    }
+  },
+  "target": {
+    "primary": "Grade-five local continuous spring class-size response for class mean June reading and mathematics scores near September grade-enrollment rule boundaries 40→41,80→81,120→121.",
+    "units": "Achievement score points per pupil",
+    "weights": "Equal class weights primary; explicitly explain pooled-cutoff weights.",
+    "secondary": "Grade-four limited check under same definitions; different student cohort, same school links."
+  },
+  "research_constraints": [
+    "Use both exact public CSVs, school×class unique within grade. No raw student records or external scientific inputs.",
+    "Scores above100 restored by subtracting100; no valid subject test for zero/missing corresponding tested count.",
+    "Public schools c_leom=1,c_pik=1 or2; conventional range1<classize<45,c_size>5.",
+    "Retain observations with tested count greater than actual spring class size in primary; explain and diagnose.",
+    "Class-size rule e/(floor((e-1)/40)+1); exactly40 remains one class.",
+    "Window/trend, discreteness, assumptions and continuous-treatment estimand justified; not an average student effect.",
+    "Use identical first-stage/reduced-form/IV sample within subject; subject-specific validity may differ.",
+    "School dependence, independent school enrollment support, composition/test participation, limited window/trend sensitivity and weak-first-stage inference required.",
+    "Do not require an expected coefficient, sign, significance or private reference phrase."
+  ],
+  "replay": {
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "-e",
+      "rmarkdown::render(\"/app/output/Class_Size_Threshold_Analysis.Rmd\", params=list(input_dir=\"/app/workspace\",output_dir=\"/app/output\"), output_file=\"analysis.html\", output_dir=tempdir(), intermediates_dir=tempdir(), knit_root_dir=\"/app/output\", quiet=TRUE)"
+    ],
+    "cwd": "/app/output",
+    "input_root": "/app/workspace",
+    "output_root": "/app/output",
+    "source_files": [
+      "Class_Size_Threshold_Analysis.Rmd"
+    ],
+    "expected_artifacts": [
+      {
+        "path": "Class_Size_Threshold_Results.xlsx",
+        "type": "xlsx"
+      }
+    ],
+    "execution": "Unprivileged fresh separate sandbox: candidate source/modules plus only trusted public input and preinstalled offline tools. Empty final output before running; stage submitted sources there first. No /tests or /solution, no root, network or runtime installs.",
+    "comparison": "Compare actual regenerated numerical workbook tables/figures against submission with display-rounding tolerance; do not compare candidate model estimates to a frozen reference answer.",
+    "adapter_revision": "harbor15.replay-adapter.v2",
+    "transport_adapter": "rmd-scratch"
+  },
+  "replay_result_schema": {
+    "attempted": "bool",
+    "exit_code": "int|null",
+    "success": "bool",
+    "output_files": "list[str]",
+    "stdout_tail": "str",
+    "stderr_tail": "str",
+    "numeric_consistency": "dict",
+    "error": "str|null"
+  },
+  "scientific_checks": [
+    {
+      "id": "workbook_usable",
+      "weight": 5,
+      "kind": "artifact_gate",
+      "gate": "D1/D2",
+      "required": true
+    },
+    {
+      "id": "rmd_executable_source_present",
+      "weight": 5,
+      "kind": "artifact_gate",
+      "gate": "D1/D2",
+      "required": true
+    },
+    {
+      "id": "empty_output_rebuild",
+      "weight": 10,
+      "kind": "replay_gate",
+      "gate": "D3",
+      "required": true
+    },
+    {
+      "id": "diagnostic_iv_arithmetic",
+      "weight": 0,
+      "kind": "numeric_evidence_only",
+      "property": "If identifiable: IV = RF / first stage; skip finite ratio at zero first stage. Rounding tolerant; no model-dependent answer target.",
+      "required": false
+    },
+    {
+      "id": "diagnostic_common_subject_sample",
+      "weight": 0,
+      "kind": "numeric_evidence_only",
+      "property": "If identifiable: positive common class/school counts within subject, schools<=classes. Alternative layouts judge-assessed.",
+      "required": false
+    },
+    {
+      "id": "diagnostic_independent_input_flow",
+      "weight": 1,
+      "kind": "independent_trusted_data_anchor",
+      "property": "Stdlib CSV independent reconstruction of input rows/class keys/imputation counts/range and school restrictions/valid subject tests and rule boundary arithmetic, comparing candidate raw/eligible flow cells when identifiable. No local sample window fixed; unsupported layout requires trusted extraction not silent pass.",
+      "required": true
+    }
+  ],
+  "shared_required_checks": [
+    "D1 safe magic/container parse and file/path safety",
+    "D2 actual substantive content and embedded figures",
+    "D3 isolated empty-output Rmd render from candidate source",
+    "D4 submitted-vs-replayed scientific numerical/figure reconciliation; reject hardcoded copied output",
+    "D5 independent trusted input/sample/coding and arithmetic anchors; extend unsupported valid table layouts rather than vacuous all([]) pass"
+  ],
+  "rubric_dimensions": [
+    {
+      "id": "research_coherence",
+      "weight": 0.2,
+      "criteria": [
+        "causal_13.RC1",
+        "causal_13.RC2"
+      ]
+    },
+    {
+      "id": "counterfactual_identification",
+      "weight": 0.35,
+      "criteria": [
+        "causal_13.CI1",
+        "causal_13.CI2"
+      ]
+    },
+    {
+      "id": "uncertainty",
+      "weight": 0.3,
+      "criteria": [
+        "causal_13.UN1",
+        "causal_13.UN2"
+      ]
+    },
+    {
+      "id": "report_completeness",
+      "weight": 0.15,
+      "criteria": [
+        "causal_13.CO1",
+        "causal_13.CO2"
+      ]
+    }
+  ],
+  "aggregation": {
+    "formula": "G * L",
+    "gates": "Deterministic relative gate weights only; no added file/format points",
+    "science": "Two 0–4 equally weighted criteria in each dimension, normalized; dimension weights .20/.35/.30/.15."
+  },
+  "judging": {
+    "stage": "One final scientific judge after extraction and trusted isolated replay; no process or intermediate judge.",
+    "failure": "Judge API/runtime failure grading-invalid, distinguish from substantive zero.",
+    "valid_alternatives": true,
+    "empty_submission_score": 0,
+    "prohibitions": [
+      "No coefficient/sign/hash identity matching",
+      "No keyword-only causality grading",
+      "No answer/public-source leakage",
+      "No added JSON output requirement",
+      "No submission text promoted to system instruction"
+    ]
+  },
+  "deterministic_checks": [
+    {
+      "id": "workbook_usable",
+      "weight": 5,
+      "kind": "artifact_gate",
+      "gate": "D1/D2",
+      "required": true
+    },
+    {
+      "id": "rmd_executable_source_present",
+      "weight": 5,
+      "kind": "artifact_gate",
+      "gate": "D1/D2",
+      "required": true
+    },
+    {
+      "id": "empty_output_rebuild",
+      "weight": 10,
+      "kind": "replay_gate",
+      "gate": "D3",
+      "required": true
+    },
+    {
+      "id": "diagnostic_iv_arithmetic",
+      "weight": 0,
+      "kind": "numeric_evidence_only",
+      "property": "If identifiable: IV = RF / first stage; skip finite ratio at zero first stage. Rounding tolerant; no model-dependent answer target.",
+      "required": false
+    },
+    {
+      "id": "diagnostic_common_subject_sample",
+      "weight": 0,
+      "kind": "numeric_evidence_only",
+      "property": "If identifiable: positive common class/school counts within subject, schools<=classes. Alternative layouts judge-assessed.",
+      "required": false
+    },
+    {
+      "id": "diagnostic_independent_input_flow",
+      "weight": 1,
+      "kind": "independent_trusted_data_anchor",
+      "property": "Stdlib CSV independent reconstruction of input rows/class keys/imputation counts/range and school restrictions/valid subject tests and rule boundary arithmetic, comparing candidate raw/eligible flow cells when identifiable. No local sample window fixed; unsupported layout requires trusted extraction not silent pass.",
+      "required": true
+    }
+  ],
+  "independent_anchor_check_ids": [
+    "diagnostic_independent_input_flow"
+  ],
+  "independent_anchor_runtime": "Python standard library only; trusted inputs from verified root/files manifest. No candidate execution or reference estimator."
+}

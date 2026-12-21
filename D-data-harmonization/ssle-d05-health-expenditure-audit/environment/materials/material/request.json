@@ -1,0 +1,11 @@
+{
+  "id": "C06",
+  "scope": "孟加拉国、巴西、哥伦比亚、埃及、埃塞俄比亚、印度、印度尼西亚、肯尼亚、墨西哥、尼泊尔、尼日利亚、巴基斯坦、秘鲁、菲律宾、南非、越南；2000—2023年。",
+  "research_context": "医疗政策研究要将卫生总支出占GDP、个人自付占卫生支出、人均卫生支出放入一份报告。三种比率不能直接横向相加，原始估计和派生推算也要区别。",
+  "authorship": "Research assignment composed for this benchmark; official observations and questionnaires are not synthetic. This is not a claim of an actual client commission.",
+  "data_generation_forbidden": true,
+  "analysis_data_available": true,
+  "extension": null,
+  "main_workbook": "health_financing.xlsx",
+  "external_network_at_solve_time": false
+}

@@ -1,0 +1,350 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Monetary-regime results-schema.json field interchange",
+  "description": "Names and types only: no default answers, numeric examples or mandatory optimizer/random stream. Additional fields are accepted; scientific obligations are in the research contract.",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "type": "string"
+    },
+    "financial": {
+      "type": "object",
+      "properties": {
+        "sources": {
+          "type": "object",
+          "properties": {
+            "fomc_events_original.csv": {
+              "type": "object",
+              "properties": {
+                "bytes": {
+                  "type": "number"
+                },
+                "sha256": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bytes",
+                "sha256"
+              ],
+              "additionalProperties": true
+            },
+            "monthly_surprises_original.csv": {
+              "type": "object",
+              "properties": {
+                "bytes": {
+                  "type": "number"
+                },
+                "sha256": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bytes",
+                "sha256"
+              ],
+              "additionalProperties": true
+            },
+            "us_macro_original.csv": {
+              "type": "object",
+              "properties": {
+                "bytes": {
+                  "type": "number"
+                },
+                "sha256": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bytes",
+                "sha256"
+              ],
+              "additionalProperties": true
+            },
+            "codebook.csv": {
+              "type": "object",
+              "properties": {
+                "bytes": {
+                  "type": "number"
+                },
+                "sha256": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bytes",
+                "sha256"
+              ],
+              "additionalProperties": true
+            },
+            "SOURCE_NOTES.md": {
+              "type": "object",
+              "properties": {
+                "bytes": {
+                  "type": "number"
+                },
+                "sha256": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bytes",
+                "sha256"
+              ],
+              "additionalProperties": true
+            },
+            "LICENSE.txt": {
+              "type": "object",
+              "properties": {
+                "bytes": {
+                  "type": "number"
+                },
+                "sha256": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bytes",
+                "sha256"
+              ],
+              "additionalProperties": true
+            },
+            "table_rows": {
+              "type": "object",
+              "properties": {
+                "events": {
+                  "type": "number"
+                },
+                "monthly": {
+                  "type": "number"
+                },
+                "macro": {
+                  "type": "number"
+                },
+                "codebook": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "events",
+                "monthly",
+                "macro",
+                "codebook"
+              ],
+              "additionalProperties": true
+            },
+            "monthly_aggregation_all_match_1e_6": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "fomc_events_original.csv",
+            "monthly_surprises_original.csv",
+            "us_macro_original.csv",
+            "codebook.csv",
+            "SOURCE_NOTES.md",
+            "LICENSE.txt",
+            "table_rows",
+            "monthly_aggregation_all_match_1e_6"
+          ],
+          "additionalProperties": true
+        },
+        "counts": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "paired_counts": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "dropped": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "means": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          }
+        },
+        "covariances": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "scale": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "event_regimes": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        }
+      },
+      "required": [
+        "sources",
+        "counts",
+        "paired_counts",
+        "dropped",
+        "means",
+        "covariances",
+        "scale",
+        "event_regimes"
+      ],
+      "additionalProperties": true
+    },
+    "profile": {
+      "type": "object",
+      "properties": {
+        "a": {
+          "type": "number"
+        },
+        "cos4": {
+          "type": "number"
+        },
+        "sin4": {
+          "type": "number"
+        },
+        "minimum": {
+          "type": "number"
+        },
+        "maximum": {
+          "type": "number"
+        },
+        "nonunique_all_angles": {
+          "type": "boolean"
+        },
+        "relative_variance_profiles": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          }
+        }
+      },
+      "required": [
+        "a",
+        "cos4",
+        "sin4",
+        "minimum",
+        "maximum",
+        "nonunique_all_angles",
+        "relative_variance_profiles"
+      ],
+      "additionalProperties": true
+    },
+    "macro": {
+      "type": "object",
+      "properties": {
+        "beta": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "hac_cov": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          }
+        },
+        "covariance_rank": {
+          "type": "number"
+        },
+        "bandwidth": {
+          "type": "number"
+        },
+        "sample": {
+          "type": "object",
+          "properties": {
+            "n": {
+              "type": "number"
+            },
+            "included_months": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "excluded": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "month": {
+                    "type": "string"
+                  },
+                  "reasons": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "month",
+                  "reasons"
+                ],
+                "additionalProperties": true
+              }
+            },
+            "design_rank": {
+              "type": "number"
+            },
+            "residual_df": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "n",
+            "included_months",
+            "excluded",
+            "design_rank",
+            "residual_df"
+          ],
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "beta",
+        "hac_cov",
+        "covariance_rank",
+        "bandwidth",
+        "sample"
+      ],
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "schema",
+    "financial",
+    "profile",
+    "macro"
+  ],
+  "additionalProperties": true
+}

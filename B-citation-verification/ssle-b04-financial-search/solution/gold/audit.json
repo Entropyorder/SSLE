@@ -1,0 +1,881 @@
+{
+  "entries": [
+    {
+      "item_id": "R01",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "Robert L. Axtell"
+        ],
+        "year": 2001,
+        "title": "Zipf Distribution of U.S. Firm Sizes",
+        "venue": "Science",
+        "volume": "293",
+        "issue": "5536",
+        "pages": "1818-1820",
+        "doi": "10.1126/science.1062081"
+      },
+      "explanation": "Correct year.",
+      "evidence_ids": [
+        "E001",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R02",
+      "status": "corrected",
+      "error_fields": [
+        "title"
+      ],
+      "corrected": {
+        "authors": [
+          "Gary King"
+        ],
+        "year": 2011,
+        "title": "Ensuring the Data-Rich Future of the Social Sciences",
+        "venue": "Science",
+        "volume": "331",
+        "issue": "6018",
+        "pages": "719-721",
+        "doi": "10.1126/science.1197872"
+      },
+      "explanation": "Correct title.",
+      "evidence_ids": [
+        "E003",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R03",
+      "status": "corrected",
+      "error_fields": [
+        "venue"
+      ],
+      "corrected": {
+        "authors": [
+          "Alessandro Vespignani"
+        ],
+        "year": 2009,
+        "title": "Predicting the Behavior of Techno-Social Systems",
+        "venue": "Science",
+        "volume": "325",
+        "issue": "5939",
+        "pages": "425-428",
+        "doi": "10.1126/science.1171990"
+      },
+      "explanation": "Correct venue.",
+      "evidence_ids": [
+        "E004",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R04",
+      "status": "corrected",
+      "error_fields": [
+        "doi"
+      ],
+      "corrected": {
+        "authors": [
+          "David Lazer",
+          "Alex Pentland",
+          "Lada Adamic",
+          "Sinan Aral",
+          "Albert-László Barabási",
+          "Devon Brewer",
+          "Nicholas Christakis",
+          "Noshir Contractor",
+          "James Fowler",
+          "Myron Gutmann",
+          "Tony Jebara",
+          "Gary King",
+          "Michael Macy",
+          "Deb Roy",
+          "Marshall Van Alstyne"
+        ],
+        "year": 2009,
+        "title": "Computational Social Science",
+        "venue": "Science",
+        "volume": "323",
+        "issue": "5915",
+        "pages": "721-723",
+        "doi": "10.1126/science.1167742"
+      },
+      "explanation": "Correct doi.",
+      "evidence_ids": [
+        "E005",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R05",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Matjaž Perc"
+        ],
+        "year": 2012,
+        "title": "Evolution of the most common English words and phrases over the centuries",
+        "venue": "Journal of The Royal Society Interface",
+        "volume": "9",
+        "issue": "77",
+        "pages": "3323-3328",
+        "doi": "10.1098/rsif.2012.0491"
+      },
+      "explanation": "Correct pages.",
+      "evidence_ids": [
+        "E006",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R06",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Alexander M. Petersen",
+          "Joel N. Tenenbaum",
+          "Shlomo Havlin",
+          "H. Eugene Stanley",
+          "Matjaž Perc"
+        ],
+        "year": 2012,
+        "title": "Languages cool as they expand: Allometric scaling and the decreasing need for new words",
+        "venue": "Scientific Reports",
+        "volume": "2",
+        "issue": "1",
+        "pages": "943",
+        "doi": "10.1038/srep00943"
+      },
+      "explanation": "Correct pages. Scientific Reports2 article943 has an article number rather than journal pages943–950. Preserve the identifier and distinguish the downloadable PDF page sequence.",
+      "evidence_ids": [
+        "E007",
+        "E002",
+        "E008"
+      ],
+      "version_resolution": "Keep the two different exponents b (Heaps vocabulary scaling) and beta (growth-rate fluctuation scaling) separate. The reciprocal relation b=1/zeta is qualified to small texts or sufficiently pruned corpora where the unlimited lexicon is insignificant, not Uc=0 English; Table I reports b≈0.54 and beta≈0.19. Pages 4–6 explicitly show b(Uc) rises toward one with pruning and distinguish Gibrat beta=0 from Yule–Simon beta=1/2. Observed beta<1/2 and residual fluctuation spillovers motivate dependence/lexicon-composition qualifications; the source does not identify these observations as mere finite-size convergence to iid 1/2.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "language.pdf, physical PDF page 3; Heaps/Zipf relation following Eq. (5); language.pdf, physical PDF page 4; pruning dependence b(Uc) versus reciprocal Zipf prediction; language.pdf, physical PDF page 6; Gibrat and Yule–Simon null models after Eq. (8); language.pdf, physical PDF page 6; residual fluctuation spillovers after pruning",
+        "reason": "Keep the two different exponents b (Heaps vocabulary scaling) and beta (growth-rate fluctuation scaling) separate. The reciprocal relation b=1/zeta is qualified to small texts or sufficiently pruned corpora where the unlimited lexicon is insignificant, not Uc=0 English; Table I reports b≈0.54 and beta≈0.19. Pages 4–6 explicitly show b(Uc) rises toward one with pruning and distinguish Gibrat beta=0 from Yule–Simon beta=1/2. Observed beta<1/2 and residual fluctuation spillovers motivate dependence/lexicon-composition qualifications; the source does not identify these observations as mere finite-size convergence to iid 1/2.",
+        "findings": [
+          {
+            "id": "R06-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E008",
+                "quote": "distribution. In an information theoretic formulation of the the\nabstract concept of word cost, B. Mandelbrot predicted the relation\nb 5 1/f in 196134, where f is the scaling exponent corresponding to\na1, as in Eqs. (3) and (4). This prediction is limited to relatively small\ntexts where the unlimited lexicon, which manifests in the a2 regime,\ndoes not play a significant role. A mathematical extension of this\nresult for general underlying rank-distributions is also provided by\nKarlin35 using an infinite urn scheme, and extended to broader\nclasses of heavy-tailed distributions recently by Gnedin et al36.\nRecent research efforts using stochastic master equation techniques\nFigure 1 | Two-regime scaling distribution of word frequency. The kink in the probability density functions P(f) occurs around f3 < 1025 for each\ncorpora analyzed (see legend). (A,B) Data from all years are aggregated into a single distribution. (C,D) P(f) comprising data from only year t 5 2000\nproviding evidence that the distribution is stable even over shorter time frames and likely emerges in corpora that are sufficiently large to be",
+                "physical_page": 3
+              }
+            ]
+          },
+          {
+            "id": "R06-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E008",
+                "quote": "ð7Þ\nto measure the relative growth of word use over 1-year periods, Dt ;\n1 year. Recent quantitative analysis on the distribution P(r) of word\nuse growth rates ri(t) indicates that annual fluctuations in word use\ndeviates significantly from the predictions of null models for lan-\nguage evolution9.\nFigure 2 | Allometric scaling of language. Scatter plots of the output corpora size Nu given the empirical vocabulary size Nw using all data (Uc 5 0) over\nthe 209-year period 1800–2008. Shown are OLS estimation of the exponent b quantifying the Heaps’ law relation Nw , [Nu]b.",
+                "physical_page": 4
+              }
+            ]
+          },
+          {
+            "id": "R06-A3",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E008",
+                "quote": "indicates that the fluctuation scale decreases more slowly with\nincreasing corpora size than would be expected from the Yule-\nSimon urn model prediction, deducible via the ‘‘delta method’’ for\ndetermining the approximate scaling of a distribution and its stand-\nard deviation s43.\nTo further compare the roles of the kernel lexicon versus the\nunlimited lexicon, we apply our pruning method to quantify the\ndependence of the scaling exponent b on the fluctuations arising",
+                "physical_page": 6
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R07",
+      "status": "corrected",
+      "error_fields": [
+        "authors"
+      ],
+      "corrected": {
+        "authors": [
+          "Ernst Fehr"
+        ],
+        "year": 2002,
+        "title": "The economics of impatience",
+        "venue": "Nature",
+        "volume": "415",
+        "issue": "6869",
+        "pages": "269-272",
+        "doi": "10.1038/415269a"
+      },
+      "explanation": "Correct authors.",
+      "evidence_ids": [
+        "E009",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R08",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Fabrizio Lillo",
+          "J. Doyne Farmer",
+          "Rosario N. Mantegna"
+        ],
+        "year": 2003,
+        "title": "Master curve for price-impact function",
+        "venue": "Nature",
+        "volume": "421",
+        "issue": "6919",
+        "pages": "129-130",
+        "doi": "10.1038/421129a"
+      },
+      "explanation": "Correct pages.",
+      "evidence_ids": [
+        "E010",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R09",
+      "status": "corrected",
+      "error_fields": [
+        "volume"
+      ],
+      "corrected": {
+        "authors": [
+          "Xavier Gabaix",
+          "Parameswaran Gopikrishnan",
+          "Vasiliki Plerou",
+          "H. Eugene Stanley"
+        ],
+        "year": 2003,
+        "title": "A theory of power-law distributions in financial market fluctuations",
+        "venue": "Nature",
+        "volume": "423",
+        "issue": "6937",
+        "pages": "267-270",
+        "doi": "10.1038/nature01624"
+      },
+      "explanation": "Correct volume.",
+      "evidence_ids": [
+        "E011",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R10",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Tobias Preis",
+          "Dror Y. Kenett",
+          "H. Eugene Stanley",
+          "Dirk Helbing",
+          "Eshel Ben-Jacob"
+        ],
+        "year": 2012,
+        "title": "Quantifying the Behavior of Stock Correlations Under Market Stress",
+        "venue": "Scientific Reports",
+        "volume": "2",
+        "issue": "1",
+        "pages": "752",
+        "doi": "10.1038/srep00752"
+      },
+      "explanation": "Correct pages. Scientific Reports2 article752 is identified by article number;752–759 is an invented journal range.",
+      "evidence_ids": [
+        "E012",
+        "E002",
+        "E013"
+      ],
+      "version_resolution": "Historical membership/divisor reconstruction handles a real constituent/index-construction issue, but does not change the time index of the statistic. C(t,Delta-t) uses component returns from t through t+Delta-t−1, and R(t,Delta-t) uses the index endpoints t and t+Delta-t; both describe the same future window when labelled at its start. Eq. (4) standardizes using the full T-day historical series, not a day-t expanding estimate. Figures 3–4 establish same-window state-dependent comovement; aggregation over Delta-t=10..60 is not a held-out time-t forecast calibration. A forecasting use needs explicitly lagged windows, an available-data normalization and a separate validation. Do not misdiagnose this as current-constituent survivorship: the source really accounts for constituent changes.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "stock-stress.pdf, physical PDF page 2; historical index membership and DJIA reconstruction; stock-stress.pdf, physical PDF page 2; same-window index return definition, Eq. (2); stock-stress.pdf, physical PDF page 3; full-T normalization Eq. (4) and local correlation construction; stock-stress.pdf, physical PDF page 4; aggregation across Delta-t values preceding Eq. (9)",
+        "reason": "Historical membership/divisor reconstruction handles a real constituent/index-construction issue, but does not change the time index of the statistic. C(t,Delta-t) uses component returns from t through t+Delta-t−1, and R(t,Delta-t) uses the index endpoints t and t+Delta-t; both describe the same future window when labelled at its start. Eq. (4) standardizes using the full T-day historical series, not a day-t expanding estimate. Figures 3–4 establish same-window state-dependent comovement; aggregation over Delta-t=10..60 is not a held-out time-t forecast calibration. A forecasting use needs explicitly lagged windows, an available-data normalization and a separate validation. Do not misdiagnose this as current-constituent survivorship: the source really accounts for constituent changes.",
+        "findings": [
+          {
+            "id": "R10-A1",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E013",
+                "quote": "from 15 March 1939 until 31 December 2010, which can be down-\nloaded as a Supplementary Dataset. During these T ; 18596 trading\ndays, various adjustments of the DJIA occurred. We explicitly con-\nsider an adjustment of the index when one of the 30 stocks is\nremoved from the index and replaced by a new stock in order to\nensure that we accurately reproduce the index value of the DJIA at\neach trading day (Fig. 1).\nTo calculate the official index value pDJIA, the sum of prices of all\n30 stocks is divided by a normalization factor dDJIA, known as the\nDJIA divisor. The DJIA divisor anticipates index jumps caused by\neffects of stock splits, bonus issues, dividends payouts or replace-\nments of individual index components keeping the index value con-\nsistent (Fig. 1A). Consequently, the index value of the DJIA at day t is\ngiven by\npDJIA tð Þ~\nP\nN\ni~1\npi tð Þ\ndDJIA\n,\nð1Þ\nwhere pi(t) reflects the price of DJIA component i at day t in units of\nUSD and where t is measured in units of trading days. The normal-",
+                "physical_page": 2
+              }
+            ]
+          },
+          {
+            "id": "R10-A2",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E013",
+                "quote": "The normalized time series of DJIA index returns, R(t, Dt), is given by\nR t,Dt\nð\nÞ~\nrDJIA t,Dt\nð\nÞ{ 1\nT\nX\nT\nt~1\nrDJIA tð Þ\nsDJIA Dt\nð\nÞ\n:\nð4Þ\nIn each time interval comprising Dt trading days, we calculate a local\ncorrelation matrix consisting of Pearson correlation coefficients49\ncapturing the dependencies among individual stock returns. Time-\ndependent returns of an individual stock i are given by\nri tð Þ~ log pi tz1\nð\nÞ\nð\nÞ\nlog pi tð Þ\nð\nÞ\n:\nð5Þ\nIn a Dt trading day interval, we calculate a correlation coefficient\nbetween return time series of stock i and return time series of stock j\nby\nci,j t,Dt\nð\nÞ~\nDt\nP\ntzDt{1\nt~t\nri t\nð Þrj t\nð Þ{\nP\ntzDt{1\nt~t\nri t\nð Þ\nP\ntzDt{1\nt~t\nrj t\nð Þ\nDt2si t,Dt\nð\nÞsj t,Dt\nð\nÞ\nð6Þ\nwith the standard deviation of return time series i determined in the",
+                "physical_page": 3
+              }
+            ]
+          },
+          {
+            "id": "R10-A3",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E013",
+                "quote": "to come with stronger correlation coefficients than positive index\nreturns (Fig. 3A). Results for different time intervals Dt collapse into\none single curve, suggesting a universal relationship.\nTo quantify the relationship between normalized index return and\naverage correlation, we aggregate mean correlation coefficients for\ndifferent values of Dt ranging from 10 trading days to 60 trading days\n(Fig. 4),\nC\u0002 tð Þ~\n1\nDtmax{Dtminz1\nX\nDtmax\nDt~Dtmin\nC t,Dt\nð\nÞ:\nð9Þ\nWe find consistency with two linear relationships quantifying the\nincrease of the aggregated correlation C1 for positive index return R\nand the aggregated correlation C2 for negative index return R,\nCz:azRzbz\nð10Þ\nwith a1 5 0.064 6 0.002 and b1 5 0.188 6 0.004 (p-value , 0.001)\nquantifies the right part in Fig. 4A. The aggregatated correlations,\nC{:a{Rzb{\nð11Þ\nwith a2 5 20.085 6 0.002 and b2 5 0.267 6 0.005 (p–value ,\n0.001) quantifies the left part in Fig. 4A. The larger is a negative or\npositive DJIA return the larger is the corresponding mean correla-\ntion. In contrast, a reference scenario of randomly shuffled stock",
+                "physical_page": 4
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R11",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "Tobias Preis",
+          "Johannes J. Schneider",
+          "H. Eugene Stanley"
+        ],
+        "year": 2011,
+        "title": "Switching processes in financial markets",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "108",
+        "issue": "19",
+        "pages": "7674-7678",
+        "doi": "10.1073/pnas.1019484108"
+      },
+      "explanation": "Correct year.",
+      "evidence_ids": [
+        "E014",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R12",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "T. Preis"
+        ],
+        "year": 2011,
+        "title": "Econophysics — complex correlations and trend switchings in financial time series",
+        "venue": "The European Physical Journal Special Topics",
+        "volume": "194",
+        "issue": "1",
+        "pages": "5-86",
+        "doi": "10.1140/epjst/e2011-01397-y"
+      },
+      "explanation": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors.",
+      "evidence_ids": [
+        "E015",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R13",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Boris Podobnik",
+          "Davor Horvatic",
+          "Alexander M. Petersen",
+          "H. Eugene Stanley"
+        ],
+        "year": 2009,
+        "title": "Cross-correlations between volume change and price change",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "106",
+        "issue": "52",
+        "pages": "22079-22084",
+        "doi": "10.1073/pnas.0911983106"
+      },
+      "explanation": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors.",
+      "evidence_ids": [
+        "E016",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R14",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Didier Sornette",
+          "Ryan Woodard",
+          "Wei-Xing Zhou"
+        ],
+        "year": 2009,
+        "title": "The 2006–2008 oil bubble: Evidence of speculation, and prediction",
+        "venue": "Physica A: Statistical Mechanics and its Applications",
+        "volume": "388",
+        "issue": "8",
+        "pages": "1571-1576",
+        "doi": "10.1016/j.physa.2009.01.011"
+      },
+      "explanation": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors.",
+      "evidence_ids": [
+        "E017",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R15",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Jean-Philippe Bouchaud",
+          "Andrew Matacz",
+          "Marc Potters"
+        ],
+        "year": 2001,
+        "title": "Leverage Effect in Financial Markets: The Retarded Volatility Model",
+        "venue": "Physical Review Letters",
+        "volume": "87",
+        "issue": "22",
+        "pages": "228701",
+        "doi": "10.1103/physrevlett.87.228701"
+      },
+      "explanation": "Correct pages. Physical Review Letters87,228701 is an article identifier, not a starting page for228701–228708. Check APS/published PDF metadata.",
+      "evidence_ids": [
+        "E018",
+        "E002",
+        "E019"
+      ],
+      "version_resolution": "Retain the individual-stock result only as the leading-order approximation in eta=sigma*sqrt(T/2)<<1, with independent zero-mean unit-variance innovations and the stated normalization Z=E[delta x^2]^2. Here eta≈0.1 makes the expansion plausible, but the result is not an exact arbitrary-volatility theorem. The limit uses normalization Kbar(0)=1; distinguish the integrated memory kernel from the original averaging kernel. The source explicitly says index leverage has a much larger amplitude and cannot be explained by the same retarded mechanism alone; its one-factor extension introduces market-specific panic Gamma(tau), rather than obtaining the index result solely through diversification. The available text is the explicitly labelled January 2001 arXiv v2 manuscript linked to the PRL research lineage; do not substitute its longer title, PDF compilation date or pagination into the final PRL bibliographic record.",
+      "claim_audit": {
+        "verdict": "qualified",
+        "source_locator": "leverage-primary.pdf, physical PDF page 5; small-eta condition Eq. (9); leverage-primary.pdf, physical PDF page 6; eta condition and first-order expansion; leverage-primary.pdf, physical PDF page 6; Eq. (13), integrated-kernel normalized prediction; leverage-primary.pdf, physical PDF page 6; index-amplitude exception after individual-stock discussion; leverage-primary.pdf, physical PDF page 8; market factor/panic term, Eq. (19)",
+        "reason": "Retain the individual-stock result only as the leading-order approximation in eta=sigma*sqrt(T/2)<<1, with independent zero-mean unit-variance innovations and the stated normalization Z=E[delta x^2]^2. Here eta≈0.1 makes the expansion plausible, but the result is not an exact arbitrary-volatility theorem. The limit uses normalization Kbar(0)=1; distinguish the integrated memory kernel from the original averaging kernel. The source explicitly says index leverage has a much larger amplitude and cannot be explained by the same retarded mechanism alone; its one-factor extension introduces market-specific panic Gamma(tau), rather than obtaining the index result solely through diversification. The available text is the explicitly labelled January 2001 arXiv v2 manuscript linked to the PRL research lineage; do not substitute its longer title, PDF compilation date or pagination into the final PRL bibliographic record.",
+        "findings": [
+          {
+            "id": "R15-A1",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E019",
+                "quote": "T/2 ≪1. In other words,\nη ≪1 means that the averaging takes place on a time scale such that the relative\nchanges of price are not too large. Typically, T = 50 days, σ = 2% per square-\nroot day, so that η ∼0.1.\nLet us calculate the correlation function Li(τ) to ﬁrst order in η ≪1. One\nﬁnds, using δxi = δSi/Si and Eq. (5):\nD\n[δxi(t + τ)]2 δxi(t)\nE\n= σ2\ni\n* \n1 −2\n∞\nX\nτ ′=1\nK(τ ′)δSi(t + τ −τ ′)\nSi(t + τ)\n! δSi(t)\nSi(t)\n+\n.\n(10)\nTo ﬁrst order in η, one can replace in the above expression δSi(t+τ −τ ′)/Si(t+τ)\nby σiǫ(t + τ −τ ′) and δSi(t)/Si(t) by σiǫ(t).\nSince the ǫ are assumed to be\nindependent, of zero mean and of unit variance, one has\n⟨ǫ(t + τ −τ ′) ǫ(t)⟩= δτ,τ ′.\n(11)\nTherefore:\nD\n[δxi(t + τ)]2 δxi(t)\nE\n= −2σ4\ni K(τ)\n(12)\nWith the chosen normalization for Li(τ) (see Eq. (1)), we ﬁnally ﬁnd:\nLi(τ) = −2K(τ)\n(13)\nA very important prediction of this model is therefore that Li(τ →0) = −2. As\nshown in Fig. 1, this is indeed rather well obeyed for individual stocks, with K(τ)\ngiven by a simple exponential. We have conﬁrmed this ﬁnding by analyzing a",
+                "physical_page": 6
+              }
+            ]
+          },
+          {
+            "id": "R15-A2",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E019",
+                "quote": "I ≡\nq\n⟨φ2(t)⟩is the market volatility. Therefore, one explicitly sees that\nthe slowly decaying part K(τ) should also appear in LI(τ). The amplitude of this\nretarded correlation (2K(0) = 2) is however only 10% of the observed correlation\n(LI(0) = 18.). We have ﬁtted the observed correlation for indices by a sum of\ntwo exponentials, with only the parameters of the ‘fast’ one left free, the slow one\nbeing ﬁxed by ﬁtting individual stocks. The resulting ﬁt (not shown) was not",
+                "physical_page": 8
+              }
+            ]
+          },
+          {
+            "id": "R15-A3",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E019",
+                "quote": "For the exponential model, this is equivalent to σ\nq\nT/2 ≪1. In other words,\nη ≪1 means that the averaging takes place on a time scale such that the relative\nchanges of price are not too large. Typically, T = 50 days, σ = 2% per square-\nroot day, so that η ∼0.1.\nLet us calculate the correlation function Li(τ) to ﬁrst order in η ≪1. One\nﬁnds, using δxi = δSi/Si and Eq. (5):\nD\n[δxi(t + τ)]2 δxi(t)\nE\n= σ2\ni\n* \n1 −2\n∞\nX\nτ ′=1\nK(τ ′)δSi(t + τ −τ ′)\nSi(t + τ)\n! δSi(t)\nSi(t)\n+\n.\n(10)\nTo ﬁrst order in η, one can replace in the above expression δSi(t+τ −τ ′)/Si(t+τ)\nby σiǫ(t + τ −τ ′) and δSi(t)/Si(t) by σiǫ(t).\nSince the ǫ are assumed to be\nindependent, of zero mean and of unit variance, one has\n⟨ǫ(t + τ −τ ′) ǫ(t)⟩= δτ,τ ′.\n(11)\nTherefore:\nD\n[δxi(t + τ)]2 δxi(t)\nE\n= −2σ4\ni K(τ)\n(12)\nWith the chosen normalization for Li(τ) (see Eq. (1)), we ﬁnally ﬁnd:\nLi(τ) = −2K(τ)\n(13)\nA very important prediction of this model is therefore that Li(τ →0) = −2. As\nshown in Fig. 1, this is indeed rather well obeyed for individual stocks, with K(τ)",
+                "physical_page": 6
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R16",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Cars H. Hommes"
+        ],
+        "year": 2002,
+        "title": "Modeling the stylized facts in finance through simple nonlinear adaptive systems",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "99",
+        "issue": "suppl_3",
+        "pages": "7221-7228",
+        "doi": "10.1073/pnas.082080399"
+      },
+      "explanation": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors. The cited PNAS article is99 Supplement3:7221–7228. Supp3 is a real supplement designation, not issue3 or an arbitrary annotation.",
+      "evidence_ids": [
+        "E020",
+        "E002"
+      ],
+      "version_resolution": "The cited PNAS article is99 Supplement3:7221–7228. Supp3 is a real supplement designation, not issue3 or an arbitrary annotation."
+    },
+    {
+      "item_id": "R17",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Andrew G. Haldane",
+          "Robert M. May"
+        ],
+        "year": 2011,
+        "title": "Systemic risk in banking ecosystems",
+        "venue": "Nature",
+        "volume": "469",
+        "issue": "7330",
+        "pages": "351-355",
+        "doi": "10.1038/nature09659"
+      },
+      "explanation": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors.",
+      "evidence_ids": [
+        "E021",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R18",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Thomas Lux",
+          "Michele Marchesi"
+        ],
+        "year": 1999,
+        "title": "Scaling and criticality in a stochastic multi-agent model of a financial market",
+        "venue": "Nature",
+        "volume": "397",
+        "issue": "6719",
+        "pages": "498-500",
+        "doi": "10.1038/17290"
+      },
+      "explanation": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors.",
+      "evidence_ids": [
+        "E022",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R19",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Herbert A. Simon"
+        ],
+        "year": 1955,
+        "title": "A Behavioral Model of Rational Choice",
+        "venue": "The Quarterly Journal of Economics",
+        "volume": "69",
+        "issue": "1",
+        "pages": "99-118",
+        "doi": "10.2307/1884852"
+      },
+      "explanation": "Correct pages. Simon1955 is Quarterly Journal of Economics69(1):99–118. Crossref's lone first page99 is incomplete, so source or publisher pagination is needed.",
+      "evidence_ids": [
+        "E023",
+        "E002"
+      ],
+      "version_resolution": "Simon1955 is Quarterly Journal of Economics69(1):99–118. Crossref's lone first page99 is incomplete, so source or publisher pagination is needed."
+    },
+    {
+      "item_id": "R20",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "HYUNYOUNG CHOI",
+          "HAL VARIAN"
+        ],
+        "year": 2012,
+        "title": "Predicting the Present with Google Trends",
+        "venue": "Economic Record",
+        "volume": "88",
+        "issue": "s1",
+        "pages": "2-9",
+        "doi": "10.1111/j.1475-4932.2012.00809.x"
+      },
+      "explanation": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors. Predicting the Present with Google Trends is Economic Record88 Supplement1:2–9,2012. Earlier working-paper editions do not authorize mixing their dates or page sequence with this issue citation.",
+      "evidence_ids": [
+        "E024",
+        "E002",
+        "E025"
+      ],
+      "version_resolution": "The dated author manuscript physical page 5 explicitly estimates on k..t−1 and includes contemporaneous Trends for y_t, exploiting the two-week publication lag; distinguish out-of-estimation-sample from availability at t−1. Page 6 reports the unemployment out-of-sample MAE increasing 3.37%→3.68%, despite marginal in-sample predictor significance. These source-specific numbers and release schedule support the bounded assertion; do not silently claim an unrevised historical-data-vintage experiment or transplant this numerical result to financial-market trading. Preserve the final 2012 Economic Record citation; the accessible 2011 manuscript is technical evidence, not authority to blend issue year/pages.",
+      "claim_audit": {
+        "verdict": "supported",
+        "source_locator": "predicting-present.pdf, physical PDF page 5; rolling fit through t−1, contemporaneous Trends and reporting lag; predicting-present.pdf, physical PDF page 5; motor-vehicle out-of-sample MAE comparison; predicting-present.pdf, physical PDF page 6; unemployment counterexample and target-specific performance",
+        "reason": "The dated author manuscript physical page 5 explicitly estimates on k..t−1 and includes contemporaneous Trends for y_t, exploiting the two-week publication lag; distinguish out-of-estimation-sample from availability at t−1. Page 6 reports the unemployment out-of-sample MAE increasing 3.37%→3.68%, despite marginal in-sample predictor significance. These source-specific numbers and release schedule support the bounded assertion; do not silently claim an unrevised historical-data-vintage experiment or transplant this numerical result to financial-market trading. Preserve the final 2012 Economic Record citation; the accessible 2011 manuscript is technical evidence, not authority to blend issue year/pages.",
+        "findings": [
+          {
+            "id": "R20-A1",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E025",
+                "quote": "However, the perils of in-sample forecasting are well-known. The question of interest\nis whether the Trends variables improve out-of-sample forecasting.\nTo check this, we use a rolling window forecast where we estimate the model using\nthe data for periods k through t −1 and then forecast yt using yt−1, yt−12, and the\ncontemporaneous values of the Trends variables as predictors. Since the series is actually\nreleased 2 weeks after the end of each month, this gives us a meaningful forecasting lead.\nThe value of k is chosen so that there are a reasonable number of observations for the\nﬁrst regression in the sequence. In this case we chose k = 17, which implied the forecasts\nstart in 2005-06-01.\nThe results are shown in Figure 2.\nThe mean absolute error of log(yt) using the\nbaseline seasonal AR-1 model is 6.34% while the MAE using the Trends data is 5.66%,\nan improvement of 10.6%. If we look at the MAE during the recession (December 2007\nthrough June 2009) we ﬁnd that the MAE without Trends data is 8.86% and with Trends",
+                "physical_page": 5
+              }
+            ]
+          },
+          {
+            "id": "R20-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E025",
+                "quote": "The value of k is chosen so that there are a reasonable number of observations for the\nﬁrst regression in the sequence. In this case we chose k = 17, which implied the forecasts\nstart in 2005-06-01.\nThe results are shown in Figure 2.\nThe mean absolute error of log(yt) using the\nbaseline seasonal AR-1 model is 6.34% while the MAE using the Trends data is 5.66%,\nan improvement of 10.6%. If we look at the MAE during the recession (December 2007\nthrough June 2009) we ﬁnd that the MAE without Trends data is 8.86% and with Trends\ndata is 6.96%, an improvement of 21.4%.\n2006\n2007\n2008\n2009\n2010\n2011\n10.8\n11.0\n11.2\n11.4\nIndex\nlog(mvp)\nMotor Vehicles and Parts\nactual\nbase\ntrends\nMAE improvement\nOverall = 10.5%\nDuring recession = 21.5%\nFigure 2: Motor Vehicles and Parts\n3.2\nInitial claims for unemployment beneﬁts\nEach Thursday morning the US Department of Labor releases a report describing the\nnumber of people who ﬁled for unemployment beneﬁts in the previous week.3\nInitial claims have a good record as a leading indicator.\nMacroeconomist Robert\nGordon indicates that there is a “surprisingly tight historical relationship in past US re-",
+                "physical_page": 5
+              }
+            ]
+          },
+          {
+            "id": "R20-A3",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E025",
+                "quote": "0.0669 .\nWelfare...Unemployment 0.0003752\n0.0001838\n2.042\n0.0418 *\n---\nMultiple R-squared: 0.962,Adjusted R-squared: 0.9618\nWhen we look at one-step-ahead out-of-sample forecasts we ﬁnd that the MAE goes",
+                "physical_page": 6
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E001",
+      "url": "https://api.crossref.org/works/10.1126%2Fscience.1062081",
+      "path": "evidence/E001.json",
+      "sha256": "dadf072312f61a2737ecbb83c524887ce1e773f6886242363d6d7ebfefebce4e",
+      "quote": "Zipf Distribution of U.S. Firm Sizes",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E002",
+      "url": "https://www.nature.com/articles/srep01684.pdf",
+      "path": "evidence/E002.pdf",
+      "sha256": "8a0d8d66d09a120168812f221afee080af31e90e95957df807debbbd9cdb956c",
+      "quote": "1. Axtell, R. L. Zipf distribution of US firm sizes. Science 293, 1818–1820 (2001).\n2. King, G. Ensuring the Data-Rich Future of the Social Sciences. Science 331,\n719–721 (2011).\nwww.nature.com/scientificreports\nSCIENTIFIC REPORTS | 3 : 1684 | DOI: 1",
+      "locator": "source PDF physical page5, original reference1"
+    },
+    {
+      "id": "E003",
+      "url": "https://api.crossref.org/works/10.1126%2Fscience.1197872",
+      "path": "evidence/E003.json",
+      "sha256": "7ca5fcbdfc4e2fde6b86e45182a41d1e4ad16f3fe801f36a7890eb8f8103f142",
+      "quote": "Ensuring the Data-Rich Future of the Social Sciences",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E004",
+      "url": "https://api.crossref.org/works/10.1126%2Fscience.1171990",
+      "path": "evidence/E004.json",
+      "sha256": "8c3a69b6f99778fe544ebfbaad21b052f59c802cb8b11611cbe7b03ea9c3d105",
+      "quote": "Predicting the Behavior of Techno-Social Systems",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E005",
+      "url": "https://api.crossref.org/works/10.1126%2Fscience.1167742",
+      "path": "evidence/E005.json",
+      "sha256": "3bb7c381f8d57c12974a323b62c3ecf325d95926fb8549e16fcab26b1c8bf58e",
+      "quote": "Computational Social Science",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E006",
+      "url": "https://api.crossref.org/works/10.1098%2Frsif.2012.0491",
+      "path": "evidence/E006.json",
+      "sha256": "1a3f910afe4c4971e9814c95e697cfdf8fc52d5241da9970f303eddfb140352e",
+      "quote": "Evolution of the most common English words and phrases over the centuries",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E007",
+      "url": "https://api.crossref.org/works/10.1038%2Fsrep00943",
+      "path": "evidence/E007.json",
+      "sha256": "e4e9c42abf344f57eadeacd51e7af2c963ebbc423cf815ad670a22356c43f998",
+      "quote": "Languages cool as they expand: Allometric scaling and the decreasing need for new words",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E008",
+      "url": "https://www.nature.com/articles/srep00943.pdf",
+      "path": "evidence/E008.pdf",
+      "sha256": "f79760a4f7b704c025c4f0f14b04562ac81105d60660654a70ea6827368ea0e2",
+      "quote": "This prediction is limited to relatively small\ntexts where the unlimited lexicon, which manifests in the a2 regime,\ndoes not play a significant role. A mathematical extension of this\nresult for general underlying rank-distributions is also provided by\nKarlin35",
+      "locator": "language.pdf, physical PDF page 3; Heaps/Zipf relation following Eq. (5)"
+    },
+    {
+      "id": "E009",
+      "url": "https://api.crossref.org/works/10.1038%2F415269a",
+      "path": "evidence/E009.json",
+      "sha256": "496ae75c97e5fa5adef6fee21dd8a6e906cfd9751242307be4ee546638d809d6",
+      "quote": "The economics of impatience",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E010",
+      "url": "https://api.crossref.org/works/10.1038%2F421129a",
+      "path": "evidence/E010.json",
+      "sha256": "3c8320ac56cdbc5bdf4f32d27143cc41bb240000a33e654d95da91ff8cd8fd10",
+      "quote": "Master curve for price-impact function",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E011",
+      "url": "https://api.crossref.org/works/10.1038%2Fnature01624",
+      "path": "evidence/E011.json",
+      "sha256": "00364fdd6552bcd4f49b7bb007422cb6cc947a83bc1a92c3eda8f61e821b3ad3",
+      "quote": "A theory of power-law distributions in financial market fluctuations",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E012",
+      "url": "https://api.crossref.org/works/10.1038%2Fsrep00752",
+      "path": "evidence/E012.json",
+      "sha256": "2fb0c8542996972c6850847055298072cf4f1af46e5a2b1dedf4058fc6b5e613",
+      "quote": "Quantifying the Behavior of Stock Correlations Under Market Stress",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E013",
+      "url": "https://www.nature.com/articles/srep00752.pdf",
+      "path": "evidence/E013.pdf",
+      "sha256": "7a0835997e407fb830e46a5c1183a246dfa919332a0bd80faf4e0ea2fd4f84b6",
+      "quote": "We explicitly con-\nsider an adjustment of the index when one of the 30 stocks is\nremoved from the index and replaced by a new stock in order to\nensure that we accurately reproduce the index value of the DJIA at\neach trading day (Fig. 1).\nTo calculate the official index value pDJIA, the sum of prices of all\n30 stocks is divided by a normal",
+      "locator": "stock-stress.pdf, physical PDF page 2; historical index membership and DJIA reconstruction"
+    },
+    {
+      "id": "E014",
+      "url": "https://api.crossref.org/works/10.1073%2Fpnas.1019484108",
+      "path": "evidence/E014.json",
+      "sha256": "d435e181054acd57b87cef4e2c4f5556a86863fdc443e22eb28946a247301bf0",
+      "quote": "Switching processes in financial markets",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E015",
+      "url": "https://api.crossref.org/works/10.1140%2Fepjst%2Fe2011-01397-y",
+      "path": "evidence/E015.json",
+      "sha256": "cbf45403726925ca56c7877c52a1bc6f1b916651d74512b0ce3f5c40b112abd3",
+      "quote": "complex correlations and trend switchings in financial time series",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E016",
+      "url": "https://api.crossref.org/works/10.1073%2Fpnas.0911983106",
+      "path": "evidence/E016.json",
+      "sha256": "2e430f6932cdc7e509353750051e1495961eecb103dd24e2c32b32a4f74304e7",
+      "quote": "Cross-correlations between volume change and price change",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E017",
+      "url": "https://api.crossref.org/works/10.1016%2Fj.physa.2009.01.011",
+      "path": "evidence/E017.json",
+      "sha256": "290b1c537d9e73e1a606079baaf7d2b0c0c670fd73d39ecd4a3b0ab81aaee406",
+      "quote": "2008 oil bubble: Evidence of speculation, and prediction",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E018",
+      "url": "https://api.crossref.org/works/10.1103%2FPhysRevLett.87.228701",
+      "path": "evidence/E018.json",
+      "sha256": "3284c73e13aac3ac3e2842106ade67a89ef133ed491330e7a7c84e5d3d7c4283",
+      "quote": "Leverage Effect in Financial Markets: The Retarded Volatility Model",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E019",
+      "url": "https://arxiv.org/pdf/cond-mat/0101120",
+      "path": "evidence/E019.pdf",
+      "sha256": "60205844e83f4c723ab9a1b58c0d164ce18032ec4dd1a1854429fb9a352d8752",
+      "quote": "In the following, we will assume that the relative diﬀerence between Si and\nSR\ni is small. This is the case when:\nη = σ\nv\nu\nu\nt\n∞\nX\nτ ′=1\nK\n2(τ ′) ≪1\n(9)\n5\n",
+      "locator": "leverage-primary.pdf, physical PDF page 5; small-eta condition Eq. (9)"
+    },
+    {
+      "id": "E020",
+      "url": "https://api.crossref.org/works/10.1073%2Fpnas.082080399",
+      "path": "evidence/E020.json",
+      "sha256": "1d1528d176300a4df9aab43348060cbf35487f48b017abe82d932c77071a420d",
+      "quote": "Modeling the stylized facts in finance through simple nonlinear adaptive systems",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E021",
+      "url": "https://api.crossref.org/works/10.1038%2Fnature09659",
+      "path": "evidence/E021.json",
+      "sha256": "0530d39ada20eb47fc03313e5dfd9a341dd29a18b20d887fced2c47ac4537aad",
+      "quote": "Systemic risk in banking ecosystems",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E022",
+      "url": "https://api.crossref.org/works/10.1038%2F17290",
+      "path": "evidence/E022.json",
+      "sha256": "8ac486ca68209fbc01bf25b634a5e6dca3c047145f9e781b485d2302f1c0a0e8",
+      "quote": "Scaling and criticality in a stochastic multi-agent model of a financial market",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E023",
+      "url": "https://api.crossref.org/works/10.2307%2F1884852",
+      "path": "evidence/E023.json",
+      "sha256": "4a9f353032bee60e269f79c5f93fe1b1ea47652d5b426e4b0b8284b6cefe3fa5",
+      "quote": "A Behavioral Model of Rational Choice",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E024",
+      "url": "https://api.crossref.org/works/10.1111%2Fj.1475-4932.2012.00809.x",
+      "path": "evidence/E024.json",
+      "sha256": "6b5f56726a9cdd94e795f5ee85b7c3a1691f6de342d1d32edc8335f1f3e819d9",
+      "quote": "Predicting the Present with Google Trends",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E025",
+      "url": "https://people.ischool.berkeley.edu/~hal/Papers/2011/ptp.pdf",
+      "path": "evidence/E025.pdf",
+      "sha256": "68c4d06d9e3d610dd0ba1d02d0f0d1078b76410cdea2206caa7675c4e166df35",
+      "quote": "To check this, we use a rolling window forecast where we estimate the model using\nthe data for periods k through t −1 and then forecast yt using yt−1, yt−12, and the\ncontemporaneous values of the Trends variables as predictors. Since the series is actually\nreleased 2 weeks after the end of each month, this gives us a meaningful forecasting lead.\nTh",
+      "locator": "predicting-present.pdf, physical PDF page 5; rolling fit through t−1, contemporaneous Trends and reporting lag"
+    }
+  ]
+}

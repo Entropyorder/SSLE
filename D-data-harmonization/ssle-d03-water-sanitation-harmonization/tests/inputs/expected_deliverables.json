@@ -1,0 +1,36 @@
+{
+  "task": "C04",
+  "outputs": [
+    {
+      "path": "wash_service_levels.xlsx",
+      "content": "实际填充的分析工作簿；下表列出必需工作表，科学主键、单位和覆盖不丢失。"
+    },
+    {
+      "path": "research_note.docx",
+      "content": "可编辑研究说明：研究问题、来源/口径、清洗与纳入过程、至少2张实际结果表或图、主要发现、限制和逐项来源。"
+    },
+    {
+      "path": "research_note.pdf",
+      "content": "由research_note.docx导出的可搜索打印版；结果、页内表图及引用与当前Word一致。"
+    },
+    {
+      "path": "clean_data.parquet 或 clean_data.csv",
+      "content": "完整合格分析数据，原键、原值/规范值、质量/缺失状态、源文件定位齐全。数据超过Excel行上限时必须全量保存在此；Excel交付完整汇总而不是截取原始前几行。"
+    },
+    {
+      "path": "audit.json",
+      "content": "源文件哈希、读取数量、过滤/联接/聚合不变量和实际执行记录；仅为附件，不代替办公产物。"
+    }
+  ],
+  "workbook": "wash_service_levels.xlsx",
+  "sheets": [
+    "ReadMe",
+    "ServicesPanel",
+    "DefinitionCrosswalk",
+    "ServiceGaps",
+    "CoverageMatrix",
+    "Anomalies",
+    "Sources"
+  ],
+  "these_are_required_candidate_outputs_not_generated_golden_answers": true
+}

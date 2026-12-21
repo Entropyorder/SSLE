@@ -1,0 +1,2078 @@
+resp_id,round,date,repress_event_intim,repress_event_assault,repress_event_property,activism_likely_protest,constit,age,gender,education,urban,party_id_which,activism_nonelec_protest,panas_anger,panas_fear,viol_likely_intim,others_likely_protest
+1,wap3,2018-09-19,no,no,no,0.0,,,,,,zanupf,,0.0,0.0,0.0,2.0
+22,wap3,2018-09-18,no,no,no,0.0,,,,,,,,0.0,0.0,1.0,1.0
+33,wap4,2018-10-19,seen,seen,seen,0.0,,,,,,zanupf,,0.0,2.0,1.0,0.0
+301,base,2018-07-09,,,,1.0,mabvuku_tafara,21.0,female,5 secondary,1.0,mdc_alliance,no_butwould,1.0,3.0,0.0,2.0
+301,wap3,2018-09-19,no,no,no,1.0,,21.0,,,1.0,,,2.0,0.0,0.0,1.0
+302,base,2018-07-09,,,,0.0,mabvuku_tafara,76.0,female,3 primary,1.0,zanupf,no_never,1.0,0.0,,2.0
+303,base,2018-07-09,,,,0.0,mabvuku_tafara,31.0,male,5 secondary,1.0,none,no_never,1.0,0.0,0.0,1.0
+303,wap1,2018-07-27,heard,seen,heard,0.0,,31.0,,,1.0,,,0.0,0.0,0.0,1.0
+303,wap2,2018-08-10,no,no,no,2.0,,31.0,,,1.0,,,1.0,3.0,3.0,2.0
+303,wap3,2018-09-22,no,no,no,0.0,,31.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+303,wap4,2018-10-18,no,no,no,2.0,,31.0,,,1.0,mdc_alliance,,0.0,1.0,2.0,2.0
+303,wap5,2018-11-26,no,no,no,1.0,,31.0,,,1.0,mdc_alliance,,2.0,1.0,0.0,2.0
+304,base,2018-07-09,,,,2.0,mabvuku_tafara,48.0,male,5 secondary,1.0,refuse,no_never,2.0,0.0,0.0,2.0
+307,base,2018-07-10,,,,2.0,mabvuku_tafara,20.0,male,5 secondary,1.0,mdc_alliance,yes_once,2.0,3.0,0.0,2.0
+307,wap1,2018-07-28,no,heard,no,1.0,,20.0,,,1.0,,,0.0,2.0,0.0,0.0
+307,wap2,2018-08-10,no,no,no,1.0,,20.0,,,1.0,,,1.0,1.0,2.0,1.0
+307,wap3,2018-09-18,no,no,heard,1.0,,20.0,,,1.0,,,3.0,0.0,1.0,1.0
+307,wap5,2018-11-25,no,no,no,0.0,,20.0,,,1.0,-99,,0.0,0.0,0.0,2.0
+308,base,2018-07-10,,,,0.0,mabvuku_tafara,52.0,male,5 secondary,1.0,none,no_never,1.0,1.0,0.0,
+309,base,2018-07-10,,,,0.0,mabvuku_tafara,18.0,female,5 secondary,1.0,zanupf,no_never,1.0,0.0,1.0,2.0
+310,base,2018-07-10,,,,3.0,mabvuku_tafara,45.0,female,2 primary_some,1.0,zanupf,no_never,0.0,3.0,0.0,
+313,base,2018-07-11,,,,0.0,chitungwiza_south,23.0,male,5 secondary,1.0,none,no_never,1.0,0.0,0.0,2.0
+313,wap4,2018-10-20,no,no,no,1.0,,23.0,,,1.0,mdc_alliance,,1.0,0.0,1.0,2.0
+314,base,2018-07-11,,,,2.0,chitungwiza_south,38.0,female,6 polytechnic,1.0,zanupf,no_never,1.0,1.0,0.0,3.0
+315,base,2018-07-11,,,,3.0,chitungwiza_south,48.0,female,5 secondary,1.0,mdc_alliance,no_never,3.0,0.0,0.0,4.0
+316,base,2018-07-11,,,,0.0,chitungwiza_south,32.0,male,5 secondary,1.0,zanupf,no_never,1.0,3.0,1.0,2.0
+319,base,2018-07-12,,,,2.0,chitungwiza_south,33.0,male,5 secondary,1.0,none,no_never,0.0,0.0,0.0,3.0
+320,base,2018-07-12,,,,0.0,chitungwiza_south,30.0,female,4 secondary_some,1.0,refuse,no_butwould,3.0,1.0,0.0,3.0
+320,wap1,2018-07-27,no,no,no,0.0,,30.0,,,1.0,,,0.0,0.0,0.0,3.0
+320,wap2,2018-08-12,no,no,no,0.0,,30.0,,,1.0,,,0.0,1.0,0.0,1.0
+320,wap3,2018-09-19,no,no,no,1.0,,30.0,,,1.0,zanupf,,0.0,2.0,0.0,2.0
+320,wap4,2018-10-18,no,no,no,1.0,,30.0,,,1.0,zanupf,,2.0,0.0,0.0,2.0
+320,wap5,2018-11-25,no,no,no,0.0,,30.0,,,1.0,,,0.0,0.0,0.0,3.0
+321,base,2018-07-12,,,,0.0,chitungwiza_south,34.0,female,0 none,1.0,none,no_never,3.0,2.0,0.0,3.0
+322,base,2018-07-12,,,,1.0,chitungwiza_south,27.0,female,5 secondary,1.0,zanupf,no_never,1.0,0.0,2.0,3.0
+325,base,2018-07-13,,,,1.0,harare_east,24.0,female,5 secondary,1.0,zanupf,no_never,1.0,0.0,0.0,
+326,base,2018-07-13,,,,0.0,harare_east,49.0,female,5 secondary,1.0,mdc_alliance,no_never,2.0,1.0,0.0,2.0
+326,wap1,2018-07-29,no,no,no,3.0,,49.0,,,1.0,,,2.0,1.0,0.0,2.0
+326,wap3,2018-09-20,no,no,no,0.0,,49.0,,,1.0,mdc_alliance,,2.0,0.0,0.0,1.0
+326,wap4,2018-10-19,no,no,no,0.0,,49.0,,,1.0,-99,,1.0,0.0,0.0,2.0
+326,wap5,2018-11-25,no,no,no,0.0,,49.0,,,1.0,,,1.0,3.0,0.0,1.0
+327,base,2018-07-13,,,,3.0,murewa_west,82.0,male,3 primary,0.0,zanupf,no_never,3.0,3.0,0.0,4.0
+328,base,2018-07-13,,,,2.0,murewa_west,18.0,male,5 secondary,0.0,refuse,no_butwould,0.0,1.0,1.0,1.0
+331,base,2018-07-14,,,,3.0,harare_east,22.0,male,5 secondary,1.0,refuse,no_butwould,1.0,3.0,0.0,2.0
+332,base,2018-07-14,,,,0.0,harare_east,21.0,male,5 secondary,1.0,zanupf,no_never,2.0,1.0,1.0,
+333,base,2018-07-14,,,,0.0,marondera_west,43.0,female,4 secondary_some,1.0,none,no_never,1.0,1.0,0.0,2.0
+334,base,2018-07-14,,,,3.0,marondera_west,25.0,male,8 university,1.0,mdc_alliance,yes_once,2.0,0.0,0.0,1.0
+337,base,2018-07-15,,,,0.0,marondera_east,36.0,female,5 secondary,1.0,none,no_never,1.0,1.0,1.0,4.0
+338,base,2018-07-15,,,,1.0,marondera_east,24.0,female,5 secondary,1.0,mdc_alliance,yes_once,0.0,0.0,0.0,2.0
+339,base,2018-07-15,,,,0.0,marondera_east,30.0,male,6 polytechnic,1.0,zanupf,no_never,0.0,0.0,0.0,0.0
+340,base,2018-07-15,,,,1.0,marondera_east,45.0,male,8 university,1.0,mdc_alliance,yes_once,2.0,2.0,3.0,2.0
+343,base,2018-07-16,,,,0.0,marondera_east,31.0,female,5 secondary,1.0,mdc_alliance,no_never,2.0,1.0,0.0,2.0
+344,base,2018-07-16,,,,1.0,marondera_east,24.0,female,5 secondary,1.0,zanupf,no_never,2.0,2.0,0.0,1.0
+345,base,2018-07-16,,,,2.0,marondera_east,23.0,female,5 secondary,1.0,refuse,no_butwould,1.0,1.0,2.0,2.0
+346,base,2018-07-16,,,,0.0,marondera_east,55.0,female,4 secondary_some,1.0,zanupf,no_never,1.0,0.0,0.0,2.0
+349,base,2018-07-17,,,,3.0,marondera_west,56.0,male,6 polytechnic,1.0,none,no_never,0.0,0.0,,3.0
+350,base,2018-07-17,,,,0.0,marondera_west,45.0,female,5 secondary,1.0,zanupf,no_never,1.0,1.0,0.0,1.0
+351,base,2018-07-17,,,,3.0,marondera_west,30.0,female,8 university,1.0,mdc_alliance,no_never,2.0,2.0,3.0,3.0
+352,base,2018-07-17,,,,1.0,marondera_west,75.0,female,4 secondary_some,1.0,zanupf,no_never,1.0,2.0,0.0,3.0
+355,base,2018-07-18,,,,0.0,marondera_west,40.0,female,5 secondary,1.0,none,no_never,1.0,0.0,1.0,3.0
+356,base,2018-07-18,,,,2.0,marondera_west,25.0,female,6 polytechnic,1.0,mdc_alliance,yes_once,2.0,1.0,2.0,1.0
+357,base,2018-07-18,,,,3.0,marondera_west,19.0,male,5 secondary,1.0,mdc_alliance,no_butwould,1.0,0.0,1.0,1.0
+358,base,2018-07-18,,,,1.0,marondera_west,36.0,female,5 secondary,1.0,mdc_alliance,no_never,1.0,1.0,0.0,2.0
+802,base,2018-07-09,,,,0.0,mufakose,33.0,female,4 secondary_some,1.0,none,no_never,2.0,2.0,0.0,0.0
+802,wap1,2018-07-26,no,no,no,1.0,,33.0,,,1.0,,,1.0,2.0,0.0,2.0
+802,wap2,2018-08-09,no,no,no,0.0,,33.0,,,1.0,,,3.0,1.0,1.0,0.0
+802,wap3,2018-09-19,no,no,no,0.0,,33.0,,,1.0,,,1.0,1.0,0.0,1.0
+802,wap4,2018-10-22,no,no,no,0.0,,33.0,,,1.0,zanupf,,1.0,1.0,0.0,2.0
+802,wap5,2018-11-26,no,no,no,2.0,,33.0,,,1.0,,,1.0,0.0,0.0,3.0
+803,base,2018-07-09,,,,0.0,mufakose,36.0,female,5 secondary,1.0,none,no_never,2.0,2.0,3.0,1.0
+805,base,2018-07-09,,,,0.0,mufakose,34.0,female,4 secondary_some,1.0,none,no_never,0.0,0.0,3.0,2.0
+806,base,2018-07-09,,,,0.0,mufakose,32.0,female,6 polytechnic,1.0,none,no_never,3.0,1.0,0.0,3.0
+807,base,2018-07-10,,,,0.0,norton,32.0,male,5 secondary,1.0,none,no_never,3.0,2.0,2.0,1.0
+810,base,2018-07-10,,,,3.0,norton,47.0,female,4 secondary_some,1.0,none,no_butwould,3.0,0.0,0.0,3.0
+811,base,2018-07-10,,,,0.0,norton,45.0,male,5 secondary,1.0,zanupf,no_butwould,2.0,0.0,0.0,3.0
+812,base,2018-07-10,,,,3.0,norton,30.0,male,5 secondary,1.0,none,yes_once,2.0,0.0,3.0,
+813,base,2018-07-11,,,,3.0,zvimba_north,66.0,female,0 none,0.0,none,no_never,3.0,0.0,3.0,
+814,base,2018-07-11,,,,0.0,zvimba_north,48.0,female,0 none,0.0,mdc_alliance,no_butwould,2.0,2.0,3.0,
+815,base,2018-07-11,,,,0.0,zvimba_north,28.0,female,4 secondary_some,0.0,none,no_never,1.0,0.0,3.0,
+816,base,2018-07-11,,,,3.0,zvimba_north,30.0,male,3 primary,0.0,zanupf,no_butwould,0.0,1.0,3.0,3.0
+819,base,2018-07-12,,,,3.0,zvimba_north,42.0,male,2 primary_some,0.0,zanupf,no_butwould,0.0,0.0,3.0,3.0
+820,base,2018-07-12,,,,,zvimba_north,22.0,female,3 primary,0.0,refuse,no_never,0.0,0.0,3.0,
+825,base,2018-07-13,,,,3.0,chinhoyi,44.0,female,2 primary_some,1.0,none,no_butwould,2.0,0.0,3.0,2.0
+826,base,2018-07-13,,,,0.0,chinhoyi,42.0,female,4 secondary_some,1.0,none,no_never,3.0,1.0,3.0,2.0
+826,wap1,2018-07-25,heard,no,no,1.0,,42.0,,,1.0,,,1.0,0.0,2.0,0.0
+826,wap2,2018-08-11,no,no,no,0.0,,42.0,,,1.0,,,3.0,2.0,2.0,2.0
+826,wap4,2018-10-21,no,no,no,0.0,,42.0,,,1.0,,,0.0,0.0,0.0,2.0
+827,base,2018-07-13,,,,0.0,chinhoyi,31.0,male,4 secondary_some,1.0,zanupf,no_never,3.0,1.0,3.0,
+828,base,2018-07-13,,,,0.0,chinhoyi,43.0,female,5 secondary,1.0,none,no_never,0.0,0.0,0.0,
+829,base,2018-07-13,,,,0.0,chinhoyi,47.0,male,5 secondary,1.0,mdc_alliance,no_butwould,1.0,0.0,1.0,3.0
+829,wap1,2018-07-27,no,no,no,3.0,,47.0,,,1.0,,,0.0,0.0,0.0,
+829,wap2,2018-08-10,heard,heard,heard,0.0,,47.0,,,1.0,,,1.0,2.0,3.0,2.0
+829,wap4,2018-10-18,no,no,no,1.0,,47.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+829,wap5,2018-11-25,no,no,no,3.0,,47.0,,,1.0,mdc_alliance,,0.0,3.0,0.0,3.0
+830,base,2018-07-13,,,,0.0,chinhoyi,34.0,male,8 university,1.0,none,no_never,2.0,1.0,0.0,
+831,base,2018-07-14,,,,3.0,chinhoyi,50.0,male,5 secondary,1.0,none,no_butwould,2.0,0.0,0.0,
+831,wap1,2018-07-27,heard,seen,seen,3.0,,50.0,,,1.0,,,0.0,0.0,1.0,3.0
+831,wap2,2018-08-12,no,no,no,1.0,,50.0,,,1.0,,,0.0,2.0,2.0,1.0
+831,wap3,2018-09-20,heard,no,no,0.0,,50.0,,,1.0,mdc_alliance,,2.0,0.0,0.0,1.0
+831,wap4,2018-10-21,no,no,no,0.0,,50.0,,,1.0,mdc_alliance,,1.0,2.0,0.0,2.0
+832,base,2018-07-14,,,,0.0,chinhoyi,38.0,male,3 primary,1.0,none,no_never,0.0,0.0,0.0,
+833,base,2018-07-14,,,,0.0,chinhoyi,37.0,male,6 polytechnic,1.0,none,no_never,2.0,0.0,,2.0
+833,wap3,2018-09-19,no,no,no,0.0,,37.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+833,wap4,2018-10-20,no,no,no,1.0,,37.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+833,wap5,2018-11-25,heard,no,no,1.0,,37.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,2.0
+834,base,2018-07-14,,,,0.0,chinhoyi,33.0,female,4 secondary_some,1.0,none,no_never,2.0,0.0,0.0,3.0
+834,wap1,2018-07-27,no,no,no,0.0,,33.0,,,1.0,,,0.0,1.0,0.0,1.0
+834,wap2,2018-08-12,no,no,no,2.0,,33.0,,,1.0,,,0.0,2.0,2.0,0.0
+834,wap3,2018-09-20,no,no,no,0.0,,33.0,,,1.0,,,0.0,2.0,0.0,2.0
+834,wap4,2018-10-21,no,no,no,0.0,,33.0,,,1.0,,,0.0,0.0,0.0,2.0
+837,base,2018-07-15,,,,0.0,hwange_central,29.0,female,5 secondary,1.0,none,no_butwould,3.0,3.0,0.0,
+837,wap1,2018-07-26,no,no,no,0.0,,29.0,,,1.0,,,3.0,3.0,0.0,3.0
+837,wap2,2018-08-12,no,no,no,2.0,,29.0,,,1.0,,,1.0,0.0,2.0,3.0
+837,wap3,2018-09-19,no,no,no,2.0,,29.0,,,1.0,,,3.0,1.0,1.0,3.0
+837,wap4,2018-10-19,no,no,no,0.0,,29.0,,,1.0,,,3.0,1.0,1.0,1.0
+837,wap5,2018-11-26,no,no,no,3.0,,29.0,,,1.0,,,0.0,0.0,0.0,3.0
+838,base,2018-07-15,,,,0.0,mkoba,28.0,male,0 none,0.0,none,no_never,3.0,1.0,1.0,
+839,base,2018-07-15,,,,,hwange_central,43.0,female,6 polytechnic,1.0,none,no_never,2.0,0.0,0.0,
+840,base,2018-07-15,,,,,hwange_central,42.0,male,8 university,1.0,none,no_never,0.0,0.0,2.0,
+843,base,2018-07-16,,,,0.0,hwange_central,28.0,male,6 polytechnic,1.0,none,no_never,3.0,0.0,0.0,3.0
+843,wap1,2018-07-27,heard,heard,heard,3.0,,28.0,,,1.0,,,0.0,1.0,0.0,1.0
+843,wap2,2018-08-12,no,no,no,0.0,,28.0,,,1.0,,,0.0,3.0,0.0,2.0
+843,wap3,2018-09-18,heard,no,no,3.0,,28.0,,,1.0,,,1.0,2.0,0.0,1.0
+843,wap4,2018-10-19,no,no,no,0.0,,28.0,,,1.0,,,1.0,0.0,0.0,2.0
+843,wap5,2018-11-25,no,no,no,0.0,,28.0,,,1.0,,,2.0,2.0,0.0,1.0
+844,base,2018-07-16,,,,0.0,hwange_central,20.0,female,5 secondary,1.0,none,no_never,2.0,3.0,1.0,3.0
+845,base,2018-07-16,,,,0.0,hwange_central,35.0,male,5 secondary,1.0,none,no_never,1.0,3.0,0.0,0.0
+845,wap1,2018-07-29,no,no,no,0.0,,35.0,,,1.0,,,3.0,3.0,0.0,1.0
+845,wap2,2018-08-12,no,no,no,0.0,,35.0,,,1.0,,,0.0,0.0,0.0,3.0
+845,wap3,2018-09-21,no,no,no,1.0,,35.0,,,1.0,,,1.0,0.0,1.0,1.0
+845,wap4,2018-10-20,no,no,no,0.0,,35.0,,,1.0,,,2.0,0.0,0.0,2.0
+845,wap5,2018-11-26,no,no,no,0.0,,35.0,,,1.0,,,2.0,0.0,0.0,2.0
+846,base,2018-07-16,,,,0.0,hwange_central,29.0,female,6 polytechnic,1.0,none,yes_once,2.0,3.0,1.0,1.0
+846,wap1,2018-07-27,seen,seen,seen,3.0,,29.0,,,1.0,,,3.0,3.0,1.0,1.0
+846,wap3,2018-09-19,no,no,no,0.0,,29.0,,,1.0,,,3.0,2.0,2.0,1.0
+855,base,2018-07-18,,,,0.0,chinhoyi,30.0,male,5 secondary,1.0,none,no_never,3.0,3.0,0.0,1.0
+856,base,2018-07-18,,,,3.0,chinhoyi,22.0,male,5 secondary,1.0,zanupf,no_never,2.0,0.0,0.0,
+856,wap1,2018-07-26,no,no,no,1.0,,22.0,,,1.0,,,2.0,0.0,0.0,0.0
+856,wap2,2018-08-09,heard,heard,heard,2.0,,22.0,,,1.0,,,1.0,3.0,2.0,2.0
+856,wap3,2018-09-22,no,no,no,1.0,,22.0,,,1.0,zanupf,,0.0,2.0,0.0,2.0
+856,wap4,2018-10-22,no,no,no,1.0,,22.0,,,1.0,zanupf,,1.0,0.0,0.0,1.0
+856,wap5,2018-11-25,no,no,no,0.0,,22.0,,,1.0,,,1.0,2.0,0.0,1.0
+857,base,2018-07-18,,,,0.0,norton,28.0,female,4 secondary_some,1.0,none,no_butwould,3.0,0.0,0.0,3.0
+858,base,2018-07-18,,,,0.0,norton,20.0,female,4 secondary_some,1.0,none,no_never,3.0,2.0,0.0,
+901,base,2018-07-09,,,,0.0,glen_norah,23.0,female,5 secondary,1.0,mdc_alliance,no_butwould,1.0,3.0,3.0,1.0
+901,wap1,2018-07-26,heard,heard,heard,2.0,,23.0,,,1.0,,,0.0,2.0,1.0,2.0
+901,wap2,2018-08-12,no,no,no,1.0,,23.0,,,1.0,,,0.0,3.0,3.0,2.0
+901,wap3,2018-09-20,no,no,no,0.0,,23.0,,,1.0,,,0.0,2.0,0.0,1.0
+901,wap4,2018-10-20,no,no,no,3.0,,23.0,,,1.0,,,1.0,1.0,1.0,3.0
+901,wap5,2018-11-24,no,no,no,1.0,,23.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,0.0
+902,base,2018-07-09,,,,0.0,glen_norah,31.0,female,6 polytechnic,1.0,none,no_never,3.0,2.0,2.0,3.0
+902,wap1,2018-07-27,no,no,no,0.0,,31.0,,,1.0,,,0.0,0.0,0.0,2.0
+902,wap3,2018-09-20,no,no,no,0.0,,31.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,1.0
+902,wap4,2018-10-18,no,no,no,1.0,,31.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,1.0
+902,wap5,2018-11-25,no,no,no,0.0,,31.0,,,1.0,mdc_alliance,,2.0,0.0,0.0,1.0
+903,base,2018-07-09,,,,2.0,glen_norah,34.0,male,5 secondary,1.0,mdc_alliance,yes_once,2.0,0.0,0.0,3.0
+903,wap1,2018-07-27,no,no,no,1.0,,34.0,,,1.0,,,0.0,0.0,0.0,3.0
+903,wap2,2018-08-10,seen,seen,no,1.0,,34.0,,,1.0,,,1.0,2.0,3.0,2.0
+903,wap3,2018-09-18,seen,no,no,0.0,,34.0,,,1.0,mdc_alliance,,3.0,3.0,3.0,3.0
+903,wap4,2018-10-18,seen,heard,seen,0.0,,34.0,,,1.0,mdc_alliance,,1.0,2.0,2.0,1.0
+904,base,2018-07-09,,,,0.0,glen_norah,18.0,female,5 secondary,1.0,none,no_never,0.0,1.0,0.0,1.0
+907,base,2018-07-10,,,,0.0,gweru_urban,38.0,female,3 primary,1.0,zanupf,no_never,3.0,0.0,2.0,2.0
+908,base,2018-07-10,,,,1.0,gweru_urban,26.0,female,5 secondary,1.0,zanupf,no_butwould,1.0,1.0,0.0,1.0
+909,base,2018-07-10,,,,0.0,gweru_urban,60.0,male,3 primary,1.0,zanupf,no_never,2.0,0.0,0.0,0.0
+909,wap1,2018-07-27,no,no,no,0.0,,60.0,,,1.0,,,2.0,1.0,0.0,1.0
+909,wap2,2018-08-10,no,no,no,0.0,,60.0,,,1.0,,,2.0,0.0,0.0,2.0
+909,wap4,2018-10-19,no,no,no,0.0,,60.0,,,1.0,,,1.0,0.0,0.0,1.0
+910,base,2018-07-10,,,,1.0,gweru_urban,43.0,female,4 secondary_some,1.0,mdc_alliance,no_never,1.0,0.0,0.0,1.0
+910,wap1,2018-07-26,no,no,no,2.0,,43.0,,,1.0,,,0.0,0.0,2.0,2.0
+910,wap2,2018-08-11,no,no,no,3.0,,43.0,,,1.0,,,0.0,3.0,3.0,3.0
+910,wap3,2018-09-18,no,no,no,3.0,,43.0,,,1.0,mdc_alliance,,0.0,2.0,2.0,2.0
+910,wap4,2018-10-21,no,no,no,3.0,,43.0,,,1.0,mdc_alliance,,1.0,0.0,2.0,3.0
+910,wap5,2018-11-28,no,no,no,0.0,,43.0,,,1.0,zanupf,,1.0,1.0,0.0,2.0
+913,base,2018-07-11,,,,1.0,chiwundura,21.0,female,5 secondary,0.0,mdc_alliance,no_butwould,3.0,0.0,0.0,3.0
+914,base,2018-07-11,,,,2.0,chiwundura,28.0,female,5 secondary,0.0,mdc_alliance,no_never,2.0,0.0,0.0,2.0
+915,base,2018-07-11,,,,0.0,chiwundura,47.0,male,4 secondary_some,0.0,zanupf,no_never,1.0,0.0,0.0,0.0
+916,base,2018-07-11,,,,0.0,chiwundura,32.0,female,5 secondary,0.0,zanupf,no_butwould,1.0,0.0,0.0,1.0
+919,base,2018-07-12,,,,0.0,chiwundura,20.0,male,5 secondary,0.0,zanupf,no_never,1.0,0.0,0.0,1.0
+919,wap5,2018-11-25,no,no,no,1.0,,20.0,,,0.0,zanupf,,1.0,0.0,0.0,2.0
+920,base,2018-07-12,,,,1.0,chiwundura,58.0,female,2 primary_some,0.0,zanupf,no_never,1.0,0.0,2.0,2.0
+920,wap2,2018-08-11,no,no,no,0.0,,58.0,,,0.0,,,0.0,1.0,2.0,0.0
+920,wap5,2018-11-28,no,no,no,1.0,,58.0,,,0.0,,,0.0,0.0,0.0,2.0
+921,base,2018-07-12,,,,0.0,mkoba,42.0,male,5 secondary,0.0,none,no_never,0.0,0.0,0.0,0.0
+921,wap1,2018-07-28,no,no,no,0.0,,42.0,,,0.0,,,0.0,0.0,0.0,
+921,wap2,2018-08-10,seen,no,no,2.0,,42.0,,,0.0,,,0.0,1.0,2.0,2.0
+921,wap3,2018-09-19,no,no,no,0.0,,42.0,,,0.0,,,2.0,1.0,1.0,1.0
+921,wap4,2018-10-21,no,no,no,0.0,,42.0,,,0.0,mdc_alliance,,0.0,0.0,0.0,2.0
+921,wap5,2018-11-26,no,no,no,3.0,,42.0,,,0.0,mdc_alliance,,1.0,0.0,0.0,2.0
+922,base,2018-07-12,,,,2.0,mkoba,24.0,female,5 secondary,0.0,mdc_alliance,no_butwould,3.0,1.0,0.0,2.0
+922,wap1,2018-07-28,no,no,no,1.0,,24.0,,,0.0,,,1.0,0.0,0.0,3.0
+925,base,2018-07-13,,,,1.0,mkoba,45.0,female,5 secondary,0.0,mdc_alliance,no_never,3.0,0.0,2.0,2.0
+925,wap3,2018-09-21,no,no,no,0.0,,45.0,,,0.0,,,2.0,0.0,0.0,2.0
+925,wap4,2018-10-18,no,no,no,2.0,,45.0,,,0.0,,,1.0,3.0,0.0,2.0
+925,wap5,2018-11-25,no,no,no,2.0,,45.0,,,0.0,,,2.0,2.0,0.0,2.0
+926,base,2018-07-13,,,,0.0,mkoba,20.0,male,5 secondary,0.0,mdc_alliance,no_never,3.0,2.0,0.0,2.0
+926,wap1,2018-07-27,no,no,no,0.0,,20.0,,,0.0,,,1.0,1.0,0.0,1.0
+927,base,2018-07-13,,,,0.0,mkoba,21.0,female,7 university_some,0.0,none,no_never,2.0,1.0,0.0,3.0
+927,wap2,2018-08-12,heard,no,no,2.0,,21.0,,,0.0,,,0.0,2.0,0.0,2.0
+928,base,2018-07-13,,,,1.0,mkoba,18.0,female,4 secondary_some,0.0,none,no_never,1.0,2.0,0.0,3.0
+928,wap1,2018-07-27,no,no,no,2.0,,18.0,,,0.0,,,0.0,0.0,1.0,3.0
+928,wap2,2018-08-12,seen,no,no,0.0,,18.0,,,0.0,,,0.0,2.0,1.0,1.0
+931,base,2018-07-14,,,,0.0,gweru_urban,36.0,female,5 secondary,1.0,zanupf,no_never,0.0,0.0,0.0,2.0
+932,base,2018-07-14,,,,0.0,gweru_urban,31.0,female,5 secondary,1.0,zanupf,no_never,1.0,2.0,0.0,2.0
+932,wap1,2018-07-27,no,no,no,2.0,,31.0,,,1.0,,,0.0,0.0,0.0,3.0
+932,wap2,2018-08-11,no,no,no,2.0,,31.0,,,1.0,,,0.0,0.0,0.0,2.0
+932,wap3,2018-09-18,no,no,no,0.0,,31.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+932,wap4,2018-10-22,no,no,no,0.0,,31.0,,,1.0,,,2.0,2.0,0.0,2.0
+933,base,2018-07-14,,,,1.0,gweru_urban,18.0,female,5 secondary,1.0,mdc_alliance,no_never,2.0,0.0,0.0,2.0
+933,wap1,2018-07-27,no,no,no,1.0,,18.0,,,1.0,,,1.0,2.0,0.0,1.0
+933,wap4,2018-10-22,no,no,no,2.0,,18.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+934,base,2018-07-14,,,,0.0,gweru_urban,69.0,male,3 primary,1.0,mdc_alliance,no_never,2.0,0.0,0.0,2.0
+937,base,2018-07-15,,,,2.0,gweru_urban,23.0,male,6 polytechnic,1.0,zanupf,no_never,2.0,0.0,0.0,2.0
+938,base,2018-07-15,,,,2.0,gweru_urban,46.0,male,5 secondary,1.0,none,no_butwould,3.0,0.0,0.0,2.0
+939,base,2018-07-15,,,,0.0,gweru_urban,44.0,male,3 primary,1.0,zanupf,no_butwould,2.0,1.0,0.0,2.0
+940,base,2018-07-15,,,,0.0,gweru_urban,50.0,male,8 university,1.0,zanupf,no_never,2.0,0.0,0.0,2.0
+943,base,2018-07-16,,,,0.0,chivi_central,63.0,female,5 secondary,0.0,zanupf,no_never,2.0,0.0,0.0,2.0
+944,base,2018-07-16,,,,0.0,chivi_central,21.0,male,5 secondary,0.0,zanupf,no_butwould,1.0,0.0,0.0,2.0
+945,base,2018-07-16,,,,0.0,chivi_central,42.0,female,4 secondary_some,0.0,zanupf,no_never,1.0,0.0,0.0,2.0
+946,base,2018-07-16,,,,0.0,chivi_central,40.0,male,5 secondary,0.0,zanupf,no_never,2.0,0.0,0.0,1.0
+949,base,2018-07-17,,,,2.0,chiwundura,30.0,female,5 secondary,0.0,mdc_alliance,no_butwould,1.0,2.0,0.0,2.0
+950,base,2018-07-17,,,,0.0,chiwundura,37.0,female,5 secondary,0.0,zanupf,no_never,2.0,0.0,0.0,1.0
+951,base,2018-07-17,,,,0.0,chivi_central,60.0,female,2 primary_some,0.0,zanupf,no_never,1.0,0.0,0.0,2.0
+952,base,2018-07-17,,,,0.0,chivi_central,58.0,female,3 primary,0.0,zanupf,no_never,1.0,0.0,0.0,1.0
+955,base,2018-07-18,,,,0.0,chivi_central,30.0,male,6 polytechnic,0.0,zanupf,no_never,2.0,0.0,0.0,0.0
+955,wap1,2018-07-27,no,no,no,1.0,,30.0,,,0.0,,,1.0,0.0,0.0,2.0
+955,wap3,2018-09-19,no,no,no,0.0,,30.0,,,0.0,zanupf,,1.0,0.0,0.0,1.0
+955,wap4,2018-10-20,no,no,no,2.0,,30.0,,,0.0,,,1.0,0.0,1.0,2.0
+956,base,2018-07-18,,,,0.0,chivi_central,63.0,male,6 polytechnic,0.0,zanupf,no_never,2.0,0.0,0.0,0.0
+957,base,2018-07-18,,,,0.0,gweru_urban,20.0,female,4 secondary_some,1.0,zanupf,no_never,2.0,2.0,0.0,2.0
+958,base,2018-07-18,,,,0.0,masvingo_urban,39.0,female,8 university,1.0,zanupf,no_never,1.0,2.0,0.0,2.0
+1101,base,2018-07-09,,,,2.0,mutare_central,50.0,male,5 secondary,1.0,zanupf,no_never,2.0,1.0,0.0,3.0
+1101,wap1,2018-07-26,no,no,no,1.0,,50.0,,,1.0,,,2.0,1.0,1.0,2.0
+1101,wap2,2018-08-12,no,no,no,1.0,,50.0,,,1.0,,,0.0,3.0,0.0,1.0
+1101,wap5,2018-11-26,no,no,no,0.0,,50.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+1102,base,2018-07-09,,,,2.0,mutare_central,39.0,female,5 secondary,1.0,none,no_never,2.0,0.0,1.0,3.0
+1102,wap1,2018-07-26,no,no,no,,,39.0,,,1.0,,,0.0,0.0,0.0,3.0
+1102,wap2,2018-08-10,heard,heard,heard,2.0,,39.0,,,1.0,,,2.0,2.0,3.0,2.0
+1102,wap3,2018-09-19,no,no,no,0.0,,39.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,1.0
+1102,wap4,2018-10-19,no,no,no,0.0,,39.0,,,1.0,mdc_alliance,,2.0,0.0,0.0,2.0
+1102,wap5,2018-11-25,no,no,no,0.0,,39.0,,,1.0,mdc_alliance,,0.0,3.0,0.0,3.0
+1103,base,2018-07-09,,,,3.0,mutare_central,35.0,female,5 secondary,1.0,none,no_never,1.0,2.0,0.0,2.0
+1104,base,2018-07-09,,,,2.0,mutare_central,22.0,male,6 polytechnic,1.0,mdc_alliance,no_butwould,1.0,0.0,,2.0
+1107,base,2018-07-10,,,,0.0,mutasa_central,43.0,male,5 secondary,1.0,none,no_never,2.0,2.0,0.0,0.0
+1107,wap1,2018-07-26,no,no,no,2.0,,43.0,,,1.0,,,0.0,2.0,1.0,1.0
+1107,wap2,2018-08-10,no,no,no,2.0,,43.0,,,1.0,,,3.0,0.0,2.0,2.0
+1107,wap3,2018-09-18,no,no,no,0.0,,43.0,,,1.0,,,0.0,0.0,1.0,0.0
+1107,wap4,2018-10-22,no,no,no,0.0,,43.0,,,1.0,,,1.0,1.0,0.0,2.0
+1108,base,2018-07-10,,,,0.0,mutasa_central,57.0,female,4 secondary_some,1.0,none,no_never,1.0,3.0,,1.0
+1109,base,2018-07-10,,,,0.0,mutare_central,38.0,female,4 secondary_some,1.0,zanupf,no_never,1.0,1.0,0.0,
+1110,base,2018-07-10,,,,0.0,mutasa_central,61.0,female,2 primary_some,1.0,zanupf,no_never,1.0,0.0,1.0,
+1113,base,2018-07-11,,,,0.0,mutasa_central,73.0,female,0 none,1.0,zanupf,no_never,1.0,1.0,0.0,0.0
+1114,base,2018-07-11,,,,3.0,mutasa_central,42.0,male,5 secondary,1.0,mdc_alliance,no_butwould,2.0,2.0,2.0,1.0
+1115,base,2018-07-11,,,,0.0,mutasa_central,27.0,female,5 secondary,1.0,zanupf,no_never,2.0,2.0,0.0,1.0
+1115,wap1,2018-07-27,no,no,no,1.0,,27.0,,,1.0,,,0.0,2.0,2.0,0.0
+1115,wap2,2018-08-12,no,no,no,0.0,,27.0,,,1.0,,,0.0,1.0,0.0,0.0
+1115,wap3,2018-09-19,no,no,no,1.0,,27.0,,,1.0,zanupf,,2.0,1.0,0.0,1.0
+1115,wap4,2018-10-22,no,no,no,0.0,,27.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+1115,wap5,2018-11-26,no,no,no,2.0,,27.0,,,1.0,zanupf,,1.0,0.0,0.0,3.0
+1116,base,2018-07-11,,,,0.0,mutasa_central,70.0,male,3 primary,1.0,zanupf,no_never,2.0,1.0,0.0,
+1116,wap2,2018-08-12,no,no,no,0.0,,70.0,,,1.0,,,0.0,2.0,0.0,0.0
+1116,wap3,2018-09-21,no,no,no,0.0,,70.0,,,1.0,zanupf,,1.0,2.0,0.0,0.0
+1116,wap4,2018-10-21,no,no,no,0.0,,70.0,,,1.0,,,3.0,3.0,0.0,2.0
+1119,base,2018-07-12,,,,3.0,mutasa_central,40.0,female,5 secondary,1.0,none,no_never,3.0,3.0,0.0,3.0
+1119,wap1,2018-07-29,heard,no,no,0.0,,40.0,,,1.0,,,2.0,3.0,1.0,1.0
+1119,wap2,2018-08-12,heard,seen,no,3.0,,40.0,,,1.0,,,1.0,1.0,3.0,3.0
+1119,wap3,2018-09-19,no,no,no,0.0,,40.0,,,1.0,,,2.0,0.0,1.0,0.0
+1119,wap4,2018-10-21,no,no,no,0.0,,40.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,3.0
+1119,wap5,2018-11-26,no,no,no,3.0,,40.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,3.0
+1120,base,2018-07-12,,,,0.0,mutasa_central,64.0,female,3 primary,1.0,none,no_never,0.0,0.0,0.0,2.0
+1120,wap1,2018-07-28,heard,heard,seen,1.0,,64.0,,,1.0,,,2.0,0.0,0.0,1.0
+1120,wap2,2018-08-10,heard,heard,heard,2.0,,64.0,,,1.0,,,1.0,2.0,3.0,2.0
+1120,wap3,2018-09-20,no,no,no,0.0,,64.0,,,1.0,-99,,0.0,0.0,0.0,0.0
+1120,wap4,2018-10-20,no,no,no,0.0,,64.0,,,1.0,-99,,3.0,0.0,,1.0
+1120,wap5,2018-11-25,no,no,no,0.0,,64.0,,,1.0,mdc_alliance,,2.0,2.0,1.0,1.0
+1121,base,2018-07-12,,,,0.0,mutare_central,21.0,male,5 secondary,1.0,none,no_never,1.0,0.0,1.0,0.0
+1121,wap1,2018-07-25,no,no,no,0.0,,21.0,,,1.0,,,0.0,2.0,2.0,0.0
+1121,wap2,2018-08-11,no,heard,no,0.0,,21.0,,,1.0,,,1.0,3.0,0.0,0.0
+1121,wap3,2018-09-18,no,no,no,0.0,,21.0,,,1.0,,,0.0,1.0,0.0,0.0
+1121,wap4,2018-10-19,no,no,no,0.0,,21.0,,,1.0,,,0.0,0.0,0.0,2.0
+1121,wap5,2018-11-26,no,no,no,0.0,,21.0,,,1.0,,,2.0,1.0,0.0,1.0
+1122,base,2018-07-12,,,,3.0,mutare_central,21.0,female,5 secondary,1.0,mdc_alliance,no_never,3.0,3.0,0.0,3.0
+1122,wap1,2018-07-27,no,no,no,0.0,,21.0,,,1.0,,,0.0,0.0,0.0,2.0
+1122,wap2,2018-08-10,heard,heard,heard,0.0,,21.0,,,1.0,,,1.0,2.0,3.0,0.0
+1122,wap3,2018-09-19,no,no,no,0.0,,21.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+1122,wap4,2018-10-22,no,no,no,0.0,,21.0,,,1.0,,,0.0,0.0,0.0,2.0
+1122,wap5,2018-11-24,no,no,no,0.0,,21.0,,,1.0,,,2.0,2.0,0.0,3.0
+1125,base,2018-07-13,,,,3.0,dangamvura_chikanga,37.0,female,5 secondary,1.0,mdc_alliance,no_never,1.0,1.0,0.0,3.0
+1125,wap2,2018-08-12,no,no,no,1.0,,37.0,,,1.0,,,1.0,0.0,0.0,1.0
+1125,wap3,2018-09-19,no,no,no,1.0,,37.0,,,1.0,zanupf,,0.0,1.0,0.0,2.0
+1125,wap4,2018-10-19,no,no,no,0.0,,37.0,,,1.0,mdc_alliance,,2.0,0.0,0.0,2.0
+1125,wap5,2018-11-26,no,no,no,0.0,,37.0,,,1.0,,,1.0,2.0,0.0,3.0
+1126,base,2018-07-13,,,,2.0,dangamvura_chikanga,23.0,male,5 secondary,1.0,zanupf,no_never,1.0,1.0,0.0,3.0
+1127,base,2018-07-13,,,,0.0,dangamvura_chikanga,32.0,female,7 university_some,1.0,none,no_never,1.0,1.0,0.0,
+1128,base,2018-07-13,,,,1.0,dangamvura_chikanga,33.0,female,5 secondary,1.0,none,no_never,1.0,1.0,,1.0
+1131,base,2018-07-14,,,,0.0,dangamvura_chikanga,21.0,female,5 secondary,1.0,none,no_never,0.0,2.0,1.0,
+1131,wap1,2018-07-28,no,no,no,0.0,,21.0,,,1.0,,,1.0,0.0,0.0,2.0
+1131,wap2,2018-08-12,no,no,no,1.0,,21.0,,,1.0,,,1.0,3.0,0.0,1.0
+1131,wap3,2018-09-18,no,heard,no,3.0,,21.0,,,1.0,,,1.0,2.0,2.0,2.0
+1131,wap5,2018-11-25,no,no,no,0.0,,21.0,,,1.0,,,3.0,1.0,0.0,0.0
+1132,base,2018-07-14,,,,0.0,dangamvura_chikanga,66.0,male,3 primary,1.0,none,no_never,1.0,0.0,,1.0
+1132,wap1,2018-07-27,no,no,no,1.0,,66.0,,,1.0,,,0.0,1.0,1.0,1.0
+1132,wap2,2018-08-11,no,heard,no,1.0,,66.0,,,1.0,,,0.0,0.0,2.0,3.0
+1132,wap3,2018-09-21,no,no,no,1.0,,66.0,,,1.0,-99,,0.0,2.0,0.0,1.0
+1132,wap4,2018-10-20,no,no,no,2.0,,66.0,,,1.0,,,1.0,0.0,0.0,2.0
+1132,wap5,2018-11-24,no,no,no,1.0,,66.0,,,1.0,mdc_alliance,,2.0,1.0,0.0,0.0
+1133,base,2018-07-14,,,,2.0,dangamvura_chikanga,54.0,male,6 polytechnic,1.0,refuse,no_never,1.0,1.0,1.0,2.0
+1134,base,2018-07-14,,,,0.0,dangamvura_chikanga,32.0,female,5 secondary,1.0,none,no_never,2.0,0.0,0.0,2.0
+1134,wap3,2018-09-19,no,no,no,1.0,,32.0,,,1.0,mdc_alliance,,1.0,1.0,0.0,1.0
+1134,wap4,2018-10-19,heard,heard,no,0.0,,32.0,,,1.0,mdc_alliance,,1.0,1.0,0.0,2.0
+1134,wap5,2018-11-25,heard,no,no,2.0,,32.0,,,1.0,mdc_alliance,,0.0,1.0,1.0,3.0
+1137,base,2018-07-15,,,,0.0,mutare_central,50.0,female,4 secondary_some,1.0,none,no_never,2.0,2.0,0.0,2.0
+1137,wap1,2018-07-28,no,no,no,0.0,,50.0,,,1.0,,,1.0,1.0,0.0,1.0
+1137,wap2,2018-08-12,no,no,no,1.0,,50.0,,,1.0,,,0.0,1.0,0.0,1.0
+1137,wap3,2018-09-19,no,no,no,1.0,,50.0,,,1.0,zanupf,,1.0,1.0,0.0,2.0
+1137,wap4,2018-10-20,no,no,no,0.0,,50.0,,,1.0,zanupf,,1.0,1.0,1.0,2.0
+1137,wap5,2018-11-26,no,no,no,0.0,,50.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+1138,base,2018-07-15,,,,0.0,mutare_central,37.0,female,5 secondary,1.0,zanupf,no_never,3.0,2.0,0.0,2.0
+1139,base,2018-07-15,,,,0.0,dangamvura_chikanga,18.0,male,5 secondary,1.0,none,no_never,1.0,1.0,1.0,2.0
+1139,wap1,2018-07-28,heard,seen,heard,3.0,,18.0,,,1.0,,,0.0,0.0,2.0,2.0
+1140,base,2018-07-15,,,,2.0,dangamvura_chikanga,24.0,female,7 university_some,1.0,mdc_alliance,no_never,1.0,1.0,,2.0
+1140,wap1,2018-07-26,no,no,no,3.0,,24.0,,,1.0,,,0.0,0.0,0.0,2.0
+1140,wap2,2018-08-10,seen,seen,seen,0.0,,24.0,,,1.0,,,0.0,0.0,3.0,0.0
+1140,wap3,2018-09-19,heard,heard,heard,0.0,,24.0,,,1.0,,,0.0,0.0,1.0,
+1140,wap4,2018-10-19,no,no,no,0.0,,24.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+1140,wap5,2018-11-24,no,no,no,0.0,,24.0,,,1.0,mdc_alliance,,0.0,2.0,0.0,3.0
+1143,base,2018-07-16,,,,3.0,mutare_central,30.0,male,6 polytechnic,1.0,mdc_alliance,no_never,1.0,0.0,0.0,3.0
+1143,wap1,2018-07-26,no,no,no,3.0,,30.0,,,1.0,,,0.0,0.0,0.0,3.0
+1143,wap2,2018-08-10,heard,heard,heard,2.0,,30.0,,,1.0,,,0.0,0.0,3.0,2.0
+1143,wap3,2018-09-18,no,no,no,1.0,,30.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,1.0
+1143,wap4,2018-10-19,no,no,no,1.0,,30.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+1143,wap5,2018-11-25,no,no,no,3.0,,30.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+1144,base,2018-07-16,,,,1.0,mutare_central,46.0,female,7 university_some,1.0,none,no_never,2.0,2.0,,2.0
+1144,wap1,2018-07-28,heard,no,no,0.0,,46.0,,,1.0,,,1.0,1.0,1.0,1.0
+1144,wap2,2018-08-12,no,no,no,1.0,,46.0,,,1.0,,,0.0,1.0,1.0,2.0
+1144,wap3,2018-09-20,heard,no,no,2.0,,46.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,3.0
+1144,wap4,2018-10-18,seen,heard,heard,1.0,,46.0,,,1.0,mdc_alliance,,3.0,2.0,3.0,2.0
+1144,wap5,2018-11-25,no,no,no,3.0,,46.0,,,1.0,mdc_alliance,,1.0,1.0,0.0,3.0
+1145,base,2018-07-16,,,,0.0,masvingo_urban,48.0,male,6 polytechnic,1.0,none,no_never,0.0,0.0,0.0,2.0
+1146,base,2018-07-16,,,,0.0,masvingo_urban,63.0,male,4 secondary_some,1.0,none,no_never,0.0,3.0,,1.0
+1149,base,2018-07-17,,,,2.0,masvingo_urban,18.0,male,5 secondary,1.0,none,no_never,3.0,0.0,0.0,3.0
+1149,wap1,2018-07-28,no,no,no,0.0,,18.0,,,1.0,,,0.0,1.0,0.0,1.0
+1149,wap2,2018-08-11,no,no,no,0.0,,18.0,,,1.0,,,2.0,2.0,2.0,2.0
+1149,wap3,2018-09-20,no,no,no,1.0,,18.0,,,1.0,mdct_chamisa,,2.0,1.0,0.0,1.0
+1149,wap4,2018-10-21,no,no,no,0.0,,18.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+1149,wap5,2018-11-27,no,no,no,2.0,,18.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,2.0
+1150,base,2018-07-17,,,,3.0,masvingo_urban,36.0,female,5 secondary,1.0,refuse,no_never,1.0,0.0,0.0,3.0
+1150,wap1,2018-07-27,seen,no,no,0.0,,36.0,,,1.0,,,0.0,0.0,0.0,1.0
+1150,wap3,2018-09-19,no,no,no,1.0,,36.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,1.0
+1150,wap5,2018-11-26,no,no,no,3.0,,36.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+1151,base,2018-07-17,,,,1.0,masvingo_urban,44.0,female,6 polytechnic,1.0,none,no_never,2.0,0.0,0.0,2.0
+1152,base,2018-07-17,,,,2.0,masvingo_urban,30.0,male,8 university,1.0,mdc_alliance,no_butwould,1.0,0.0,0.0,2.0
+1155,base,2018-07-18,,,,2.0,masvingo_urban,64.0,female,5 secondary,1.0,zanupf,no_butwould,0.0,0.0,0.0,0.0
+1155,wap1,2018-07-26,no,no,no,0.0,,64.0,,,1.0,,,0.0,0.0,0.0,3.0
+1155,wap2,2018-08-11,no,no,no,0.0,,64.0,,,1.0,,,0.0,0.0,0.0,0.0
+1155,wap3,2018-09-20,no,no,no,3.0,,64.0,,,1.0,zanupf,,2.0,0.0,0.0,3.0
+1155,wap4,2018-10-20,no,no,no,0.0,,64.0,,,1.0,,,3.0,0.0,0.0,2.0
+1155,wap5,2018-11-26,no,no,no,0.0,,64.0,,,1.0,,,1.0,0.0,0.0,2.0
+1156,base,2018-07-18,,,,0.0,masvingo_urban,80.0,male,3 primary,1.0,zanupf,no_never,1.0,1.0,0.0,2.0
+1157,base,2018-07-18,,,,0.0,masvingo_urban,44.0,female,5 secondary,1.0,none,no_never,1.0,1.0,0.0,2.0
+1158,base,2018-07-18,,,,0.0,masvingo_urban,40.0,female,5 secondary,1.0,refuse,no_never,1.0,2.0,0.0,
+1158,wap1,2018-07-27,no,no,no,3.0,,40.0,,,1.0,,,0.0,0.0,0.0,3.0
+1158,wap2,2018-08-11,no,no,no,1.0,,40.0,,,1.0,,,0.0,0.0,0.0,2.0
+1158,wap3,2018-09-19,no,no,no,1.0,,40.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,2.0
+1158,wap4,2018-10-19,no,no,no,0.0,,40.0,,,1.0,,,1.0,0.0,0.0,1.0
+1158,wap5,2018-11-25,no,no,no,1.0,,40.0,,,1.0,,,1.0,0.0,0.0,1.0
+1501,base,2018-07-09,,,,0.0,mufakose,23.0,female,5 secondary,1.0,none,no_never,3.0,1.0,0.0,2.0
+1502,base,2018-07-09,,,,0.0,mufakose,32.0,male,4 secondary_some,1.0,none,no_never,2.0,0.0,0.0,3.0
+1502,wap1,2018-07-27,seen,heard,heard,0.0,,32.0,,,1.0,,,0.0,0.0,2.0,3.0
+1502,wap2,2018-08-10,heard,heard,heard,2.0,,32.0,,,1.0,,,1.0,2.0,3.0,2.0
+1502,wap3,2018-09-19,no,no,no,0.0,,32.0,,,1.0,mdc_alliance,,1.0,0.0,3.0,1.0
+1502,wap4,2018-10-20,no,no,no,0.0,,32.0,,,1.0,,,1.0,2.0,0.0,2.0
+1502,wap5,2018-11-26,no,no,no,1.0,,32.0,,,1.0,mdc_alliance,,0.0,1.0,0.0,1.0
+1503,base,2018-07-09,,,,2.0,mufakose,24.0,female,4 secondary_some,1.0,none,no_butwould,1.0,0.0,1.0,3.0
+1503,wap1,2018-07-27,no,no,no,3.0,,24.0,,,1.0,,,0.0,0.0,0.0,3.0
+1503,wap2,2018-08-09,heard,heard,heard,0.0,,24.0,,,1.0,,,2.0,3.0,3.0,0.0
+1503,wap4,2018-10-18,no,no,no,0.0,,24.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+1503,wap5,2018-11-25,no,no,no,0.0,,24.0,,,1.0,zanupf,,0.0,0.0,0.0,3.0
+1504,base,2018-07-09,,,,0.0,mufakose,29.0,female,4 secondary_some,1.0,none,no_never,0.0,0.0,0.0,2.0
+1504,wap1,2018-07-25,no,heard,no,1.0,,29.0,,,1.0,,,2.0,2.0,1.0,1.0
+1504,wap2,2018-08-11,no,no,no,0.0,,29.0,,,1.0,,,2.0,0.0,3.0,1.0
+1504,wap3,2018-09-18,no,no,no,2.0,,29.0,,,1.0,,,3.0,0.0,2.0,0.0
+1504,wap4,2018-10-21,no,no,no,0.0,,29.0,,,1.0,,,1.0,0.0,0.0,2.0
+1507,base,2018-07-10,,,,0.0,norton,40.0,female,4 secondary_some,1.0,none,no_never,1.0,1.0,0.0,1.0
+1508,base,2018-07-10,,,,0.0,norton,21.0,female,4 secondary_some,1.0,none,no_butwould,2.0,2.0,0.0,1.0
+1509,base,2018-07-10,,,,0.0,norton,22.0,female,4 secondary_some,1.0,none,no_never,1.0,1.0,0.0,3.0
+1510,base,2018-07-10,,,,0.0,norton,22.0,male,4 secondary_some,1.0,none,no_never,1.0,2.0,0.0,3.0
+1510,wap2,2018-08-10,heard,heard,no,1.0,,22.0,,,1.0,,,1.0,2.0,1.0,2.0
+1510,wap3,2018-09-19,no,no,no,1.0,,22.0,,,1.0,zanupf,,1.0,1.0,0.0,2.0
+1510,wap4,2018-10-21,no,no,no,0.0,,22.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+1510,wap5,2018-11-24,no,no,no,2.0,,22.0,,,1.0,zanupf,,1.0,1.0,0.0,2.0
+1513,base,2018-07-11,,,,0.0,zvimba_north,47.0,male,4 secondary_some,0.0,none,no_never,1.0,2.0,1.0,0.0
+1514,base,2018-07-11,,,,0.0,zvimba_north,77.0,male,2 primary_some,0.0,none,no_never,1.0,1.0,0.0,1.0
+1515,base,2018-07-11,,,,1.0,zvimba_north,42.0,female,0 none,0.0,none,no_never,1.0,0.0,0.0,1.0
+1516,base,2018-07-11,,,,0.0,zvimba_north,35.0,female,2 primary_some,0.0,none,no_never,2.0,2.0,2.0,1.0
+1519,base,2018-07-12,,,,0.0,zvimba_north,32.0,female,3 primary,0.0,none,no_never,1.0,0.0,0.0,1.0
+1520,base,2018-07-12,,,,0.0,zvimba_north,62.0,male,4 secondary_some,0.0,none,no_never,1.0,1.0,0.0,1.0
+1525,base,2018-07-13,,,,0.0,chinhoyi,53.0,male,3 primary,1.0,none,no_never,1.0,2.0,0.0,2.0
+1526,base,2018-07-13,,,,3.0,chinhoyi,20.0,male,4 secondary_some,1.0,mdc_alliance,no_butwould,1.0,2.0,2.0,2.0
+1526,wap1,2018-07-29,no,no,no,2.0,,20.0,,,1.0,,,2.0,1.0,0.0,2.0
+1526,wap2,2018-08-10,seen,seen,seen,0.0,,20.0,,,1.0,,,1.0,3.0,3.0,2.0
+1526,wap4,2018-10-22,no,no,no,2.0,,20.0,,,1.0,mdc_alliance,,3.0,3.0,0.0,2.0
+1527,base,2018-07-13,,,,0.0,chinhoyi,35.0,female,3 primary,1.0,none,no_never,0.0,0.0,0.0,2.0
+1528,base,2018-07-13,,,,0.0,chinhoyi,55.0,female,0 none,1.0,none,no_never,1.0,1.0,0.0,2.0
+1529,base,2018-07-13,,,,0.0,chinhoyi,22.0,male,4 secondary_some,1.0,none,no_never,1.0,1.0,0.0,2.0
+1529,wap1,2018-07-27,no,no,no,0.0,,22.0,,,1.0,,,1.0,0.0,,2.0
+1529,wap3,2018-09-20,no,no,no,2.0,,22.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,3.0
+1529,wap4,2018-10-21,no,no,no,3.0,,22.0,,,1.0,mdc_alliance,,0.0,0.0,1.0,3.0
+1529,wap5,2018-11-26,no,no,no,3.0,,22.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,3.0
+1530,base,2018-07-13,,,,0.0,chinhoyi,42.0,male,5 secondary,1.0,none,no_never,0.0,1.0,0.0,3.0
+1531,base,2018-07-14,,,,0.0,chinhoyi,24.0,male,4 secondary_some,1.0,none,no_never,1.0,1.0,0.0,1.0
+1532,base,2018-07-14,,,,0.0,chinhoyi,36.0,male,4 secondary_some,1.0,none,no_butwould,1.0,0.0,0.0,1.0
+1532,wap1,2018-07-28,heard,no,no,1.0,,36.0,,,1.0,,,1.0,0.0,2.0,2.0
+1532,wap2,2018-08-10,seen,seen,seen,3.0,,36.0,,,1.0,,,0.0,3.0,1.0,1.0
+1532,wap3,2018-09-19,heard,no,heard,3.0,,36.0,,,1.0,,,1.0,0.0,0.0,2.0
+1532,wap4,2018-10-19,no,no,no,0.0,,36.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,3.0
+1532,wap5,2018-11-25,no,no,no,3.0,,36.0,,,1.0,mdc_alliance,,2.0,0.0,0.0,3.0
+1533,base,2018-07-14,,,,0.0,chinhoyi,26.0,female,4 secondary_some,1.0,none,no_never,0.0,1.0,0.0,2.0
+1534,base,2018-07-14,,,,0.0,chinhoyi,23.0,male,7 university_some,1.0,none,no_never,0.0,1.0,0.0,2.0
+1537,base,2018-07-15,,,,2.0,hwange_central,67.0,female,2 primary_some,1.0,none,yes_once,0.0,1.0,0.0,3.0
+1538,base,2018-07-15,,,,0.0,hwange_central,31.0,female,4 secondary_some,1.0,none,no_never,1.0,1.0,0.0,3.0
+1539,base,2018-07-15,,,,0.0,hwange_central,19.0,male,4 secondary_some,1.0,none,no_never,0.0,0.0,0.0,0.0
+1539,wap1,2018-07-28,no,no,no,0.0,,19.0,,,1.0,,,2.0,0.0,0.0,0.0
+1539,wap2,2018-08-09,no,no,no,1.0,,19.0,,,1.0,,,0.0,0.0,0.0,2.0
+1539,wap3,2018-09-18,no,no,no,0.0,,19.0,,,1.0,,,1.0,0.0,0.0,0.0
+1539,wap4,2018-10-19,no,no,no,0.0,,19.0,,,1.0,,,0.0,2.0,0.0,2.0
+1539,wap5,2018-11-27,no,no,no,3.0,,19.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,3.0
+1540,base,2018-07-15,,,,0.0,hwange_central,27.0,female,4 secondary_some,1.0,none,no_never,0.0,1.0,0.0,2.0
+1543,base,2018-07-16,,,,0.0,hwange_central,33.0,female,4 secondary_some,1.0,none,no_never,1.0,0.0,0.0,2.0
+1544,base,2018-07-16,,,,0.0,hwange_central,50.0,female,4 secondary_some,1.0,none,yes_once,0.0,0.0,0.0,2.0
+1545,base,2018-07-16,,,,0.0,hwange_central,36.0,male,3 primary,1.0,none,no_never,0.0,0.0,0.0,2.0
+1545,wap1,2018-07-27,no,no,no,0.0,,36.0,,,1.0,,,3.0,3.0,1.0,3.0
+1545,wap2,2018-08-12,no,no,no,2.0,,36.0,,,1.0,,,1.0,1.0,2.0,3.0
+1545,wap4,2018-10-20,no,no,no,2.0,,36.0,,,1.0,,,3.0,2.0,0.0,2.0
+1545,wap5,2018-11-27,no,no,no,3.0,,36.0,,,1.0,,,0.0,0.0,0.0,3.0
+1546,base,2018-07-16,,,,0.0,hwange_central,22.0,female,4 secondary_some,1.0,none,no_never,0.0,2.0,0.0,2.0
+1546,wap1,2018-07-27,no,no,no,0.0,,22.0,,,1.0,,,3.0,2.0,1.0,3.0
+1546,wap2,2018-08-11,heard,heard,heard,3.0,,22.0,,,1.0,,,3.0,3.0,2.0,3.0
+1546,wap3,2018-09-19,no,no,no,1.0,,22.0,,,1.0,,,3.0,1.0,2.0,1.0
+1546,wap4,2018-10-18,no,no,no,1.0,,22.0,,,1.0,,,3.0,1.0,1.0,3.0
+1546,wap5,2018-11-24,no,no,no,1.0,,22.0,,,1.0,mdc_alliance,,3.0,2.0,2.0,3.0
+1555,base,2018-07-18,,,,0.0,chinhoyi,28.0,female,5 secondary,1.0,none,no_never,1.0,0.0,0.0,2.0
+1556,base,2018-07-18,,,,0.0,chinhoyi,38.0,female,4 secondary_some,1.0,none,yes_once,1.0,1.0,1.0,2.0
+1557,base,2018-07-18,,,,0.0,norton,38.0,male,4 secondary_some,1.0,mdc_alliance,no_never,0.0,1.0,2.0,2.0
+1557,wap2,2018-08-12,seen,no,no,1.0,,38.0,,,1.0,,,1.0,2.0,3.0,1.0
+1557,wap3,2018-09-19,heard,no,no,2.0,,38.0,,,1.0,mdc_alliance,,0.0,2.0,1.0,2.0
+1557,wap4,2018-10-19,seen,heard,no,1.0,,38.0,,,1.0,mdc_alliance,,1.0,1.0,2.0,3.0
+1558,base,2018-07-18,,,,2.0,norton,30.0,male,4 secondary_some,1.0,none,yes_often,1.0,1.0,0.0,3.0
+1801,base,2018-07-09,,,,3.0,mufakose,26.0,female,5 secondary,1.0,refuse,no_butwould,2.0,3.0,0.0,
+1802,base,2018-07-09,,,,0.0,mufakose,57.0,female,4 secondary_some,1.0,none,no_never,2.0,3.0,0.0,
+1803,base,2018-07-09,,,,0.0,mufakose,52.0,male,5 secondary,1.0,none,no_never,0.0,1.0,1.0,3.0
+1804,base,2018-07-09,,,,0.0,mufakose,46.0,female,5 secondary,1.0,mdc_alliance,no_never,3.0,0.0,0.0,
+1807,base,2018-07-10,,,,0.0,zengeza_east,28.0,female,4 secondary_some,1.0,none,no_never,3.0,0.0,0.0,2.0
+1808,base,2018-07-10,,,,1.0,zengeza_east,31.0,female,5 secondary,1.0,zanupf,no_butwould,3.0,0.0,0.0,
+1808,wap1,2018-07-25,no,no,no,1.0,,31.0,,,1.0,,,0.0,0.0,0.0,3.0
+1808,wap2,2018-08-11,heard,no,no,1.0,,31.0,,,1.0,,,1.0,1.0,1.0,2.0
+1808,wap3,2018-09-19,no,no,no,0.0,,31.0,,,1.0,mdc_alliance,,1.0,2.0,0.0,2.0
+1808,wap4,2018-10-19,heard,no,no,1.0,,31.0,,,1.0,mdc_alliance,,1.0,1.0,1.0,2.0
+1808,wap5,2018-11-25,no,no,no,1.0,,31.0,,,1.0,mdc_alliance,,1.0,1.0,1.0,2.0
+1809,base,2018-07-10,,,,2.0,zengeza_east,26.0,male,6 polytechnic,1.0,mdc_alliance,no_never,2.0,3.0,0.0,3.0
+1810,base,2018-07-10,,,,0.0,zengeza_east,36.0,female,5 secondary,1.0,refuse,no_never,2.0,0.0,0.0,1.0
+1810,wap1,2018-07-27,no,no,no,2.0,,36.0,,,1.0,,,0.0,0.0,0.0,2.0
+1810,wap2,2018-08-11,no,no,no,1.0,,36.0,,,1.0,,,0.0,0.0,0.0,
+1810,wap3,2018-09-18,no,no,no,1.0,,36.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+1813,base,2018-07-11,,,,2.0,shamva_south,40.0,female,2 primary_some,0.0,zanupf,no_butwould,3.0,0.0,0.0,0.0
+1814,base,2018-07-11,,,,0.0,shamva_south,59.0,female,1 informal,0.0,zanupf,no_never,0.0,1.0,0.0,
+1815,base,2018-07-11,,,,0.0,zengeza_east,62.0,male,4 secondary_some,1.0,refuse,no_never,3.0,0.0,0.0,
+1816,base,2018-07-11,,,,1.0,zengeza_east,35.0,female,5 secondary,1.0,none,no_butwould,1.0,0.0,2.0,
+1819,base,2018-07-12,,,,0.0,shamva_south,64.0,female,0 none,0.0,refuse,no_never,0.0,1.0,0.0,
+1820,base,2018-07-12,,,,1.0,shamva_south,51.0,female,5 secondary,0.0,mdc_alliance,no_never,1.0,3.0,0.0,
+1821,base,2018-07-12,,,,0.0,shamva_south,25.0,female,6 polytechnic,0.0,zanupf,no_never,3.0,0.0,0.0,
+1822,base,2018-07-12,,,,1.0,shamva_south,40.0,female,3 primary,0.0,refuse,no_never,3.0,3.0,0.0,3.0
+1823,base,2018-07-12,,,,1.0,shamva_south,58.0,male,3 primary,0.0,zanupf,no_never,0.0,1.0,0.0,1.0
+1825,base,2018-07-13,,,,1.0,bindura_south,30.0,male,5 secondary,1.0,mdc_alliance,no_butwould,0.0,0.0,2.0,1.0
+1825,wap1,2018-07-28,heard,heard,no,2.0,,30.0,,,1.0,,,0.0,1.0,0.0,3.0
+1825,wap2,2018-08-12,no,no,no,2.0,,30.0,,,1.0,,,1.0,0.0,0.0,2.0
+1825,wap3,2018-09-19,no,no,no,1.0,,30.0,,,1.0,,,0.0,0.0,0.0,1.0
+1825,wap4,2018-10-19,no,no,no,2.0,,30.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,2.0
+1825,wap5,2018-11-25,no,no,no,2.0,,30.0,,,1.0,mdc_alliance,,1.0,2.0,2.0,3.0
+1826,base,2018-07-13,,,,0.0,bindura_south,36.0,female,5 secondary,1.0,none,no_never,2.0,0.0,0.0,
+1826,wap1,2018-07-28,no,no,no,0.0,,36.0,,,1.0,,,0.0,1.0,3.0,
+1826,wap2,2018-08-09,seen,seen,seen,0.0,,36.0,,,1.0,,,0.0,0.0,3.0,
+1826,wap3,2018-09-20,no,no,no,0.0,,36.0,,,1.0,,,0.0,0.0,0.0,2.0
+1826,wap4,2018-10-19,no,no,no,2.0,,36.0,,,1.0,,,0.0,0.0,0.0,2.0
+1826,wap5,2018-11-26,no,no,no,0.0,,36.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,3.0
+1827,base,2018-07-13,,,,1.0,bindura_south,32.0,female,4 secondary_some,1.0,mdc_alliance,no_never,1.0,1.0,3.0,2.0
+1828,base,2018-07-13,,,,3.0,bindura_south,44.0,male,6 polytechnic,1.0,none,no_butwould,3.0,3.0,2.0,2.0
+1828,wap3,2018-09-22,no,no,no,2.0,,44.0,,,1.0,,,2.0,0.0,0.0,3.0
+1828,wap5,2018-11-26,heard,no,no,3.0,,44.0,,,1.0,mdc_alliance,,1.0,1.0,1.0,2.0
+1831,base,2018-07-14,,,,1.0,bindura_south,36.0,male,6 polytechnic,1.0,none,no_never,1.0,0.0,0.0,1.0
+1831,wap1,2018-07-26,no,no,no,0.0,,36.0,,,1.0,,,0.0,0.0,0.0,3.0
+1831,wap2,2018-08-12,no,heard,no,1.0,,36.0,,,1.0,,,0.0,2.0,2.0,1.0
+1831,wap3,2018-09-21,no,no,no,0.0,,36.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,1.0
+1831,wap4,2018-10-19,no,no,no,0.0,,36.0,,,1.0,,,1.0,2.0,0.0,2.0
+1831,wap5,2018-11-25,no,no,no,0.0,,36.0,,,1.0,,,1.0,1.0,0.0,1.0
+1832,base,2018-07-14,,,,2.0,bindura_south,23.0,male,6 polytechnic,1.0,mdc_alliance,no_never,1.0,0.0,1.0,1.0
+1833,base,2018-07-14,,,,0.0,bindura_south,29.0,female,5 secondary,1.0,none,no_never,,0.0,0.0,0.0
+1834,base,2018-07-14,,,,1.0,bindura_south,30.0,male,5 secondary,1.0,refuse,no_never,2.0,3.0,2.0,1.0
+1837,base,2018-07-15,,,,0.0,bindura_south,29.0,female,4 secondary_some,1.0,zanupf,no_never,0.0,0.0,0.0,1.0
+1837,wap1,2018-07-25,no,no,no,0.0,,29.0,,,1.0,,,0.0,0.0,0.0,
+1837,wap2,2018-08-11,heard,heard,heard,2.0,,29.0,,,1.0,,,1.0,2.0,0.0,2.0
+1837,wap4,2018-10-21,no,no,no,0.0,,29.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+1837,wap5,2018-11-26,no,no,no,0.0,,29.0,,,1.0,zanupf,,0.0,0.0,0.0,3.0
+1838,base,2018-07-15,,,,2.0,bindura_south,19.0,male,5 secondary,1.0,zanupf,no_never,1.0,0.0,0.0,2.0
+1839,base,2018-07-15,,,,0.0,bindura_south,48.0,female,5 secondary,1.0,zanupf,no_never,0.0,1.0,1.0,2.0
+1840,base,2018-07-15,,,,0.0,bindura_south,23.0,female,5 secondary,1.0,mdc_alliance,no_never,2.0,2.0,0.0,0.0
+1843,base,2018-07-16,,,,3.0,murewa_west,55.0,male,3 primary,0.0,zanupf,no_never,1.0,1.0,1.0,2.0
+1844,base,2018-07-16,,,,0.0,murewa_west,37.0,female,5 secondary,0.0,mdc_alliance,no_never,1.0,1.0,0.0,
+1845,base,2018-07-16,,,,0.0,murewa_west,70.0,male,1 informal,0.0,zanupf,no_never,3.0,1.0,0.0,
+1846,base,2018-07-16,,,,0.0,murewa_west,62.0,male,4 secondary_some,0.0,zanupf,no_never,0.0,0.0,0.0,1.0
+1849,base,2018-07-17,,,,2.0,murewa_west,39.0,female,3 primary,0.0,zanupf,no_butwould,1.0,1.0,3.0,
+1849,wap1,2018-07-29,no,no,no,0.0,,39.0,,,0.0,,,0.0,1.0,0.0,2.0
+1850,base,2018-07-17,,,,0.0,murewa_west,26.0,female,5 secondary,0.0,refuse,no_never,1.0,0.0,0.0,
+1851,base,2018-07-17,,,,0.0,murewa_west,65.0,female,2 primary_some,0.0,mdc_alliance,no_never,0.0,0.0,0.0,
+1852,base,2018-07-17,,,,0.0,murewa_west,37.0,female,6 polytechnic,0.0,zanupf,no_never,2.0,2.0,0.0,0.0
+1855,base,2018-07-18,,,,3.0,glen_norah,20.0,female,5 secondary,1.0,none,no_never,1.0,3.0,,
+1856,base,2018-07-18,,,,2.0,glen_norah,39.0,female,5 secondary,1.0,mdc_alliance,no_butwould,1.0,0.0,0.0,2.0
+1857,base,2018-07-18,,,,3.0,glen_norah,33.0,male,4 secondary_some,1.0,mdc_alliance,no_butwould,1.0,0.0,0.0,4.0
+1858,base,2018-07-18,,,,0.0,glen_norah,26.0,female,6 polytechnic,1.0,refuse,no_never,2.0,1.0,0.0,
+2101,base,2018-07-09,,,,2.0,mufakose,52.0,female,5 secondary,1.0,refuse,no_never,1.0,1.0,2.0,3.0
+2102,base,2018-07-09,,,,1.0,mufakose,47.0,female,5 secondary,1.0,zanupf,no_butwould,0.0,1.0,0.0,2.0
+2103,base,2018-07-09,,,,2.0,mufakose,57.0,female,4 secondary_some,1.0,none,no_never,0.0,2.0,3.0,3.0
+2104,base,2018-07-09,,,,3.0,mufakose,23.0,male,5 secondary,1.0,refuse,yes_once,3.0,1.0,0.0,3.0
+2107,base,2018-07-10,,,,2.0,zengeza_east,20.0,female,5 secondary,1.0,none,no_butwould,1.0,1.0,,3.0
+2108,base,2018-07-10,,,,0.0,zengeza_east,60.0,female,4 secondary_some,1.0,refuse,no_never,3.0,0.0,1.0,2.0
+2109,base,2018-07-10,,,,0.0,zengeza_east,48.0,male,6 polytechnic,1.0,zanupf,no_never,1.0,1.0,0.0,1.0
+2109,wap1,2018-07-28,no,no,no,0.0,,48.0,,,1.0,,,0.0,0.0,0.0,
+2109,wap2,2018-08-10,no,no,no,0.0,,48.0,,,1.0,,,1.0,1.0,0.0,2.0
+2109,wap3,2018-09-19,no,no,no,1.0,,48.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+2109,wap4,2018-10-19,no,no,no,0.0,,48.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+2109,wap5,2018-11-26,no,no,no,0.0,,48.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+2110,base,2018-07-10,,,,1.0,zengeza_east,25.0,female,5 secondary,1.0,none,no_never,1.0,0.0,,3.0
+2113,base,2018-07-11,,,,0.0,shamva_south,58.0,male,4 secondary_some,0.0,none,no_never,3.0,1.0,0.0,1.0
+2114,base,2018-07-11,,,,0.0,shamva_south,78.0,female,0 none,0.0,zanupf,no_never,3.0,0.0,1.0,1.0
+2115,base,2018-07-11,,,,2.0,zengeza_east,33.0,female,5 secondary,1.0,none,yes_once,3.0,0.0,0.0,3.0
+2115,wap1,2018-07-27,no,no,no,0.0,,33.0,,,1.0,,,2.0,0.0,0.0,2.0
+2115,wap2,2018-08-12,no,no,no,0.0,,33.0,,,1.0,,,1.0,1.0,1.0,
+2115,wap3,2018-09-21,no,no,no,0.0,,33.0,,,1.0,,,1.0,0.0,0.0,1.0
+2115,wap4,2018-10-19,no,no,no,0.0,,33.0,,,1.0,,,3.0,0.0,2.0,1.0
+2115,wap5,2018-11-27,no,no,no,1.0,,33.0,,,1.0,,,1.0,0.0,0.0,3.0
+2116,base,2018-07-11,,,,3.0,zengeza_east,26.0,male,5 secondary,1.0,prc,no_never,1.0,1.0,1.0,3.0
+2116,wap1,2018-07-29,no,no,no,2.0,,26.0,,,1.0,,,2.0,0.0,2.0,3.0
+2116,wap2,2018-08-12,heard,no,no,2.0,,26.0,,,1.0,,,1.0,2.0,2.0,2.0
+2116,wap3,2018-09-19,heard,no,seen,3.0,,26.0,,,1.0,,,2.0,0.0,0.0,2.0
+2116,wap4,2018-10-21,no,no,no,2.0,,26.0,,,1.0,,,0.0,0.0,0.0,3.0
+2116,wap5,2018-11-28,no,no,no,2.0,,26.0,,,1.0,,,2.0,0.0,0.0,3.0
+2119,base,2018-07-12,,,,1.0,shamva_south,34.0,female,5 secondary,0.0,refuse,no_never,1.0,1.0,0.0,2.0
+2120,base,2018-07-12,,,,0.0,shamva_south,69.0,female,4 secondary_some,0.0,zanupf,no_never,3.0,3.0,0.0,2.0
+2121,base,2018-07-12,,,,2.0,shamva_south,32.0,female,4 secondary_some,0.0,zanupf,no_butwould,1.0,0.0,0.0,2.0
+2122,base,2018-07-12,,,,2.0,shamva_south,42.0,female,5 secondary,0.0,zanupf,no_never,1.0,0.0,0.0,3.0
+2125,base,2018-07-13,,,,1.0,bindura_south,26.0,female,5 secondary,1.0,none,no_never,3.0,3.0,,2.0
+2126,base,2018-07-13,,,,3.0,bindura_south,50.0,female,4 secondary_some,1.0,zanupf,no_never,3.0,1.0,0.0,3.0
+2127,base,2018-07-13,,,,1.0,bindura_south,39.0,female,4 secondary_some,1.0,mdc_alliance,no_butwould,0.0,1.0,3.0,2.0
+2127,wap2,2018-08-12,no,no,no,0.0,,39.0,,,1.0,,,1.0,1.0,0.0,2.0
+2127,wap3,2018-09-19,no,no,no,0.0,,39.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+2127,wap4,2018-10-19,no,no,no,0.0,,39.0,,,1.0,,,1.0,0.0,0.0,2.0
+2128,base,2018-07-13,,,,3.0,bindura_south,18.0,male,5 secondary,1.0,refuse,no_never,0.0,0.0,0.0,3.0
+2131,base,2018-07-14,,,,1.0,bindura_south,48.0,male,8 university,1.0,none,no_never,1.0,1.0,,3.0
+2132,base,2018-07-14,,,,2.0,bindura_south,35.0,female,6 polytechnic,1.0,refuse,no_never,3.0,1.0,0.0,3.0
+2132,wap2,2018-08-12,no,no,no,0.0,,35.0,,,1.0,,,0.0,1.0,0.0,1.0
+2133,base,2018-07-14,,,,3.0,bindura_south,33.0,female,6 polytechnic,1.0,refuse,no_never,0.0,1.0,0.0,4.0
+2133,wap1,2018-07-26,no,no,no,1.0,,33.0,,,1.0,,,0.0,3.0,1.0,2.0
+2134,base,2018-07-14,,,,3.0,bindura_south,60.0,female,3 primary,1.0,zanupf,no_never,3.0,0.0,0.0,4.0
+2137,base,2018-07-15,,,,3.0,bindura_south,37.0,female,4 secondary_some,1.0,zanupf,no_never,3.0,3.0,0.0,4.0
+2138,base,2018-07-15,,,,0.0,bindura_south,39.0,female,5 secondary,1.0,zanupf,no_never,3.0,0.0,0.0,2.0
+2139,base,2018-07-15,,,,0.0,bindura_south,43.0,male,8 university,1.0,none,no_never,0.0,0.0,,2.0
+2140,base,2018-07-15,,,,3.0,bindura_south,25.0,female,5 secondary,1.0,none,no_never,3.0,0.0,,3.0
+2143,base,2018-07-16,,,,0.0,murewa_west,43.0,male,5 secondary,0.0,zanupf,no_never,2.0,1.0,1.0,2.0
+2143,wap1,2018-07-27,no,no,no,1.0,,43.0,,,0.0,,,0.0,0.0,0.0,2.0
+2143,wap2,2018-08-11,heard,no,no,1.0,,43.0,,,0.0,,,0.0,1.0,1.0,2.0
+2143,wap4,2018-10-19,no,no,no,0.0,,43.0,,,0.0,zanupf,,1.0,0.0,0.0,2.0
+2143,wap5,2018-11-27,no,no,no,1.0,,43.0,,,0.0,zanupf,,0.0,0.0,0.0,2.0
+2144,base,2018-07-16,,,,1.0,murewa_west,65.0,male,3 primary,0.0,zanupf,no_never,1.0,0.0,0.0,2.0
+2145,base,2018-07-16,,,,3.0,murewa_west,20.0,female,5 secondary,0.0,none,no_butwould,1.0,2.0,2.0,2.0
+2146,base,2018-07-16,,,,2.0,murewa_west,21.0,male,5 secondary,0.0,none,no_butwould,0.0,0.0,,2.0
+2149,base,2018-07-17,,,,3.0,murewa_west,23.0,male,5 secondary,0.0,mdc_alliance,no_butwould,0.0,1.0,2.0,1.0
+2150,base,2018-07-17,,,,0.0,murewa_west,56.0,female,3 primary,0.0,zanupf,no_never,1.0,0.0,0.0,2.0
+2150,wap1,2018-07-29,no,no,no,1.0,,56.0,,,0.0,,,0.0,0.0,0.0,1.0
+2150,wap2,2018-08-11,no,no,no,0.0,,56.0,,,0.0,,,0.0,1.0,3.0,0.0
+2150,wap3,2018-09-18,no,no,no,2.0,,56.0,,,0.0,-99,,2.0,3.0,2.0,2.0
+2150,wap4,2018-10-20,no,no,no,0.0,,56.0,,,0.0,,,0.0,1.0,0.0,2.0
+2150,wap5,2018-11-27,no,no,no,1.0,,56.0,,,0.0,,,0.0,0.0,0.0,1.0
+2151,base,2018-07-17,,,,0.0,murewa_west,63.0,male,4 secondary_some,0.0,refuse,no_never,0.0,0.0,0.0,
+2152,base,2018-07-17,,,,1.0,murewa_west,23.0,female,2 primary_some,0.0,zanupf,no_never,3.0,0.0,1.0,2.0
+2155,base,2018-07-18,,,,3.0,glen_norah,21.0,male,5 secondary,1.0,zanupf,no_butwould,1.0,0.0,0.0,1.0
+2155,wap1,2018-07-26,seen,seen,no,0.0,,21.0,,,1.0,,,0.0,0.0,0.0,1.0
+2155,wap3,2018-09-21,no,no,no,0.0,,21.0,,,1.0,-99,,2.0,3.0,0.0,2.0
+2155,wap4,2018-10-20,no,no,no,2.0,,21.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+2156,base,2018-07-18,,,,0.0,glen_norah,26.0,female,8 university,1.0,zanupf,no_never,0.0,0.0,0.0,3.0
+2156,wap1,2018-07-28,no,no,no,0.0,,26.0,,,1.0,,,0.0,0.0,0.0,1.0
+2156,wap2,2018-08-10,no,no,no,0.0,,26.0,,,1.0,,,0.0,0.0,0.0,3.0
+2156,wap4,2018-10-18,no,no,no,0.0,,26.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+2156,wap5,2018-11-24,no,no,no,0.0,,26.0,,,1.0,zanupf,,2.0,2.0,0.0,3.0
+2157,base,2018-07-18,,,,0.0,glen_norah,23.0,female,5 secondary,1.0,none,no_never,3.0,0.0,,
+2158,base,2018-07-18,,,,2.0,glen_norah,37.0,male,6 polytechnic,1.0,none,no_never,1.0,0.0,,3.0
+2201,base,2018-07-09,,,,0.0,mabvuku_tafara,34.0,male,3 primary,1.0,none,no_never,2.0,1.0,3.0,
+2202,base,2018-07-09,,,,1.0,mabvuku_tafara,67.0,female,2 primary_some,1.0,mdc_alliance,no_never,0.0,0.0,0.0,3.0
+2203,base,2018-07-09,,,,0.0,mabvuku_tafara,34.0,female,3 primary,1.0,zanupf,no_never,2.0,2.0,0.0,1.0
+2204,base,2018-07-09,,,,0.0,mabvuku_tafara,23.0,male,5 secondary,1.0,refuse,no_never,2.0,0.0,0.0,3.0
+2207,base,2018-07-10,,,,0.0,mabvuku_tafara,53.0,female,0 none,1.0,zanupf,no_never,3.0,1.0,3.0,3.0
+2207,wap1,2018-07-29,no,no,no,3.0,,53.0,,,1.0,,,0.0,2.0,0.0,2.0
+2207,wap2,2018-08-10,seen,seen,seen,0.0,,53.0,,,1.0,,,0.0,3.0,3.0,2.0
+2207,wap3,2018-09-20,no,no,no,2.0,,53.0,,,1.0,zanupf,,0.0,1.0,0.0,2.0
+2207,wap5,2018-11-27,no,no,no,3.0,,53.0,,,1.0,,,3.0,3.0,0.0,2.0
+2208,base,2018-07-10,,,,,mabvuku_tafara,56.0,male,0 none,1.0,zanupf,no_never,3.0,1.0,,3.0
+2210,base,2018-07-10,,,,,mabvuku_tafara,40.0,male,5 secondary,1.0,refuse,no_never,2.0,3.0,,
+2211,base,2018-07-10,,,,0.0,mabvuku_tafara,32.0,female,5 secondary,1.0,none,no_never,3.0,3.0,2.0,3.0
+2213,base,2018-07-11,,,,0.0,chitungwiza_south,21.0,male,5 secondary,1.0,none,no_never,0.0,2.0,,
+2214,base,2018-07-11,,,,0.0,chitungwiza_south,41.0,female,5 secondary,1.0,none,no_never,1.0,0.0,2.0,3.0
+2214,wap1,2018-07-28,no,no,no,0.0,,41.0,,,1.0,,,2.0,0.0,0.0,1.0
+2214,wap3,2018-09-20,no,no,no,0.0,,41.0,,,1.0,,,1.0,0.0,1.0,3.0
+2214,wap5,2018-11-28,no,no,no,1.0,,41.0,,,1.0,,,2.0,0.0,0.0,3.0
+2215,base,2018-07-11,,,,0.0,chitungwiza_south,51.0,female,2 primary_some,1.0,zanupf,no_never,0.0,3.0,3.0,2.0
+2216,base,2018-07-11,,,,0.0,chitungwiza_south,57.0,female,2 primary_some,1.0,mdc_alliance,no_never,2.0,2.0,1.0,1.0
+2216,wap1,2018-07-26,heard,heard,heard,2.0,,57.0,,,1.0,,,1.0,0.0,3.0,2.0
+2216,wap2,2018-08-12,no,no,no,0.0,,57.0,,,1.0,,,1.0,3.0,0.0,0.0
+2216,wap3,2018-09-21,no,no,no,0.0,,57.0,,,1.0,zanupf,,0.0,2.0,0.0,0.0
+2216,wap4,2018-10-20,no,no,no,1.0,,57.0,,,1.0,,,1.0,1.0,0.0,2.0
+2216,wap5,2018-11-26,no,no,no,0.0,,57.0,,,1.0,,,2.0,1.0,0.0,1.0
+2219,base,2018-07-12,,,,0.0,chitungwiza_south,70.0,female,5 secondary,1.0,zanupf,no_never,2.0,2.0,0.0,1.0
+2220,base,2018-07-12,,,,0.0,chitungwiza_south,76.0,female,0 none,1.0,zanupf,no_never,1.0,1.0,0.0,2.0
+2221,base,2018-07-12,,,,0.0,chitungwiza_south,25.0,male,5 secondary,1.0,none,no_never,2.0,3.0,3.0,0.0
+2221,wap1,2018-07-27,no,no,no,0.0,,25.0,,,1.0,,,0.0,0.0,2.0,2.0
+2222,base,2018-07-12,,,,0.0,chitungwiza_south,40.0,male,2 primary_some,1.0,zanupf,no_never,2.0,0.0,,3.0
+2225,base,2018-07-13,,,,0.0,harare_east,30.0,male,5 secondary,1.0,none,no_never,1.0,1.0,3.0,2.0
+2226,base,2018-07-13,,,,0.0,harare_east,20.0,male,5 secondary,1.0,zanupf,no_never,2.0,1.0,3.0,3.0
+2227,base,2018-07-13,,,,0.0,murewa_west,67.0,male,0 none,0.0,none,no_never,1.0,3.0,,
+2228,base,2018-07-13,,,,0.0,murewa_west,76.0,female,5 secondary,0.0,mdc_alliance,no_never,3.0,3.0,1.0,2.0
+2231,base,2018-07-14,,,,0.0,harare_east,47.0,male,5 secondary,1.0,none,no_never,1.0,2.0,3.0,3.0
+2232,base,2018-07-14,,,,0.0,harare_east,35.0,male,5 secondary,1.0,none,no_never,3.0,3.0,0.0,2.0
+2233,base,2018-07-14,,,,0.0,marondera_west,38.0,female,6 polytechnic,1.0,none,no_never,1.0,0.0,3.0,3.0
+2234,base,2018-07-14,,,,2.0,marondera_east,62.0,female,2 primary_some,1.0,mdc_alliance,no_never,3.0,3.0,3.0,2.0
+2237,base,2018-07-15,,,,0.0,marondera_east,32.0,female,6 polytechnic,1.0,zanupf,no_butwould,1.0,2.0,0.0,
+2238,base,2018-07-15,,,,0.0,marondera_east,27.0,female,5 secondary,1.0,mdc_alliance,no_never,3.0,0.0,0.0,
+2239,base,2018-07-15,,,,0.0,marondera_east,24.0,male,8 university,1.0,mdc_alliance,no_never,2.0,1.0,1.0,3.0
+2240,base,2018-07-15,,,,,marondera_east,32.0,male,5 secondary,1.0,zanupf,no_never,2.0,2.0,0.0,3.0
+2243,base,2018-07-16,,,,0.0,marondera_east,18.0,male,6 polytechnic,1.0,zanupf,no_never,1.0,2.0,2.0,3.0
+2244,base,2018-07-16,,,,0.0,marondera_east,47.0,female,2 primary_some,1.0,none,no_never,3.0,2.0,,2.0
+2245,base,2018-07-16,,,,0.0,marondera_east,22.0,male,8 university,1.0,mdc_alliance,no_never,2.0,2.0,1.0,4.0
+2246,base,2018-07-16,,,,0.0,marondera_east,29.0,female,5 secondary,1.0,zanupf,no_never,2.0,2.0,0.0,3.0
+2246,wap1,2018-07-28,heard,no,heard,1.0,,29.0,,,1.0,,,0.0,2.0,0.0,2.0
+2246,wap2,2018-08-11,no,no,no,2.0,,29.0,,,1.0,,,0.0,2.0,0.0,1.0
+2249,base,2018-07-17,,,,0.0,marondera_west,56.0,female,5 secondary,1.0,zanupf,no_never,2.0,2.0,0.0,
+2250,base,2018-07-17,,,,,marondera_west,37.0,female,5 secondary,1.0,refuse,no_never,2.0,2.0,1.0,
+2250,wap1,2018-07-28,no,no,no,1.0,,37.0,,,1.0,,,0.0,1.0,0.0,1.0
+2250,wap2,2018-08-10,heard,no,no,2.0,,37.0,,,1.0,,,2.0,0.0,2.0,1.0
+2250,wap3,2018-09-18,no,no,no,2.0,,37.0,,,1.0,mdct_chamisa,,3.0,0.0,1.0,1.0
+2250,wap4,2018-10-22,no,no,no,0.0,,37.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,2.0
+2250,wap5,2018-11-27,no,no,no,2.0,,37.0,,,1.0,mdc_alliance,,1.0,0.0,1.0,3.0
+2251,base,2018-07-17,,,,0.0,marondera_west,24.0,male,2 primary_some,1.0,zanupf,no_never,2.0,2.0,1.0,3.0
+2252,base,2018-07-17,,,,1.0,marondera_west,42.0,female,5 secondary,1.0,refuse,no_never,2.0,2.0,3.0,3.0
+2255,base,2018-07-18,,,,0.0,marondera_west,54.0,male,5 secondary,1.0,none,no_never,2.0,3.0,3.0,2.0
+2256,base,2018-07-18,,,,1.0,marondera_west,59.0,male,2 primary_some,1.0,zanupf,no_never,1.0,1.0,3.0,3.0
+2257,base,2018-07-18,,,,1.0,marondera_west,40.0,female,5 secondary,1.0,zanupf,no_never,2.0,3.0,0.0,3.0
+2258,base,2018-07-18,,,,0.0,marondera_west,25.0,female,3 primary,1.0,zanupf,no_never,2.0,3.0,1.0,3.0
+2801,base,2018-07-09,,,,0.0,glen_norah,61.0,female,3 primary,1.0,zanupf,no_never,0.0,1.0,0.0,0.0
+2802,base,2018-07-09,,,,0.0,glen_norah,20.0,male,8 university,1.0,refuse,yes_once,0.0,1.0,2.0,0.0
+2803,base,2018-07-09,,,,0.0,glen_norah,23.0,male,5 secondary,1.0,refuse,no_never,0.0,0.0,1.0,0.0
+2804,base,2018-07-09,,,,1.0,glen_norah,40.0,female,6 polytechnic,1.0,zanupf,no_never,0.0,0.0,0.0,1.0
+2901,base,2018-07-09,,,,0.0,mutare_central,18.0,male,5 secondary,1.0,refuse,no_never,2.0,2.0,1.0,2.0
+2902,base,2018-07-09,,,,2.0,mutare_central,18.0,male,5 secondary,1.0,refuse,no_never,3.0,3.0,0.0,3.0
+2903,base,2018-07-09,,,,0.0,mutare_central,30.0,male,5 secondary,1.0,refuse,no_butwould,0.0,0.0,0.0,0.0
+2904,base,2018-07-09,,,,0.0,mutare_central,49.0,male,5 secondary,1.0,refuse,no_never,3.0,3.0,0.0,1.0
+2907,base,2018-07-10,,,,2.0,mutasa_central,18.0,female,4 secondary_some,1.0,refuse,no_butwould,3.0,0.0,3.0,2.0
+2907,wap1,2018-07-28,heard,no,no,0.0,,18.0,,,1.0,,,0.0,2.0,1.0,0.0
+2907,wap2,2018-08-09,heard,no,no,0.0,,18.0,,,1.0,,,0.0,1.0,1.0,
+2907,wap3,2018-09-21,no,no,no,1.0,,18.0,,,1.0,zanupf,,2.0,1.0,0.0,0.0
+2907,wap4,2018-10-22,no,no,no,1.0,,18.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+2908,base,2018-07-10,,,,0.0,mutasa_central,55.0,male,5 secondary,1.0,mdc_alliance,no_never,3.0,3.0,1.0,1.0
+2909,base,2018-07-10,,,,0.0,mutasa_central,76.0,female,6 polytechnic,1.0,zanupf,no_never,0.0,0.0,1.0,1.0
+2909,wap2,2018-08-12,no,no,no,0.0,,76.0,,,1.0,,,1.0,1.0,0.0,1.0
+2909,wap3,2018-09-20,no,no,no,0.0,,76.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+2909,wap4,2018-10-19,no,no,no,1.0,,76.0,,,1.0,,,0.0,0.0,0.0,2.0
+2909,wap5,2018-11-24,no,no,no,0.0,,76.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+2910,base,2018-07-10,,,,0.0,mutasa_central,22.0,female,4 secondary_some,1.0,refuse,no_butwould,3.0,1.0,1.0,
+2913,base,2018-07-11,,,,2.0,mutasa_central,76.0,female,2 primary_some,1.0,mdc_alliance,no_butwould,3.0,3.0,0.0,4.0
+2913,wap2,2018-08-12,heard,no,no,0.0,,76.0,,,1.0,,,1.0,2.0,3.0,1.0
+2913,wap3,2018-09-20,no,no,no,0.0,,76.0,,,1.0,mdc_alliance,,2.0,0.0,0.0,3.0
+2913,wap4,2018-10-22,no,no,no,2.0,,76.0,,,1.0,mdc_alliance,,1.0,1.0,1.0,3.0
+2913,wap5,2018-11-25,no,no,no,0.0,,76.0,,,1.0,mdc_alliance,,1.0,1.0,1.0,2.0
+2914,base,2018-07-11,,,,3.0,mutasa_central,37.0,male,5 secondary,1.0,mdc_alliance,no_butwould,3.0,3.0,0.0,3.0
+2915,base,2018-07-11,,,,3.0,mutasa_central,38.0,male,5 secondary,1.0,zanupf,no_butwould,1.0,3.0,2.0,3.0
+2915,wap2,2018-08-12,seen,no,seen,1.0,,38.0,,,1.0,,,0.0,1.0,1.0,2.0
+2915,wap3,2018-09-19,no,no,no,0.0,,38.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+2916,base,2018-07-11,,,,3.0,mutasa_central,35.0,female,5 secondary,1.0,mdc_alliance,no_butwould,3.0,1.0,0.0,1.0
+2916,wap1,2018-07-28,heard,no,no,1.0,,35.0,,,1.0,,,0.0,1.0,0.0,1.0
+2916,wap2,2018-08-11,seen,no,no,1.0,,35.0,,,1.0,,,1.0,1.0,1.0,2.0
+2916,wap3,2018-09-19,no,no,no,1.0,,35.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,3.0
+2916,wap4,2018-10-20,seen,no,no,3.0,,35.0,,,1.0,mdc_alliance,,1.0,2.0,2.0,3.0
+2916,wap5,2018-11-25,heard,no,no,0.0,,35.0,,,1.0,mdc_alliance,,2.0,1.0,1.0,3.0
+2919,base,2018-07-12,,,,2.0,mutasa_central,44.0,female,3 primary,1.0,zanupf,no_never,3.0,3.0,0.0,3.0
+2919,wap1,2018-07-29,no,no,no,0.0,,44.0,,,1.0,,,2.0,0.0,0.0,1.0
+2919,wap2,2018-08-12,no,no,no,0.0,,44.0,,,1.0,,,2.0,0.0,2.0,0.0
+2919,wap3,2018-09-20,no,no,no,0.0,,44.0,,,1.0,,,2.0,1.0,1.0,0.0
+2919,wap4,2018-10-22,no,no,no,0.0,,44.0,,,1.0,zanupf,,1.0,0.0,0.0,1.0
+2920,base,2018-07-12,,,,0.0,mutasa_central,35.0,female,5 secondary,1.0,refuse,,1.0,0.0,1.0,1.0
+2920,wap3,2018-09-22,no,no,no,0.0,,35.0,,,1.0,,,1.0,2.0,0.0,0.0
+2920,wap4,2018-10-22,no,no,no,0.0,,35.0,,,1.0,zanupf,,1.0,0.0,1.0,2.0
+2921,base,2018-07-12,,,,1.0,mutare_central,21.0,male,5 secondary,1.0,refuse,no_butwould,3.0,1.0,0.0,2.0
+2921,wap1,2018-07-28,no,no,no,3.0,,21.0,,,1.0,,,0.0,0.0,0.0,2.0
+2921,wap2,2018-08-10,seen,seen,seen,2.0,,21.0,,,1.0,,,0.0,0.0,3.0,
+2921,wap3,2018-09-20,no,no,no,2.0,,21.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+2921,wap4,2018-10-18,no,no,no,1.0,,21.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+2922,base,2018-07-12,,,,0.0,mutare_central,53.0,female,4 secondary_some,1.0,refuse,no_never,0.0,3.0,2.0,
+2922,wap1,2018-07-29,no,no,no,2.0,,53.0,,,1.0,,,0.0,1.0,3.0,2.0
+2922,wap2,2018-08-11,no,no,no,1.0,,53.0,,,1.0,,,1.0,3.0,1.0,1.0
+2922,wap3,2018-09-19,no,no,no,0.0,,53.0,,,1.0,-99,,2.0,2.0,2.0,0.0
+2922,wap4,2018-10-21,no,no,no,0.0,,53.0,,,1.0,-99,,3.0,0.0,0.0,2.0
+2922,wap5,2018-11-25,no,no,no,0.0,,53.0,,,1.0,mdc_alliance,,2.0,0.0,0.0,1.0
+2925,base,2018-07-13,,,,2.0,dangamvura_chikanga,38.0,male,5 secondary,1.0,refuse,no_butwould,3.0,,1.0,
+2925,wap1,2018-07-28,heard,no,no,1.0,,38.0,,,1.0,,,1.0,0.0,0.0,1.0
+2925,wap4,2018-10-20,no,no,no,0.0,,38.0,,,1.0,mdc_alliance,,1.0,1.0,2.0,2.0
+2925,wap5,2018-11-26,no,no,no,0.0,,38.0,,,1.0,,,0.0,0.0,0.0,3.0
+2926,base,2018-07-13,,,,3.0,dangamvura_chikanga,30.0,female,5 secondary,1.0,zanupf,no_butwould,1.0,0.0,0.0,3.0
+2926,wap1,2018-07-26,no,no,no,3.0,,30.0,,,1.0,,,0.0,2.0,0.0,3.0
+2926,wap2,2018-08-10,heard,heard,no,2.0,,30.0,,,1.0,,,1.0,1.0,0.0,3.0
+2926,wap3,2018-09-18,no,no,no,0.0,,30.0,,,1.0,-99,,0.0,2.0,2.0,2.0
+2926,wap4,2018-10-18,heard,heard,no,1.0,,30.0,,,1.0,mdc_alliance,,1.0,2.0,3.0,2.0
+2926,wap5,2018-11-25,heard,no,no,3.0,,30.0,,,1.0,mdc_alliance,,1.0,2.0,1.0,3.0
+2927,base,2018-07-13,,,,3.0,dangamvura_chikanga,40.0,male,5 secondary,1.0,mdc_alliance,yes_once,3.0,3.0,0.0,
+2928,base,2018-07-13,,,,2.0,dangamvura_chikanga,65.0,male,5 secondary,1.0,mdc_alliance,no_butwould,2.0,2.0,0.0,
+2931,base,2018-07-14,,,,3.0,dangamvura_chikanga,50.0,female,4 secondary_some,1.0,zanupf,yes_often,3.0,2.0,0.0,3.0
+2931,wap2,2018-08-12,no,no,no,0.0,,50.0,,,1.0,,,0.0,2.0,2.0,0.0
+2931,wap3,2018-09-20,no,no,no,0.0,,50.0,,,1.0,,,2.0,2.0,0.0,0.0
+2931,wap4,2018-10-22,no,no,no,1.0,,50.0,,,1.0,mdc_alliance,,1.0,1.0,1.0,1.0
+2932,base,2018-07-14,,,,0.0,dangamvura_chikanga,19.0,male,5 secondary,1.0,none,no_butwould,1.0,1.0,0.0,1.0
+2932,wap2,2018-08-10,no,no,no,0.0,,19.0,,,1.0,,,2.0,2.0,2.0,0.0
+2932,wap5,2018-11-26,no,no,no,3.0,,19.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,3.0
+2933,base,2018-07-14,,,,0.0,dangamvura_chikanga,28.0,male,5 secondary,1.0,none,no_never,1.0,1.0,1.0,3.0
+2933,wap2,2018-08-10,no,no,no,0.0,,28.0,,,1.0,,,3.0,2.0,3.0,1.0
+2933,wap3,2018-09-21,no,no,no,1.0,,28.0,,,1.0,,,2.0,1.0,0.0,1.0
+2933,wap4,2018-10-21,no,no,no,0.0,,28.0,,,1.0,,,0.0,0.0,2.0,2.0
+2933,wap5,2018-11-26,no,no,no,2.0,,28.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,3.0
+2934,base,2018-07-14,,,,3.0,dangamvura_chikanga,54.0,female,6 polytechnic,1.0,refuse,no_never,1.0,1.0,0.0,3.0
+2934,wap1,2018-07-27,no,no,no,0.0,,54.0,,,1.0,,,0.0,2.0,0.0,2.0
+2934,wap2,2018-08-09,no,no,no,2.0,,54.0,,,1.0,,,2.0,3.0,2.0,1.0
+2934,wap4,2018-10-21,no,no,no,3.0,,54.0,,,1.0,,,0.0,0.0,1.0,3.0
+2934,wap5,2018-11-26,no,no,no,0.0,,54.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+2937,base,2018-07-15,,,,0.0,mutasa_central,65.0,female,2 primary_some,1.0,refuse,no_butwould,1.0,1.0,1.0,1.0
+2937,wap1,2018-07-28,no,no,no,0.0,,65.0,,,1.0,,,0.0,0.0,0.0,2.0
+2937,wap2,2018-08-11,no,no,no,0.0,,65.0,,,1.0,,,3.0,3.0,1.0,2.0
+2937,wap3,2018-09-19,no,no,no,1.0,,65.0,,,1.0,mdc_alliance,,2.0,0.0,1.0,3.0
+2937,wap4,2018-10-22,no,no,no,1.0,,65.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,3.0
+2937,wap5,2018-11-25,no,no,no,2.0,,65.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,3.0
+2938,base,2018-07-15,,,,3.0,mutare_central,24.0,female,4 secondary_some,1.0,zanupf,no_never,1.0,3.0,0.0,3.0
+2938,wap1,2018-07-28,no,no,no,2.0,,24.0,,,1.0,,,1.0,0.0,0.0,2.0
+2938,wap2,2018-08-12,no,no,no,0.0,,24.0,,,1.0,,,1.0,2.0,1.0,2.0
+2938,wap3,2018-09-20,no,no,no,2.0,,24.0,,,1.0,zanupf,,0.0,0.0,0.0,3.0
+2938,wap4,2018-10-19,no,no,no,1.0,,24.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+2938,wap5,2018-11-24,no,no,no,1.0,,24.0,,,1.0,zanupf,,1.0,1.0,0.0,3.0
+2939,base,2018-07-15,,,,2.0,dangamvura_chikanga,37.0,female,3 primary,1.0,zanupf,no_never,1.0,1.0,1.0,3.0
+2939,wap1,2018-07-26,no,no,no,0.0,,37.0,,,1.0,,,0.0,0.0,1.0,0.0
+2939,wap2,2018-08-10,heard,no,no,0.0,,37.0,,,1.0,,,0.0,0.0,3.0,1.0
+2939,wap3,2018-09-19,no,no,no,1.0,,37.0,,,1.0,zanupf,,2.0,0.0,0.0,2.0
+2939,wap4,2018-10-21,no,no,no,0.0,,37.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+2939,wap5,2018-11-26,no,no,no,0.0,,37.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+2940,base,2018-07-15,,,,0.0,dangamvura_chikanga,40.0,male,5 secondary,1.0,refuse,no_butwould,1.0,1.0,0.0,2.0
+2943,base,2018-07-16,,,,0.0,mutare_central,40.0,male,5 secondary,1.0,refuse,no_butwould,3.0,2.0,0.0,3.0
+2943,wap3,2018-09-21,no,no,no,1.0,,40.0,,,1.0,mdc_alliance,,1.0,1.0,0.0,2.0
+2944,base,2018-07-16,,,,2.0,mutare_central,48.0,male,5 secondary,1.0,mdc_alliance,no_butwould,3.0,3.0,0.0,2.0
+2944,wap1,2018-07-27,heard,heard,no,0.0,,48.0,,,1.0,,,0.0,1.0,2.0,2.0
+2944,wap2,2018-08-11,no,no,no,0.0,,48.0,,,1.0,,,2.0,2.0,3.0,2.0
+2944,wap3,2018-09-19,heard,no,no,3.0,,48.0,,,1.0,mdc_alliance,,3.0,2.0,3.0,3.0
+2944,wap4,2018-10-21,no,no,no,0.0,,48.0,,,1.0,mdc_alliance,,3.0,1.0,0.0,3.0
+2944,wap5,2018-11-25,no,no,no,0.0,,48.0,,,1.0,mdc_alliance,,2.0,3.0,0.0,1.0
+2945,base,2018-07-16,,,,2.0,masvingo_urban,28.0,male,6 polytechnic,1.0,zanupf,yes_once,0.0,1.0,0.0,3.0
+2945,wap1,2018-07-26,no,no,no,2.0,,28.0,,,1.0,,,0.0,0.0,1.0,0.0
+2945,wap2,2018-08-10,no,no,no,2.0,,28.0,,,1.0,,,2.0,2.0,3.0,2.0
+2945,wap3,2018-09-18,no,no,no,1.0,,28.0,,,1.0,,,1.0,1.0,2.0,1.0
+2945,wap4,2018-10-21,no,no,no,0.0,,28.0,,,1.0,,,1.0,0.0,1.0,2.0
+2945,wap5,2018-11-25,no,no,no,3.0,,28.0,,,1.0,mdc_alliance,,1.0,1.0,1.0,3.0
+2946,base,2018-07-16,,,,,masvingo_urban,23.0,female,3 primary,1.0,refuse,no_never,3.0,3.0,2.0,
+2949,base,2018-07-17,,,,0.0,masvingo_urban,33.0,female,5 secondary,1.0,mdc_alliance,no_butwould,3.0,3.0,3.0,4.0
+2949,wap1,2018-07-29,no,no,no,0.0,,33.0,,,1.0,,,0.0,0.0,3.0,0.0
+2949,wap2,2018-08-09,seen,heard,heard,2.0,,33.0,,,1.0,,,1.0,3.0,3.0,1.0
+2949,wap3,2018-09-18,no,no,no,0.0,,33.0,,,1.0,mdc_alliance,,3.0,2.0,0.0,0.0
+2949,wap4,2018-10-18,heard,heard,heard,1.0,,33.0,,,1.0,,,0.0,0.0,2.0,2.0
+2949,wap5,2018-11-25,no,no,no,0.0,,33.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,0.0
+2950,base,2018-07-17,,,,2.0,masvingo_urban,34.0,female,5 secondary,1.0,refuse,,1.0,1.0,1.0,3.0
+2950,wap1,2018-07-26,no,no,no,0.0,,34.0,,,1.0,,,0.0,0.0,0.0,1.0
+2950,wap2,2018-08-12,no,no,no,2.0,,34.0,,,1.0,,,1.0,3.0,3.0,1.0
+2950,wap3,2018-09-19,no,no,no,0.0,,34.0,,,1.0,-99,,1.0,3.0,3.0,0.0
+2950,wap4,2018-10-22,no,no,no,2.0,,34.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,2.0
+2950,wap5,2018-11-24,no,no,no,0.0,,34.0,,,1.0,,,0.0,1.0,0.0,1.0
+2951,base,2018-07-17,,,,2.0,masvingo_urban,28.0,female,5 secondary,1.0,zanupf,no_butwould,0.0,3.0,0.0,3.0
+2951,wap2,2018-08-12,seen,no,no,1.0,,28.0,,,1.0,,,0.0,1.0,1.0,2.0
+2951,wap3,2018-09-21,no,no,no,1.0,,28.0,,,1.0,mdc_alliance,,1.0,1.0,0.0,2.0
+2952,base,2018-07-17,,,,1.0,masvingo_urban,35.0,male,5 secondary,1.0,refuse,no_never,2.0,2.0,0.0,1.0
+2955,base,2018-07-18,,,,0.0,masvingo_urban,56.0,female,5 secondary,1.0,refuse,no_never,1.0,2.0,0.0,2.0
+2956,base,2018-07-18,,,,0.0,masvingo_urban,60.0,female,4 secondary_some,1.0,refuse,no_butwould,3.0,3.0,0.0,2.0
+2957,base,2018-07-18,,,,2.0,masvingo_urban,19.0,female,5 secondary,1.0,refuse,no_butwould,3.0,1.0,0.0,2.0
+2958,base,2018-07-18,,,,2.0,masvingo_urban,27.0,female,5 secondary,1.0,mdc_alliance,yes_once,3.0,1.0,0.0,3.0
+3001,base,2018-07-09,,,,1.0,mabvuku_tafara,22.0,female,4 secondary_some,1.0,none,no_butwould,0.0,2.0,3.0,1.0
+3002,base,2018-07-09,,,,3.0,mabvuku_tafara,38.0,male,4 secondary_some,1.0,mdc_alliance,yes_often,3.0,0.0,0.0,3.0
+3002,wap1,2018-07-28,no,no,no,1.0,,38.0,,,1.0,,,0.0,0.0,0.0,3.0
+3002,wap2,2018-08-11,heard,seen,seen,2.0,,38.0,,,1.0,,,2.0,2.0,1.0,2.0
+3002,wap3,2018-09-21,no,no,no,2.0,,38.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,3.0
+3002,wap4,2018-10-22,no,no,no,2.0,,38.0,,,1.0,,,0.0,0.0,1.0,3.0
+3002,wap5,2018-11-26,no,no,no,0.0,,38.0,,,1.0,,,0.0,0.0,0.0,3.0
+3003,base,2018-07-09,,,,1.0,mabvuku_tafara,35.0,female,4 secondary_some,1.0,none,yes_once,0.0,2.0,0.0,1.0
+3004,base,2018-07-09,,,,0.0,mabvuku_tafara,26.0,female,4 secondary_some,1.0,none,no_never,1.0,3.0,,
+3007,base,2018-07-10,,,,0.0,mabvuku_tafara,27.0,female,4 secondary_some,1.0,none,no_never,0.0,3.0,0.0,3.0
+3007,wap1,2018-07-28,no,no,no,2.0,,27.0,,,1.0,,,0.0,1.0,0.0,2.0
+3007,wap2,2018-08-12,no,no,no,0.0,,27.0,,,1.0,,,0.0,2.0,2.0,0.0
+3008,base,2018-07-10,,,,2.0,mabvuku_tafara,30.0,female,4 secondary_some,1.0,zanupf,no_never,0.0,0.0,0.0,3.0
+3008,wap1,2018-07-26,no,no,no,0.0,,30.0,,,1.0,,,1.0,0.0,0.0,0.0
+3008,wap4,2018-10-19,no,no,no,0.0,,30.0,,,1.0,,,0.0,2.0,0.0,2.0
+3008,wap5,2018-11-24,no,no,no,0.0,,30.0,,,1.0,mdc_alliance,,1.0,2.0,0.0,2.0
+3009,base,2018-07-10,,,,0.0,mabvuku_tafara,38.0,female,3 primary,1.0,refuse,no_never,0.0,2.0,3.0,
+3010,base,2018-07-10,,,,0.0,mabvuku_tafara,42.0,female,4 secondary_some,1.0,zanupf,yes_once,0.0,0.0,3.0,1.0
+3010,wap1,2018-07-26,heard,no,no,2.0,,42.0,,,1.0,,,1.0,1.0,0.0,2.0
+3010,wap3,2018-09-18,no,no,no,0.0,,42.0,,,1.0,,,2.0,2.0,0.0,0.0
+3010,wap4,2018-10-18,no,no,no,0.0,,42.0,,,1.0,zanupf,,2.0,0.0,0.0,2.0
+3010,wap5,2018-11-24,no,no,no,1.0,,42.0,,,1.0,zanupf,,2.0,0.0,0.0,1.0
+3013,base,2018-07-11,,,,3.0,chitungwiza_south,82.0,female,3 primary,1.0,zanupf,yes_once,1.0,1.0,0.0,1.0
+3013,wap1,2018-07-27,no,no,no,0.0,,82.0,,,1.0,,,1.0,3.0,,3.0
+3013,wap2,2018-08-11,no,no,no,2.0,,82.0,,,1.0,,,2.0,2.0,1.0,3.0
+3013,wap3,2018-09-20,no,no,no,0.0,,82.0,,,1.0,,,2.0,0.0,1.0,3.0
+3013,wap5,2018-11-25,no,no,no,0.0,,82.0,,,1.0,,,1.0,0.0,0.0,3.0
+3014,base,2018-07-11,,,,3.0,chitungwiza_south,35.0,female,4 secondary_some,1.0,none,no_never,1.0,2.0,0.0,2.0
+3015,base,2018-07-11,,,,0.0,chitungwiza_south,62.0,female,3 primary,1.0,zanupf,no_never,0.0,0.0,2.0,3.0
+3016,base,2018-07-11,,,,0.0,chitungwiza_south,63.0,male,4 secondary_some,1.0,zanupf,yes_once,0.0,0.0,0.0,0.0
+3016,wap1,2018-07-27,no,no,no,3.0,,63.0,,,1.0,,,0.0,0.0,0.0,2.0
+3016,wap2,2018-08-09,seen,seen,seen,2.0,,63.0,,,1.0,,,1.0,2.0,3.0,2.0
+3016,wap3,2018-09-19,no,no,no,0.0,,63.0,,,1.0,,,0.0,0.0,0.0,0.0
+3016,wap4,2018-10-19,no,no,no,3.0,,63.0,,,1.0,,,1.0,1.0,0.0,2.0
+3016,wap5,2018-11-25,no,no,no,1.0,,63.0,,,1.0,,,2.0,1.0,0.0,1.0
+3019,base,2018-07-12,,,,0.0,chitungwiza_south,53.0,female,4 secondary_some,1.0,none,no_never,1.0,1.0,0.0,3.0
+3019,wap1,2018-07-25,no,no,no,1.0,,53.0,,,1.0,,,2.0,1.0,0.0,3.0
+3019,wap2,2018-08-11,heard,heard,heard,2.0,,53.0,,,1.0,,,1.0,1.0,0.0,2.0
+3019,wap3,2018-09-18,seen,seen,seen,0.0,,53.0,,,1.0,zanupf,,0.0,0.0,0.0,1.0
+3019,wap4,2018-10-20,no,no,no,1.0,,53.0,,,1.0,,,0.0,0.0,0.0,
+3019,wap5,2018-11-24,no,no,no,0.0,,53.0,,,1.0,,,0.0,0.0,0.0,2.0
+3020,base,2018-07-12,,,,0.0,chitungwiza_south,65.0,male,2 primary_some,1.0,zanupf,no_never,2.0,0.0,0.0,
+3021,base,2018-07-12,,,,0.0,chitungwiza_south,67.0,male,0 none,1.0,zanupf,no_never,1.0,1.0,0.0,0.0
+3022,base,2018-07-12,,,,3.0,chitungwiza_south,23.0,female,4 secondary_some,1.0,none,yes_once,1.0,1.0,0.0,1.0
+3022,wap4,2018-10-22,no,no,no,1.0,,23.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+3022,wap5,2018-11-26,no,no,no,3.0,,23.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+3025,base,2018-07-13,,,,3.0,harare_east,36.0,female,4 secondary_some,1.0,refuse,no_butwould,0.0,1.0,0.0,3.0
+3025,wap2,2018-08-12,no,no,no,0.0,,36.0,,,1.0,,,0.0,3.0,2.0,0.0
+3025,wap3,2018-09-21,no,no,no,1.0,,36.0,,,1.0,mdct_chamisa,,2.0,1.0,0.0,2.0
+3025,wap5,2018-11-27,no,no,no,3.0,,36.0,,,1.0,mdc_alliance,,1.0,1.0,0.0,3.0
+3026,base,2018-07-13,,,,0.0,harare_east,29.0,female,4 secondary_some,1.0,none,no_never,1.0,1.0,0.0,1.0
+3026,wap1,2018-07-29,no,no,no,3.0,,29.0,,,1.0,,,0.0,0.0,0.0,0.0
+3026,wap3,2018-09-19,no,no,no,1.0,,29.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,1.0
+3026,wap4,2018-10-20,no,no,no,2.0,,29.0,,,1.0,,,0.0,2.0,0.0,2.0
+3026,wap5,2018-11-25,no,no,no,2.0,,29.0,,,1.0,mdc_alliance,,2.0,2.0,0.0,1.0
+3027,base,2018-07-13,,,,2.0,murewa_west,19.0,male,4 secondary_some,0.0,none,no_never,2.0,3.0,3.0,0.0
+3028,base,2018-07-13,,,,0.0,murewa_west,67.0,female,3 primary,0.0,zanupf,no_never,3.0,3.0,0.0,1.0
+3028,wap1,2018-07-28,no,no,no,1.0,,67.0,,,0.0,,,1.0,0.0,0.0,2.0
+3028,wap2,2018-08-12,no,no,no,0.0,,67.0,,,0.0,,,1.0,0.0,1.0,1.0
+3028,wap3,2018-09-19,no,no,no,0.0,,67.0,,,0.0,zanupf,,1.0,0.0,,2.0
+3028,wap4,2018-10-19,heard,no,no,1.0,,67.0,,,0.0,zanupf,,1.0,0.0,0.0,2.0
+3028,wap5,2018-11-25,no,no,no,0.0,,67.0,,,0.0,zanupf,,1.0,0.0,0.0,3.0
+3031,base,2018-07-14,,,,0.0,harare_east,68.0,male,6 polytechnic,1.0,refuse,no_never,1.0,0.0,,
+3032,base,2018-07-14,,,,0.0,harare_east,27.0,female,5 secondary,1.0,none,no_never,2.0,3.0,,3.0
+3032,wap1,2018-07-26,seen,heard,no,3.0,,27.0,,,1.0,,,2.0,2.0,3.0,1.0
+3032,wap2,2018-08-10,seen,seen,no,2.0,,27.0,,,1.0,,,1.0,3.0,3.0,2.0
+3032,wap3,2018-09-18,no,no,no,0.0,,27.0,,,1.0,,,1.0,0.0,1.0,1.0
+3032,wap4,2018-10-21,heard,no,no,0.0,,27.0,,,1.0,mdc_alliance,,1.0,1.0,2.0,1.0
+3032,wap5,2018-11-27,heard,no,no,1.0,,27.0,,,1.0,mdc_alliance,,1.0,0.0,1.0,2.0
+3033,base,2018-07-14,,,,0.0,marondera_west,25.0,female,4 secondary_some,1.0,none,no_never,2.0,0.0,0.0,0.0
+3033,wap1,2018-07-28,no,no,no,1.0,,25.0,,,1.0,,,2.0,0.0,1.0,2.0
+3033,wap4,2018-10-20,no,no,no,0.0,,25.0,,,1.0,-99,,2.0,1.0,0.0,1.0
+3033,wap5,2018-11-28,no,no,no,0.0,,25.0,,,1.0,,,1.0,2.0,0.0,2.0
+3034,base,2018-07-14,,,,0.0,marondera_west,30.0,female,4 secondary_some,1.0,zanupf,no_never,0.0,0.0,0.0,0.0
+3034,wap3,2018-09-22,heard,no,no,0.0,,30.0,,,1.0,-99,,0.0,0.0,0.0,1.0
+3034,wap4,2018-10-19,heard,no,no,1.0,,30.0,,,1.0,,,1.0,0.0,1.0,2.0
+3034,wap5,2018-11-25,no,no,no,2.0,,30.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,2.0
+3037,base,2018-07-15,,,,0.0,marondera_east,18.0,male,4 secondary_some,1.0,zanupf,no_never,1.0,0.0,0.0,0.0
+3038,base,2018-07-15,,,,0.0,marondera_east,58.0,male,0 none,1.0,zanupf,no_never,1.0,1.0,0.0,
+3039,base,2018-07-15,,,,0.0,marondera_east,28.0,female,6 polytechnic,1.0,none,no_never,1.0,0.0,0.0,0.0
+3039,wap1,2018-07-26,no,no,no,2.0,,28.0,,,1.0,,,0.0,1.0,2.0,2.0
+3039,wap2,2018-08-10,heard,heard,heard,1.0,,28.0,,,1.0,,,0.0,2.0,3.0,2.0
+3039,wap3,2018-09-20,no,no,no,0.0,,28.0,,,1.0,mdc_alliance,,0.0,1.0,0.0,1.0
+3039,wap4,2018-10-22,no,no,no,2.0,,28.0,,,1.0,,,2.0,0.0,0.0,1.0
+3039,wap5,2018-11-25,no,no,no,0.0,,28.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,1.0
+3040,base,2018-07-15,,,,0.0,marondera_east,63.0,female,3 primary,1.0,none,no_never,1.0,1.0,0.0,
+3043,base,2018-07-16,,,,0.0,marondera_east,20.0,male,4 secondary_some,1.0,none,no_never,0.0,1.0,0.0,1.0
+3043,wap1,2018-07-27,no,no,no,1.0,,20.0,,,1.0,,,0.0,3.0,1.0,2.0
+3043,wap3,2018-09-21,no,no,no,0.0,,20.0,,,1.0,,,1.0,1.0,0.0,1.0
+3044,base,2018-07-16,,,,0.0,marondera_east,31.0,female,4 secondary_some,1.0,none,no_never,0.0,0.0,0.0,1.0
+3045,base,2018-07-16,,,,0.0,marondera_east,19.0,female,4 secondary_some,1.0,zanupf,no_never,2.0,0.0,0.0,3.0
+3045,wap2,2018-08-11,no,no,no,0.0,,19.0,,,1.0,,,0.0,2.0,2.0,0.0
+3045,wap3,2018-09-20,no,no,no,0.0,,19.0,,,1.0,mdct_chamisa,,2.0,1.0,0.0,1.0
+3045,wap5,2018-11-27,no,no,no,0.0,,19.0,,,1.0,,,3.0,0.0,0.0,2.0
+3046,base,2018-07-16,,,,0.0,marondera_east,26.0,female,4 secondary_some,1.0,none,no_never,1.0,1.0,0.0,0.0
+3049,base,2018-07-17,,,,0.0,marondera_west,41.0,male,4 secondary_some,1.0,zanupf,no_never,1.0,0.0,0.0,0.0
+3049,wap1,2018-07-28,no,no,no,0.0,,41.0,,,1.0,,,1.0,0.0,0.0,2.0
+3049,wap2,2018-08-12,no,no,no,1.0,,41.0,,,1.0,,,0.0,2.0,1.0,2.0
+3049,wap3,2018-09-20,no,no,no,0.0,,41.0,,,1.0,zanupf,,1.0,0.0,0.0,3.0
+3049,wap4,2018-10-19,heard,no,no,2.0,,41.0,,,1.0,zanupf,,1.0,1.0,0.0,2.0
+3049,wap5,2018-11-25,no,no,no,0.0,,41.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+3050,base,2018-07-17,,,,0.0,marondera_west,19.0,female,4 secondary_some,1.0,none,no_butwould,1.0,0.0,0.0,0.0
+3051,base,2018-07-17,,,,0.0,marondera_west,27.0,female,4 secondary_some,1.0,refuse,no_never,0.0,0.0,0.0,
+3052,base,2018-07-17,,,,0.0,marondera_west,40.0,female,4 secondary_some,1.0,none,no_never,0.0,0.0,0.0,3.0
+3055,base,2018-07-18,,,,0.0,marondera_west,61.0,male,3 primary,1.0,none,no_never,1.0,1.0,0.0,0.0
+3056,base,2018-07-18,,,,0.0,marondera_west,63.0,male,0 none,1.0,none,no_never,2.0,3.0,0.0,2.0
+3057,base,2018-07-18,,,,0.0,marondera_west,30.0,female,4 secondary_some,1.0,none,no_never,0.0,1.0,0.0,1.0
+3058,base,2018-07-18,,,,0.0,marondera_west,34.0,female,2 primary_some,1.0,none,no_never,3.0,3.0,0.0,0.0
+3201,base,2018-07-09,,,,1.0,mufakose,37.0,female,5 secondary,1.0,refuse,yes_often,2.0,3.0,0.0,1.0
+3201,wap1,2018-07-25,no,no,heard,3.0,,37.0,,,1.0,,,2.0,0.0,0.0,3.0
+3201,wap2,2018-08-09,heard,heard,heard,1.0,,37.0,,,1.0,,,1.0,3.0,2.0,0.0
+3201,wap3,2018-09-18,heard,heard,heard,2.0,,37.0,,,1.0,,,0.0,3.0,2.0,2.0
+3201,wap4,2018-10-21,no,seen,seen,3.0,,37.0,,,1.0,mdc_alliance,,2.0,2.0,0.0,2.0
+3201,wap5,2018-11-25,no,no,no,2.0,,37.0,,,1.0,mdc_alliance,,1.0,2.0,0.0,2.0
+3202,base,2018-07-09,,,,0.0,mufakose,29.0,female,5 secondary,1.0,none,no_never,3.0,3.0,0.0,2.0
+3202,wap1,2018-07-28,no,no,no,0.0,,29.0,,,1.0,,,0.0,0.0,0.0,3.0
+3202,wap2,2018-08-11,no,no,no,2.0,,29.0,,,1.0,,,0.0,2.0,2.0,1.0
+3202,wap3,2018-09-19,no,no,no,0.0,,29.0,,,1.0,zanupf,,0.0,3.0,0.0,1.0
+3202,wap4,2018-10-22,no,no,no,2.0,,29.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+3202,wap5,2018-11-25,no,no,no,1.0,,29.0,,,1.0,mdc_alliance,,2.0,2.0,0.0,1.0
+3203,base,2018-07-09,,,,0.0,mufakose,24.0,male,5 secondary,1.0,zanupf,no_never,3.0,0.0,2.0,0.0
+3203,wap3,2018-09-18,heard,no,no,2.0,,24.0,,,1.0,zanupf,,0.0,2.0,0.0,3.0
+3203,wap5,2018-11-28,no,no,no,0.0,,24.0,,,1.0,,,0.0,3.0,0.0,2.0
+3204,base,2018-07-09,,,,0.0,mufakose,76.0,male,2 primary_some,1.0,zanupf,no_never,3.0,2.0,0.0,2.0
+3207,base,2018-07-10,,,,0.0,zengeza_east,24.0,female,8 university,1.0,none,no_never,0.0,2.0,0.0,2.0
+3207,wap1,2018-07-27,seen,heard,seen,1.0,,24.0,,,1.0,,,3.0,0.0,0.0,2.0
+3207,wap2,2018-08-10,seen,seen,heard,1.0,,24.0,,,1.0,,,0.0,1.0,3.0,2.0
+3207,wap3,2018-09-21,no,no,no,0.0,,24.0,,,1.0,,,0.0,0.0,0.0,1.0
+3207,wap4,2018-10-19,no,no,no,0.0,,24.0,,,1.0,,,1.0,1.0,0.0,2.0
+3207,wap5,2018-11-25,no,no,no,0.0,,24.0,,,1.0,,,1.0,2.0,0.0,2.0
+3208,base,2018-07-10,,,,0.0,zengeza_east,44.0,female,0 none,1.0,none,no_never,3.0,3.0,0.0,3.0
+3209,base,2018-07-10,,,,0.0,zengeza_east,30.0,female,5 secondary,1.0,none,no_never,0.0,0.0,0.0,2.0
+3209,wap1,2018-07-28,no,no,no,2.0,,30.0,,,1.0,,,0.0,0.0,1.0,2.0
+3209,wap2,2018-08-11,no,no,no,2.0,,30.0,,,1.0,,,0.0,0.0,0.0,2.0
+3209,wap3,2018-09-21,no,no,no,0.0,,30.0,,,1.0,,,1.0,3.0,0.0,2.0
+3209,wap4,2018-10-22,no,no,no,0.0,,30.0,,,1.0,,,1.0,2.0,0.0,2.0
+3209,wap5,2018-11-25,no,no,no,1.0,,30.0,,,1.0,,,0.0,1.0,0.0,2.0
+3210,base,2018-07-10,,,,0.0,zengeza_east,70.0,female,0 none,1.0,none,no_never,3.0,3.0,0.0,2.0
+3210,wap2,2018-08-09,heard,heard,no,2.0,,70.0,,,1.0,,,0.0,2.0,3.0,3.0
+3213,base,2018-07-11,,,,0.0,shamva_south,21.0,male,2 primary_some,0.0,zanupf,no_butwould,3.0,2.0,0.0,
+3214,base,2018-07-11,,,,0.0,shamva_south,32.0,female,3 primary,0.0,none,no_never,3.0,3.0,0.0,0.0
+3215,base,2018-07-11,,,,0.0,zengeza_east,45.0,male,5 secondary,1.0,none,no_never,3.0,3.0,0.0,2.0
+3215,wap1,2018-07-25,no,no,no,0.0,,45.0,,,1.0,,,0.0,0.0,1.0,3.0
+3215,wap3,2018-09-19,no,no,no,1.0,,45.0,,,1.0,-99,,1.0,0.0,0.0,1.0
+3215,wap4,2018-10-22,no,no,no,0.0,,45.0,,,1.0,,,0.0,2.0,0.0,2.0
+3216,base,2018-07-11,,,,0.0,zengeza_east,47.0,female,5 secondary,1.0,none,no_never,3.0,3.0,0.0,3.0
+3216,wap1,2018-07-26,no,no,no,1.0,,47.0,,,1.0,,,1.0,0.0,0.0,3.0
+3216,wap2,2018-08-11,heard,heard,heard,2.0,,47.0,,,1.0,,,1.0,1.0,3.0,2.0
+3216,wap3,2018-09-20,no,no,no,0.0,,47.0,,,1.0,,,2.0,0.0,0.0,2.0
+3216,wap4,2018-10-20,no,no,no,0.0,,47.0,,,1.0,,,1.0,1.0,0.0,
+3216,wap5,2018-11-24,no,no,no,0.0,,47.0,,,1.0,,,1.0,2.0,0.0,2.0
+3219,base,2018-07-12,,,,0.0,shamva_south,30.0,female,3 primary,0.0,zanupf,no_never,3.0,1.0,0.0,1.0
+3220,base,2018-07-12,,,,0.0,shamva_south,38.0,male,5 secondary,0.0,none,no_never,3.0,3.0,0.0,0.0
+3221,base,2018-07-12,,,,0.0,shamva_south,35.0,male,4 secondary_some,0.0,zanupf,no_never,3.0,3.0,2.0,0.0
+3222,base,2018-07-12,,,,0.0,shamva_south,48.0,female,3 primary,0.0,refuse,no_never,3.0,3.0,0.0,3.0
+3225,base,2018-07-13,,,,0.0,bindura_south,32.0,female,5 secondary,1.0,none,no_never,1.0,0.0,0.0,0.0
+3226,base,2018-07-13,,,,0.0,bindura_south,24.0,female,5 secondary,1.0,none,no_butwould,3.0,3.0,2.0,0.0
+3226,wap1,2018-07-26,no,no,no,2.0,,24.0,,,1.0,,,1.0,1.0,1.0,2.0
+3226,wap3,2018-09-21,no,no,no,0.0,,24.0,,,1.0,,,0.0,1.0,0.0,2.0
+3226,wap5,2018-11-25,no,no,no,0.0,,24.0,,,1.0,,,1.0,1.0,0.0,2.0
+3227,base,2018-07-13,,,,1.0,bindura_south,22.0,female,5 secondary,1.0,none,no_never,3.0,2.0,1.0,1.0
+3227,wap1,2018-07-28,heard,heard,no,2.0,,22.0,,,1.0,,,0.0,0.0,0.0,1.0
+3227,wap2,2018-08-11,heard,heard,heard,0.0,,22.0,,,1.0,,,1.0,3.0,0.0,1.0
+3227,wap3,2018-09-20,heard,no,no,2.0,,22.0,,,1.0,,,2.0,0.0,1.0,2.0
+3227,wap4,2018-10-19,no,no,no,0.0,,22.0,,,1.0,,,2.0,3.0,0.0,2.0
+3228,base,2018-07-13,,,,1.0,bindura_south,30.0,female,5 secondary,1.0,zanupf,no_never,3.0,3.0,0.0,1.0
+3228,wap2,2018-08-12,no,no,no,0.0,,30.0,,,1.0,,,3.0,2.0,2.0,0.0
+3228,wap3,2018-09-22,no,no,no,0.0,,30.0,,,1.0,,,2.0,1.0,1.0,1.0
+3228,wap5,2018-11-27,no,no,no,1.0,,30.0,,,1.0,,,1.0,1.0,0.0,2.0
+3231,base,2018-07-14,,,,0.0,bindura_south,34.0,male,6 polytechnic,1.0,none,no_never,3.0,0.0,0.0,2.0
+3231,wap1,2018-07-27,seen,no,no,0.0,,34.0,,,1.0,,,0.0,0.0,1.0,1.0
+3231,wap3,2018-09-18,heard,heard,heard,0.0,,34.0,,,1.0,,,1.0,0.0,2.0,0.0
+3231,wap5,2018-11-26,no,no,no,0.0,,34.0,,,1.0,,,0.0,0.0,0.0,2.0
+3232,base,2018-07-14,,,,0.0,bindura_south,34.0,male,8 university,1.0,none,no_never,0.0,0.0,1.0,1.0
+3233,base,2018-07-14,,,,0.0,bindura_south,25.0,female,4 secondary_some,1.0,none,no_never,1.0,0.0,0.0,1.0
+3234,base,2018-07-14,,,,0.0,bindura_south,31.0,female,2 primary_some,1.0,refuse,no_never,3.0,3.0,2.0,1.0
+3237,base,2018-07-15,,,,0.0,bindura_south,32.0,female,4 secondary_some,1.0,none,no_never,3.0,3.0,0.0,1.0
+3238,base,2018-07-15,,,,0.0,bindura_south,29.0,female,5 secondary,1.0,refuse,no_never,3.0,3.0,0.0,1.0
+3238,wap1,2018-07-26,no,no,no,2.0,,29.0,,,1.0,,,2.0,1.0,0.0,3.0
+3238,wap2,2018-08-11,no,no,no,0.0,,29.0,,,1.0,,,0.0,2.0,0.0,1.0
+3238,wap3,2018-09-19,no,no,no,0.0,,29.0,,,1.0,,,0.0,0.0,0.0,1.0
+3238,wap4,2018-10-18,no,no,no,0.0,,29.0,,,1.0,,,0.0,0.0,0.0,2.0
+3238,wap5,2018-11-24,no,no,no,0.0,,29.0,,,1.0,,,0.0,0.0,0.0,3.0
+3239,base,2018-07-15,,,,1.0,bindura_south,33.0,female,4 secondary_some,1.0,zanupf,no_butwould,3.0,3.0,1.0,2.0
+3239,wap3,2018-09-22,no,no,no,0.0,,33.0,,,1.0,zanupf,,1.0,1.0,0.0,2.0
+3239,wap5,2018-11-26,no,no,no,1.0,,33.0,,,1.0,zanupf,,1.0,1.0,0.0,0.0
+3240,base,2018-07-15,,,,0.0,bindura_south,29.0,female,5 secondary,1.0,none,no_never,3.0,3.0,0.0,0.0
+3240,wap1,2018-07-28,heard,no,no,2.0,,29.0,,,1.0,,,1.0,0.0,1.0,2.0
+3240,wap2,2018-08-10,heard,no,no,1.0,,29.0,,,1.0,,,1.0,2.0,1.0,2.0
+3240,wap3,2018-09-20,no,no,no,3.0,,29.0,,,1.0,mdc_alliance,,1.0,1.0,0.0,3.0
+3240,wap4,2018-10-19,seen,heard,no,3.0,,29.0,,,1.0,mdc_alliance,,1.0,2.0,3.0,3.0
+3240,wap5,2018-11-26,heard,no,no,3.0,,29.0,,,1.0,mdc_alliance,,1.0,0.0,1.0,3.0
+3243,base,2018-07-16,,,,0.0,murewa_west,46.0,female,5 secondary,0.0,zanupf,no_never,1.0,3.0,3.0,0.0
+3243,wap3,2018-09-19,no,no,no,0.0,,46.0,,,0.0,,,2.0,0.0,1.0,0.0
+3243,wap4,2018-10-22,no,no,no,0.0,,46.0,,,0.0,mdc_alliance,,1.0,0.0,2.0,3.0
+3243,wap5,2018-11-26,no,no,no,3.0,,46.0,,,0.0,mdc_alliance,,0.0,0.0,0.0,3.0
+3244,base,2018-07-16,,,,0.0,murewa_west,85.0,female,2 primary_some,0.0,none,no_never,1.0,3.0,1.0,0.0
+3244,wap1,2018-07-27,no,no,no,1.0,,85.0,,,0.0,,,0.0,2.0,0.0,2.0
+3244,wap2,2018-08-12,no,no,no,0.0,,85.0,,,0.0,,,0.0,1.0,0.0,0.0
+3244,wap3,2018-09-19,no,no,no,0.0,,85.0,,,0.0,,,0.0,0.0,0.0,0.0
+3244,wap4,2018-10-22,no,no,no,0.0,,85.0,,,0.0,,,1.0,2.0,1.0,2.0
+3244,wap5,2018-11-28,no,no,no,0.0,,85.0,,,0.0,mdc_alliance,,2.0,0.0,0.0,2.0
+3245,base,2018-07-16,,,,0.0,murewa_west,53.0,female,3 primary,0.0,none,no_never,3.0,3.0,2.0,0.0
+3246,base,2018-07-16,,,,0.0,murewa_west,43.0,male,4 secondary_some,0.0,refuse,no_never,1.0,0.0,2.0,0.0
+3249,base,2018-07-17,,,,0.0,murewa_west,29.0,female,5 secondary,0.0,none,no_never,3.0,0.0,0.0,0.0
+3250,base,2018-07-17,,,,0.0,murewa_west,21.0,female,5 secondary,0.0,none,no_never,3.0,3.0,0.0,0.0
+3251,base,2018-07-17,,,,0.0,murewa_west,32.0,male,5 secondary,0.0,zanupf,no_never,1.0,1.0,1.0,0.0
+3252,base,2018-07-17,,,,0.0,murewa_west,31.0,female,5 secondary,0.0,none,no_never,3.0,1.0,0.0,0.0
+3252,wap1,2018-07-28,no,no,no,0.0,,31.0,,,0.0,,,0.0,1.0,0.0,
+3252,wap2,2018-08-11,no,no,no,0.0,,31.0,,,0.0,,,0.0,2.0,2.0,0.0
+3252,wap3,2018-09-19,no,no,no,2.0,,31.0,,,0.0,mdct_chamisa,,2.0,2.0,1.0,1.0
+3252,wap4,2018-10-22,no,no,no,1.0,,31.0,,,0.0,mdc_alliance,,1.0,0.0,1.0,2.0
+3252,wap5,2018-11-28,no,no,no,0.0,,31.0,,,0.0,,,3.0,3.0,0.0,3.0
+3255,base,2018-07-18,,,,2.0,glen_norah,43.0,male,5 secondary,1.0,refuse,no_never,1.0,3.0,2.0,3.0
+3256,base,2018-07-18,,,,0.0,glen_norah,36.0,female,5 secondary,1.0,refuse,no_never,3.0,1.0,0.0,0.0
+3256,wap1,2018-07-26,heard,heard,seen,0.0,,36.0,,,1.0,,,0.0,0.0,0.0,3.0
+3256,wap3,2018-09-22,no,no,no,0.0,,36.0,,,1.0,,,1.0,1.0,0.0,2.0
+3257,base,2018-07-18,,,,0.0,glen_norah,36.0,female,5 secondary,1.0,mdc_alliance,no_never,3.0,3.0,3.0,1.0
+3258,base,2018-07-18,,,,0.0,glen_norah,56.0,male,4 secondary_some,1.0,none,no_never,2.0,2.0,1.0,2.0
+3607,base,2018-07-10,,,,3.0,mabvuku_tafara,23.0,female,5 secondary,1.0,mdc_alliance,no_butwould,2.0,3.0,1.0,4.0
+3607,wap5,2018-11-26,no,no,no,2.0,,23.0,,,1.0,,,1.0,0.0,1.0,2.0
+3608,base,2018-07-10,,,,3.0,mabvuku_tafara,21.0,female,5 secondary,1.0,zanupf,no_butwould,1.0,3.0,0.0,3.0
+3608,wap3,2018-09-20,no,no,no,1.0,,21.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+3608,wap5,2018-11-25,no,no,no,0.0,,21.0,,,1.0,,,0.0,0.0,0.0,2.0
+3610,base,2018-07-10,,,,3.0,mabvuku_tafara,34.0,female,5 secondary,1.0,none,no_butwould,3.0,1.0,0.0,3.0
+3610,wap3,2018-09-22,heard,no,no,1.0,,34.0,,,1.0,mdct_chamisa,,2.0,1.0,2.0,1.0
+3610,wap4,2018-10-22,no,no,no,0.0,,34.0,,,1.0,,,1.0,1.0,2.0,1.0
+3610,wap5,2018-11-27,no,no,no,3.0,,34.0,,,1.0,,,0.0,0.0,1.0,3.0
+3611,base,2018-07-10,,,,3.0,mabvuku_tafara,23.0,male,7 university_some,1.0,none,no_never,3.0,3.0,,2.0
+3613,base,2018-07-11,,,,3.0,chitungwiza_south,35.0,male,4 secondary_some,1.0,zanupf,no_butwould,2.0,3.0,0.0,3.0
+3613,wap1,2018-07-28,heard,no,no,1.0,,35.0,,,1.0,,,0.0,1.0,0.0,2.0
+3613,wap2,2018-08-10,no,no,no,2.0,,35.0,,,1.0,,,0.0,2.0,0.0,2.0
+3613,wap3,2018-09-19,no,no,no,2.0,,35.0,,,1.0,,,0.0,0.0,0.0,1.0
+3613,wap4,2018-10-21,no,no,no,2.0,,35.0,,,1.0,,,1.0,1.0,0.0,2.0
+3613,wap5,2018-11-26,no,no,no,0.0,,35.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+3614,base,2018-07-11,,,,3.0,chitungwiza_south,27.0,male,5 secondary,1.0,zanupf,no_never,0.0,0.0,0.0,2.0
+3614,wap1,2018-07-25,no,no,no,1.0,,27.0,,,1.0,,,0.0,0.0,0.0,3.0
+3614,wap2,2018-08-10,no,no,no,1.0,,27.0,,,1.0,,,0.0,0.0,0.0,1.0
+3614,wap4,2018-10-22,no,no,no,0.0,,27.0,,,1.0,,,2.0,0.0,0.0,2.0
+3614,wap5,2018-11-27,no,no,no,2.0,,27.0,,,1.0,,,0.0,0.0,0.0,3.0
+3615,base,2018-07-11,,,,3.0,chitungwiza_south,20.0,male,5 secondary,1.0,zanupf,no_butwould,2.0,3.0,0.0,4.0
+3616,base,2018-07-11,,,,1.0,chitungwiza_south,29.0,female,4 secondary_some,1.0,none,no_butwould,0.0,3.0,0.0,2.0
+3619,base,2018-07-12,,,,3.0,chitungwiza_south,35.0,male,3 primary,1.0,none,no_butwould,0.0,2.0,0.0,3.0
+3619,wap1,2018-07-28,no,no,no,2.0,,35.0,,,1.0,,,0.0,0.0,1.0,2.0
+3619,wap4,2018-10-19,heard,no,no,1.0,,35.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+3619,wap5,2018-11-26,no,no,no,2.0,,35.0,,,1.0,zanupf,,1.0,0.0,0.0,3.0
+3620,base,2018-07-12,,,,2.0,chitungwiza_south,33.0,female,5 secondary,1.0,none,no_never,3.0,1.0,2.0,3.0
+3621,base,2018-07-12,,,,3.0,chitungwiza_south,26.0,male,6 polytechnic,1.0,none,no_butwould,1.0,0.0,1.0,2.0
+3622,base,2018-07-12,,,,1.0,chitungwiza_south,22.0,female,7 university_some,1.0,mdc_alliance,no_butwould,1.0,2.0,0.0,2.0
+3622,wap1,2018-07-29,heard,heard,heard,3.0,,22.0,,,1.0,,,2.0,0.0,2.0,3.0
+3622,wap2,2018-08-12,heard,no,no,0.0,,22.0,,,1.0,,,0.0,1.0,2.0,2.0
+3622,wap3,2018-09-21,no,no,no,0.0,,22.0,,,1.0,,,1.0,0.0,0.0,3.0
+3625,base,2018-07-13,,,,2.0,harare_east,50.0,female,5 secondary,1.0,mdc_alliance,no_butwould,2.0,0.0,0.0,3.0
+3626,base,2018-07-13,,,,1.0,harare_east,41.0,male,5 secondary,1.0,none,no_never,3.0,1.0,0.0,3.0
+3627,base,2018-07-13,,,,1.0,murewa_west,65.0,male,3 primary,0.0,zanupf,no_never,2.0,0.0,0.0,4.0
+3628,base,2018-07-13,,,,3.0,marondera_west,47.0,male,5 secondary,1.0,none,no_butwould,2.0,1.0,0.0,4.0
+3631,base,2018-07-14,,,,1.0,harare_east,34.0,female,5 secondary,1.0,none,no_never,1.0,2.0,0.0,2.0
+3631,wap1,2018-07-28,no,no,no,1.0,,34.0,,,1.0,,,0.0,1.0,0.0,1.0
+3631,wap3,2018-09-21,no,no,no,0.0,,34.0,,,1.0,,,1.0,2.0,0.0,1.0
+3631,wap4,2018-10-22,no,no,no,0.0,,34.0,,,1.0,,,3.0,1.0,0.0,3.0
+3631,wap5,2018-11-25,no,no,no,2.0,,34.0,,,1.0,,,2.0,0.0,0.0,3.0
+3632,base,2018-07-14,,,,0.0,harare_east,33.0,female,6 polytechnic,1.0,none,no_never,0.0,1.0,0.0,
+3633,base,2018-07-14,,,,0.0,marondera_west,60.0,male,6 polytechnic,1.0,none,no_never,2.0,0.0,0.0,
+3634,base,2018-07-14,,,,0.0,marondera_west,42.0,male,5 secondary,1.0,none,no_butwould,1.0,0.0,0.0,1.0
+3637,base,2018-07-15,,,,2.0,marondera_east,32.0,male,5 secondary,1.0,zanupf,no_butwould,1.0,0.0,0.0,3.0
+3638,base,2018-07-15,,,,3.0,marondera_east,21.0,male,5 secondary,1.0,zanupf,no_butwould,0.0,2.0,0.0,4.0
+3639,base,2018-07-15,,,,0.0,marondera_east,29.0,male,6 polytechnic,1.0,zanupf,no_never,2.0,0.0,0.0,1.0
+3639,wap1,2018-07-26,heard,heard,no,0.0,,29.0,,,1.0,,,0.0,0.0,0.0,0.0
+3639,wap2,2018-08-10,heard,heard,heard,2.0,,29.0,,,1.0,,,2.0,2.0,2.0,2.0
+3639,wap3,2018-09-19,no,no,no,2.0,,29.0,,,1.0,-99,,0.0,0.0,0.0,0.0
+3639,wap4,2018-10-18,no,no,no,1.0,,29.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+3640,base,2018-07-15,,,,1.0,marondera_east,33.0,female,8 university,1.0,none,no_butwould,1.0,2.0,0.0,3.0
+3643,base,2018-07-16,,,,2.0,marondera_east,19.0,male,4 secondary_some,1.0,none,no_butwould,0.0,0.0,1.0,1.0
+3644,base,2018-07-16,,,,1.0,marondera_east,44.0,male,5 secondary,1.0,zanupf,no_never,3.0,3.0,0.0,3.0
+3645,base,2018-07-16,,,,1.0,marondera_east,58.0,male,5 secondary,1.0,zanupf,no_never,2.0,2.0,0.0,1.0
+3645,wap1,2018-07-27,heard,heard,no,0.0,,58.0,,,1.0,,,1.0,0.0,1.0,1.0
+3645,wap2,2018-08-10,no,no,no,0.0,,58.0,,,1.0,,,0.0,1.0,0.0,2.0
+3645,wap3,2018-09-19,no,no,no,0.0,,58.0,,,1.0,,,1.0,0.0,0.0,0.0
+3645,wap4,2018-10-21,no,no,no,2.0,,58.0,,,1.0,zanupf,,0.0,0.0,0.0,3.0
+3645,wap5,2018-11-26,no,no,no,0.0,,58.0,,,1.0,zanupf,,0.0,1.0,0.0,1.0
+3646,base,2018-07-16,,,,0.0,marondera_east,49.0,female,4 secondary_some,1.0,mdc_alliance,no_never,1.0,1.0,2.0,2.0
+3649,base,2018-07-17,,,,3.0,marondera_west,36.0,male,8 university,1.0,none,yes_once,3.0,1.0,0.0,3.0
+3649,wap1,2018-07-26,no,no,no,0.0,,36.0,,,1.0,,,3.0,1.0,,
+3650,base,2018-07-17,,,,1.0,marondera_west,29.0,male,8 university,1.0,mdc_alliance,yes_once,1.0,1.0,0.0,2.0
+3651,base,2018-07-17,,,,1.0,marondera_west,42.0,male,6 polytechnic,1.0,zanupf,no_never,1.0,0.0,0.0,3.0
+3652,base,2018-07-17,,,,3.0,marondera_west,24.0,male,5 secondary,1.0,mdc_alliance,yes_once,0.0,0.0,0.0,3.0
+3655,base,2018-07-18,,,,0.0,marondera_west,23.0,female,5 secondary,1.0,zanupf,no_never,1.0,0.0,0.0,3.0
+3656,base,2018-07-18,,,,3.0,marondera_west,21.0,male,5 secondary,1.0,mdc_alliance,no_butwould,2.0,0.0,0.0,2.0
+3657,base,2018-07-18,,,,1.0,marondera_west,24.0,female,5 secondary,1.0,zanupf,no_never,1.0,0.0,0.0,2.0
+3658,base,2018-07-18,,,,0.0,marondera_west,68.0,male,3 primary,1.0,none,no_never,0.0,0.0,0.0,3.0
+3701,base,2018-07-09,,,,1.0,harare_east,40.0,male,5 secondary,1.0,none,no_never,2.0,1.0,3.0,1.0
+3701,wap1,2018-07-27,no,no,no,2.0,,40.0,,,1.0,,,0.0,1.0,2.0,0.0
+3701,wap2,2018-08-11,heard,no,no,0.0,,40.0,,,1.0,,,2.0,2.0,3.0,0.0
+3701,wap3,2018-09-18,no,no,no,1.0,,40.0,,,1.0,,,3.0,0.0,1.0,1.0
+3701,wap4,2018-10-21,no,no,no,0.0,,40.0,,,1.0,,,1.0,0.0,0.0,3.0
+3701,wap5,2018-11-25,no,no,no,0.0,,40.0,,,1.0,,,0.0,0.0,0.0,3.0
+3702,base,2018-07-09,,,,0.0,harare_east,38.0,female,6 polytechnic,1.0,mdc_alliance,no_never,1.0,2.0,2.0,0.0
+3703,base,2018-07-09,,,,1.0,harare_east,32.0,female,8 university,1.0,mdc_alliance,yes_once,1.0,0.0,0.0,
+3704,base,2018-07-09,,,,2.0,harare_east,58.0,male,9 postgrad,1.0,mdc_alliance,no_butwould,0.0,1.0,0.0,1.0
+3704,wap1,2018-07-25,heard,heard,no,0.0,,58.0,,,1.0,,,1.0,0.0,0.0,2.0
+3704,wap2,2018-08-12,no,no,no,1.0,,58.0,,,1.0,,,2.0,0.0,2.0,1.0
+3704,wap4,2018-10-22,no,no,no,3.0,,58.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,3.0
+3704,wap5,2018-11-27,no,no,no,0.0,,58.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+3707,base,2018-07-10,,,,0.0,norton,36.0,female,5 secondary,1.0,zanupf,no_butwould,0.0,2.0,0.0,0.0
+3707,wap1,2018-07-26,no,no,no,0.0,,36.0,,,1.0,,,1.0,0.0,0.0,0.0
+3707,wap2,2018-08-09,no,no,no,0.0,,36.0,,,1.0,,,1.0,0.0,0.0,0.0
+3707,wap3,2018-09-20,no,no,no,2.0,,36.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+3707,wap4,2018-10-18,no,no,no,2.0,,36.0,,,1.0,zanupf,,1.0,0.0,0.0,3.0
+3707,wap5,2018-11-26,no,no,no,2.0,,36.0,,,1.0,zanupf,,1.0,0.0,0.0,3.0
+3708,base,2018-07-10,,,,1.0,norton,40.0,male,6 polytechnic,1.0,mdc_alliance,no_butwould,1.0,0.0,3.0,1.0
+3708,wap1,2018-07-28,no,no,no,2.0,,40.0,,,1.0,,,0.0,0.0,3.0,1.0
+3708,wap2,2018-08-12,no,no,no,1.0,,40.0,,,1.0,,,0.0,0.0,1.0,2.0
+3708,wap4,2018-10-19,no,no,no,1.0,,40.0,,,1.0,mdc_alliance,,0.0,0.0,1.0,1.0
+3708,wap5,2018-11-24,no,no,no,1.0,,40.0,,,1.0,,,0.0,0.0,0.0,1.0
+3709,base,2018-07-10,,,,0.0,norton,20.0,female,5 secondary,1.0,mdc_alliance,no_never,0.0,0.0,0.0,3.0
+3709,wap1,2018-07-28,heard,heard,no,3.0,,20.0,,,1.0,,,3.0,2.0,2.0,2.0
+3709,wap2,2018-08-12,no,no,no,0.0,,20.0,,,1.0,,,0.0,2.0,0.0,1.0
+3710,base,2018-07-10,,,,0.0,norton,45.0,male,6 polytechnic,1.0,mdc_alliance,no_butwould,1.0,0.0,0.0,1.0
+3710,wap1,2018-07-28,no,no,no,3.0,,45.0,,,1.0,,,0.0,0.0,0.0,1.0
+3710,wap2,2018-08-11,no,no,no,2.0,,45.0,,,1.0,,,0.0,1.0,3.0,2.0
+3710,wap4,2018-10-20,no,no,no,0.0,,45.0,,,1.0,,,0.0,0.0,0.0,2.0
+3713,base,2018-07-11,,,,0.0,gwanda_north,42.0,female,2 primary_some,1.0,zanupf,no_never,0.0,0.0,0.0,3.0
+3714,base,2018-07-11,,,,0.0,gwanda_north,22.0,female,5 secondary,1.0,zanupf,no_never,1.0,0.0,0.0,1.0
+3715,base,2018-07-11,,,,0.0,gwanda_north,20.0,female,5 secondary,1.0,zanupf,no_never,3.0,0.0,0.0,2.0
+3715,wap1,2018-07-26,no,no,no,2.0,,20.0,,,1.0,,,0.0,0.0,0.0,2.0
+3715,wap2,2018-08-10,heard,no,no,0.0,,20.0,,,1.0,,,2.0,0.0,3.0,1.0
+3715,wap3,2018-09-19,no,no,no,1.0,,20.0,,,1.0,,,3.0,0.0,2.0,1.0
+3715,wap4,2018-10-22,seen,heard,seen,0.0,,20.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,3.0
+3716,base,2018-07-11,,,,1.0,gwanda_north,21.0,male,4 secondary_some,1.0,mdc_alliance,no_never,1.0,2.0,0.0,1.0
+3719,base,2018-07-12,,,,0.0,gwanda_north,33.0,male,5 secondary,1.0,refuse,no_butwould,2.0,0.0,0.0,0.0
+3719,wap1,2018-07-26,no,no,no,0.0,,33.0,,,1.0,,,3.0,1.0,2.0,1.0
+3719,wap2,2018-08-09,no,no,no,0.0,,33.0,,,1.0,,,2.0,1.0,2.0,1.0
+3719,wap3,2018-09-18,no,no,no,1.0,,33.0,,,1.0,,,2.0,1.0,2.0,1.0
+3719,wap4,2018-10-18,no,no,no,2.0,,33.0,,,1.0,,,3.0,0.0,2.0,1.0
+3719,wap5,2018-11-24,no,no,no,2.0,,33.0,,,1.0,,,3.0,2.0,1.0,3.0
+3720,base,2018-07-12,,,,0.0,gwanda_north,47.0,female,5 secondary,1.0,mdc_alliance,no_never,1.0,0.0,2.0,1.0
+3721,base,2018-07-12,,,,0.0,umzingwane,50.0,female,4 secondary_some,0.0,none,no_never,1.0,2.0,0.0,3.0
+3722,base,2018-07-12,,,,0.0,umzingwane,86.0,female,2 primary_some,0.0,none,no_never,1.0,0.0,0.0,
+3725,base,2018-07-13,,,,0.0,pumula,25.0,female,5 secondary,1.0,none,no_never,1.0,1.0,0.0,2.0
+3725,wap1,2018-07-26,no,no,no,0.0,,25.0,,,1.0,,,1.0,1.0,0.0,1.0
+3725,wap4,2018-10-21,no,no,no,1.0,,25.0,,,1.0,mdc_alliance,,1.0,0.0,1.0,3.0
+3725,wap5,2018-11-26,no,no,no,1.0,,25.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+3726,base,2018-07-13,,,,1.0,pumula,45.0,female,5 secondary,1.0,zanupf,no_never,2.0,2.0,0.0,1.0
+3726,wap3,2018-09-21,no,no,no,0.0,,45.0,,,1.0,,,0.0,1.0,0.0,2.0
+3726,wap4,2018-10-21,no,no,no,0.0,,45.0,,,1.0,,,1.0,0.0,1.0,2.0
+3727,base,2018-07-13,,,,0.0,pumula,29.0,female,5 secondary,1.0,none,no_never,3.0,0.0,1.0,3.0
+3728,base,2018-07-13,,,,0.0,pumula,35.0,female,4 secondary_some,1.0,none,no_never,1.0,2.0,0.0,2.0
+3731,base,2018-07-14,,,,2.0,bulawayo_south,25.0,female,5 secondary,1.0,none,no_butwould,3.0,0.0,0.0,1.0
+3731,wap1,2018-07-28,no,no,no,2.0,,25.0,,,1.0,,,3.0,3.0,0.0,3.0
+3731,wap2,2018-08-10,no,no,no,2.0,,25.0,,,1.0,,,3.0,3.0,2.0,3.0
+3731,wap3,2018-09-21,no,no,no,3.0,,25.0,,,1.0,,,3.0,1.0,1.0,3.0
+3731,wap4,2018-10-19,no,no,no,0.0,,25.0,,,1.0,,,3.0,2.0,1.0,1.0
+3731,wap5,2018-11-26,no,no,no,3.0,,25.0,,,1.0,,,3.0,0.0,0.0,3.0
+3732,base,2018-07-14,,,,0.0,bulawayo_south,42.0,male,5 secondary,1.0,zanupf,no_never,2.0,0.0,0.0,2.0
+3734,base,2018-07-14,,,,0.0,bulawayo_south,55.0,female,4 secondary_some,1.0,none,no_never,0.0,0.0,0.0,3.0
+3734,wap2,2018-08-12,no,no,no,2.0,,55.0,,,1.0,,,3.0,3.0,2.0,3.0
+3734,wap3,2018-09-18,no,no,no,2.0,,55.0,,,1.0,,,3.0,2.0,2.0,1.0
+3734,wap4,2018-10-21,no,no,no,2.0,,55.0,,,1.0,,,3.0,2.0,0.0,3.0
+3734,wap5,2018-11-26,no,no,no,0.0,,55.0,,,1.0,,,0.0,1.0,0.0,3.0
+3735,base,2018-07-14,,,,0.0,bulawayo_south,18.0,male,4 secondary_some,1.0,none,no_never,1.0,0.0,0.0,2.0
+3735,wap1,2018-07-25,no,no,no,3.0,,18.0,,,1.0,,,3.0,3.0,0.0,3.0
+3737,base,2018-07-15,,,,0.0,pumula,27.0,female,5 secondary,1.0,none,no_never,1.0,1.0,0.0,2.0
+3737,wap1,2018-07-29,no,no,no,0.0,,27.0,,,1.0,,,3.0,2.0,1.0,1.0
+3737,wap2,2018-08-11,no,no,no,1.0,,27.0,,,1.0,,,0.0,1.0,2.0,1.0
+3738,base,2018-07-15,,,,0.0,pumula,18.0,female,5 secondary,1.0,none,no_never,1.0,0.0,0.0,
+3739,base,2018-07-15,,,,0.0,pumula,25.0,male,5 secondary,1.0,none,no_never,0.0,0.0,0.0,0.0
+3739,wap2,2018-08-12,no,no,no,,,25.0,,,1.0,,,0.0,3.0,0.0,
+3739,wap3,2018-09-19,no,no,no,0.0,,25.0,,,1.0,other,,0.0,0.0,0.0,1.0
+3739,wap5,2018-11-25,no,no,no,0.0,,25.0,,,1.0,,,0.0,2.0,0.0,1.0
+3740,base,2018-07-15,,,,0.0,pumula,43.0,male,4 secondary_some,1.0,none,no_butwould,0.0,0.0,0.0,2.0
+3740,wap1,2018-07-28,no,no,no,0.0,,43.0,,,1.0,,,1.0,1.0,1.0,1.0
+3740,wap2,2018-08-12,no,no,no,1.0,,43.0,,,1.0,,,0.0,0.0,1.0,2.0
+3740,wap3,2018-09-20,no,no,no,0.0,,43.0,,,1.0,,,1.0,0.0,0.0,2.0
+3740,wap4,2018-10-20,no,no,no,1.0,,43.0,,,1.0,mdc_alliance,,1.0,0.0,1.0,2.0
+3740,wap5,2018-11-24,heard,no,no,3.0,,43.0,,,1.0,mdc_alliance,,2.0,0.0,1.0,3.0
+3743,base,2018-07-16,,,,0.0,umzingwane,87.0,female,2 primary_some,0.0,none,no_never,2.0,2.0,0.0,1.0
+3744,base,2018-07-16,,,,0.0,umzingwane,72.0,male,4 secondary_some,0.0,refuse,no_never,0.0,0.0,0.0,1.0
+3745,base,2018-07-16,,,,0.0,umzingwane,35.0,female,2 primary_some,0.0,zanupf,no_never,0.0,2.0,0.0,0.0
+3746,base,2018-07-16,,,,1.0,umzingwane,28.0,male,2 primary_some,0.0,zanupf,no_butwould,0.0,1.0,0.0,1.0
+3749,base,2018-07-17,,,,0.0,bulawayo_south,32.0,male,8 university,1.0,none,no_never,1.0,0.0,3.0,
+3750,base,2018-07-17,,,,0.0,bulawayo_south,50.0,female,5 secondary,1.0,mdc_alliance,no_never,0.0,0.0,0.0,
+3751,base,2018-07-17,,,,0.0,bulawayo_south,30.0,male,5 secondary,1.0,none,no_never,1.0,2.0,0.0,1.0
+3751,wap1,2018-07-25,no,no,no,1.0,,30.0,,,1.0,,,1.0,0.0,0.0,1.0
+3751,wap2,2018-08-11,no,no,no,0.0,,30.0,,,1.0,,,0.0,0.0,1.0,2.0
+3751,wap3,2018-09-18,no,no,no,0.0,,30.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+3751,wap4,2018-10-20,no,no,no,0.0,,30.0,,,1.0,,,0.0,0.0,1.0,2.0
+3751,wap5,2018-11-25,no,no,no,0.0,,30.0,,,1.0,,,1.0,0.0,0.0,2.0
+3752,base,2018-07-17,,,,0.0,bulawayo_south,44.0,female,6 polytechnic,1.0,none,no_never,0.0,0.0,0.0,0.0
+3907,base,2018-07-10,,,,1.0,gweru_urban,46.0,male,5 secondary,1.0,none,no_never,0.0,0.0,0.0,0.0
+3907,wap2,2018-08-11,no,no,no,0.0,,46.0,,,1.0,,,0.0,2.0,2.0,1.0
+3907,wap3,2018-09-20,no,no,no,0.0,,46.0,,,1.0,,,1.0,0.0,1.0,2.0
+3907,wap4,2018-10-21,no,no,no,0.0,,46.0,,,1.0,,,0.0,0.0,0.0,
+3907,wap5,2018-11-25,no,no,no,0.0,,46.0,,,1.0,,,3.0,1.0,0.0,2.0
+3908,base,2018-07-10,,,,1.0,gweru_urban,26.0,female,5 secondary,1.0,refuse,no_butwould,1.0,2.0,0.0,0.0
+3909,base,2018-07-10,,,,0.0,gweru_urban,53.0,female,5 secondary,1.0,zanupf,no_never,0.0,0.0,0.0,0.0
+3909,wap1,2018-07-26,no,no,no,0.0,,53.0,,,1.0,,,0.0,0.0,0.0,3.0
+3909,wap2,2018-08-12,no,no,no,2.0,,53.0,,,1.0,,,0.0,0.0,1.0,3.0
+3909,wap3,2018-09-18,no,no,no,0.0,,53.0,,,1.0,,,1.0,1.0,0.0,1.0
+3909,wap4,2018-10-18,no,no,no,0.0,,53.0,,,1.0,,,2.0,1.0,0.0,2.0
+3909,wap5,2018-11-25,no,no,no,3.0,,53.0,,,1.0,,,2.0,2.0,0.0,3.0
+3910,base,2018-07-10,,,,,gweru_urban,26.0,male,5 secondary,1.0,none,no_never,0.0,0.0,0.0,0.0
+3913,base,2018-07-11,,,,1.0,chiwundura,31.0,male,5 secondary,0.0,refuse,no_never,0.0,0.0,0.0,0.0
+3913,wap1,2018-07-26,no,no,no,2.0,,31.0,,,0.0,,,0.0,0.0,2.0,0.0
+3913,wap2,2018-08-12,heard,no,no,0.0,,31.0,,,0.0,,,0.0,0.0,1.0,1.0
+3913,wap3,2018-09-19,no,no,no,0.0,,31.0,,,0.0,,,2.0,0.0,0.0,0.0
+3913,wap4,2018-10-22,no,no,no,0.0,,31.0,,,0.0,,,0.0,3.0,2.0,0.0
+3913,wap5,2018-11-26,no,no,no,0.0,,31.0,,,0.0,mdc_alliance,,0.0,0.0,0.0,3.0
+3914,base,2018-07-11,,,,0.0,chiwundura,44.0,female,3 primary,0.0,zanupf,no_butwould,1.0,0.0,0.0,0.0
+3915,base,2018-07-11,,,,0.0,chiwundura,49.0,male,5 secondary,0.0,zanupf,no_never,0.0,0.0,0.0,0.0
+3915,wap2,2018-08-12,no,no,no,1.0,,49.0,,,0.0,,,0.0,0.0,0.0,1.0
+3915,wap4,2018-10-21,no,no,no,0.0,,49.0,,,0.0,,,0.0,0.0,0.0,2.0
+3916,base,2018-07-11,,,,0.0,chiwundura,36.0,male,3 primary,0.0,mdc_alliance,no_never,0.0,0.0,0.0,0.0
+3919,base,2018-07-12,,,,0.0,chiwundura,45.0,female,4 secondary_some,0.0,zanupf,no_never,1.0,0.0,0.0,0.0
+3919,wap3,2018-09-20,no,no,no,2.0,,45.0,,,0.0,zanupf,,0.0,0.0,0.0,2.0
+3919,wap4,2018-10-21,no,no,no,1.0,,45.0,,,0.0,zanupf,,1.0,0.0,0.0,2.0
+3919,wap5,2018-11-25,no,no,no,1.0,,45.0,,,0.0,zanupf,,1.0,0.0,0.0,3.0
+3920,base,2018-07-12,,,,0.0,chiwundura,42.0,male,5 secondary,0.0,none,no_never,0.0,2.0,0.0,
+3921,base,2018-07-12,,,,0.0,mkoba,34.0,male,5 secondary,0.0,mdc_alliance,yes_once,0.0,0.0,0.0,0.0
+3921,wap2,2018-08-11,no,no,no,1.0,,34.0,,,0.0,,,2.0,0.0,0.0,1.0
+3921,wap3,2018-09-21,no,no,no,1.0,,34.0,,,0.0,mdc_alliance,,0.0,0.0,0.0,2.0
+3921,wap4,2018-10-19,no,no,no,1.0,,34.0,,,0.0,mdc_alliance,,0.0,0.0,0.0,2.0
+3921,wap5,2018-11-26,no,no,no,0.0,,34.0,,,0.0,mdc_alliance,,0.0,0.0,0.0,3.0
+3922,base,2018-07-12,,,,,mkoba,33.0,female,4 secondary_some,0.0,mdc_alliance,no_never,0.0,1.0,0.0,
+3925,base,2018-07-13,,,,0.0,mkoba,31.0,female,5 secondary,0.0,none,no_never,0.0,0.0,1.0,0.0
+3926,base,2018-07-13,,,,,mkoba,76.0,female,0 none,0.0,zanupf,no_never,1.0,1.0,0.0,
+3927,base,2018-07-13,,,,,mkoba,31.0,female,5 secondary,0.0,zanupf,no_never,0.0,0.0,0.0,0.0
+3928,base,2018-07-13,,,,0.0,mkoba,35.0,male,5 secondary,0.0,refuse,no_butwould,0.0,0.0,0.0,0.0
+3931,base,2018-07-14,,,,0.0,gweru_urban,28.0,female,5 secondary,1.0,none,no_never,0.0,0.0,1.0,0.0
+3932,base,2018-07-14,,,,0.0,gweru_urban,22.0,female,8 university,1.0,mdc_alliance,no_never,1.0,1.0,0.0,0.0
+3932,wap3,2018-09-20,no,no,no,2.0,,22.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+3932,wap4,2018-10-20,no,no,no,2.0,,22.0,,,1.0,zanupf,,1.0,0.0,1.0,2.0
+3932,wap5,2018-11-27,no,no,no,2.0,,22.0,,,1.0,zanupf,,1.0,0.0,0.0,3.0
+3933,base,2018-07-14,,,,0.0,gweru_urban,20.0,female,7 university_some,1.0,none,no_butwould,0.0,0.0,0.0,0.0
+3934,base,2018-07-14,,,,0.0,gweru_urban,51.0,female,8 university,1.0,none,no_never,0.0,1.0,1.0,0.0
+3934,wap1,2018-07-26,no,no,no,0.0,,51.0,,,1.0,,,2.0,0.0,,2.0
+3934,wap2,2018-08-10,heard,no,no,0.0,,51.0,,,1.0,,,3.0,0.0,1.0,2.0
+3934,wap3,2018-09-21,no,no,no,0.0,,51.0,,,1.0,,,2.0,1.0,0.0,3.0
+3934,wap5,2018-11-25,no,no,no,0.0,,51.0,,,1.0,mdc_alliance,,1.0,1.0,0.0,2.0
+3937,base,2018-07-15,,,,0.0,gweru_urban,45.0,female,5 secondary,1.0,none,no_never,0.0,0.0,0.0,1.0
+3937,wap1,2018-07-26,no,no,no,2.0,,45.0,,,1.0,,,0.0,1.0,1.0,2.0
+3937,wap2,2018-08-11,no,no,no,0.0,,45.0,,,1.0,,,0.0,0.0,1.0,1.0
+3937,wap3,2018-09-20,no,no,no,1.0,,45.0,,,1.0,,,2.0,3.0,1.0,3.0
+3937,wap4,2018-10-20,no,no,no,0.0,,45.0,,,1.0,,,2.0,0.0,0.0,3.0
+3937,wap5,2018-11-25,no,no,no,1.0,,45.0,,,1.0,,,2.0,0.0,0.0,3.0
+3938,base,2018-07-15,,,,0.0,gweru_urban,57.0,male,4 secondary_some,1.0,none,no_never,0.0,0.0,0.0,2.0
+3938,wap1,2018-07-27,no,no,no,2.0,,57.0,,,1.0,,,1.0,0.0,0.0,2.0
+3938,wap2,2018-08-09,seen,heard,heard,2.0,,57.0,,,1.0,,,1.0,1.0,1.0,3.0
+3938,wap3,2018-09-18,no,no,no,0.0,,57.0,,,1.0,mdc_alliance,,1.0,0.0,1.0,2.0
+3938,wap4,2018-10-21,heard,no,no,3.0,,57.0,,,1.0,mdc_alliance,,1.0,0.0,1.0,2.0
+3938,wap5,2018-11-24,no,no,no,2.0,,57.0,,,1.0,mdc_alliance,,3.0,2.0,0.0,3.0
+3939,base,2018-07-15,,,,,gweru_urban,32.0,female,5 secondary,1.0,none,no_never,1.0,0.0,1.0,0.0
+3939,wap3,2018-09-21,no,no,no,0.0,,32.0,,,1.0,,,0.0,0.0,0.0,1.0
+3939,wap4,2018-10-22,no,no,no,0.0,,32.0,,,1.0,,,0.0,0.0,1.0,1.0
+3939,wap5,2018-11-25,no,no,no,0.0,,32.0,,,1.0,,,0.0,0.0,0.0,2.0
+3940,base,2018-07-15,,,,1.0,gweru_urban,67.0,female,6 polytechnic,1.0,none,no_never,0.0,0.0,0.0,1.0
+3943,base,2018-07-16,,,,0.0,chivi_central,62.0,male,3 primary,0.0,zanupf,no_never,1.0,1.0,0.0,0.0
+3944,base,2018-07-16,,,,,chivi_central,58.0,female,5 secondary,0.0,refuse,no_never,1.0,1.0,0.0,
+3945,base,2018-07-16,,,,0.0,chivi_central,38.0,male,4 secondary_some,0.0,zanupf,no_never,0.0,0.0,0.0,0.0
+3946,base,2018-07-16,,,,,chivi_central,19.0,female,5 secondary,0.0,none,no_never,0.0,1.0,1.0,
+3949,base,2018-07-17,,,,0.0,chiwundura,26.0,male,5 secondary,0.0,zanupf,no_never,0.0,0.0,0.0,0.0
+3950,base,2018-07-17,,,,,chiwundura,20.0,male,5 secondary,0.0,none,no_never,0.0,0.0,1.0,
+3951,base,2018-07-17,,,,0.0,chivi_central,66.0,female,2 primary_some,0.0,refuse,no_never,0.0,0.0,0.0,0.0
+3952,base,2018-07-17,,,,,chivi_central,83.0,male,2 primary_some,0.0,mdc_alliance,no_never,0.0,0.0,0.0,1.0
+3955,base,2018-07-18,,,,0.0,chivi_central,60.0,male,8 university,0.0,refuse,no_never,0.0,0.0,0.0,0.0
+3956,base,2018-07-18,,,,,chivi_central,74.0,male,4 secondary_some,0.0,none,no_never,0.0,0.0,0.0,
+3957,base,2018-07-18,,,,0.0,masvingo_urban,60.0,female,5 secondary,1.0,none,no_never,0.0,1.0,0.0,0.0
+3958,base,2018-07-18,,,,,masvingo_urban,52.0,female,8 university,1.0,none,no_never,0.0,0.0,0.0,
+4401,base,2018-07-09,,,,3.0,mufakose,24.0,female,8 university,1.0,mdc_alliance,yes_once,0.0,3.0,2.0,2.0
+4401,wap1,2018-07-27,no,no,no,3.0,,24.0,,,1.0,,,0.0,1.0,2.0,3.0
+4401,wap2,2018-08-11,no,no,no,2.0,,24.0,,,1.0,,,0.0,2.0,0.0,2.0
+4401,wap3,2018-09-19,no,no,no,2.0,,24.0,,,1.0,,,0.0,2.0,0.0,0.0
+4401,wap4,2018-10-18,no,no,no,2.0,,24.0,,,1.0,,,2.0,2.0,0.0,2.0
+4401,wap5,2018-11-25,no,no,no,3.0,,24.0,,,1.0,,,3.0,3.0,0.0,3.0
+4402,base,2018-07-09,,,,1.0,mufakose,20.0,male,5 secondary,1.0,mdc_alliance,no_never,2.0,2.0,2.0,2.0
+4403,base,2018-07-09,,,,0.0,mufakose,27.0,female,5 secondary,1.0,none,no_never,0.0,1.0,2.0,2.0
+4403,wap1,2018-07-27,no,no,no,0.0,,27.0,,,1.0,,,0.0,0.0,0.0,2.0
+4403,wap3,2018-09-20,no,no,no,1.0,,27.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+4403,wap5,2018-11-24,no,no,no,0.0,,27.0,,,1.0,mdc_alliance,,2.0,2.0,0.0,2.0
+4404,base,2018-07-09,,,,,mufakose,40.0,female,3 primary,1.0,none,no_never,1.0,0.0,2.0,3.0
+4407,base,2018-07-10,,,,0.0,norton,23.0,male,5 secondary,1.0,none,no_never,2.0,0.0,,2.0
+4408,base,2018-07-10,,,,0.0,norton,19.0,male,5 secondary,1.0,none,no_never,1.0,1.0,0.0,3.0
+4408,wap2,2018-08-12,no,no,no,1.0,,19.0,,,1.0,,,1.0,0.0,1.0,1.0
+4409,base,2018-07-10,,,,0.0,norton,45.0,male,6 polytechnic,1.0,none,no_never,0.0,0.0,0.0,3.0
+4410,base,2018-07-10,,,,0.0,norton,35.0,female,5 secondary,1.0,zanupf,no_never,1.0,1.0,1.0,2.0
+4410,wap1,2018-07-28,no,no,no,0.0,,35.0,,,1.0,,,0.0,2.0,0.0,1.0
+4410,wap2,2018-08-10,heard,no,no,1.0,,35.0,,,1.0,,,1.0,0.0,3.0,1.0
+4410,wap3,2018-09-18,no,no,no,1.0,,35.0,,,1.0,mdct_chamisa,,2.0,0.0,0.0,2.0
+4413,base,2018-07-11,,,,1.0,zvimba_north,31.0,female,4 secondary_some,0.0,zanupf,no_never,1.0,1.0,0.0,2.0
+4414,base,2018-07-11,,,,3.0,zvimba_north,18.0,female,3 primary,0.0,none,no_butwould,1.0,0.0,,3.0
+4415,base,2018-07-11,,,,0.0,zvimba_north,36.0,male,2 primary_some,0.0,zanupf,no_never,1.0,1.0,1.0,
+4416,base,2018-07-11,,,,3.0,zvimba_north,21.0,female,5 secondary,0.0,mdc_alliance,no_butwould,1.0,0.0,2.0,2.0
+4416,wap1,2018-07-27,heard,heard,heard,1.0,,21.0,,,0.0,,,1.0,0.0,1.0,2.0
+4416,wap2,2018-08-12,no,no,no,1.0,,21.0,,,0.0,,,0.0,3.0,1.0,1.0
+4416,wap5,2018-11-26,heard,heard,heard,3.0,,21.0,,,0.0,mdc_alliance,,3.0,1.0,1.0,2.0
+4419,base,2018-07-12,,,,0.0,zvimba_north,24.0,male,3 primary,0.0,zanupf,no_never,1.0,1.0,0.0,
+4420,base,2018-07-12,,,,0.0,zvimba_north,33.0,male,4 secondary_some,0.0,zanupf,no_never,1.0,0.0,2.0,
+4425,base,2018-07-13,,,,0.0,chinhoyi,28.0,female,4 secondary_some,1.0,refuse,no_butwould,0.0,0.0,3.0,0.0
+4426,base,2018-07-13,,,,3.0,chinhoyi,47.0,male,5 secondary,1.0,mdc_alliance,yes_often,2.0,1.0,1.0,3.0
+4426,wap1,2018-07-25,heard,no,no,2.0,,47.0,,,1.0,,,0.0,3.0,2.0,3.0
+4426,wap2,2018-08-11,heard,heard,heard,2.0,,47.0,,,1.0,,,0.0,0.0,3.0,2.0
+4426,wap3,2018-09-19,no,no,no,1.0,,47.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,1.0
+4426,wap4,2018-10-20,no,no,no,0.0,,47.0,,,1.0,mdct_chamisa,,1.0,1.0,0.0,2.0
+4426,wap5,2018-11-25,no,no,no,3.0,,47.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,3.0
+4427,base,2018-07-13,,,,0.0,chinhoyi,63.0,male,5 secondary,1.0,none,no_never,1.0,0.0,1.0,2.0
+4428,base,2018-07-13,,,,2.0,chinhoyi,21.0,male,7 university_some,1.0,mdc_alliance,yes_once,1.0,1.0,1.0,2.0
+4429,base,2018-07-13,,,,2.0,chinhoyi,24.0,male,5 secondary,1.0,mdc_alliance,no_butwould,1.0,1.0,1.0,3.0
+4429,wap1,2018-07-28,seen,heard,heard,3.0,,24.0,,,1.0,,,1.0,1.0,1.0,2.0
+4430,base,2018-07-13,,,,0.0,chinhoyi,36.0,female,5 secondary,1.0,none,no_never,1.0,1.0,1.0,2.0
+4431,base,2018-07-14,,,,0.0,chinhoyi,25.0,female,4 secondary_some,1.0,none,no_never,1.0,1.0,0.0,2.0
+4432,base,2018-07-14,,,,3.0,chinhoyi,25.0,female,7 university_some,1.0,none,no_butwould,1.0,0.0,1.0,1.0
+4433,base,2018-07-14,,,,1.0,chinhoyi,45.0,male,5 secondary,1.0,none,no_never,1.0,2.0,0.0,3.0
+4434,base,2018-07-14,,,,0.0,chinhoyi,23.0,female,5 secondary,1.0,zanupf,no_never,1.0,1.0,,1.0
+4437,base,2018-07-15,,,,2.0,hwange_central,33.0,male,6 polytechnic,1.0,none,no_butwould,1.0,0.0,0.0,2.0
+4438,base,2018-07-15,,,,0.0,hwange_central,49.0,female,5 secondary,1.0,zanupf,no_never,1.0,0.0,0.0,2.0
+4439,base,2018-07-15,,,,2.0,hwange_central,40.0,male,6 polytechnic,1.0,none,no_butwould,1.0,0.0,0.0,2.0
+4440,base,2018-07-15,,,,,hwange_central,50.0,female,5 secondary,1.0,refuse,no_never,,,0.0,
+4443,base,2018-07-16,,,,3.0,hwange_central,54.0,female,2 primary_some,1.0,none,yes_once,1.0,1.0,0.0,3.0
+4444,base,2018-07-16,,,,0.0,hwange_central,28.0,female,6 polytechnic,1.0,none,no_never,1.0,1.0,,2.0
+4445,base,2018-07-16,,,,3.0,hwange_central,54.0,female,4 secondary_some,1.0,mdc_alliance,yes_once,3.0,3.0,0.0,3.0
+4445,wap1,2018-07-26,heard,no,no,3.0,,54.0,,,1.0,,,3.0,3.0,2.0,3.0
+4445,wap2,2018-08-09,seen,seen,seen,3.0,,54.0,,,1.0,,,0.0,0.0,3.0,3.0
+4445,wap3,2018-09-19,no,no,seen,2.0,,54.0,,,1.0,mdc_alliance,,3.0,2.0,0.0,3.0
+4445,wap4,2018-10-19,no,no,no,2.0,,54.0,,,1.0,mdc_alliance,,3.0,2.0,2.0,3.0
+4445,wap5,2018-11-25,no,no,no,3.0,,54.0,,,1.0,mdc_alliance,,3.0,2.0,0.0,3.0
+4446,base,2018-07-16,,,,2.0,hwange_central,43.0,female,5 secondary,1.0,mdc_alliance,yes_once,2.0,2.0,0.0,2.0
+4455,base,2018-07-18,,,,2.0,chinhoyi,19.0,female,5 secondary,1.0,none,no_butwould,1.0,1.0,1.0,2.0
+4456,base,2018-07-18,,,,0.0,chinhoyi,45.0,female,6 polytechnic,1.0,none,no_never,1.0,0.0,0.0,2.0
+4457,base,2018-07-18,,,,2.0,norton,25.0,female,5 secondary,1.0,mdc_alliance,no_butwould,2.0,0.0,0.0,2.0
+4458,base,2018-07-18,,,,0.0,norton,20.0,male,6 polytechnic,1.0,none,no_never,1.0,1.0,0.0,2.0
+4458,wap1,2018-07-27,no,no,no,3.0,,20.0,,,1.0,,,2.0,0.0,0.0,3.0
+4458,wap2,2018-08-12,heard,no,no,1.0,,20.0,,,1.0,,,0.0,0.0,3.0,2.0
+4458,wap3,2018-09-22,no,no,no,0.0,,20.0,,,1.0,,,0.0,0.0,0.0,3.0
+4458,wap4,2018-10-18,no,no,no,0.0,,20.0,,,1.0,,,1.0,1.0,0.0,2.0
+4458,wap5,2018-11-25,no,no,no,0.0,,20.0,,,1.0,,,0.0,0.0,0.0,2.0
+4701,base,2018-07-09,,,,0.0,mabvuku_tafara,21.0,male,5 secondary,1.0,none,no_never,2.0,0.0,0.0,
+4702,base,2018-07-09,,,,0.0,mabvuku_tafara,26.0,female,5 secondary,1.0,none,no_never,3.0,0.0,0.0,3.0
+4702,wap1,2018-07-28,seen,no,no,0.0,,26.0,,,1.0,,,1.0,0.0,0.0,0.0
+4702,wap3,2018-09-21,no,no,no,0.0,,26.0,,,1.0,,,2.0,2.0,0.0,1.0
+4702,wap5,2018-11-27,no,no,no,1.0,,26.0,,,1.0,,,0.0,0.0,0.0,3.0
+4703,base,2018-07-09,,,,0.0,mabvuku_tafara,23.0,male,5 secondary,1.0,none,yes_once,1.0,2.0,0.0,4.0
+4703,wap1,2018-07-29,no,no,no,3.0,,23.0,,,1.0,,,2.0,0.0,1.0,3.0
+4703,wap2,2018-08-09,heard,heard,no,1.0,,23.0,,,1.0,,,1.0,3.0,2.0,3.0
+4704,base,2018-07-09,,,,0.0,mabvuku_tafara,78.0,male,5 secondary,1.0,none,no_never,3.0,0.0,,
+5301,base,2018-07-09,,,,3.0,glen_norah,30.0,male,5 secondary,1.0,zanupf,yes_once,0.0,2.0,0.0,2.0
+5302,base,2018-07-09,,,,0.0,glen_norah,18.0,male,5 secondary,1.0,mdc_alliance,no_butwould,2.0,0.0,0.0,
+5302,wap1,2018-07-26,no,no,no,1.0,,18.0,,,1.0,,,0.0,0.0,2.0,2.0
+5303,base,2018-07-09,,,,0.0,glen_norah,70.0,male,5 secondary,1.0,zanupf,yes_once,2.0,1.0,0.0,2.0
+5304,base,2018-07-09,,,,1.0,glen_norah,22.0,female,5 secondary,1.0,none,no_butwould,3.0,3.0,0.0,2.0
+5304,wap1,2018-07-27,heard,heard,heard,3.0,,22.0,,,1.0,,,0.0,0.0,3.0,3.0
+5304,wap2,2018-08-10,no,no,no,1.0,,22.0,,,1.0,,,2.0,1.0,1.0,1.0
+5304,wap3,2018-09-18,no,no,no,2.0,,22.0,,,1.0,,,1.0,3.0,,2.0
+5304,wap5,2018-11-24,no,no,no,0.0,,22.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,0.0
+5307,base,2018-07-10,,,,0.0,gweru_urban,21.0,female,3 primary,1.0,none,no_never,2.0,1.0,0.0,
+5308,base,2018-07-10,,,,3.0,gweru_urban,31.0,female,6 polytechnic,1.0,refuse,no_butwould,3.0,3.0,0.0,3.0
+5308,wap1,2018-07-28,heard,no,no,2.0,,31.0,,,1.0,,,0.0,1.0,1.0,2.0
+5308,wap2,2018-08-12,seen,seen,seen,3.0,,31.0,,,1.0,,,0.0,3.0,3.0,2.0
+5308,wap3,2018-09-20,no,no,no,0.0,,31.0,,,1.0,,,0.0,0.0,0.0,0.0
+5308,wap4,2018-10-21,no,no,no,1.0,,31.0,,,1.0,,,1.0,1.0,0.0,2.0
+5308,wap5,2018-11-26,no,no,no,1.0,,31.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+5309,base,2018-07-10,,,,0.0,mkoba,18.0,female,5 secondary,0.0,none,no_never,3.0,3.0,0.0,
+5309,wap2,2018-08-12,no,no,no,0.0,,18.0,,,0.0,,,1.0,3.0,2.0,1.0
+5309,wap4,2018-10-21,no,no,no,0.0,,18.0,,,0.0,,,1.0,2.0,0.0,2.0
+5309,wap5,2018-11-28,no,no,no,1.0,,18.0,,,0.0,,,2.0,2.0,1.0,2.0
+5310,base,2018-07-10,,,,3.0,mkoba,22.0,male,5 secondary,0.0,mdc_alliance,no_butwould,3.0,1.0,0.0,3.0
+5310,wap1,2018-07-26,no,no,no,3.0,,22.0,,,0.0,,,1.0,0.0,1.0,2.0
+5310,wap2,2018-08-10,no,no,no,2.0,,22.0,,,0.0,,,2.0,0.0,3.0,1.0
+5310,wap3,2018-09-19,no,no,no,2.0,,22.0,,,0.0,mdct_chamisa,,1.0,0.0,0.0,0.0
+5310,wap4,2018-10-21,no,no,no,3.0,,22.0,,,0.0,,,1.0,0.0,0.0,3.0
+5310,wap5,2018-11-25,seen,seen,no,3.0,,22.0,,,0.0,mdc_alliance,,2.0,0.0,0.0,3.0
+5313,base,2018-07-11,,,,2.0,chiwundura,22.0,female,6 polytechnic,0.0,zanupf,no_never,0.0,0.0,0.0,
+5313,wap1,2018-07-27,seen,seen,no,1.0,,22.0,,,0.0,,,1.0,0.0,2.0,2.0
+5313,wap2,2018-08-10,heard,heard,heard,1.0,,22.0,,,0.0,,,1.0,3.0,3.0,1.0
+5313,wap3,2018-09-18,no,no,no,0.0,,22.0,,,0.0,-99,,2.0,2.0,1.0,1.0
+5314,base,2018-07-11,,,,0.0,chiwundura,63.0,female,2 primary_some,0.0,refuse,no_never,3.0,3.0,0.0,2.0
+5315,base,2018-07-11,,,,0.0,chiwundura,20.0,female,4 secondary_some,0.0,zanupf,no_never,1.0,0.0,0.0,
+5316,base,2018-07-11,,,,1.0,chiwundura,40.0,female,4 secondary_some,0.0,refuse,,3.0,1.0,0.0,
+5319,base,2018-07-12,,,,0.0,chiwundura,52.0,male,9 postgrad,0.0,zanupf,no_never,3.0,3.0,0.0,
+5320,base,2018-07-12,,,,0.0,chiwundura,18.0,male,4 secondary_some,0.0,zanupf,no_butwould,0.0,3.0,0.0,0.0
+5321,base,2018-07-12,,,,0.0,mkoba,26.0,female,5 secondary,0.0,none,no_never,0.0,1.0,2.0,
+5322,base,2018-07-12,,,,,mkoba,30.0,male,5 secondary,0.0,none,no_never,3.0,3.0,,
+5325,base,2018-07-13,,,,0.0,mkoba,34.0,female,5 secondary,0.0,none,no_never,3.0,3.0,0.0,
+5326,base,2018-07-13,,,,0.0,mkoba,28.0,male,7 university_some,0.0,refuse,no_never,3.0,3.0,0.0,3.0
+5326,wap1,2018-07-26,no,no,no,2.0,,28.0,,,0.0,,,2.0,0.0,0.0,2.0
+5326,wap2,2018-08-11,no,no,no,0.0,,28.0,,,0.0,,,2.0,0.0,2.0,1.0
+5326,wap3,2018-09-20,no,no,no,2.0,,28.0,,,0.0,,,1.0,0.0,0.0,2.0
+5326,wap4,2018-10-22,no,no,no,2.0,,28.0,,,0.0,,,1.0,0.0,0.0,3.0
+5326,wap5,2018-11-26,no,no,no,0.0,,28.0,,,0.0,zanupf,,0.0,0.0,0.0,2.0
+5327,base,2018-07-13,,,,2.0,mkoba,24.0,male,5 secondary,0.0,none,no_butwould,0.0,0.0,1.0,3.0
+5327,wap1,2018-07-27,no,no,no,2.0,,24.0,,,0.0,,,0.0,0.0,0.0,3.0
+5327,wap2,2018-08-10,heard,no,no,1.0,,24.0,,,0.0,,,1.0,1.0,1.0,2.0
+5327,wap3,2018-09-18,no,no,no,1.0,,24.0,,,0.0,mdc_alliance,,0.0,0.0,1.0,2.0
+5327,wap4,2018-10-19,heard,no,no,2.0,,24.0,,,0.0,mdc_alliance,,1.0,0.0,1.0,3.0
+5327,wap5,2018-11-26,no,no,no,3.0,,24.0,,,0.0,,,0.0,0.0,1.0,2.0
+5328,base,2018-07-13,,,,0.0,mkoba,23.0,female,5 secondary,0.0,none,no_never,1.0,0.0,1.0,
+5331,base,2018-07-14,,,,0.0,gweru_urban,38.0,male,5 secondary,1.0,refuse,no_never,2.0,0.0,0.0,
+5332,base,2018-07-14,,,,0.0,gweru_urban,20.0,male,5 secondary,1.0,zanupf,no_never,3.0,1.0,0.0,
+5333,base,2018-07-14,,,,,gweru_urban,28.0,male,5 secondary,1.0,mdc_alliance,no_butwould,3.0,0.0,0.0,
+5334,base,2018-07-14,,,,0.0,gweru_urban,27.0,female,8 university,1.0,none,no_never,2.0,,,
+5337,base,2018-07-15,,,,0.0,gweru_urban,26.0,male,5 secondary,1.0,none,no_never,2.0,1.0,0.0,2.0
+5338,base,2018-07-15,,,,2.0,gweru_urban,33.0,male,6 polytechnic,1.0,mdc_alliance,no_butwould,3.0,2.0,2.0,2.0
+5338,wap1,2018-07-25,seen,no,no,3.0,,33.0,,,1.0,,,3.0,1.0,2.0,3.0
+5338,wap2,2018-08-10,seen,seen,seen,3.0,,33.0,,,1.0,,,3.0,0.0,3.0,3.0
+5338,wap3,2018-09-20,no,no,no,2.0,,33.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+5338,wap4,2018-10-20,no,no,no,0.0,,33.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+5338,wap5,2018-11-24,no,no,no,3.0,,33.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,2.0
+5339,base,2018-07-15,,,,0.0,gweru_urban,26.0,female,5 secondary,1.0,zanupf,no_never,3.0,2.0,0.0,3.0
+5339,wap1,2018-07-28,no,no,no,0.0,,26.0,,,1.0,,,1.0,1.0,0.0,1.0
+5339,wap2,2018-08-09,heard,heard,no,1.0,,26.0,,,1.0,,,0.0,1.0,1.0,1.0
+5339,wap3,2018-09-18,no,no,no,1.0,,26.0,,,1.0,zanupf,,1.0,0.0,1.0,3.0
+5339,wap4,2018-10-19,seen,no,no,2.0,,26.0,,,1.0,zanupf,,1.0,0.0,0.0,3.0
+5339,wap5,2018-11-25,no,no,no,2.0,,26.0,,,1.0,zanupf,,1.0,0.0,0.0,3.0
+5340,base,2018-07-15,,,,0.0,gweru_urban,37.0,female,5 secondary,1.0,none,no_never,2.0,1.0,2.0,
+5343,base,2018-07-16,,,,2.0,chivi_central,25.0,female,4 secondary_some,0.0,none,no_butwould,3.0,1.0,2.0,
+5344,base,2018-07-16,,,,2.0,chivi_central,21.0,male,4 secondary_some,0.0,mdc_alliance,no_butwould,3.0,1.0,1.0,3.0
+5345,base,2018-07-16,,,,0.0,chivi_central,49.0,female,2 primary_some,0.0,zanupf,no_never,3.0,0.0,0.0,
+5346,base,2018-07-16,,,,0.0,chivi_central,30.0,female,5 secondary,0.0,none,no_never,1.0,0.0,2.0,
+5349,base,2018-07-17,,,,0.0,chiwundura,28.0,male,5 secondary,0.0,zanupf,no_never,2.0,1.0,0.0,3.0
+5350,base,2018-07-17,,,,0.0,chiwundura,56.0,female,2 primary_some,0.0,none,no_never,2.0,3.0,,
+5351,base,2018-07-17,,,,0.0,chivi_central,28.0,female,5 secondary,0.0,zanupf,no_never,3.0,3.0,0.0,4.0
+5352,base,2018-07-17,,,,1.0,chivi_central,18.0,male,3 primary,0.0,mdc_alliance,no_butwould,1.0,0.0,2.0,2.0
+5355,base,2018-07-18,,,,0.0,chivi_central,71.0,male,0 none,0.0,zanupf,no_never,3.0,0.0,2.0,
+5356,base,2018-07-18,,,,0.0,chivi_central,54.0,female,3 primary,0.0,zanupf,no_never,3.0,3.0,0.0,3.0
+5357,base,2018-07-18,,,,0.0,masvingo_urban,49.0,male,9 postgrad,1.0,none,no_never,0.0,0.0,0.0,0.0
+5358,base,2018-07-18,,,,0.0,masvingo_urban,18.0,female,5 secondary,1.0,none,no_never,1.0,1.0,0.0,
+5401,base,2018-07-09,,,,0.0,mufakose,33.0,female,5 secondary,1.0,none,no_never,1.0,3.0,2.0,2.0
+5402,base,2018-07-09,,,,0.0,mufakose,58.0,male,4 secondary_some,1.0,none,no_never,2.0,0.0,2.0,3.0
+5402,wap2,2018-08-12,heard,no,no,1.0,,58.0,,,1.0,,,2.0,3.0,0.0,2.0
+5402,wap3,2018-09-18,no,no,no,2.0,,58.0,,,1.0,mdc_alliance,,2.0,2.0,1.0,1.0
+5402,wap5,2018-11-25,no,no,no,0.0,,58.0,,,1.0,mdc_alliance,,0.0,0.0,2.0,2.0
+5403,base,2018-07-09,,,,3.0,mufakose,34.0,male,5 secondary,1.0,rdz,no_butwould,1.0,2.0,0.0,3.0
+5403,wap3,2018-09-21,no,no,no,0.0,,34.0,,,1.0,mdc_alliance,,1.0,1.0,0.0,2.0
+5403,wap5,2018-11-25,no,no,no,0.0,,34.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,2.0
+5404,base,2018-07-09,,,,0.0,mufakose,20.0,male,4 secondary_some,1.0,none,no_never,0.0,0.0,1.0,2.0
+5404,wap1,2018-07-28,no,no,no,0.0,,20.0,,,1.0,,,1.0,0.0,0.0,2.0
+5404,wap3,2018-09-22,no,no,no,0.0,,20.0,,,1.0,,,1.0,0.0,0.0,1.0
+5404,wap4,2018-10-21,no,no,no,0.0,,20.0,,,1.0,,,1.0,1.0,0.0,2.0
+5407,base,2018-07-10,,,,0.0,zengeza_east,68.0,female,4 secondary_some,1.0,zanupf,no_never,0.0,0.0,0.0,1.0
+5407,wap1,2018-07-28,no,no,no,1.0,,68.0,,,1.0,,,2.0,0.0,0.0,3.0
+5407,wap2,2018-08-11,no,no,no,0.0,,68.0,,,1.0,,,0.0,0.0,0.0,1.0
+5407,wap3,2018-09-19,no,no,no,0.0,,68.0,,,1.0,zanupf,,2.0,0.0,0.0,1.0
+5407,wap4,2018-10-20,no,no,no,0.0,,68.0,,,1.0,zanupf,,1.0,0.0,0.0,1.0
+5407,wap5,2018-11-25,no,no,no,0.0,,68.0,,,1.0,,,2.0,2.0,0.0,2.0
+5408,base,2018-07-10,,,,0.0,zengeza_east,32.0,female,5 secondary,1.0,refuse,no_never,2.0,2.0,,1.0
+5408,wap1,2018-07-27,heard,heard,heard,2.0,,32.0,,,1.0,,,0.0,1.0,2.0,2.0
+5408,wap2,2018-08-11,no,no,no,1.0,,32.0,,,1.0,,,1.0,2.0,2.0,1.0
+5408,wap3,2018-09-18,heard,heard,no,3.0,,32.0,,,1.0,mdc_alliance,,0.0,3.0,2.0,2.0
+5408,wap4,2018-10-19,no,no,no,2.0,,32.0,,,1.0,mdc_alliance,,1.0,1.0,1.0,1.0
+5408,wap5,2018-11-25,no,no,no,2.0,,32.0,,,1.0,mdc_alliance,,2.0,3.0,1.0,2.0
+5409,base,2018-07-10,,,,0.0,zengeza_east,26.0,male,5 secondary,1.0,mdc_alliance,no_never,1.0,0.0,1.0,2.0
+5410,base,2018-07-10,,,,0.0,zengeza_east,59.0,male,3 primary,1.0,zanupf,no_never,2.0,3.0,1.0,1.0
+5513,base,2018-07-11,,,,0.0,shamva_south,44.0,female,2 primary_some,0.0,none,no_never,0.0,0.0,3.0,
+5514,base,2018-07-11,,,,0.0,shamva_south,27.0,male,2 primary_some,0.0,zanupf,no_never,3.0,3.0,2.0,4.0
+5514,wap3,2018-09-20,no,no,no,1.0,,27.0,,,0.0,zanupf,,0.0,0.0,0.0,3.0
+5514,wap4,2018-10-22,no,no,no,0.0,,27.0,,,0.0,mdc_alliance,,1.0,0.0,0.0,2.0
+5514,wap5,2018-11-27,no,no,no,2.0,,27.0,,,0.0,zanupf,,1.0,0.0,0.0,3.0
+5515,base,2018-07-11,,,,0.0,zengeza_east,40.0,male,5 secondary,1.0,mdc_alliance,no_never,1.0,0.0,0.0,2.0
+5515,wap1,2018-07-26,heard,heard,heard,1.0,,40.0,,,1.0,,,0.0,0.0,2.0,3.0
+5515,wap2,2018-08-09,seen,seen,seen,2.0,,40.0,,,1.0,,,2.0,3.0,3.0,3.0
+5515,wap3,2018-09-19,no,no,no,0.0,,40.0,,,1.0,mdc_alliance,,3.0,2.0,0.0,0.0
+5515,wap4,2018-10-18,heard,heard,heard,3.0,,40.0,,,1.0,-99,,1.0,2.0,0.0,3.0
+5515,wap5,2018-11-25,heard,heard,heard,3.0,,40.0,,,1.0,mdc_alliance,,1.0,1.0,1.0,3.0
+5516,base,2018-07-11,,,,3.0,zengeza_east,32.0,female,6 polytechnic,1.0,mdc_alliance,no_butwould,3.0,0.0,2.0,2.0
+5519,base,2018-07-12,,,,0.0,shamva_south,33.0,male,4 secondary_some,0.0,none,no_never,3.0,3.0,3.0,0.0
+5520,base,2018-07-12,,,,0.0,shamva_south,39.0,female,2 primary_some,0.0,zanupf,no_never,2.0,3.0,3.0,0.0
+5521,base,2018-07-12,,,,0.0,shamva_south,40.0,female,0 none,0.0,refuse,no_never,1.0,3.0,3.0,
+5525,base,2018-07-13,,,,0.0,bindura_south,34.0,female,5 secondary,1.0,none,no_never,3.0,1.0,2.0,1.0
+5526,base,2018-07-13,,,,1.0,bindura_south,33.0,female,5 secondary,1.0,mdc_alliance,no_never,3.0,2.0,1.0,
+5527,base,2018-07-13,,,,,bindura_south,,,,1.0,refuse,,,,,
+5528,base,2018-07-13,,,,0.0,bindura_south,36.0,female,5 secondary,1.0,none,no_never,3.0,1.0,3.0,0.0
+5529,base,2018-07-13,,,,3.0,bindura_south,40.0,female,5 secondary,1.0,mdc_alliance,yes_often,2.0,3.0,0.0,1.0
+5529,wap1,2018-07-28,heard,no,no,1.0,,40.0,,,1.0,,,1.0,2.0,1.0,2.0
+5529,wap2,2018-08-10,heard,no,no,0.0,,40.0,,,1.0,,,1.0,2.0,1.0,2.0
+5529,wap3,2018-09-18,heard,no,no,3.0,,40.0,,,1.0,mdc_alliance,,2.0,2.0,1.0,2.0
+5529,wap4,2018-10-18,seen,heard,no,1.0,,40.0,,,1.0,mdc_alliance,,2.0,2.0,2.0,2.0
+5529,wap5,2018-11-26,no,no,no,3.0,,40.0,,,1.0,mdc_alliance,,1.0,1.0,1.0,2.0
+5530,base,2018-07-14,,,,0.0,bindura_south,38.0,female,4 secondary_some,1.0,none,no_never,2.0,1.0,,
+5531,base,2018-07-14,,,,0.0,bindura_south,37.0,female,5 secondary,1.0,mdc_alliance,no_never,2.0,2.0,,1.0
+5533,base,2018-07-14,,,,0.0,bindura_south,18.0,male,5 secondary,1.0,none,no_never,1.0,3.0,,1.0
+5534,base,2018-07-14,,,,2.0,bindura_south,49.0,male,5 secondary,1.0,zanupf,no_never,3.0,1.0,0.0,2.0
+5534,wap1,2018-07-26,no,no,no,2.0,,49.0,,,1.0,,,2.0,1.0,0.0,2.0
+5534,wap2,2018-08-12,no,no,no,0.0,,49.0,,,1.0,,,1.0,0.0,1.0,1.0
+5534,wap3,2018-09-20,no,no,no,0.0,,49.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+5534,wap4,2018-10-18,seen,heard,heard,1.0,,49.0,,,1.0,mdc_alliance,,1.0,3.0,1.0,2.0
+5534,wap5,2018-11-25,heard,no,no,0.0,,49.0,,,1.0,,,1.0,0.0,0.0,2.0
+5537,base,2018-07-15,,,,1.0,bindura_south,33.0,male,4 secondary_some,1.0,zanupf,no_never,2.0,1.0,0.0,2.0
+5537,wap1,2018-07-26,no,no,no,2.0,,33.0,,,1.0,,,0.0,3.0,0.0,1.0
+5537,wap2,2018-08-10,no,no,no,1.0,,33.0,,,1.0,,,0.0,0.0,0.0,1.0
+5537,wap3,2018-09-18,no,no,no,1.0,,33.0,,,1.0,-99,,0.0,2.0,0.0,2.0
+5537,wap4,2018-10-20,no,no,no,0.0,,33.0,,,1.0,zanupf,,0.0,0.0,0.0,1.0
+5538,base,2018-07-15,,,,3.0,bindura_south,22.0,female,5 secondary,1.0,none,no_butwould,1.0,0.0,0.0,2.0
+5539,base,2018-07-15,,,,3.0,bindura_south,56.0,female,4 secondary_some,1.0,mdc_alliance,yes_often,3.0,3.0,2.0,3.0
+5539,wap1,2018-07-28,heard,heard,no,2.0,,56.0,,,1.0,,,0.0,0.0,1.0,2.0
+5539,wap2,2018-08-12,heard,heard,no,2.0,,56.0,,,1.0,,,0.0,0.0,3.0,2.0
+5539,wap3,2018-09-22,no,no,no,1.0,,56.0,,,1.0,,,0.0,0.0,0.0,0.0
+5539,wap4,2018-10-20,no,no,no,0.0,,56.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+5540,base,2018-07-15,,,,2.0,bindura_south,59.0,female,5 secondary,1.0,mdc_alliance,yes_often,3.0,3.0,1.0,1.0
+5542,base,2018-07-17,,,,0.0,murewa_west,58.0,female,3 primary,0.0,mdc_alliance,no_butwould,3.0,3.0,2.0,0.0
+5543,base,2018-07-16,,,,0.0,murewa_west,88.0,female,2 primary_some,0.0,none,no_never,0.0,0.0,,
+5544,base,2018-07-16,,,,0.0,murewa_west,62.0,female,3 primary,0.0,none,no_never,0.0,1.0,0.0,
+5545,base,2018-07-16,,,,0.0,murewa_west,20.0,male,5 secondary,0.0,zanupf,no_never,1.0,1.0,1.0,2.0
+5545,wap2,2018-08-12,no,no,no,0.0,,20.0,,,0.0,,,0.0,2.0,2.0,1.0
+5546,base,2018-07-16,,,,0.0,murewa_west,78.0,male,4 secondary_some,0.0,refuse,no_butwould,0.0,0.0,,1.0
+5549,base,2018-07-17,,,,0.0,murewa_west,54.0,female,4 secondary_some,0.0,none,no_butwould,3.0,3.0,1.0,
+5549,wap1,2018-07-28,no,no,no,0.0,,54.0,,,0.0,,,3.0,0.0,1.0,0.0
+5549,wap2,2018-08-12,no,no,no,0.0,,54.0,,,0.0,,,0.0,2.0,0.0,0.0
+5549,wap3,2018-09-19,no,no,no,2.0,,54.0,,,0.0,zanupf,,0.0,0.0,0.0,2.0
+5549,wap5,2018-11-27,no,no,no,0.0,,54.0,,,0.0,,,1.0,1.0,0.0,0.0
+5550,base,2018-07-17,,,,0.0,murewa_west,46.0,female,4 secondary_some,0.0,none,no_butwould,2.0,2.0,3.0,2.0
+5551,base,2018-07-17,,,,0.0,murewa_west,50.0,female,3 primary,0.0,none,no_never,1.0,3.0,2.0,3.0
+5555,base,2018-07-18,,,,0.0,glen_norah,31.0,male,5 secondary,1.0,none,no_never,0.0,0.0,0.0,2.0
+5555,wap1,2018-07-25,no,no,no,0.0,,31.0,,,1.0,,,0.0,0.0,,1.0
+5555,wap2,2018-08-11,no,no,no,0.0,,31.0,,,1.0,,,1.0,1.0,1.0,1.0
+5555,wap3,2018-09-22,no,no,no,0.0,,31.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+5555,wap4,2018-10-19,no,no,no,2.0,,31.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+5555,wap5,2018-11-27,no,no,no,2.0,,31.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+5556,base,2018-07-18,,,,0.0,glen_norah,30.0,male,5 secondary,1.0,none,no_never,3.0,2.0,0.0,2.0
+5557,base,2018-07-18,,,,2.0,glen_norah,50.0,female,5 secondary,1.0,mdc_alliance,no_butwould,3.0,1.0,2.0,3.0
+5557,wap1,2018-07-27,no,no,no,3.0,,50.0,,,1.0,,,0.0,1.0,0.0,1.0
+5557,wap2,2018-08-10,no,heard,no,2.0,,50.0,,,1.0,,,3.0,0.0,3.0,2.0
+5557,wap3,2018-09-19,no,no,no,2.0,,50.0,,,1.0,,,3.0,2.0,0.0,1.0
+5557,wap4,2018-10-22,no,no,no,3.0,,50.0,,,1.0,mdc_alliance,,1.0,1.0,0.0,3.0
+5557,wap5,2018-11-25,no,no,no,3.0,,50.0,,,1.0,mdc_alliance,,3.0,0.0,0.0,3.0
+5558,base,2018-07-18,,,,3.0,glen_norah,35.0,male,5 secondary,1.0,mdc_alliance,no_butwould,3.0,3.0,0.0,3.0
+5601,base,2018-07-09,,,,2.0,mufakose,40.0,female,5 secondary,1.0,none,no_never,2.0,2.0,0.0,3.0
+5602,base,2018-07-09,,,,2.0,mufakose,19.0,male,5 secondary,1.0,none,no_butwould,1.0,1.0,0.0,2.0
+5602,wap1,2018-07-26,no,no,no,3.0,,19.0,,,1.0,,,1.0,3.0,0.0,3.0
+5602,wap2,2018-08-12,no,no,no,1.0,,19.0,,,1.0,,,0.0,0.0,0.0,2.0
+5602,wap3,2018-09-21,no,no,no,2.0,,19.0,,,1.0,,,0.0,0.0,1.0,3.0
+5602,wap4,2018-10-19,no,no,no,1.0,,19.0,,,1.0,,,0.0,0.0,1.0,2.0
+5603,base,2018-07-09,,,,3.0,mufakose,27.0,male,5 secondary,1.0,zanupf,no_never,1.0,1.0,0.0,3.0
+5604,base,2018-07-09,,,,3.0,mufakose,31.0,female,5 secondary,1.0,none,no_never,1.0,1.0,0.0,2.0
+5607,base,2018-07-10,,,,2.0,norton,53.0,male,5 secondary,1.0,zanupf,no_never,1.0,1.0,0.0,3.0
+5608,base,2018-07-10,,,,3.0,norton,23.0,female,5 secondary,1.0,none,yes_once,1.0,1.0,0.0,3.0
+5608,wap2,2018-08-12,no,no,no,0.0,,23.0,,,1.0,,,0.0,0.0,0.0,0.0
+5608,wap3,2018-09-22,no,no,no,0.0,,23.0,,,1.0,zanupf,,2.0,0.0,0.0,0.0
+5608,wap4,2018-10-19,no,no,no,0.0,,23.0,,,1.0,,,0.0,0.0,0.0,1.0
+5608,wap5,2018-11-25,no,no,no,0.0,,23.0,,,1.0,zanupf,,0.0,2.0,0.0,3.0
+5609,base,2018-07-10,,,,3.0,norton,43.0,female,4 secondary_some,1.0,mdc_alliance,no_never,1.0,3.0,0.0,3.0
+5609,wap1,2018-07-27,no,no,no,2.0,,43.0,,,1.0,,,2.0,0.0,2.0,3.0
+5609,wap2,2018-08-11,no,no,no,1.0,,43.0,,,1.0,,,2.0,0.0,2.0,0.0
+5609,wap3,2018-09-19,no,no,no,1.0,,43.0,,,1.0,mdct_chamisa,,2.0,1.0,1.0,1.0
+5609,wap4,2018-10-22,no,no,no,3.0,,43.0,,,1.0,mdc_alliance,,2.0,2.0,0.0,3.0
+5609,wap5,2018-11-25,no,no,no,3.0,,43.0,,,1.0,mdc_alliance,,1.0,2.0,0.0,3.0
+5610,base,2018-07-10,,,,3.0,norton,28.0,male,6 polytechnic,1.0,none,no_butwould,2.0,0.0,0.0,2.0
+5613,base,2018-07-11,,,,3.0,zvimba_north,38.0,female,5 secondary,0.0,zanupf,no_never,3.0,2.0,0.0,3.0
+5614,base,2018-07-11,,,,3.0,zvimba_north,45.0,male,5 secondary,0.0,zanupf,no_butwould,3.0,3.0,0.0,2.0
+5615,base,2018-07-11,,,,2.0,zvimba_north,53.0,female,2 primary_some,0.0,none,no_never,1.0,2.0,0.0,2.0
+5616,base,2018-07-11,,,,3.0,zvimba_north,34.0,male,3 primary,0.0,zanupf,no_never,1.0,1.0,0.0,2.0
+5619,base,2018-07-12,,,,2.0,zvimba_north,29.0,male,4 secondary_some,0.0,zanupf,no_never,1.0,3.0,0.0,2.0
+5619,wap2,2018-08-12,no,no,no,0.0,,29.0,,,0.0,,,1.0,0.0,2.0,1.0
+5619,wap3,2018-09-18,no,no,no,2.0,,29.0,,,0.0,mdc_alliance,,3.0,0.0,0.0,2.0
+5619,wap4,2018-10-22,no,no,no,3.0,,29.0,,,0.0,zanupf,,1.0,1.0,0.0,3.0
+5620,base,2018-07-12,,,,3.0,zvimba_north,23.0,male,5 secondary,0.0,mdc_alliance,yes_often,1.0,1.0,0.0,2.0
+5625,base,2018-07-13,,,,1.0,chinhoyi,21.0,male,5 secondary,1.0,none,no_never,1.0,3.0,0.0,2.0
+5625,wap1,2018-07-28,no,no,no,2.0,,21.0,,,1.0,,,0.0,0.0,0.0,3.0
+5625,wap2,2018-08-11,no,no,no,2.0,,21.0,,,1.0,,,1.0,2.0,0.0,1.0
+5625,wap4,2018-10-20,no,no,no,0.0,,21.0,,,1.0,zanupf,,0.0,0.0,0.0,1.0
+5626,base,2018-07-13,,,,3.0,chinhoyi,18.0,male,3 primary,1.0,mdc_alliance,yes_once,3.0,1.0,0.0,2.0
+5626,wap2,2018-08-11,no,no,no,1.0,,18.0,,,1.0,,,0.0,0.0,0.0,1.0
+5627,base,2018-07-13,,,,2.0,chinhoyi,38.0,male,4 secondary_some,1.0,zanupf,no_butwould,3.0,1.0,0.0,2.0
+5628,base,2018-07-13,,,,2.0,chinhoyi,50.0,female,3 primary,1.0,zanupf,no_butwould,3.0,1.0,0.0,2.0
+5629,base,2018-07-13,,,,2.0,chinhoyi,48.0,male,4 secondary_some,1.0,none,no_butwould,3.0,3.0,0.0,3.0
+5630,base,2018-07-13,,,,1.0,chinhoyi,28.0,male,5 secondary,1.0,none,no_butwould,3.0,1.0,0.0,2.0
+5630,wap1,2018-07-27,no,no,no,1.0,,28.0,,,1.0,,,1.0,0.0,0.0,2.0
+5630,wap2,2018-08-11,no,no,no,1.0,,28.0,,,1.0,,,0.0,1.0,1.0,2.0
+5630,wap3,2018-09-20,no,no,no,3.0,,28.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,2.0
+5630,wap4,2018-10-19,seen,seen,no,3.0,,28.0,,,1.0,mdc_alliance,,2.0,1.0,1.0,3.0
+5630,wap5,2018-11-25,no,no,no,3.0,,28.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,3.0
+5631,base,2018-07-14,,,,2.0,chinhoyi,31.0,female,4 secondary_some,1.0,none,no_never,3.0,2.0,0.0,2.0
+5632,base,2018-07-14,,,,2.0,chinhoyi,23.0,female,6 polytechnic,1.0,none,no_never,1.0,1.0,0.0,2.0
+5633,base,2018-07-14,,,,2.0,chinhoyi,55.0,male,5 secondary,1.0,mdc_alliance,no_butwould,1.0,3.0,0.0,2.0
+5633,wap1,2018-07-28,no,no,no,1.0,,55.0,,,1.0,,,0.0,0.0,0.0,2.0
+5633,wap2,2018-08-11,seen,no,no,1.0,,55.0,,,1.0,,,1.0,1.0,1.0,2.0
+5633,wap3,2018-09-21,no,no,no,1.0,,55.0,,,1.0,mdc_alliance,,1.0,1.0,0.0,2.0
+5634,base,2018-07-14,,,,2.0,chinhoyi,24.0,male,5 secondary,1.0,none,yes_often,1.0,3.0,1.0,2.0
+5634,wap4,2018-10-21,no,no,no,1.0,,24.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+5637,base,2018-07-15,,,,2.0,hwange_central,19.0,female,5 secondary,1.0,mdc_alliance,no_butwould,1.0,1.0,0.0,3.0
+5637,wap2,2018-08-09,no,no,no,3.0,,19.0,,,1.0,,,1.0,3.0,2.0,3.0
+5637,wap3,2018-09-19,no,no,no,1.0,,19.0,,,1.0,mdc_alliance,,3.0,2.0,1.0,3.0
+5637,wap4,2018-10-21,no,no,no,3.0,,19.0,,,1.0,,,3.0,3.0,0.0,3.0
+5637,wap5,2018-11-24,no,no,no,3.0,,19.0,,,1.0,mdc_alliance,,1.0,2.0,2.0,3.0
+5638,base,2018-07-15,,,,2.0,hwange_central,37.0,female,4 secondary_some,1.0,zanupf,no_never,2.0,1.0,0.0,2.0
+5639,base,2018-07-15,,,,2.0,hwange_central,37.0,male,7 university_some,1.0,none,no_never,3.0,1.0,0.0,2.0
+5640,base,2018-07-15,,,,2.0,hwange_central,50.0,male,9 postgrad,1.0,mdc_alliance,yes_once,0.0,1.0,0.0,2.0
+5643,base,2018-07-16,,,,1.0,hwange_central,20.0,female,5 secondary,1.0,none,no_never,1.0,1.0,0.0,2.0
+5644,base,2018-07-16,,,,3.0,hwange_central,19.0,male,5 secondary,1.0,none,no_butwould,1.0,3.0,1.0,3.0
+5644,wap1,2018-07-26,heard,heard,heard,1.0,,19.0,,,1.0,,,0.0,3.0,3.0,1.0
+5644,wap2,2018-08-10,no,no,no,3.0,,19.0,,,1.0,,,3.0,0.0,2.0,1.0
+5644,wap3,2018-09-19,no,no,no,3.0,,19.0,,,1.0,,,2.0,3.0,2.0,3.0
+5644,wap4,2018-10-21,no,no,no,2.0,,19.0,,,1.0,mdc_alliance,,3.0,2.0,0.0,3.0
+5644,wap5,2018-11-26,no,no,no,3.0,,19.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,3.0
+5645,base,2018-07-16,,,,1.0,hwange_central,35.0,female,5 secondary,1.0,zanupf,no_never,1.0,1.0,0.0,2.0
+5645,wap2,2018-08-11,no,no,no,2.0,,35.0,,,1.0,,,0.0,3.0,2.0,3.0
+5645,wap3,2018-09-18,no,no,no,0.0,,35.0,,,1.0,mdc_alliance,,2.0,0.0,0.0,2.0
+5646,base,2018-07-16,,,,2.0,hwange_central,36.0,female,5 secondary,1.0,mdc_alliance,no_never,1.0,1.0,1.0,2.0
+5646,wap1,2018-07-29,no,no,no,3.0,,36.0,,,1.0,,,0.0,3.0,2.0,3.0
+5646,wap2,2018-08-10,no,no,no,3.0,,36.0,,,1.0,,,0.0,0.0,2.0,3.0
+5646,wap3,2018-09-19,no,no,no,2.0,,36.0,,,1.0,mdc_alliance,,3.0,3.0,0.0,3.0
+5646,wap4,2018-10-19,no,no,no,0.0,,36.0,,,1.0,,,3.0,2.0,0.0,3.0
+5646,wap5,2018-11-27,no,no,no,3.0,,36.0,,,1.0,mdc_alliance,,3.0,0.0,0.0,3.0
+5655,base,2018-07-18,,,,2.0,chinhoyi,38.0,male,6 polytechnic,1.0,mdc_alliance,no_butwould,1.0,1.0,0.0,2.0
+5656,base,2018-07-18,,,,1.0,chinhoyi,21.0,female,5 secondary,1.0,none,no_butwould,1.0,1.0,0.0,2.0
+5656,wap1,2018-07-26,no,no,no,0.0,,21.0,,,1.0,,,0.0,0.0,0.0,3.0
+5656,wap2,2018-08-10,heard,heard,heard,2.0,,21.0,,,1.0,,,0.0,0.0,3.0,1.0
+5656,wap4,2018-10-20,no,no,no,0.0,,21.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+5656,wap5,2018-11-25,no,no,no,0.0,,21.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+5657,base,2018-07-18,,,,2.0,norton,26.0,male,5 secondary,1.0,mdc_alliance,yes_once,1.0,2.0,1.0,1.0
+5658,base,2018-07-18,,,,1.0,norton,30.0,female,5 secondary,1.0,mdc_alliance,no_butwould,2.0,2.0,1.0,1.0
+5801,base,2018-07-09,,,,1.0,harare_east,38.0,male,5 secondary,1.0,mdc_alliance,no_never,3.0,1.0,1.0,2.0
+5802,base,2018-07-09,,,,1.0,harare_east,59.0,female,5 secondary,1.0,refuse,yes_once,2.0,0.0,0.0,1.0
+5803,base,2018-07-09,,,,0.0,harare_east,43.0,male,4 secondary_some,1.0,none,no_never,2.0,1.0,1.0,
+5804,base,2018-07-09,,,,0.0,harare_east,25.0,female,4 secondary_some,1.0,refuse,no_never,1.0,2.0,2.0,0.0
+5807,base,2018-07-10,,,,3.0,norton,26.0,male,6 polytechnic,1.0,mdc_alliance,yes_once,3.0,0.0,1.0,
+5808,base,2018-07-10,,,,0.0,norton,48.0,male,5 secondary,1.0,zanupf,no_never,2.0,1.0,1.0,1.0
+5809,base,2018-07-10,,,,0.0,norton,71.0,female,5 secondary,1.0,zanupf,no_never,2.0,0.0,0.0,0.0
+5810,base,2018-07-10,,,,1.0,norton,52.0,male,3 primary,1.0,none,no_never,2.0,2.0,0.0,1.0
+5813,base,2018-07-11,,,,2.0,gwanda_north,26.0,female,5 secondary,1.0,none,yes_once,2.0,1.0,3.0,2.0
+5814,base,2018-07-11,,,,0.0,gwanda_north,34.0,male,4 secondary_some,1.0,mdc_alliance,no_never,2.0,1.0,2.0,2.0
+5815,base,2018-07-11,,,,0.0,gwanda_north,24.0,female,4 secondary_some,1.0,none,no_never,0.0,0.0,1.0,
+5815,wap2,2018-08-11,no,no,no,2.0,,24.0,,,1.0,,,3.0,3.0,2.0,3.0
+5815,wap3,2018-09-21,no,no,no,1.0,,24.0,,,1.0,,,3.0,3.0,1.0,3.0
+5815,wap4,2018-10-20,no,no,no,1.0,,24.0,,,1.0,,,1.0,2.0,1.0,1.0
+5815,wap5,2018-11-28,no,no,no,3.0,,24.0,,,1.0,,,0.0,0.0,0.0,3.0
+5816,base,2018-07-11,,,,0.0,gwanda_north,50.0,female,5 secondary,1.0,zanupf,no_never,2.0,0.0,0.0,
+5819,base,2018-07-12,,,,0.0,gwanda_north,24.0,female,5 secondary,1.0,none,no_never,0.0,0.0,0.0,0.0
+5820,base,2018-07-12,,,,0.0,gwanda_north,36.0,male,5 secondary,1.0,none,no_never,3.0,0.0,1.0,1.0
+5821,base,2018-07-12,,,,0.0,umzingwane,37.0,female,0 none,0.0,none,no_never,3.0,3.0,2.0,0.0
+5822,base,2018-07-12,,,,0.0,umzingwane,61.0,male,5 secondary,0.0,zanupf,no_never,3.0,3.0,0.0,
+5825,base,2018-07-13,,,,0.0,pumula,65.0,male,6 polytechnic,1.0,mdc_alliance,no_never,3.0,3.0,1.0,
+5826,base,2018-07-13,,,,1.0,pumula,43.0,female,3 primary,1.0,mdc_alliance,no_never,3.0,3.0,0.0,3.0
+5827,base,2018-07-13,,,,1.0,pumula,25.0,male,3 primary,1.0,mdc_alliance,no_never,0.0,3.0,0.0,2.0
+5828,base,2018-07-13,,,,0.0,pumula,21.0,male,5 secondary,1.0,none,no_butwould,0.0,0.0,0.0,0.0
+5831,base,2018-07-14,,,,0.0,bulawayo_south,36.0,male,5 secondary,1.0,none,no_never,1.0,1.0,0.0,
+5832,base,2018-07-14,,,,0.0,bulawayo_south,80.0,female,6 polytechnic,1.0,mdc_alliance,no_never,2.0,3.0,0.0,
+5833,base,2018-07-14,,,,3.0,bulawayo_south,35.0,male,6 polytechnic,1.0,mdc_alliance,yes_once,1.0,0.0,0.0,2.0
+5834,base,2018-07-14,,,,0.0,bulawayo_south,40.0,female,5 secondary,1.0,none,no_never,1.0,0.0,1.0,1.0
+5837,base,2018-07-15,,,,0.0,pumula,69.0,female,5 secondary,1.0,none,no_never,2.0,3.0,0.0,0.0
+5838,base,2018-07-15,,,,0.0,pumula,38.0,female,4 secondary_some,1.0,mdc_alliance,no_never,1.0,1.0,1.0,1.0
+5839,base,2018-07-15,,,,0.0,pumula,48.0,male,3 primary,1.0,mdc_alliance,no_never,1.0,1.0,1.0,0.0
+5840,base,2018-07-15,,,,1.0,pumula,22.0,female,5 secondary,1.0,mdc_alliance,no_butwould,1.0,3.0,0.0,3.0
+5843,base,2018-07-16,,,,0.0,umzingwane,19.0,male,3 primary,0.0,zanupf,no_never,2.0,1.0,0.0,0.0
+5844,base,2018-07-16,,,,0.0,umzingwane,32.0,male,5 secondary,0.0,mdc_khupe,no_never,1.0,3.0,0.0,0.0
+5845,base,2018-07-16,,,,2.0,umzingwane,27.0,female,3 primary,0.0,none,no_never,1.0,3.0,3.0,2.0
+5846,base,2018-07-16,,,,0.0,umzingwane,23.0,female,4 secondary_some,0.0,none,no_butwould,3.0,3.0,0.0,0.0
+5849,base,2018-07-17,,,,0.0,bulawayo_south,21.0,female,5 secondary,1.0,none,no_never,1.0,1.0,1.0,1.0
+5850,base,2018-07-17,,,,1.0,bulawayo_south,28.0,female,6 polytechnic,1.0,mdc_alliance,no_never,0.0,1.0,1.0,2.0
+5851,base,2018-07-17,,,,1.0,bulawayo_south,31.0,male,5 secondary,1.0,none,no_butwould,2.0,0.0,1.0,2.0
+5852,base,2018-07-17,,,,0.0,bulawayo_south,76.0,male,5 secondary,1.0,zanupf,no_never,1.0,0.0,0.0,1.0
+5901,base,2018-07-09,,,,3.0,harare_east,48.0,female,5 secondary,1.0,none,yes_once,0.0,3.0,0.0,1.0
+5901,wap1,2018-07-27,no,no,no,2.0,,48.0,,,1.0,,,0.0,1.0,0.0,2.0
+5901,wap2,2018-08-09,no,no,no,3.0,,48.0,,,1.0,,,2.0,0.0,0.0,2.0
+5901,wap3,2018-09-20,no,no,no,2.0,,48.0,,,1.0,,,2.0,1.0,0.0,3.0
+5901,wap4,2018-10-22,no,no,no,2.0,,48.0,,,1.0,zanupf,,1.0,1.0,0.0,1.0
+5901,wap5,2018-11-27,no,no,no,0.0,,48.0,,,1.0,,,2.0,0.0,0.0,2.0
+5902,base,2018-07-09,,,,3.0,harare_east,39.0,female,5 secondary,1.0,zanupf,no_butwould,3.0,0.0,0.0,2.0
+5903,base,2018-07-09,,,,0.0,harare_east,48.0,male,5 secondary,1.0,none,no_never,0.0,0.0,2.0,3.0
+5904,base,2018-07-09,,,,2.0,harare_east,52.0,female,8 university,1.0,mdc_alliance,yes_once,2.0,1.0,0.0,2.0
+5907,base,2018-07-10,,,,1.0,norton,61.0,female,4 secondary_some,1.0,refuse,no_never,2.0,0.0,2.0,3.0
+5908,base,2018-07-10,,,,1.0,norton,32.0,male,2 primary_some,1.0,zanupf,no_butwould,1.0,2.0,2.0,3.0
+5908,wap1,2018-07-28,heard,heard,no,2.0,,32.0,,,1.0,,,0.0,1.0,0.0,2.0
+5908,wap2,2018-08-11,no,no,no,2.0,,32.0,,,1.0,,,1.0,1.0,0.0,2.0
+5908,wap3,2018-09-18,no,no,no,0.0,,32.0,,,1.0,,,1.0,1.0,0.0,0.0
+5908,wap5,2018-11-25,no,no,no,0.0,,32.0,,,1.0,zanupf,,2.0,1.0,0.0,1.0
+5909,base,2018-07-10,,,,0.0,norton,39.0,female,4 secondary_some,1.0,refuse,no_never,2.0,1.0,,
+5910,base,2018-07-10,,,,1.0,norton,30.0,female,5 secondary,1.0,mdc_alliance,no_butwould,3.0,2.0,3.0,1.0
+5910,wap1,2018-07-25,no,no,no,0.0,,30.0,,,1.0,,,0.0,0.0,3.0,2.0
+5910,wap3,2018-09-20,no,no,no,0.0,,30.0,,,1.0,,,0.0,0.0,0.0,0.0
+5910,wap4,2018-10-18,no,no,no,3.0,,30.0,,,1.0,,,1.0,1.0,0.0,0.0
+5913,base,2018-07-11,,,,2.0,gwanda_north,34.0,male,5 secondary,1.0,none,no_never,0.0,0.0,0.0,3.0
+5914,base,2018-07-11,,,,0.0,gwanda_north,35.0,female,4 secondary_some,1.0,none,no_never,1.0,0.0,0.0,2.0
+5914,wap1,2018-07-27,no,no,no,0.0,,35.0,,,1.0,,,3.0,1.0,1.0,3.0
+5914,wap3,2018-09-19,no,no,no,0.0,,35.0,,,1.0,mdc_alliance,,3.0,3.0,0.0,1.0
+5914,wap4,2018-10-21,no,no,no,2.0,,35.0,,,1.0,mdc_alliance,,3.0,0.0,0.0,3.0
+5914,wap5,2018-11-25,no,no,no,3.0,,35.0,,,1.0,mdc_alliance,,2.0,2.0,0.0,3.0
+5915,base,2018-07-11,,,,0.0,gwanda_north,24.0,female,5 secondary,1.0,zanupf,no_butwould,2.0,2.0,2.0,2.0
+5915,wap1,2018-07-28,no,no,no,2.0,,24.0,,,1.0,,,3.0,3.0,0.0,3.0
+5915,wap2,2018-08-12,no,no,no,3.0,,24.0,,,1.0,,,3.0,2.0,2.0,3.0
+5915,wap3,2018-09-21,no,no,no,2.0,,24.0,,,1.0,,,3.0,2.0,2.0,3.0
+5916,base,2018-07-11,,,,0.0,gwanda_north,40.0,male,5 secondary,1.0,zanupf,no_butwould,0.0,0.0,0.0,2.0
+5919,base,2018-07-12,,,,1.0,gwanda_north,21.0,female,5 secondary,1.0,none,no_butwould,3.0,0.0,3.0,3.0
+5920,base,2018-07-12,,,,3.0,gwanda_north,33.0,male,4 secondary_some,1.0,none,no_butwould,3.0,0.0,3.0,3.0
+5921,base,2018-07-12,,,,2.0,umzingwane,19.0,male,4 secondary_some,0.0,zanupf,no_never,2.0,0.0,0.0,3.0
+5922,base,2018-07-12,,,,3.0,umzingwane,22.0,female,5 secondary,0.0,none,no_butwould,1.0,1.0,2.0,3.0
+5923,base,2018-07-13,,,,3.0,pumula,30.0,female,6 polytechnic,1.0,none,no_butwould,2.0,0.0,2.0,1.0
+5923,wap1,2018-07-27,no,no,no,0.0,,30.0,,,1.0,,,1.0,1.0,0.0,1.0
+5923,wap2,2018-08-10,heard,no,no,1.0,,30.0,,,1.0,,,0.0,2.0,1.0,2.0
+5923,wap3,2018-09-18,no,no,no,0.0,,30.0,,,1.0,,,0.0,0.0,1.0,2.0
+5923,wap4,2018-10-18,no,no,no,0.0,,30.0,,,1.0,mdc_alliance,,1.0,1.0,0.0,2.0
+5923,wap5,2018-11-24,no,no,no,0.0,,30.0,,,1.0,mdc_alliance,,1.0,2.0,1.0,2.0
+5924,base,2018-07-13,,,,0.0,pumula,24.0,male,5 secondary,1.0,refuse,no_never,3.0,0.0,0.0,2.0
+5925,base,2018-07-13,,,,3.0,pumula,38.0,male,3 primary,1.0,mdc_alliance,no_butwould,0.0,0.0,1.0,4.0
+5925,wap1,2018-07-25,no,no,no,3.0,,38.0,,,1.0,,,3.0,2.0,0.0,3.0
+5925,wap2,2018-08-12,no,no,no,3.0,,38.0,,,1.0,,,3.0,2.0,2.0,4.0
+5925,wap3,2018-09-18,no,no,no,3.0,,38.0,,,1.0,,,1.0,1.0,2.0,3.0
+5925,wap4,2018-10-20,no,no,no,3.0,,38.0,,,1.0,,,3.0,3.0,1.0,3.0
+5925,wap5,2018-11-26,no,no,no,3.0,,38.0,,,1.0,,,0.0,0.0,0.0,3.0
+5926,base,2018-07-13,,,,0.0,pumula,29.0,female,5 secondary,1.0,zanupf,no_never,1.0,0.0,0.0,2.0
+5926,wap1,2018-07-26,no,no,no,1.0,,29.0,,,1.0,,,3.0,1.0,0.0,3.0
+5926,wap2,2018-08-10,no,no,no,1.0,,29.0,,,1.0,,,3.0,3.0,2.0,1.0
+5926,wap3,2018-09-20,no,no,no,0.0,,29.0,,,1.0,,,3.0,3.0,1.0,3.0
+5926,wap4,2018-10-19,no,no,no,2.0,,29.0,,,1.0,zanupf,,3.0,2.0,0.0,3.0
+5926,wap5,2018-11-26,no,no,no,3.0,,29.0,,,1.0,zanupf,,2.0,0.0,0.0,3.0
+5931,base,2018-07-14,,,,2.0,bulawayo_south,36.0,male,6 polytechnic,1.0,none,no_never,0.0,1.0,0.0,1.0
+5931,wap1,2018-07-27,no,no,no,0.0,,36.0,,,1.0,,,3.0,3.0,0.0,3.0
+5931,wap2,2018-08-10,seen,no,seen,0.0,,36.0,,,1.0,,,1.0,3.0,2.0,2.0
+5931,wap3,2018-09-18,no,no,no,2.0,,36.0,,,1.0,,,0.0,0.0,2.0,1.0
+5931,wap4,2018-10-19,no,no,no,3.0,,36.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,3.0
+5931,wap5,2018-11-26,no,no,no,3.0,,36.0,,,1.0,,,1.0,0.0,0.0,3.0
+5932,base,2018-07-14,,,,2.0,bulawayo_south,44.0,male,4 secondary_some,1.0,none,no_never,1.0,0.0,3.0,3.0
+5933,base,2018-07-14,,,,0.0,bulawayo_south,29.0,male,5 secondary,1.0,mdc_alliance,no_never,3.0,2.0,2.0,3.0
+5934,base,2018-07-14,,,,3.0,bulawayo_south,19.0,female,5 secondary,1.0,none,no_never,3.0,1.0,0.0,4.0
+5934,wap1,2018-07-28,no,no,no,1.0,,19.0,,,1.0,,,3.0,2.0,1.0,3.0
+5934,wap3,2018-09-20,no,no,no,2.0,,19.0,,,1.0,,,3.0,3.0,1.0,3.0
+5934,wap4,2018-10-20,no,no,no,0.0,,19.0,,,1.0,,,3.0,3.0,1.0,3.0
+5934,wap5,2018-11-26,no,no,no,0.0,,19.0,,,1.0,,,1.0,0.0,0.0,3.0
+5937,base,2018-07-15,,,,2.0,pumula,19.0,male,4 secondary_some,1.0,zanupf,no_butwould,2.0,0.0,0.0,2.0
+5937,wap1,2018-07-27,no,no,no,2.0,,19.0,,,1.0,,,3.0,3.0,1.0,3.0
+5937,wap2,2018-08-11,no,no,no,2.0,,19.0,,,1.0,,,0.0,0.0,,
+5937,wap3,2018-09-19,no,no,no,2.0,,19.0,,,1.0,zanupf,,3.0,3.0,1.0,2.0
+5937,wap4,2018-10-18,no,no,seen,3.0,,19.0,,,1.0,-99,,3.0,3.0,0.0,3.0
+5937,wap5,2018-11-24,no,no,no,2.0,,19.0,,,1.0,zanupf,,3.0,1.0,2.0,3.0
+5938,base,2018-07-15,,,,0.0,pumula,35.0,female,7 university_some,1.0,none,no_never,3.0,1.0,0.0,3.0
+5938,wap1,2018-07-28,no,no,no,0.0,,35.0,,,1.0,,,0.0,2.0,0.0,1.0
+5938,wap2,2018-08-12,no,no,no,0.0,,35.0,,,1.0,,,0.0,0.0,1.0,0.0
+5938,wap3,2018-09-19,no,no,no,1.0,,35.0,,,1.0,,,0.0,0.0,0.0,1.0
+5938,wap4,2018-10-22,no,no,no,0.0,,35.0,,,1.0,,,1.0,1.0,0.0,1.0
+5939,base,2018-07-15,,,,0.0,pumula,19.0,female,5 secondary,1.0,none,no_never,0.0,0.0,0.0,0.0
+5940,base,2018-07-15,,,,1.0,pumula,37.0,male,5 secondary,1.0,none,no_never,1.0,2.0,0.0,3.0
+5943,base,2018-07-16,,,,3.0,umzingwane,45.0,male,4 secondary_some,0.0,zapu,no_butwould,0.0,0.0,3.0,1.0
+5944,base,2018-07-16,,,,0.0,umzingwane,65.0,female,4 secondary_some,0.0,refuse,no_never,0.0,0.0,1.0,2.0
+5945,base,2018-07-16,,,,3.0,umzingwane,24.0,female,5 secondary,0.0,refuse,no_butwould,3.0,0.0,0.0,3.0
+5946,base,2018-07-16,,,,0.0,umzingwane,56.0,male,2 primary_some,0.0,refuse,no_never,0.0,0.0,0.0,3.0
+5949,base,2018-07-17,,,,0.0,bulawayo_south,20.0,male,5 secondary,1.0,none,no_never,3.0,1.0,3.0,1.0
+5949,wap1,2018-07-26,no,no,no,2.0,,20.0,,,1.0,,,1.0,0.0,1.0,2.0
+5949,wap2,2018-08-11,heard,heard,heard,2.0,,20.0,,,1.0,,,0.0,2.0,2.0,2.0
+5949,wap3,2018-09-21,no,no,no,1.0,,20.0,,,1.0,,,2.0,0.0,0.0,3.0
+5949,wap4,2018-10-19,no,no,no,2.0,,20.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,3.0
+5949,wap5,2018-11-25,no,no,no,0.0,,20.0,,,1.0,,,0.0,2.0,0.0,0.0
+5950,base,2018-07-17,,,,0.0,bulawayo_south,60.0,female,5 secondary,1.0,none,no_never,1.0,0.0,1.0,2.0
+5951,base,2018-07-17,,,,3.0,bulawayo_south,20.0,female,5 secondary,1.0,zanupf,no_butwould,0.0,3.0,2.0,2.0
+5951,wap1,2018-07-28,heard,no,no,2.0,,20.0,,,1.0,,,1.0,0.0,1.0,2.0
+5951,wap2,2018-08-10,no,no,no,2.0,,20.0,,,1.0,,,2.0,3.0,1.0,1.0
+5951,wap3,2018-09-21,no,no,no,0.0,,20.0,,,1.0,,,0.0,0.0,0.0,2.0
+5951,wap4,2018-10-22,no,no,no,0.0,,20.0,,,1.0,,,1.0,1.0,0.0,3.0
+5951,wap5,2018-11-25,seen,no,no,0.0,,20.0,,,1.0,,,2.0,0.0,0.0,2.0
+5952,base,2018-07-17,,,,0.0,bulawayo_south,59.0,female,6 polytechnic,1.0,zanupf,no_never,2.0,1.0,2.0,2.0
+6301,base,2018-07-09,,,,2.0,glen_norah,40.0,male,4 secondary_some,1.0,none,yes_often,3.0,2.0,0.0,2.0
+6301,wap1,2018-07-27,no,no,no,1.0,,40.0,,,1.0,,,1.0,0.0,0.0,3.0
+6301,wap2,2018-08-10,no,no,no,3.0,,40.0,,,1.0,,,1.0,3.0,1.0,1.0
+6301,wap3,2018-09-19,no,heard,heard,0.0,,40.0,,,1.0,,,0.0,0.0,2.0,3.0
+6302,base,2018-07-09,,,,1.0,glen_norah,34.0,female,4 secondary_some,1.0,mdc_alliance,no_never,0.0,0.0,1.0,3.0
+6302,wap1,2018-07-26,no,no,no,0.0,,34.0,,,1.0,,,0.0,1.0,0.0,3.0
+6303,base,2018-07-09,,,,3.0,glen_norah,21.0,male,6 polytechnic,1.0,none,no_butwould,0.0,0.0,2.0,3.0
+6304,base,2018-07-09,,,,0.0,glen_norah,48.0,male,6 polytechnic,1.0,mdc_alliance,no_butwould,3.0,0.0,0.0,2.0
+6307,base,2018-07-10,,,,0.0,gweru_urban,31.0,male,4 secondary_some,1.0,none,no_never,3.0,0.0,2.0,3.0
+6307,wap5,2018-11-27,no,no,no,0.0,,31.0,,,1.0,,,1.0,1.0,0.0,2.0
+6308,base,2018-07-10,,,,0.0,gweru_urban,27.0,female,4 secondary_some,1.0,none,no_never,1.0,2.0,3.0,2.0
+6308,wap1,2018-07-27,no,no,no,2.0,,27.0,,,1.0,,,2.0,0.0,0.0,1.0
+6308,wap2,2018-08-10,no,no,no,1.0,,27.0,,,1.0,,,0.0,2.0,2.0,2.0
+6308,wap3,2018-09-20,no,no,no,1.0,,27.0,,,1.0,zanupf,,1.0,1.0,0.0,1.0
+6308,wap4,2018-10-22,no,no,no,0.0,,27.0,,,1.0,,,2.0,1.0,0.0,2.0
+6308,wap5,2018-11-27,no,no,no,0.0,,27.0,,,1.0,,,2.0,2.0,0.0,2.0
+6309,base,2018-07-10,,,,1.0,mkoba,47.0,male,4 secondary_some,0.0,zanupf,no_never,2.0,1.0,3.0,2.0
+6309,wap1,2018-07-28,no,no,no,0.0,,47.0,,,0.0,,,0.0,0.0,0.0,3.0
+6309,wap2,2018-08-11,no,no,no,0.0,,47.0,,,0.0,,,0.0,0.0,0.0,0.0
+6309,wap3,2018-09-20,no,no,no,0.0,,47.0,,,0.0,mdc_alliance,,0.0,0.0,0.0,2.0
+6309,wap4,2018-10-19,no,no,no,0.0,,47.0,,,0.0,zanupf,,0.0,0.0,0.0,0.0
+6309,wap5,2018-11-26,no,no,no,0.0,,47.0,,,0.0,zanupf,,0.0,0.0,0.0,0.0
+6310,base,2018-07-10,,,,0.0,mkoba,55.0,female,3 primary,0.0,zanupf,no_butwould,3.0,2.0,0.0,1.0
+6313,base,2018-07-11,,,,0.0,chiwundura,50.0,female,4 secondary_some,0.0,none,no_never,1.0,0.0,1.0,2.0
+6314,base,2018-07-11,,,,0.0,chiwundura,28.0,female,3 primary,0.0,none,no_never,3.0,1.0,2.0,2.0
+6315,base,2018-07-11,,,,0.0,chiwundura,63.0,female,2 primary_some,0.0,zanupf,no_never,2.0,3.0,0.0,1.0
+6316,base,2018-07-11,,,,0.0,chiwundura,38.0,female,4 secondary_some,0.0,zanupf,no_never,3.0,3.0,3.0,1.0
+6319,base,2018-07-12,,,,0.0,chiwundura,18.0,female,4 secondary_some,0.0,none,no_never,1.0,3.0,3.0,1.0
+6320,base,2018-07-12,,,,1.0,chiwundura,20.0,male,4 secondary_some,0.0,mdc_alliance,no_butwould,1.0,0.0,0.0,1.0
+6321,base,2018-07-12,,,,0.0,mkoba,19.0,male,4 secondary_some,0.0,none,no_never,1.0,1.0,1.0,2.0
+6321,wap1,2018-07-27,no,no,no,0.0,,19.0,,,0.0,,,0.0,0.0,3.0,2.0
+6321,wap3,2018-09-21,no,no,no,0.0,,19.0,,,0.0,,,3.0,3.0,0.0,3.0
+6321,wap4,2018-10-22,no,no,no,0.0,,19.0,,,0.0,mdc_alliance,,0.0,0.0,0.0,3.0
+6322,base,2018-07-12,,,,2.0,mkoba,62.0,male,4 secondary_some,0.0,zanupf,no_never,1.0,0.0,0.0,1.0
+6322,wap1,2018-07-27,no,no,seen,3.0,,62.0,,,0.0,,,0.0,0.0,0.0,3.0
+6322,wap2,2018-08-10,no,no,no,1.0,,62.0,,,0.0,,,0.0,0.0,0.0,0.0
+6322,wap3,2018-09-20,no,no,no,0.0,,62.0,,,0.0,zanupf,,0.0,0.0,0.0,0.0
+6322,wap4,2018-10-22,no,no,no,0.0,,62.0,,,0.0,-99,,2.0,1.0,0.0,2.0
+6325,base,2018-07-13,,,,0.0,mkoba,45.0,male,4 secondary_some,0.0,mdc_alliance,no_butwould,1.0,0.0,1.0,1.0
+6325,wap1,2018-07-26,no,no,no,1.0,,45.0,,,0.0,,,0.0,0.0,0.0,1.0
+6325,wap2,2018-08-10,heard,heard,heard,0.0,,45.0,,,0.0,,,1.0,0.0,3.0,2.0
+6325,wap3,2018-09-19,no,no,no,0.0,,45.0,,,0.0,,,0.0,0.0,0.0,2.0
+6325,wap4,2018-10-19,no,no,no,2.0,,45.0,,,0.0,,,0.0,0.0,0.0,2.0
+6325,wap5,2018-11-26,no,no,no,0.0,,45.0,,,0.0,,,2.0,2.0,0.0,2.0
+6326,base,2018-07-13,,,,0.0,mkoba,62.0,male,3 primary,0.0,none,no_never,2.0,0.0,2.0,0.0
+6327,base,2018-07-13,,,,0.0,mkoba,28.0,female,4 secondary_some,0.0,none,no_never,1.0,0.0,3.0,1.0
+6327,wap1,2018-07-26,no,no,no,3.0,,28.0,,,0.0,,,1.0,2.0,0.0,2.0
+6327,wap2,2018-08-10,no,no,no,0.0,,28.0,,,0.0,,,0.0,0.0,2.0,0.0
+6327,wap3,2018-09-22,no,no,no,0.0,,28.0,,,0.0,,,0.0,0.0,0.0,2.0
+6327,wap4,2018-10-19,no,no,no,0.0,,28.0,,,0.0,,,1.0,0.0,0.0,2.0
+6327,wap5,2018-11-26,no,no,no,0.0,,28.0,,,0.0,,,1.0,1.0,0.0,2.0
+6328,base,2018-07-13,,,,0.0,mkoba,33.0,female,3 primary,0.0,none,no_never,3.0,0.0,0.0,0.0
+6331,base,2018-07-14,,,,0.0,gweru_urban,42.0,female,4 secondary_some,1.0,zanupf,no_never,0.0,0.0,1.0,1.0
+6332,base,2018-07-14,,,,2.0,gweru_urban,34.0,male,4 secondary_some,1.0,none,no_never,1.0,0.0,1.0,1.0
+6334,base,2018-07-14,,,,1.0,gweru_urban,65.0,female,2 primary_some,1.0,zanupf,no_never,2.0,2.0,0.0,2.0
+6337,base,2018-07-15,,,,1.0,gweru_urban,49.0,male,5 secondary,1.0,none,no_butwould,3.0,0.0,2.0,1.0
+6338,base,2018-07-15,,,,1.0,gweru_urban,25.0,female,7 university_some,1.0,none,no_butwould,3.0,3.0,1.0,2.0
+6339,base,2018-07-15,,,,1.0,gweru_urban,72.0,female,2 primary_some,1.0,zanupf,no_never,0.0,0.0,0.0,1.0
+6340,base,2018-07-15,,,,2.0,gweru_urban,58.0,female,2 primary_some,1.0,zanupf,no_never,1.0,0.0,0.0,1.0
+6343,base,2018-07-16,,,,1.0,chivi_central,40.0,female,2 primary_some,0.0,zanupf,no_never,3.0,3.0,0.0,1.0
+6344,base,2018-07-16,,,,0.0,chivi_central,74.0,female,1 informal,0.0,zanupf,no_never,0.0,1.0,0.0,1.0
+6345,base,2018-07-16,,,,1.0,chivi_central,33.0,female,4 secondary_some,0.0,zanupf,no_never,1.0,0.0,0.0,1.0
+6346,base,2018-07-16,,,,2.0,chivi_central,69.0,male,4 secondary_some,0.0,none,no_never,3.0,0.0,0.0,1.0
+6349,base,2018-07-17,,,,1.0,chiwundura,70.0,female,0 none,0.0,zanupf,no_never,0.0,1.0,0.0,1.0
+6350,base,2018-07-17,,,,1.0,chiwundura,45.0,female,3 primary,0.0,zanupf,no_never,3.0,3.0,0.0,2.0
+6351,base,2018-07-17,,,,2.0,chivi_central,38.0,male,4 secondary_some,0.0,none,no_butwould,3.0,0.0,1.0,2.0
+6352,base,2018-07-17,,,,2.0,chivi_central,21.0,female,4 secondary_some,0.0,none,no_never,3.0,3.0,0.0,1.0
+6355,base,2018-07-18,,,,1.0,chivi_central,50.0,female,3 primary,0.0,zanupf,no_never,1.0,0.0,0.0,1.0
+6356,base,2018-07-18,,,,2.0,chivi_central,27.0,male,5 secondary,0.0,none,no_butwould,3.0,0.0,1.0,1.0
+6357,base,2018-07-18,,,,1.0,masvingo_urban,65.0,female,6 polytechnic,1.0,zanupf,no_never,0.0,1.0,0.0,1.0
+6358,base,2018-07-18,,,,3.0,masvingo_urban,21.0,male,7 university_some,1.0,none,no_butwould,3.0,0.0,1.0,2.0
+6401,base,2018-07-09,,,,0.0,harare_east,78.0,female,0 none,1.0,zanupf,no_never,3.0,3.0,3.0,2.0
+6402,base,2018-07-09,,,,2.0,harare_east,36.0,female,5 secondary,1.0,mdc_alliance,no_butwould,3.0,3.0,0.0,1.0
+6403,base,2018-07-09,,,,3.0,harare_east,32.0,male,8 university,1.0,zanupf,yes_often,1.0,0.0,1.0,4.0
+6404,base,2018-07-09,,,,0.0,harare_east,18.0,female,5 secondary,1.0,none,no_never,0.0,0.0,0.0,0.0
+6404,wap1,2018-07-27,no,no,no,2.0,,18.0,,,1.0,,,0.0,0.0,0.0,2.0
+6404,wap2,2018-08-10,no,no,no,0.0,,18.0,,,1.0,,,0.0,1.0,1.0,3.0
+6404,wap3,2018-09-19,no,no,no,0.0,,18.0,,,1.0,,,0.0,1.0,,2.0
+6404,wap4,2018-10-19,no,no,no,0.0,,18.0,,,1.0,,,1.0,0.0,0.0,2.0
+6407,base,2018-07-10,,,,3.0,norton,35.0,female,4 secondary_some,1.0,mdc_alliance,yes_often,0.0,3.0,2.0,1.0
+6407,wap1,2018-07-27,seen,no,no,3.0,,35.0,,,1.0,,,0.0,0.0,0.0,3.0
+6407,wap2,2018-08-12,seen,seen,no,2.0,,35.0,,,1.0,,,0.0,0.0,3.0,2.0
+6407,wap3,2018-09-18,heard,no,no,2.0,,35.0,,,1.0,mdc_alliance,,0.0,2.0,1.0,2.0
+6407,wap4,2018-10-20,no,no,no,0.0,,35.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+6407,wap5,2018-11-25,no,no,no,3.0,,35.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,3.0
+6408,base,2018-07-10,,,,0.0,norton,18.0,male,5 secondary,1.0,none,no_never,1.0,1.0,2.0,2.0
+6408,wap3,2018-09-21,no,no,no,0.0,,18.0,,,1.0,,,0.0,2.0,0.0,1.0
+6408,wap5,2018-11-24,seen,heard,heard,2.0,,18.0,,,1.0,,,1.0,0.0,0.0,0.0
+6409,base,2018-07-10,,,,0.0,norton,34.0,female,4 secondary_some,1.0,zanupf,no_butwould,0.0,1.0,0.0,2.0
+6410,base,2018-07-10,,,,0.0,norton,48.0,male,5 secondary,1.0,zanupf,no_never,0.0,0.0,0.0,1.0
+6410,wap2,2018-08-12,no,no,no,1.0,,48.0,,,1.0,,,0.0,0.0,0.0,2.0
+6410,wap3,2018-09-22,no,no,no,0.0,,48.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+6410,wap4,2018-10-21,no,no,no,0.0,,48.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+6410,wap5,2018-11-25,no,no,no,0.0,,48.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+6413,base,2018-07-11,,,,0.0,gwanda_north,48.0,male,5 secondary,1.0,refuse,no_never,3.0,3.0,2.0,1.0
+6413,wap1,2018-07-26,no,no,no,3.0,,48.0,,,1.0,,,1.0,3.0,1.0,3.0
+6413,wap2,2018-08-11,no,no,no,1.0,,48.0,,,1.0,,,1.0,0.0,2.0,1.0
+6413,wap3,2018-09-20,no,no,no,3.0,,48.0,,,1.0,mdc_alliance,,3.0,2.0,1.0,3.0
+6413,wap4,2018-10-21,no,no,no,3.0,,48.0,,,1.0,mdc_alliance,,3.0,3.0,0.0,3.0
+6413,wap5,2018-11-28,no,no,no,2.0,,48.0,,,1.0,mdc_alliance,,0.0,0.0,2.0,3.0
+6414,base,2018-07-11,,,,0.0,gwanda_north,30.0,female,5 secondary,1.0,none,no_butwould,2.0,0.0,1.0,2.0
+6414,wap1,2018-07-25,no,no,no,2.0,,30.0,,,1.0,,,0.0,1.0,,1.0
+6414,wap2,2018-08-09,heard,heard,seen,1.0,,30.0,,,1.0,,,2.0,3.0,2.0,1.0
+6414,wap3,2018-09-20,no,no,no,0.0,,30.0,,,1.0,,,2.0,2.0,0.0,0.0
+6414,wap4,2018-10-19,no,no,no,,,30.0,,,1.0,-99,,1.0,1.0,1.0,3.0
+6414,wap5,2018-11-25,no,no,no,1.0,,30.0,,,1.0,mdc_alliance,,1.0,2.0,0.0,1.0
+6415,base,2018-07-11,,,,0.0,gwanda_north,32.0,female,4 secondary_some,1.0,none,no_never,2.0,3.0,0.0,1.0
+6416,base,2018-07-11,,,,1.0,gwanda_north,35.0,female,0 none,1.0,none,yes_once,3.0,3.0,0.0,1.0
+6419,base,2018-07-12,,,,0.0,gwanda_north,24.0,female,5 secondary,1.0,none,no_never,3.0,0.0,2.0,
+6420,base,2018-07-12,,,,1.0,gwanda_north,23.0,male,5 secondary,1.0,none,yes_often,0.0,3.0,3.0,
+6421,base,2018-07-12,,,,0.0,umzingwane,82.0,male,0 none,0.0,none,no_butwould,3.0,3.0,3.0,0.0
+6421,wap1,2018-07-29,no,no,no,0.0,,82.0,,,0.0,,,3.0,3.0,1.0,2.0
+6421,wap2,2018-08-12,no,no,no,0.0,,82.0,,,0.0,,,3.0,2.0,2.0,
+6422,base,2018-07-12,,,,1.0,umzingwane,34.0,male,4 secondary_some,0.0,zapu,no_never,2.0,0.0,2.0,1.0
+6425,base,2018-07-13,,,,0.0,pumula,22.0,male,5 secondary,1.0,none,no_never,2.0,,2.0,3.0
+6426,base,2018-07-13,,,,0.0,pumula,20.0,female,6 polytechnic,1.0,mdc_alliance,no_never,1.0,0.0,0.0,0.0
+6427,base,2018-07-13,,,,1.0,pumula,25.0,male,6 polytechnic,1.0,none,no_never,3.0,3.0,,
+6427,wap3,2018-09-20,no,no,no,0.0,,25.0,,,1.0,,,3.0,3.0,1.0,2.0
+6427,wap4,2018-10-19,no,no,no,2.0,,25.0,,,1.0,,,3.0,2.0,0.0,2.0
+6427,wap5,2018-11-24,no,no,no,2.0,,25.0,,,1.0,,,1.0,1.0,1.0,3.0
+6428,base,2018-07-13,,,,0.0,pumula,69.0,female,4 secondary_some,1.0,none,no_never,3.0,0.0,3.0,0.0
+6428,wap2,2018-08-11,no,no,no,0.0,,69.0,,,1.0,,,3.0,3.0,2.0,1.0
+6428,wap3,2018-09-20,no,no,no,0.0,,69.0,,,1.0,,,3.0,2.0,1.0,2.0
+6431,base,2018-07-14,,,,0.0,bulawayo_south,27.0,female,5 secondary,1.0,none,no_never,3.0,3.0,,3.0
+6432,base,2018-07-14,,,,3.0,bulawayo_south,18.0,male,3 primary,1.0,none,no_never,0.0,1.0,0.0,0.0
+6433,base,2018-07-14,,,,2.0,bulawayo_south,22.0,female,5 secondary,1.0,mdc_alliance,no_butwould,1.0,1.0,1.0,0.0
+6433,wap1,2018-07-27,heard,heard,no,2.0,,22.0,,,1.0,,,0.0,0.0,1.0,1.0
+6433,wap2,2018-08-09,heard,heard,no,2.0,,22.0,,,1.0,,,0.0,3.0,,2.0
+6433,wap3,2018-09-18,no,heard,no,2.0,,22.0,,,1.0,mdc_alliance,,1.0,3.0,2.0,3.0
+6433,wap4,2018-10-21,no,no,no,2.0,,22.0,,,1.0,,,0.0,0.0,0.0,1.0
+6433,wap5,2018-11-26,no,no,no,2.0,,22.0,,,1.0,,,0.0,0.0,0.0,1.0
+6434,base,2018-07-14,,,,0.0,bulawayo_south,22.0,male,5 secondary,1.0,refuse,no_never,1.0,1.0,0.0,0.0
+6434,wap1,2018-07-26,no,no,no,2.0,,22.0,,,1.0,,,0.0,0.0,0.0,1.0
+6434,wap2,2018-08-11,no,no,no,0.0,,22.0,,,1.0,,,0.0,2.0,1.0,2.0
+6434,wap3,2018-09-20,no,no,no,0.0,,22.0,,,1.0,,,0.0,0.0,1.0,2.0
+6434,wap4,2018-10-20,no,no,no,0.0,,22.0,,,1.0,,,1.0,0.0,0.0,2.0
+6434,wap5,2018-11-26,no,no,no,0.0,,22.0,,,1.0,,,0.0,0.0,0.0,2.0
+6437,base,2018-07-15,,,,0.0,pumula,18.0,female,4 secondary_some,1.0,none,no_never,3.0,3.0,3.0,0.0
+6437,wap1,2018-07-27,no,no,no,3.0,,18.0,,,1.0,,,3.0,3.0,1.0,3.0
+6437,wap2,2018-08-10,no,no,no,3.0,,18.0,,,1.0,,,3.0,2.0,3.0,3.0
+6437,wap3,2018-09-18,no,no,no,2.0,,18.0,,,1.0,mdc_alliance,,3.0,1.0,3.0,1.0
+6437,wap4,2018-10-22,no,no,no,2.0,,18.0,,,1.0,mdc_alliance,,3.0,1.0,0.0,3.0
+6437,wap5,2018-11-28,no,no,no,3.0,,18.0,,,1.0,mdc_alliance,,2.0,0.0,1.0,3.0
+6438,base,2018-07-15,,,,0.0,pumula,56.0,female,3 primary,1.0,none,no_never,3.0,3.0,3.0,1.0
+6439,base,2018-07-15,,,,3.0,pumula,32.0,female,4 secondary_some,1.0,refuse,no_never,2.0,1.0,2.0,0.0
+6440,base,2018-07-15,,,,1.0,pumula,25.0,male,4 secondary_some,1.0,none,no_never,3.0,1.0,2.0,0.0
+6443,base,2018-07-16,,,,0.0,umzingwane,86.0,female,0 none,0.0,zanupf,no_never,1.0,0.0,2.0,3.0
+6444,base,2018-07-16,,,,0.0,umzingwane,27.0,female,3 primary,0.0,zanupf,no_never,1.0,3.0,0.0,0.0
+6445,base,2018-07-16,,,,0.0,umzingwane,68.0,male,0 none,0.0,none,no_never,1.0,2.0,1.0,2.0
+6446,base,2018-07-16,,,,2.0,umzingwane,52.0,female,2 primary_some,0.0,zanupf,no_never,3.0,0.0,0.0,3.0
+6449,base,2018-07-17,,,,0.0,bulawayo_south,64.0,male,6 polytechnic,1.0,none,no_never,0.0,1.0,0.0,0.0
+6450,base,2018-07-17,,,,0.0,bulawayo_south,35.0,female,4 secondary_some,1.0,none,no_never,1.0,1.0,3.0,0.0
+6451,base,2018-07-17,,,,0.0,bulawayo_south,45.0,female,5 secondary,1.0,none,no_never,2.0,0.0,3.0,0.0
+6452,base,2018-07-17,,,,0.0,bulawayo_south,19.0,male,6 polytechnic,1.0,refuse,no_never,2.0,0.0,2.0,0.0
+6452,wap3,2018-09-21,no,no,no,2.0,,19.0,,,1.0,,,0.0,0.0,0.0,
+6452,wap4,2018-10-20,no,no,no,1.0,,19.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,1.0
+6801,base,2018-07-09,,,,2.0,mutare_central,36.0,male,5 secondary,1.0,zanupf,no_never,1.0,1.0,0.0,1.0
+6801,wap4,2018-10-19,no,no,no,0.0,,36.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+6802,base,2018-07-09,,,,1.0,mutare_central,28.0,male,3 primary,1.0,none,no_butwould,3.0,3.0,0.0,
+6803,base,2018-07-09,,,,2.0,mutare_central,36.0,male,5 secondary,1.0,none,no_never,2.0,1.0,1.0,0.0
+6804,base,2018-07-09,,,,1.0,mutare_central,29.0,male,5 secondary,1.0,zanupf,yes_often,3.0,1.0,0.0,
+6804,wap2,2018-08-12,heard,heard,heard,2.0,,29.0,,,1.0,,,1.0,2.0,1.0,0.0
+6804,wap3,2018-09-19,no,no,no,0.0,,29.0,,,1.0,,,1.0,3.0,0.0,1.0
+6807,base,2018-07-10,,,,3.0,mutasa_central,45.0,male,5 secondary,1.0,mdc_alliance,no_never,3.0,3.0,2.0,3.0
+6807,wap1,2018-07-28,no,no,no,2.0,,45.0,,,1.0,,,2.0,1.0,0.0,2.0
+6807,wap2,2018-08-10,heard,heard,heard,0.0,,45.0,,,1.0,,,0.0,0.0,3.0,0.0
+6807,wap3,2018-09-21,no,no,no,2.0,,45.0,,,1.0,mdc_alliance,,3.0,0.0,0.0,3.0
+6807,wap4,2018-10-20,no,no,no,1.0,,45.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,1.0
+6807,wap5,2018-11-25,no,no,no,2.0,,45.0,,,1.0,mdc_alliance,,3.0,3.0,0.0,2.0
+6808,base,2018-07-10,,,,0.0,mutasa_central,62.0,male,3 primary,1.0,none,no_butwould,0.0,0.0,1.0,1.0
+6809,base,2018-07-10,,,,1.0,mutasa_central,37.0,female,5 secondary,1.0,refuse,no_never,1.0,1.0,0.0,
+6810,base,2018-07-10,,,,1.0,mutasa_central,64.0,male,3 primary,1.0,mdc_alliance,no_never,0.0,0.0,0.0,1.0
+6813,base,2018-07-11,,,,1.0,mutasa_central,68.0,male,5 secondary,1.0,none,no_never,1.0,1.0,1.0,1.0
+6814,base,2018-07-11,,,,1.0,mutasa_central,54.0,female,5 secondary,1.0,mdc_alliance,no_never,1.0,2.0,0.0,2.0
+6815,base,2018-07-11,,,,2.0,mutasa_central,19.0,male,5 secondary,1.0,none,no_never,3.0,0.0,0.0,0.0
+6815,wap1,2018-07-27,no,no,no,3.0,,19.0,,,1.0,,,1.0,1.0,0.0,2.0
+6815,wap2,2018-08-10,heard,heard,heard,0.0,,19.0,,,1.0,,,1.0,2.0,3.0,0.0
+6815,wap3,2018-09-22,no,no,no,0.0,,19.0,,,1.0,,,0.0,2.0,0.0,0.0
+6815,wap4,2018-10-20,no,no,no,1.0,,19.0,,,1.0,zanupf,,0.0,0.0,0.0,2.0
+6816,base,2018-07-11,,,,1.0,mutasa_central,22.0,male,5 secondary,1.0,zanupf,no_butwould,2.0,0.0,0.0,2.0
+6816,wap1,2018-07-27,no,no,no,0.0,,22.0,,,1.0,,,0.0,0.0,0.0,0.0
+6816,wap2,2018-08-11,no,no,no,0.0,,22.0,,,1.0,,,0.0,2.0,2.0,0.0
+6816,wap3,2018-09-22,no,no,no,1.0,,22.0,,,1.0,,,2.0,1.0,1.0,1.0
+6816,wap4,2018-10-22,no,no,no,1.0,,22.0,,,1.0,zanupf,,2.0,1.0,,2.0
+6816,wap5,2018-11-27,no,no,no,1.0,,22.0,,,1.0,mdc_alliance,,2.0,1.0,1.0,1.0
+6819,base,2018-07-12,,,,,mutasa_central,37.0,female,5 secondary,1.0,zanupf,no_never,1.0,1.0,0.0,0.0
+6819,wap3,2018-09-21,seen,seen,no,2.0,,37.0,,,1.0,zanupf,,2.0,3.0,0.0,3.0
+6819,wap5,2018-11-27,no,no,no,1.0,,37.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+6820,base,2018-07-12,,,,0.0,mutasa_central,26.0,male,5 secondary,1.0,mdc_alliance,no_never,2.0,0.0,0.0,4.0
+6821,base,2018-07-12,,,,1.0,mutare_central,39.0,male,5 secondary,1.0,mdc_alliance,no_never,0.0,0.0,0.0,1.0
+6822,base,2018-07-12,,,,2.0,mutare_central,36.0,female,5 secondary,1.0,mdc_alliance,no_never,0.0,0.0,0.0,2.0
+6822,wap1,2018-07-26,no,no,no,3.0,,36.0,,,1.0,,,0.0,0.0,0.0,0.0
+6822,wap2,2018-08-11,no,no,no,0.0,,36.0,,,1.0,,,0.0,0.0,2.0,0.0
+6822,wap3,2018-09-20,no,no,no,1.0,,36.0,,,1.0,mdct_chamisa,,3.0,1.0,0.0,1.0
+6822,wap4,2018-10-22,no,no,no,3.0,,36.0,,,1.0,,,1.0,0.0,0.0,1.0
+6822,wap5,2018-11-27,no,no,no,0.0,,36.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,1.0
+6825,base,2018-07-13,,,,3.0,dangamvura_chikanga,25.0,male,5 secondary,1.0,mdc_alliance,no_never,2.0,0.0,1.0,1.0
+6825,wap1,2018-07-25,no,no,no,2.0,,25.0,,,1.0,,,0.0,3.0,1.0,3.0
+6825,wap2,2018-08-10,no,no,no,2.0,,25.0,,,1.0,,,1.0,0.0,2.0,1.0
+6826,base,2018-07-13,,,,1.0,dangamvura_chikanga,23.0,female,5 secondary,1.0,zanupf,no_butwould,1.0,1.0,1.0,2.0
+6827,base,2018-07-13,,,,1.0,dangamvura_chikanga,90.0,male,4 secondary_some,1.0,none,no_never,2.0,0.0,0.0,2.0
+6828,base,2018-07-13,,,,1.0,dangamvura_chikanga,50.0,male,5 secondary,1.0,refuse,no_never,1.0,2.0,0.0,1.0
+6831,base,2018-07-14,,,,2.0,dangamvura_chikanga,50.0,female,5 secondary,1.0,none,no_never,1.0,1.0,0.0,2.0
+6831,wap1,2018-07-28,heard,no,no,0.0,,50.0,,,1.0,,,1.0,0.0,0.0,1.0
+6831,wap2,2018-08-11,heard,no,no,1.0,,50.0,,,1.0,,,2.0,1.0,1.0,3.0
+6831,wap3,2018-09-21,no,no,no,1.0,,50.0,,,1.0,,,0.0,2.0,1.0,3.0
+6831,wap4,2018-10-20,no,no,no,0.0,,50.0,,,1.0,,,1.0,0.0,0.0,2.0
+6831,wap5,2018-11-25,no,no,no,0.0,,50.0,,,1.0,,,3.0,2.0,0.0,3.0
+6832,base,2018-07-14,,,,1.0,dangamvura_chikanga,24.0,male,7 university_some,1.0,refuse,no_never,0.0,0.0,0.0,4.0
+6833,base,2018-07-14,,,,1.0,dangamvura_chikanga,32.0,male,5 secondary,1.0,refuse,no_never,1.0,0.0,0.0,2.0
+6834,base,2018-07-14,,,,1.0,dangamvura_chikanga,33.0,female,5 secondary,1.0,zanupf,no_never,2.0,0.0,0.0,1.0
+6837,base,2018-07-15,,,,1.0,mutare_central,21.0,female,5 secondary,1.0,mdc_alliance,no_never,0.0,0.0,1.0,3.0
+6837,wap2,2018-08-12,no,no,no,2.0,,21.0,,,1.0,,,1.0,1.0,0.0,2.0
+6837,wap4,2018-10-20,no,no,no,0.0,,21.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,2.0
+6837,wap5,2018-11-26,no,no,no,0.0,,21.0,,,1.0,,,3.0,0.0,0.0,2.0
+6838,base,2018-07-15,,,,2.0,mutare_central,18.0,male,5 secondary,1.0,zanupf,no_never,1.0,0.0,0.0,2.0
+6838,wap1,2018-07-26,no,no,no,1.0,,18.0,,,1.0,,,0.0,0.0,0.0,3.0
+6838,wap2,2018-08-09,seen,seen,seen,0.0,,18.0,,,1.0,,,0.0,0.0,3.0,
+6838,wap5,2018-11-26,no,no,no,3.0,,18.0,,,1.0,,,0.0,2.0,0.0,2.0
+6839,base,2018-07-15,,,,1.0,dangamvura_chikanga,23.0,female,5 secondary,1.0,none,no_never,3.0,0.0,0.0,1.0
+6839,wap1,2018-07-27,no,no,no,1.0,,23.0,,,1.0,,,0.0,1.0,1.0,1.0
+6839,wap3,2018-09-21,no,no,no,0.0,,23.0,,,1.0,,,2.0,0.0,0.0,0.0
+6839,wap4,2018-10-22,no,no,no,0.0,,23.0,,,1.0,,,3.0,0.0,0.0,2.0
+6839,wap5,2018-11-28,no,no,no,1.0,,23.0,,,1.0,,,2.0,0.0,0.0,1.0
+6840,base,2018-07-15,,,,3.0,dangamvura_chikanga,46.0,male,5 secondary,1.0,mdc_alliance,no_never,2.0,2.0,0.0,4.0
+6840,wap1,2018-07-29,no,no,no,1.0,,46.0,,,1.0,,,1.0,0.0,1.0,2.0
+6840,wap3,2018-09-22,no,no,no,2.0,,46.0,,,1.0,,,1.0,0.0,0.0,2.0
+6840,wap4,2018-10-22,no,no,heard,2.0,,46.0,,,1.0,,,2.0,0.0,0.0,1.0
+6840,wap5,2018-11-27,no,heard,heard,2.0,,46.0,,,1.0,,,1.0,0.0,0.0,1.0
+6843,base,2018-07-16,,,,1.0,mutare_central,21.0,female,5 secondary,1.0,mdc_alliance,no_never,1.0,0.0,0.0,3.0
+6843,wap1,2018-07-29,no,no,no,3.0,,21.0,,,1.0,,,1.0,0.0,1.0,3.0
+6843,wap3,2018-09-21,no,no,no,2.0,,21.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+6843,wap4,2018-10-20,no,no,no,0.0,,21.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+6843,wap5,2018-11-25,no,no,no,0.0,,21.0,,,1.0,mdc_alliance,,3.0,3.0,0.0,3.0
+6844,base,2018-07-16,,,,1.0,mutare_central,24.0,male,5 secondary,1.0,refuse,no_never,1.0,3.0,0.0,2.0
+6844,wap2,2018-08-12,no,no,no,1.0,,24.0,,,1.0,,,0.0,0.0,0.0,2.0
+6844,wap3,2018-09-21,no,no,no,0.0,,24.0,,,1.0,mdc_alliance,,1.0,2.0,0.0,3.0
+6844,wap4,2018-10-20,no,no,no,1.0,,24.0,,,1.0,,,0.0,0.0,0.0,2.0
+6844,wap5,2018-11-25,no,no,no,0.0,,24.0,,,1.0,,,3.0,3.0,0.0,3.0
+6845,base,2018-07-16,,,,0.0,masvingo_urban,47.0,male,6 polytechnic,1.0,refuse,no_never,0.0,2.0,0.0,3.0
+6845,wap1,2018-07-28,no,no,no,1.0,,47.0,,,1.0,,,1.0,0.0,0.0,2.0
+6845,wap2,2018-08-10,heard,no,no,1.0,,47.0,,,1.0,,,0.0,1.0,1.0,2.0
+6845,wap3,2018-09-22,no,no,no,2.0,,47.0,,,1.0,,,0.0,0.0,0.0,1.0
+6845,wap4,2018-10-20,no,no,no,0.0,,47.0,,,1.0,,,1.0,0.0,1.0,2.0
+6845,wap5,2018-11-28,no,no,no,0.0,,47.0,,,1.0,,,0.0,0.0,0.0,2.0
+6846,base,2018-07-16,,,,2.0,masvingo_urban,34.0,male,6 polytechnic,1.0,mdc_alliance,no_never,2.0,2.0,0.0,3.0
+6849,base,2018-07-17,,,,1.0,masvingo_urban,40.0,male,5 secondary,1.0,mdc_alliance,no_butwould,0.0,1.0,1.0,2.0
+6849,wap1,2018-07-29,no,no,no,1.0,,40.0,,,1.0,,,2.0,0.0,1.0,1.0
+6849,wap3,2018-09-18,no,no,no,1.0,,40.0,,,1.0,mdc_alliance,,1.0,1.0,2.0,1.0
+6849,wap4,2018-10-20,no,no,no,2.0,,40.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,2.0
+6849,wap5,2018-11-25,no,no,no,3.0,,40.0,,,1.0,mdc_alliance,,1.0,0.0,0.0,3.0
+6850,base,2018-07-17,,,,1.0,masvingo_urban,64.0,female,3 primary,1.0,zanupf,no_butwould,1.0,2.0,1.0,1.0
+6851,base,2018-07-17,,,,1.0,masvingo_urban,36.0,male,5 secondary,1.0,none,no_butwould,0.0,1.0,1.0,2.0
+6852,base,2018-07-17,,,,2.0,masvingo_urban,42.0,female,5 secondary,1.0,mdc_alliance,yes_once,1.0,1.0,0.0,3.0
+6855,base,2018-07-18,,,,1.0,masvingo_urban,70.0,male,0 none,1.0,none,no_never,0.0,0.0,0.0,3.0
+6856,base,2018-07-18,,,,2.0,masvingo_urban,32.0,female,6 polytechnic,1.0,refuse,no_butwould,3.0,0.0,1.0,3.0
+6857,base,2018-07-18,,,,2.0,masvingo_urban,34.0,male,6 polytechnic,1.0,mdc_alliance,no_butwould,1.0,2.0,0.0,3.0
+6858,base,2018-07-18,,,,1.0,masvingo_urban,26.0,female,5 secondary,1.0,mdc_alliance,no_butwould,2.0,1.0,1.0,2.0
+6858,base,2018-07-18,,,,1.0,masvingo_urban,26.0,female,5 secondary,1.0,mdc_alliance,no_butwould,2.0,1.0,1.0,2.0
+7101,base,2018-07-09,,,,0.0,mutare_central,70.0,male,4 secondary_some,1.0,none,no_never,2.0,3.0,2.0,1.0
+7102,base,2018-07-09,,,,0.0,mutare_central,19.0,male,5 secondary,1.0,none,no_butwould,1.0,0.0,0.0,1.0
+7103,base,2018-07-09,,,,0.0,mutare_central,63.0,female,3 primary,1.0,mdc_alliance,no_never,1.0,1.0,0.0,
+7103,wap1,2018-07-26,no,no,no,0.0,,63.0,,,1.0,,,0.0,0.0,0.0,
+7103,wap2,2018-08-09,seen,seen,seen,0.0,,63.0,,,1.0,,,0.0,0.0,3.0,
+7103,wap4,2018-10-22,no,no,no,2.0,,63.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+7103,wap5,2018-11-25,no,no,no,0.0,,63.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,2.0
+7104,base,2018-07-09,,,,0.0,mutare_central,42.0,male,6 polytechnic,1.0,none,no_never,2.0,1.0,0.0,
+7107,base,2018-07-10,,,,0.0,mutasa_central,34.0,male,5 secondary,1.0,zanupf,no_never,0.0,1.0,0.0,1.0
+7107,wap1,2018-07-28,no,no,no,0.0,,34.0,,,1.0,,,0.0,1.0,0.0,0.0
+7107,wap2,2018-08-12,no,no,no,0.0,,34.0,,,1.0,,,0.0,0.0,0.0,0.0
+7107,wap3,2018-09-21,no,no,no,0.0,,34.0,,,1.0,,,2.0,0.0,0.0,1.0
+7107,wap4,2018-10-22,no,no,no,0.0,,34.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+7107,wap5,2018-11-27,no,no,no,1.0,,34.0,,,1.0,zanupf,,0.0,2.0,0.0,1.0
+7108,base,2018-07-10,,,,0.0,mutasa_central,48.0,male,4 secondary_some,1.0,zanupf,no_never,1.0,0.0,0.0,
+7109,base,2018-07-10,,,,2.0,mutasa_central,20.0,female,4 secondary_some,1.0,none,no_never,0.0,0.0,1.0,2.0
+7109,wap1,2018-07-27,no,no,no,2.0,,20.0,,,1.0,,,1.0,1.0,0.0,1.0
+7109,wap2,2018-08-12,no,no,no,1.0,,20.0,,,1.0,,,1.0,3.0,3.0,1.0
+7109,wap3,2018-09-18,heard,no,no,0.0,,20.0,,,1.0,zanupf,,1.0,1.0,1.0,1.0
+7109,wap5,2018-11-25,no,no,no,0.0,,20.0,,,1.0,,,1.0,0.0,1.0,1.0
+7110,base,2018-07-10,,,,0.0,mutasa_central,52.0,male,3 primary,1.0,zanupf,no_never,1.0,3.0,0.0,
+7113,base,2018-07-11,,,,1.0,mutasa_central,30.0,female,5 secondary,1.0,refuse,no_never,1.0,1.0,0.0,
+7114,base,2018-07-11,,,,0.0,mutasa_central,72.0,female,2 primary_some,1.0,zanupf,no_never,1.0,0.0,0.0,
+7115,base,2018-07-11,,,,0.0,mutasa_central,54.0,male,5 secondary,1.0,refuse,no_butwould,2.0,1.0,0.0,0.0
+7116,base,2018-07-11,,,,0.0,mutasa_central,28.0,female,5 secondary,1.0,none,no_never,1.0,0.0,1.0,
+7119,base,2018-07-12,,,,0.0,mutasa_central,41.0,female,5 secondary,1.0,none,no_never,1.0,1.0,3.0,0.0
+7120,base,2018-07-12,,,,1.0,mutasa_central,33.0,female,3 primary,1.0,zanupf,no_never,1.0,0.0,0.0,1.0
+7121,base,2018-07-12,,,,0.0,mutare_central,21.0,male,7 university_some,1.0,none,no_never,3.0,3.0,0.0,4.0
+7122,base,2018-07-12,,,,0.0,mutare_central,26.0,male,7 university_some,1.0,zanupf,no_never,1.0,1.0,0.0,1.0
+7122,wap1,2018-07-27,no,no,no,1.0,,26.0,,,1.0,,,1.0,0.0,0.0,1.0
+7122,wap2,2018-08-11,no,no,no,1.0,,26.0,,,1.0,,,0.0,0.0,1.0,2.0
+7122,wap3,2018-09-19,no,no,no,1.0,,26.0,,,1.0,zanupf,,1.0,1.0,0.0,2.0
+7122,wap5,2018-11-25,no,no,no,0.0,,26.0,,,1.0,zanupf,,1.0,0.0,0.0,1.0
+7125,base,2018-07-13,,,,1.0,dangamvura_chikanga,37.0,female,5 secondary,1.0,zanupf,no_butwould,2.0,0.0,0.0,2.0
+7126,base,2018-07-13,,,,1.0,dangamvura_chikanga,23.0,male,5 secondary,1.0,none,no_butwould,2.0,1.0,1.0,1.0
+7127,base,2018-07-13,,,,0.0,dangamvura_chikanga,28.0,female,4 secondary_some,1.0,none,no_never,2.0,2.0,,
+7128,base,2018-07-13,,,,0.0,dangamvura_chikanga,50.0,female,6 polytechnic,1.0,zanupf,no_never,1.0,1.0,0.0,2.0
+7131,base,2018-07-14,,,,0.0,dangamvura_chikanga,61.0,female,2 primary_some,1.0,zanupf,yes_once,1.0,1.0,1.0,
+7132,base,2018-07-14,,,,1.0,dangamvura_chikanga,32.0,female,5 secondary,1.0,none,no_butwould,2.0,2.0,1.0,2.0
+7133,base,2018-07-14,,,,1.0,dangamvura_chikanga,31.0,male,5 secondary,1.0,zanupf,no_butwould,1.0,0.0,1.0,0.0
+7134,base,2018-07-14,,,,1.0,dangamvura_chikanga,25.0,female,5 secondary,1.0,refuse,no_butwould,2.0,0.0,1.0,1.0
+7137,base,2018-07-15,,,,2.0,mutare_central,24.0,male,5 secondary,1.0,mdc_alliance,no_butwould,0.0,1.0,2.0,2.0
+7137,wap1,2018-07-27,no,no,no,3.0,,24.0,,,1.0,,,0.0,0.0,0.0,3.0
+7137,wap2,2018-08-09,heard,no,no,3.0,,24.0,,,1.0,,,0.0,3.0,0.0,2.0
+7137,wap3,2018-09-18,no,no,no,1.0,,24.0,,,1.0,mdc_alliance,,0.0,0.0,0.0,1.0
+7137,wap5,2018-11-25,no,no,no,3.0,,24.0,,,1.0,mdc_alliance,,0.0,3.0,0.0,2.0
+7138,base,2018-07-15,,,,0.0,mutare_central,43.0,female,5 secondary,1.0,mdc_alliance,no_never,1.0,0.0,0.0,0.0
+7139,base,2018-07-15,,,,0.0,dangamvura_chikanga,28.0,female,5 secondary,1.0,none,no_never,1.0,1.0,,
+7140,base,2018-07-15,,,,0.0,dangamvura_chikanga,38.0,male,5 secondary,1.0,refuse,no_never,0.0,0.0,2.0,1.0
+7143,base,2018-07-16,,,,0.0,mutare_central,36.0,female,5 secondary,1.0,none,no_never,2.0,0.0,1.0,1.0
+7143,wap1,2018-07-28,no,no,no,2.0,,36.0,,,1.0,,,0.0,0.0,0.0,2.0
+7143,wap2,2018-08-11,no,no,no,1.0,,36.0,,,1.0,,,0.0,0.0,0.0,0.0
+7143,wap3,2018-09-20,no,no,no,0.0,,36.0,,,1.0,zanupf,,0.0,3.0,0.0,0.0
+7143,wap5,2018-11-27,no,no,no,1.0,,36.0,,,1.0,zanupf,,2.0,2.0,0.0,2.0
+7144,base,2018-07-16,,,,2.0,mutare_central,42.0,female,5 secondary,1.0,refuse,no_never,1.0,2.0,0.0,
+7145,base,2018-07-16,,,,0.0,masvingo_urban,24.0,male,8 university,1.0,none,no_never,0.0,0.0,0.0,1.0
+7145,wap1,2018-07-28,no,no,no,1.0,,24.0,,,1.0,,,0.0,0.0,0.0,2.0
+7145,wap2,2018-08-11,no,no,no,1.0,,24.0,,,1.0,,,0.0,0.0,0.0,2.0
+7145,wap3,2018-09-18,no,no,no,2.0,,24.0,,,1.0,,,1.0,0.0,0.0,3.0
+7145,wap4,2018-10-19,heard,no,no,1.0,,24.0,,,1.0,mdc_alliance,,1.0,0.0,1.0,2.0
+7145,wap5,2018-11-25,no,no,no,3.0,,24.0,,,1.0,,,2.0,1.0,0.0,3.0
+7146,base,2018-07-16,,,,0.0,masvingo_urban,18.0,female,4 secondary_some,1.0,none,no_never,2.0,2.0,0.0,
+7149,base,2018-07-17,,,,2.0,masvingo_urban,50.0,male,5 secondary,1.0,zanupf,no_never,0.0,0.0,0.0,1.0
+7149,wap1,2018-07-25,no,no,no,0.0,,50.0,,,1.0,,,0.0,0.0,0.0,2.0
+7149,wap3,2018-09-18,no,no,no,0.0,,50.0,,,1.0,zanupf,,1.0,1.0,0.0,1.0
+7149,wap4,2018-10-18,no,no,no,2.0,,50.0,,,1.0,zanupf,,1.0,0.0,0.0,2.0
+7149,wap5,2018-11-25,no,no,no,0.0,,50.0,,,1.0,,,0.0,0.0,0.0,1.0
+7150,base,2018-07-17,,,,0.0,masvingo_urban,20.0,male,5 secondary,1.0,none,no_never,1.0,1.0,,
+7151,base,2018-07-17,,,,2.0,masvingo_urban,27.0,female,4 secondary_some,1.0,mdc_alliance,no_never,2.0,1.0,0.0,2.0
+7151,wap2,2018-08-11,heard,heard,heard,2.0,,27.0,,,1.0,,,0.0,0.0,3.0,2.0
+7151,wap5,2018-11-26,no,no,no,0.0,,27.0,,,1.0,mdc_alliance,,2.0,0.0,0.0,2.0
+7152,base,2018-07-17,,,,0.0,masvingo_urban,42.0,female,5 secondary,1.0,refuse,no_never,1.0,1.0,0.0,
+7155,base,2018-07-18,,,,1.0,masvingo_urban,45.0,male,6 polytechnic,1.0,zanupf,no_never,1.0,1.0,0.0,1.0
+7156,base,2018-07-18,,,,0.0,masvingo_urban,35.0,female,5 secondary,1.0,zanupf,no_never,0.0,0.0,0.0,
+7157,base,2018-07-18,,,,0.0,masvingo_urban,21.0,female,5 secondary,1.0,none,no_butwould,1.0,0.0,0.0,3.0
+7157,wap1,2018-07-26,no,no,no,1.0,,21.0,,,1.0,,,0.0,3.0,1.0,2.0
+7157,wap2,2018-08-09,no,no,no,0.0,,21.0,,,1.0,,,0.0,0.0,0.0,0.0
+7157,wap3,2018-09-18,no,no,no,0.0,,21.0,,,1.0,mdc_alliance,,0.0,1.0,0.0,1.0
+7157,wap5,2018-11-28,no,no,no,1.0,,21.0,,,1.0,,,1.0,1.0,0.0,1.0
+7158,base,2018-07-18,,,,2.0,masvingo_urban,24.0,female,5 secondary,1.0,zanupf,no_never,2.0,0.0,0.0,1.0
+7159,base,2018-07-18,,,,1.0,masvingo_urban,33.0,female,8 university,1.0,none,no_never,1.0,1.0,0.0,1.0

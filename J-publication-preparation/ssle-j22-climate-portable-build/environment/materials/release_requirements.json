@@ -1,0 +1,8 @@
+{
+  "required_capabilities": {},
+  "policy": "Capability graph alone admits multiple compatible builds. Select the unique build consistent ALSO with approved_asset_proof.pdf visible figures for its printed logical roles. Proof images are resampled/recompressed, so byte hashes cannot identify them. Compare visual content with full color/contrast (not brightness-invariant hashes), then propagate capability dependencies. Remaining resources must satisfy the entire graph. Extra role labels are identifiers, not winner/version labels.",
+  "visual_roles": [
+    "media/image1.png",
+    "media/image2.png"
+  ]
+}

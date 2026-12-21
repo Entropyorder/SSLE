@@ -1,0 +1,806 @@
+{
+  "type": "object",
+  "required": [
+    "sources",
+    "events",
+    "issues",
+    "regulation",
+    "household",
+    "filters",
+    "blood"
+  ],
+  "properties": {
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_id",
+          "filename",
+          "sha256",
+          "pages"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string"
+          },
+          "filename": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string"
+          },
+          "pages": {
+            "type": "number"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "date",
+          "date_kind",
+          "event",
+          "citations"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string"
+          },
+          "date_kind": {
+            "type": "string"
+          },
+          "event": {
+            "type": "string"
+          },
+          "citations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "source_id",
+                "page",
+                "anchor"
+              ],
+              "properties": {
+                "source_id": {
+                  "type": "string"
+                },
+                "page": {
+                  "type": "number"
+                },
+                "anchor": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": true
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "claim",
+          "decision",
+          "citations"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "claim": {
+            "type": "string"
+          },
+          "decision": {
+            "type": "string"
+          },
+          "citations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "source_id",
+                "page",
+                "anchor"
+              ],
+              "properties": {
+                "source_id": {
+                  "type": "string"
+                },
+                "page": {
+                  "type": "number"
+                },
+                "anchor": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": true
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "regulation": {
+      "type": "object",
+      "required": [
+        "units",
+        "compliance",
+        "action_level_ppb",
+        "quantitation_ppb",
+        "citations",
+        "order"
+      ],
+      "properties": {
+        "units": {
+          "type": "string"
+        },
+        "compliance": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "period_start",
+              "period_end",
+              "lead_90th_ppb",
+              "citations"
+            ],
+            "properties": {
+              "period_start": {
+                "type": "string"
+              },
+              "period_end": {
+                "type": "string"
+              },
+              "lead_90th_ppb": {
+                "type": "number"
+              },
+              "citations": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "source_id",
+                    "page",
+                    "anchor"
+                  ],
+                  "properties": {
+                    "source_id": {
+                      "type": "string"
+                    },
+                    "page": {
+                      "type": "number"
+                    },
+                    "anchor": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "action_level_ppb": {
+          "type": "number"
+        },
+        "quantitation_ppb": {
+          "type": "number"
+        },
+        "citations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "source_id",
+              "page",
+              "anchor"
+            ],
+            "properties": {
+              "source_id": {
+                "type": "string"
+              },
+              "page": {
+                "type": "number"
+              },
+              "anchor": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "order": {
+          "type": "object",
+          "required": [
+            "signed_date",
+            "recipients",
+            "requirements",
+            "citations"
+          ],
+          "properties": {
+            "signed_date": {
+              "type": "string"
+            },
+            "recipients": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "requirements": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "paragraph",
+                  "requirement",
+                  "deadline_days",
+                  "citations"
+                ],
+                "properties": {
+                  "paragraph": {
+                    "type": "number"
+                  },
+                  "requirement": {
+                    "type": "string"
+                  },
+                  "deadline_days": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "citations": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "source_id",
+                        "page",
+                        "anchor"
+                      ],
+                      "properties": {
+                        "source_id": {
+                          "type": "string"
+                        },
+                        "page": {
+                          "type": "number"
+                        },
+                        "anchor": {
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": true
+                    }
+                  }
+                },
+                "additionalProperties": true
+              }
+            },
+            "citations": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "source_id",
+                  "page",
+                  "anchor"
+                ],
+                "properties": {
+                  "source_id": {
+                    "type": "string"
+                  },
+                  "page": {
+                    "type": "number"
+                  },
+                  "anchor": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": true
+              }
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    },
+    "household": {
+      "type": "object",
+      "required": [
+        "units",
+        "city_samples",
+        "vt_low_flow",
+        "arithmetic_mean",
+        "volume_weighted_mean",
+        "calculation_scope",
+        "citations"
+      ],
+      "properties": {
+        "units": {
+          "type": "string"
+        },
+        "city_samples": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "date",
+              "lead",
+              "citations"
+            ],
+            "properties": {
+              "date": {
+                "type": "string"
+              },
+              "lead": {
+                "type": "number"
+              },
+              "citations": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "source_id",
+                    "page",
+                    "anchor"
+                  ],
+                  "properties": {
+                    "source_id": {
+                      "type": "string"
+                    },
+                    "page": {
+                      "type": "number"
+                    },
+                    "anchor": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "vt_low_flow": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "sample_id",
+              "volume_ml",
+              "lead",
+              "citations"
+            ],
+            "properties": {
+              "sample_id": {
+                "type": "string"
+              },
+              "volume_ml": {
+                "type": "number"
+              },
+              "lead": {
+                "type": "number"
+              },
+              "citations": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "source_id",
+                    "page",
+                    "anchor"
+                  ],
+                  "properties": {
+                    "source_id": {
+                      "type": "string"
+                    },
+                    "page": {
+                      "type": "number"
+                    },
+                    "anchor": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "arithmetic_mean": {
+          "type": "number"
+        },
+        "volume_weighted_mean": {
+          "type": "number"
+        },
+        "calculation_scope": {
+          "type": "string"
+        },
+        "citations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "source_id",
+              "page",
+              "anchor"
+            ],
+            "properties": {
+              "source_id": {
+                "type": "string"
+              },
+              "page": {
+                "type": "number"
+              },
+              "anchor": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": true
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "filters": {
+      "type": "object",
+      "required": [
+        "units",
+        "groups",
+        "protocol",
+        "citations"
+      ],
+      "properties": {
+        "units": {
+          "type": "string"
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "program",
+              "condition",
+              "taps",
+              "maximum",
+              "mean",
+              "p90",
+              "citations"
+            ],
+            "properties": {
+              "program": {
+                "type": "string"
+              },
+              "condition": {
+                "type": "string"
+              },
+              "taps": {
+                "type": "number"
+              },
+              "maximum": {
+                "type": "number"
+              },
+              "mean": {
+                "type": "number"
+              },
+              "p90": {
+                "type": "number"
+              },
+              "citations": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "source_id",
+                    "page",
+                    "anchor"
+                  ],
+                  "properties": {
+                    "source_id": {
+                      "type": "string"
+                    },
+                    "page": {
+                      "type": "number"
+                    },
+                    "anchor": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "protocol": {
+          "type": "string"
+        },
+        "citations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "source_id",
+              "page",
+              "anchor"
+            ],
+            "properties": {
+              "source_id": {
+                "type": "string"
+              },
+              "page": {
+                "type": "number"
+              },
+              "anchor": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": true
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "blood": {
+      "type": "object",
+      "required": [
+        "units",
+        "record_flow",
+        "periods",
+        "early_vs_before",
+        "interpretation",
+        "citations"
+      ],
+      "properties": {
+        "units": {
+          "type": "string"
+        },
+        "record_flow": {
+          "type": "object",
+          "required": [
+            "estimated_children",
+            "tested_children",
+            "pre_exclusion_tests",
+            "excluded_subsequent_tests",
+            "analyzed_tests",
+            "elevated_results",
+            "citations"
+          ],
+          "properties": {
+            "estimated_children": {
+              "type": "number"
+            },
+            "tested_children": {
+              "type": "number"
+            },
+            "pre_exclusion_tests": {
+              "type": "number"
+            },
+            "excluded_subsequent_tests": {
+              "type": "number"
+            },
+            "analyzed_tests": {
+              "type": "number"
+            },
+            "elevated_results": {
+              "type": "number"
+            },
+            "citations": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "source_id",
+                  "page",
+                  "anchor"
+                ],
+                "properties": {
+                  "source_id": {
+                    "type": "string"
+                  },
+                  "page": {
+                    "type": "number"
+                  },
+                  "anchor": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": true
+              }
+            }
+          },
+          "additionalProperties": true
+        },
+        "periods": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "start",
+              "end",
+              "tests",
+              "elevated",
+              "reported_percent",
+              "published_OR",
+              "published_OR_CI",
+              "adjusted_OR",
+              "adjusted_OR_CI",
+              "citations"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "start": {
+                "type": "string"
+              },
+              "end": {
+                "type": "string"
+              },
+              "tests": {
+                "type": "number"
+              },
+              "elevated": {
+                "type": "number"
+              },
+              "reported_percent": {
+                "type": "number"
+              },
+              "published_OR": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "published_OR_CI": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "number"
+                }
+              },
+              "adjusted_OR": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "adjusted_OR_CI": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "number"
+                }
+              },
+              "citations": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "source_id",
+                    "page",
+                    "anchor"
+                  ],
+                  "properties": {
+                    "source_id": {
+                      "type": "string"
+                    },
+                    "page": {
+                      "type": "number"
+                    },
+                    "anchor": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "early_vs_before": {
+          "type": "object",
+          "required": [
+            "risk_difference_pp",
+            "crude_risk_ratio",
+            "crude_odds_ratio",
+            "citations"
+          ],
+          "properties": {
+            "risk_difference_pp": {
+              "type": "number"
+            },
+            "crude_risk_ratio": {
+              "type": "number"
+            },
+            "crude_odds_ratio": {
+              "type": "number"
+            },
+            "citations": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "source_id",
+                  "page",
+                  "anchor"
+                ],
+                "properties": {
+                  "source_id": {
+                    "type": "string"
+                  },
+                  "page": {
+                    "type": "number"
+                  },
+                  "anchor": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": true
+              }
+            }
+          },
+          "additionalProperties": true
+        },
+        "interpretation": {
+          "type": "string"
+        },
+        "citations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "source_id",
+              "page",
+              "anchor"
+            ],
+            "properties": {
+              "source_id": {
+                "type": "string"
+              },
+              "page": {
+                "type": "number"
+              },
+              "anchor": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": true
+          }
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Flint evidence ledger \u2014 structural schema, no factual answers",
+  "description": "Numbers retain the displayed named units. The four blood period IDs are before, early, late, return. Filter programs FG (FG/FGC/FGW combined) and FH; conditions unfiltered,new,used. Issue IDs: date-conflicts,contemporaneous-knowledge,regulatory-risk,household-protocol,filter-comparability,conditional-advice,blood-denominators,odds-not-risk,attribution. Event IDs and narrative wording are free. Citation anchors are short visible support, manually transcribed for scans."
+}

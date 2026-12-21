@@ -1,0 +1,169 @@
+{
+  "assessment_values": [
+    "supported",
+    "not-established"
+  ],
+  "meaning": "Assess what the specified retrieved passages establish, not whether a proposition might be true under some other unexamined source. not-established includes contradicted, unidentified, or requiring additional assumptions.",
+  "items": [
+    {
+      "id": "R06-A1",
+      "item_id": "R06",
+      "proposition": "The reciprocal Heaps/Zipf relation can be applied without a pruning or small-text qualification to the entire unpruned English corpus.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.nature.com/articles/srep00943.pdf",
+          "physical_page": 3
+        }
+      ]
+    },
+    {
+      "id": "R06-A2",
+      "item_id": "R06",
+      "proposition": "The source distinguishes the Heaps vocabulary exponent from the growth-fluctuation exponent.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.nature.com/articles/srep00943.pdf",
+          "physical_page": 3
+        },
+        {
+          "source_url": "https://www.nature.com/articles/srep00943.pdf",
+          "physical_page": 4
+        },
+        {
+          "source_url": "https://www.nature.com/articles/srep00943.pdf",
+          "physical_page": 6
+        }
+      ]
+    },
+    {
+      "id": "R06-A3",
+      "item_id": "R06",
+      "proposition": "The observed English beta about .19 is established as a mere finite-size estimate of an iid beta=1/2 result without dependence qualifications.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.nature.com/articles/srep00943.pdf",
+          "physical_page": 3
+        },
+        {
+          "source_url": "https://www.nature.com/articles/srep00943.pdf",
+          "physical_page": 4
+        },
+        {
+          "source_url": "https://www.nature.com/articles/srep00943.pdf",
+          "physical_page": 6
+        }
+      ]
+    },
+    {
+      "id": "R10-A1",
+      "item_id": "R10",
+      "proposition": "The paper tracks historical DJIA membership rather than simply fixing current constituents.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.nature.com/articles/srep00752.pdf",
+          "physical_page": 2
+        }
+      ]
+    },
+    {
+      "id": "R10-A2",
+      "item_id": "R10",
+      "proposition": "C(t,20), computed over its stated window and normalized with the full historical series, is available at the start t for the proposed forecast.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.nature.com/articles/srep00752.pdf",
+          "physical_page": 3
+        }
+      ]
+    },
+    {
+      "id": "R10-A3",
+      "item_id": "R10",
+      "proposition": "The pooled Delta-t=10..60 curve is a held-out next-20-day forecast calibration.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.nature.com/articles/srep00752.pdf",
+          "physical_page": 4
+        }
+      ]
+    },
+    {
+      "id": "R15-A1",
+      "item_id": "R15",
+      "proposition": "The individual-stock retarded prediction is a leading-order small-eta result under the stated normalization.",
+      "source_ranges": [
+        {
+          "source_url": "https://arxiv.org/pdf/cond-mat/0101120",
+          "physical_page": 6
+        }
+      ]
+    },
+    {
+      "id": "R15-A2",
+      "item_id": "R15",
+      "proposition": "Averaging more stocks alone transfers the same normalized individual-stock leverage amplitude to a market index.",
+      "source_ranges": [
+        {
+          "source_url": "https://arxiv.org/pdf/cond-mat/0101120",
+          "physical_page": 5
+        },
+        {
+          "source_url": "https://arxiv.org/pdf/cond-mat/0101120",
+          "physical_page": 6
+        },
+        {
+          "source_url": "https://arxiv.org/pdf/cond-mat/0101120",
+          "physical_page": 8
+        }
+      ]
+    },
+    {
+      "id": "R15-A3",
+      "item_id": "R15",
+      "proposition": "The memory and volatility values in the claim give eta about .1, rather than an exact arbitrary-volatility theorem.",
+      "source_ranges": [
+        {
+          "source_url": "https://arxiv.org/pdf/cond-mat/0101120",
+          "physical_page": 6
+        }
+      ]
+    },
+    {
+      "id": "R20-A1",
+      "item_id": "R20",
+      "proposition": "The motor-vehicle exercise fits through t-1 but uses contemporaneous Trends at t to nowcast unreleased y_t.",
+      "source_ranges": [
+        {
+          "source_url": "https://people.ischool.berkeley.edu/~hal/Papers/2011/ptp.pdf",
+          "physical_page": 5
+        }
+      ]
+    },
+    {
+      "id": "R20-A2",
+      "item_id": "R20",
+      "proposition": "The reported motor-vehicle MAE comparison is 6.34% to 5.66%.",
+      "source_ranges": [
+        {
+          "source_url": "https://people.ischool.berkeley.edu/~hal/Papers/2011/ptp.pdf",
+          "physical_page": 5
+        }
+      ]
+    },
+    {
+      "id": "R20-A3",
+      "item_id": "R20",
+      "proposition": "The broad 5-20% summary implies uniformly improved unemployment one-step-ahead out-of-sample MAE.",
+      "source_ranges": [
+        {
+          "source_url": "https://people.ischool.berkeley.edu/~hal/Papers/2011/ptp.pdf",
+          "physical_page": 5
+        },
+        {
+          "source_url": "https://people.ischool.berkeley.edu/~hal/Papers/2011/ptp.pdf",
+          "physical_page": 6
+        }
+      ]
+    }
+  ]
+}

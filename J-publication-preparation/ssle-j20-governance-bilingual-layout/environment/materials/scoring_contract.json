@@ -1,0 +1,132 @@
+{
+  "schema": "bounded-acceptance-v1",
+  "task": "A10-3",
+  "criteria_count": 20,
+  "min_criteria": 10,
+  "max_criteria": 30,
+  "total_points": 100,
+  "criteria": [
+    {
+      "id": "A10-3-C01",
+      "points": 8,
+      "name": "批准中文版本",
+      "condition": "只能使用signed_off内容，较新的pending因果措辞不能混入。"
+    },
+    {
+      "id": "A10-3-C02",
+      "points": 8,
+      "name": "中英内容完整",
+      "condition": "保留给定中文导读和完整英文原摘要/全文，不互相替代。"
+    },
+    {
+      "id": "A10-3-C03",
+      "points": 8,
+      "name": "真实双语字体",
+      "condition": "中文实际用Noto Serif CJK SC，缺字/方框/字体回退必须检查。"
+    },
+    {
+      "id": "A10-3-C04",
+      "points": 8,
+      "name": "表组联动布局",
+      "condition": "表方向和字体满足总预算、关联表组一致、连续横向限制；中文前置和英文页码的分节不能破坏表布局。"
+    },
+    {
+      "id": "A10-3-C05",
+      "points": 6,
+      "name": "完整布局目标最优",
+      "condition": "最小化字宽模型和首尾/相邻换节成本总和，不能只最小化逐表成本。"
+    },
+    {
+      "id": "A10-3-C06",
+      "points": 6,
+      "name": "语言分节与页眉隔离",
+      "condition": "中文前置和英文主体用Word原生节，英文另页；中文与英文页眉解除继承，后续表格节保留英文页眉。"
+    },
+    {
+      "id": "A10-3-C07",
+      "points": 6,
+      "name": "语言身份声明",
+      "condition": "中文明确为编辑导读，不冒称原作者正式中文摘要。"
+    },
+    {
+      "id": "A10-3-C08",
+      "points": 6,
+      "name": "科学措辞边界",
+      "condition": "不把关联译成因果；英文原结论、区间和限定语不改变。"
+    },
+    {
+      "id": "A10-3-C09",
+      "points": 5,
+      "name": "表格数据和原生网格",
+      "condition": "加入双语内容不改变表值、精度和原生结构。"
+    },
+    {
+      "id": "A10-3-C10",
+      "points": 5,
+      "name": "数学与图像保真",
+      "condition": "公式、上下标及原图身份保持。"
+    },
+    {
+      "id": "A10-3-C11",
+      "points": 5,
+      "name": "混排断行",
+      "condition": "数字、英文缩写、希腊字母和中文标点在实际页面可读。"
+    },
+    {
+      "id": "A10-3-C12",
+      "points": 5,
+      "name": "正文样式",
+      "condition": "英文正文和中文导读的公开大小/行距实际生效。"
+    },
+    {
+      "id": "A10-3-C13",
+      "points": 4,
+      "name": "预算落地",
+      "condition": "实际横向表和列宽与决策一致，不能只填对报告。"
+    },
+    {
+      "id": "A10-3-C14",
+      "points": 4,
+      "name": "页码分区及连续性",
+      "condition": "前置lowerRoman从i开始，英文decimal从1开始；后续表格节不重启，所有页脚为真实PAGE域。"
+    },
+    {
+      "id": "A10-3-C15",
+      "points": 4,
+      "name": "追加说明稳定",
+      "condition": "追加前置后选定中文版本不变、英文全文不重复。"
+    },
+    {
+      "id": "A10-3-C16",
+      "points": 4,
+      "name": "物理阅读",
+      "condition": "图表、标题和中英边界无裁切/遮挡。"
+    },
+    {
+      "id": "A10-3-C17",
+      "points": 2,
+      "name": "版本决策日志",
+      "condition": "明确列所选批准版本及未采用草案的依据。"
+    },
+    {
+      "id": "A10-3-C18",
+      "points": 2,
+      "name": "Word/PDF对应",
+      "condition": "PDF可搜索且来自当前双语Word。"
+    },
+    {
+      "id": "A10-3-C19",
+      "points": 2,
+      "name": "离线重建",
+      "condition": "字体/代码/数据闭包完整，空目录可执行。"
+    },
+    {
+      "id": "A10-3-C20",
+      "points": 2,
+      "name": "真实身份清单",
+      "condition": "输入版本、文件哈希与实际运行日志一致。"
+    }
+  ],
+  "evidence_samples_do_not_create_criteria": true,
+  "all_rounds_share_ids": true
+}

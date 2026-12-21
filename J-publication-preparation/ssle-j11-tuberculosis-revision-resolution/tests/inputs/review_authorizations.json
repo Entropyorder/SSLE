@@ -1,0 +1,11 @@
+{
+  "roles": {
+    "Lead editor": "accept",
+    "Methods reviewer": "reject",
+    "Guest reviewer": "pending"
+  },
+  "protected_contexts": [
+    ") compared to the control group in women (Table 7Table 7).)."
+  ],
+  "precedence": "Protected contexts veto any reviewer action. Author role decides other edits. Missing role authorization means pending. For clean output pending retains original; review output keeps native edit pair."
+}

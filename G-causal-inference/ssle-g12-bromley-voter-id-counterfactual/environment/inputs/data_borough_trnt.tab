@@ -1,0 +1,481 @@
+﻿borough	year	trnt	treat	bound_ch
+"Barking and Dagenham"	2010	0.604	0	0
+"Barking and Dagenham"	1994	0.387	0	0
+"Barking and Dagenham"	1990	0.386	0	0
+"Barking and Dagenham"	2006	0.383	0	0
+"Barking and Dagenham"	2014	0.365	0	0
+"Barking and Dagenham"	1986	0.349	0	0
+"Barking and Dagenham"	1978	0.34	0	0
+"Barking and Dagenham"	1982	0.337	0	0
+"Barking and Dagenham"	1971	0.323	0	0
+"Barking and Dagenham"	2018	0.295	0	0
+"Barking and Dagenham"	1964	0.291	0	0
+"Barking and Dagenham"	1974	0.267	0	0
+"Barking and Dagenham"	1998	0.254	0	0
+"Barking and Dagenham"	1968	0.252	0	0
+"Barking and Dagenham"	2002	0.228	0	0
+"Barnet"	1982	0.433	0	0
+"Barnet"	2010	0.632	0	0
+"Barnet"	1990	0.5	0	0
+"Barnet"	1964	0.461	0	0
+"Barnet"	1994	0.454	0	0
+"Barnet"	2018	0.437	0	0
+"Barnet"	1978	0.436	0	0
+"Barnet"	1986	0.42	0	0
+"Barnet"	2006	0.417	0	0
+"Barnet"	1968	0.408	0	0
+"Barnet"	2014	0.405	0	0
+"Barnet"	1974	0.391	0	0
+"Barnet"	1971	0.368	0	0
+"Barnet"	1998	0.359	0	0
+"Barnet"	2002	0.34	0	0
+"Bexley"	2010	0.669	0	0
+"Bexley"	1990	0.501	0	0
+"Bexley"	1994	0.496	0	0
+"Bexley"	1968	0.48	0	0
+"Bexley"	1964	0.471	0	0
+"Bexley"	1971	0.466	0	0
+"Bexley"	1986	0.464	0	0
+"Bexley"	1978	0.463	0	0
+"Bexley"	1982	0.454	0	0
+"Bexley"	2006	0.423	0	0
+"Bexley"	1974	0.414	0	0
+"Bexley"	2014	0.396	0	0
+"Bexley"	2018	0.375	0	1
+"Bexley"	2002	0.359	0	0
+"Bexley"	1998	0.358	0	0
+"Brent"	2010	0.601	0	0
+"Brent"	1994	0.483	0	0
+"Brent"	1978	0.476	0	0
+"Brent"	1982	0.462	0	0
+"Brent"	1986	0.441	0	0
+"Brent"	1990	0.429	0	0
+"Brent"	1971	0.397	0	0
+"Brent"	1968	0.375	0	0
+"Brent"	2006	0.373	0	0
+"Brent"	1998	0.369	0	0
+"Brent"	2018	0.367	0	0
+"Brent"	2014	0.363	0	0
+"Brent"	1964	0.361	0	0
+"Brent"	1974	0.35	0	0
+"Brent"	2002	0.302	0	0
+"Bromley"	2010	0.689	0	0
+"Bromley"	1990	0.498	0	0
+"Bromley"	1994	0.481	0	0
+"Bromley"	1964	0.479	0	0
+"Bromley"	1982	0.478	0	0
+"Bromley"	1986	0.468	0	0
+"Bromley"	1968	0.464	0	0
+"Bromley"	1978	0.455	0	0
+"Bromley"	1971	0.431	0	0
+"Bromley"	1974	0.429	0	0
+"Bromley"	2006	0.42	0	0
+"Bromley"	2014	0.408	0	0
+"Bromley"	1998	0.408	0	0
+"Bromley"	2018	0.4	1	0
+"Bromley"	2002	0.368	0	0
+"Camden"	2010	0.596	0	0
+"Camden"	1986	0.467	0	0
+"Camden"	1990	0.462	0	0
+"Camden"	1982	0.451	0	0
+"Camden"	1978	0.434	0	0
+"Camden"	1994	0.423	0	0
+"Camden"	2014	0.387	0	0
+"Camden"	1971	0.382	0	0
+"Camden"	2006	0.375	0	0
+"Camden"	2018	0.373	0	0
+"Camden"	1974	0.371	0	0
+"Camden"	1964	0.356	0	0
+"Camden"	1968	0.348	0	0
+"Camden"	1998	0.334	0	0
+"Camden"	2002	0.285	0	0
+"Croydon"	2010	0.638	0	0
+"Croydon"	1994	0.465	0	0
+"Croydon"	1990	0.458	0	0
+"Croydon"	1986	0.427	0	0
+"Croydon"	1978	0.416	0	0
+"Croydon"	2006	0.404	0	0
+"Croydon"	1982	0.403	0	0
+"Croydon"	1974	0.39	0	0
+"Croydon"	2014	0.386	0	0
+"Croydon"	1964	0.382	0	0
+"Croydon"	2018	0.381	0	1
+"Croydon"	1998	0.378	0	0
+"Croydon"	1971	0.377	0	0
+"Croydon"	1968	0.362	0	0
+"Croydon"	2002	0.345	0	0
+"Ealing"	2010	0.622	0	0
+"Ealing"	1994	0.495	0	0
+"Ealing"	1982	0.495	0	0
+"Ealing"	1990	0.49	0	0
+"Ealing"	1986	0.479	0	0
+"Ealing"	1978	0.468	0	0
+"Ealing"	1971	0.446	0	0
+"Ealing"	1964	0.436	0	0
+"Ealing"	1968	0.424	0	0
+"Ealing"	2018	0.413	0	0
+"Ealing"	2014	0.412	0	0
+"Ealing"	1974	0.403	0	0
+"Ealing"	2006	0.377	0	0
+"Ealing"	1998	0.335	0	0
+"Ealing"	2002	0.314	0	0
+"Enfield"	2010	0.645	0	0
+"Enfield"	1990	0.48	0	0
+"Enfield"	1994	0.471	0	0
+"Enfield"	1986	0.467	0	0
+"Enfield"	1968	0.448	0	0
+"Enfield"	1978	0.446	0	0
+"Enfield"	1982	0.434	0	0
+"Enfield"	1964	0.414	0	0
+"Enfield"	1971	0.403	0	0
+"Enfield"	1974	0.388	0	0
+"Enfield"	2018	0.382	0	0
+"Enfield"	2014	0.382	0	0
+"Enfield"	2006	0.38	0	0
+"Enfield"	2002	0.337	0	0
+"Enfield"	1998	0.333	0	0
+"Greenwich"	2010	0.62	0	0
+"Greenwich"	1990	0.511	0	0
+"Greenwich"	1986	0.478	0	0
+"Greenwich"	1994	0.476	0	0
+"Greenwich"	1982	0.455	0	0
+"Greenwich"	1978	0.448	0	0
+"Greenwich"	1971	0.443	0	0
+"Greenwich"	2006	0.385	0	0
+"Greenwich"	1968	0.382	0	0
+"Greenwich"	2014	0.373	0	0
+"Greenwich"	2018	0.361	0	0
+"Greenwich"	1974	0.36	0	0
+"Greenwich"	1964	0.36	0	0
+"Greenwich"	1998	0.322	0	0
+"Greenwich"	2002	0.299	0	0
+"Hackney"	2010	0.578	0	0
+"Hackney"	2014	0.386	0	1
+"Hackney"	1994	0.382	0	0
+"Hackney"	2018	0.37	0	1
+"Hackney"	1978	0.365	0	0
+"Hackney"	1990	0.361	0	0
+"Hackney"	1986	0.361	0	0
+"Hackney"	1998	0.348	0	0
+"Hackney"	2006	0.344	0	0
+"Hackney"	1982	0.342	0	0
+"Hackney"	2002	0.301	0	0
+"Hackney"	1971	0.29	0	0
+"Hackney"	1974	0.234	0	0
+"Hackney"	1968	0.215	0	0
+"Hackney"	1964	0.163	0	0
+"Hammersmith and Fulham"	2010	0.619	0	0
+"Hammersmith and Fulham"	1990	0.532	0	0
+"Hammersmith and Fulham"	1986	0.518	0	0
+"Hammersmith and Fulham"	1978	0.505	0	0
+"Hammersmith and Fulham"	1982	0.5	0	0
+"Hammersmith and Fulham"	1971	0.476	0	0
+"Hammersmith and Fulham"	1994	0.463	0	0
+"Hammersmith and Fulham"	1974	0.413	0	0
+"Hammersmith and Fulham"	2006	0.397	0	0
+"Hammersmith and Fulham"	2018	0.394	0	0
+"Hammersmith and Fulham"	1968	0.391	0	0
+"Hammersmith and Fulham"	2014	0.376	0	0
+"Hammersmith and Fulham"	1998	0.342	0	0
+"Hammersmith and Fulham"	2002	0.32	0	0
+"Hammersmith and Fulham"	1964	0.32	0	0
+"Haringey"	2010	0.605	0	0
+"Haringey"	1986	0.507	0	0
+"Haringey"	1990	0.466	0	0
+"Haringey"	1982	0.452	0	0
+"Haringey"	1994	0.432	0	0
+"Haringey"	1978	0.417	0	0
+"Haringey"	2018	0.388	0	0
+"Haringey"	2014	0.381	0	0
+"Haringey"	1971	0.377	0	0
+"Haringey"	2006	0.358	0	0
+"Haringey"	1968	0.343	0	0
+"Haringey"	1964	0.334	0	0
+"Haringey"	1974	0.325	0	0
+"Haringey"	1998	0.305	0	0
+"Haringey"	2002	0.28	0	0
+"Harrow"	2010	0.656	0	0
+"Harrow"	1990	0.511	0	0
+"Harrow"	1994	0.489	0	0
+"Harrow"	1982	0.486	0	0
+"Harrow"	1978	0.484	0	0
+"Harrow"	1974	0.471	0	0
+"Harrow"	1986	0.467	0	0
+"Harrow"	1964	0.43	0	0
+"Harrow"	1968	0.425	0	0
+"Harrow"	1971	0.421	0	0
+"Harrow"	2006	0.414	0	0
+"Harrow"	2018	0.41	0	0
+"Harrow"	2014	0.407	0	0
+"Harrow"	1998	0.366	0	0
+"Harrow"	2002	0.315	0	0
+"Havering"	2010	0.66	0	0
+"Havering"	1990	0.491	0	0
+"Havering"	1994	0.459	0	0
+"Havering"	2002	0.45	0	0
+"Havering"	1982	0.444	0	0
+"Havering"	1978	0.434	0	0
+"Havering"	1986	0.433	0	0
+"Havering"	2014	0.431	0	0
+"Havering"	1971	0.423	0	0
+"Havering"	1964	0.409	0	0
+"Havering"	1968	0.408	0	0
+"Havering"	2006	0.395	0	0
+"Havering"	1974	0.387	0	0
+"Havering"	2018	0.368	0	0
+"Havering"	1998	0.343	0	0
+"Hillingdon"	2010	0.634	0	0
+"Hillingdon"	1978	0.549	0	0
+"Hillingdon"	1990	0.529	0	0
+"Hillingdon"	1994	0.511	0	0
+"Hillingdon"	1982	0.489	0	0
+"Hillingdon"	1986	0.481	0	0
+"Hillingdon"	1968	0.446	0	0
+"Hillingdon"	1971	0.443	0	0
+"Hillingdon"	1974	0.439	0	0
+"Hillingdon"	1964	0.434	0	0
+"Hillingdon"	2018	0.383	0	0
+"Hillingdon"	2006	0.381	0	0
+"Hillingdon"	2014	0.361	0	0
+"Hillingdon"	1998	0.349	0	0
+"Hillingdon"	2002	0.333	0	0
+"Hounslow"	1990	0.489	0	0
+"Hounslow"	2010	0.597	0	0
+"Hounslow"	1978	0.485	0	0
+"Hounslow"	1986	0.468	0	0
+"Hounslow"	1964	0.467	0	0
+"Hounslow"	1982	0.464	0	0
+"Hounslow"	1971	0.453	0	0
+"Hounslow"	1968	0.452	0	0
+"Hounslow"	1994	0.449	0	0
+"Hounslow"	1974	0.389	0	0
+"Hounslow"	2006	0.378	0	0
+"Hounslow"	2014	0.368	0	0
+"Hounslow"	2018	0.366	0	0
+"Hounslow"	1998	0.324	0	0
+"Hounslow"	2002	0.29	0	0
+"Islington"	2010	0.619	0	0
+"Islington"	1986	0.471	0	0
+"Islington"	1990	0.462	0	0
+"Islington"	1994	0.433	0	0
+"Islington"	1982	0.401	0	0
+"Islington"	1978	0.387	0	0
+"Islington"	2018	0.384	0	0
+"Islington"	2014	0.384	0	0
+"Islington"	1998	0.357	0	0
+"Islington"	1971	0.335	0	0
+"Islington"	2006	0.331	0	0
+"Islington"	2002	0.296	0	0
+"Islington"	1974	0.26	0	0
+"Islington"	1968	0.225	0	0
+"Islington"	1964	0.168	0	0
+"Kensington and Chelsea"	2010	0.476	0	0
+"Kensington and Chelsea"	1990	0.422	0	0
+"Kensington and Chelsea"	2018	0.397	0	1
+"Kensington and Chelsea"	1986	0.394	0	0
+"Kensington and Chelsea"	1982	0.387	0	0
+"Kensington and Chelsea"	1994	0.369	0	0
+"Kensington and Chelsea"	1978	0.326	0	0
+"Kensington and Chelsea"	1974	0.304	0	0
+"Kensington and Chelsea"	2014	0.303	0	1
+"Kensington and Chelsea"	2006	0.29	0	0
+"Kensington and Chelsea"	1998	0.28	0	0
+"Kensington and Chelsea"	2002	0.277	0	0
+"Kensington and Chelsea"	1971	0.271	0	0
+"Kensington and Chelsea"	1964	0.255	0	0
+"Kensington and Chelsea"	1968	0.244	0	0
+"Kingston upon Thames"	2010	0.687	0	0
+"Kingston upon Thames"	1990	0.564	0	0
+"Kingston upon Thames"	1994	0.533	0	0
+"Kingston upon Thames"	1986	0.513	0	0
+"Kingston upon Thames"	2018	0.473	0	0
+"Kingston upon Thames"	1982	0.465	0	0
+"Kingston upon Thames"	1978	0.459	0	0
+"Kingston upon Thames"	2006	0.452	0	0
+"Kingston upon Thames"	1974	0.437	0	0
+"Kingston upon Thames"	2014	0.431	0	0
+"Kingston upon Thames"	1964	0.43	0	0
+"Kingston upon Thames"	1971	0.421	0	0
+"Kingston upon Thames"	1998	0.415	0	0
+"Kingston upon Thames"	1968	0.406	0	0
+"Kingston upon Thames"	2002	0.396	0	0
+"Lambeth"	2010	0.575	0	0
+"Lambeth"	1986	0.477	0	0
+"Lambeth"	1990	0.459	0	0
+"Lambeth"	1982	0.447	0	0
+"Lambeth"	1994	0.43	0	0
+"Lambeth"	1978	0.374	0	0
+"Lambeth"	1971	0.368	0	0
+"Lambeth"	2014	0.345	0	0
+"Lambeth"	2018	0.343	0	0
+"Lambeth"	1998	0.321	0	0
+"Lambeth"	1968	0.308	0	0
+"Lambeth"	2006	0.304	0	0
+"Lambeth"	1974	0.304	0	0
+"Lambeth"	1964	0.261	0	0
+"Lambeth"	2002	0.26	0	0
+"Lewisham"	2010	0.603	0	0
+"Lewisham"	1986	0.456	0	0
+"Lewisham"	1990	0.452	0	0
+"Lewisham"	1978	0.436	0	0
+"Lewisham"	1971	0.418	0	0
+"Lewisham"	1982	0.415	0	0
+"Lewisham"	1994	0.41	0	0
+"Lewisham"	2018	0.373	0	0
+"Lewisham"	2014	0.372	0	0
+"Lewisham"	1974	0.366	0	0
+"Lewisham"	1968	0.357	0	0
+"Lewisham"	1964	0.347	0	0
+"Lewisham"	2006	0.333	0	0
+"Lewisham"	1998	0.297	0	0
+"Lewisham"	2002	0.256	0	0
+"Merton"	2010	0.663	0	0
+"Merton"	1990	0.537	0	0
+"Merton"	1986	0.498	0	0
+"Merton"	1994	0.495	0	0
+"Merton"	1982	0.475	0	0
+"Merton"	1978	0.464	0	0
+"Merton"	1964	0.453	0	0
+"Merton"	2006	0.429	0	0
+"Merton"	1974	0.421	0	0
+"Merton"	1971	0.416	0	0
+"Merton"	2014	0.413	0	0
+"Merton"	2018	0.411	0	0
+"Merton"	1968	0.399	0	0
+"Merton"	1998	0.38	0	0
+"Merton"	2002	0.342	0	0
+"Newham"	2010	0.527	0	0
+"Newham"	2014	0.405	0	0
+"Newham"	1994	0.376	0	0
+"Newham"	1990	0.365	0	0
+"Newham"	2018	0.358	0	0
+"Newham"	1986	0.349	0	0
+"Newham"	2006	0.346	0	0
+"Newham"	1982	0.314	0	0
+"Newham"	1978	0.311	0	0
+"Newham"	1971	0.294	0	0
+"Newham"	1998	0.284	0	0
+"Newham"	1964	0.279	0	0
+"Newham"	2002	0.27	0	0
+"Newham"	1968	0.251	0	0
+"Newham"	1974	0.225	0	0
+"Redbridge"	2010	0.624	0	0
+"Redbridge"	1994	0.493	0	0
+"Redbridge"	1990	0.485	0	0
+"Redbridge"	1982	0.446	0	0
+"Redbridge"	1986	0.439	0	0
+"Redbridge"	1978	0.432	0	0
+"Redbridge"	2014	0.397	0	0
+"Redbridge"	1964	0.389	0	0
+"Redbridge"	2018	0.388	0	1
+"Redbridge"	2006	0.384	0	0
+"Redbridge"	1974	0.361	0	0
+"Redbridge"	1998	0.357	0	0
+"Redbridge"	1968	0.357	0	0
+"Redbridge"	1971	0.355	0	0
+"Redbridge"	2002	0.343	0	0
+"Richmond upon Thames"	2010	0.73	0	0
+"Richmond upon Thames"	1990	0.597	0	0
+"Richmond upon Thames"	1982	0.594	0	0
+"Richmond upon Thames"	1986	0.589	0	0
+"Richmond upon Thames"	1978	0.582	0	0
+"Richmond upon Thames"	1994	0.556	0	0
+"Richmond upon Thames"	2018	0.514	0	0
+"Richmond upon Thames"	2006	0.511	0	0
+"Richmond upon Thames"	1974	0.507	0	0
+"Richmond upon Thames"	1964	0.475	0	0
+"Richmond upon Thames"	2014	0.461	0	0
+"Richmond upon Thames"	1998	0.45	0	0
+"Richmond upon Thames"	1971	0.45	0	0
+"Richmond upon Thames"	1968	0.428	0	0
+"Richmond upon Thames"	2002	0.399	0	0
+"Southwark"	2010	0.578	0	0
+"Southwark"	1986	0.408	0	0
+"Southwark"	1990	0.396	0	0
+"Southwark"	1994	0.375	0	0
+"Southwark"	2014	0.362	0	0
+"Southwark"	1982	0.343	0	0
+"Southwark"	2006	0.337	0	0
+"Southwark"	2018	0.336	0	1
+"Southwark"	1998	0.329	0	0
+"Southwark"	1978	0.322	0	0
+"Southwark"	1971	0.311	0	0
+"Southwark"	1974	0.272	0	0
+"Southwark"	2002	0.264	0	0
+"Southwark"	1964	0.236	0	0
+"Southwark"	1968	0.23	0	0
+"Sutton"	2010	0.698	0	0
+"Sutton"	1990	0.554	0	0
+"Sutton"	1982	0.521	0	0
+"Sutton"	1986	0.511	0	0
+"Sutton"	1978	0.498	0	0
+"Sutton"	1994	0.493	0	0
+"Sutton"	1974	0.487	0	0
+"Sutton"	1964	0.45	0	0
+"Sutton"	2006	0.438	0	0
+"Sutton"	2014	0.426	0	0
+"Sutton"	2018	0.412	0	0
+"Sutton"	1971	0.397	0	0
+"Sutton"	1968	0.392	0	0
+"Sutton"	2002	0.363	0	0
+"Sutton"	1998	0.353	0	0
+"Tower Hamlets"	2010	0.605	0	0
+"Tower Hamlets"	1994	0.541	0	0
+"Tower Hamlets"	2014	0.472	0	1
+"Tower Hamlets"	1990	0.461	0	0
+"Tower Hamlets"	2018	0.418	0	1
+"Tower Hamlets"	2006	0.407	0	0
+"Tower Hamlets"	1986	0.389	0	0
+"Tower Hamlets"	1998	0.361	0	0
+"Tower Hamlets"	1982	0.311	0	0
+"Tower Hamlets"	2002	0.305	0	0
+"Tower Hamlets"	1978	0.283	0	0
+"Tower Hamlets"	1971	0.259	0	0
+"Tower Hamlets"	1974	0.183	0	0
+"Tower Hamlets"	1964	0.153	0	0
+"Tower Hamlets"	1968	0.143	0	0
+"Waltham Forest"	2010	0.592	0	0
+"Waltham Forest"	1990	0.508	0	0
+"Waltham Forest"	1986	0.449	0	0
+"Waltham Forest"	1994	0.446	0	0
+"Waltham Forest"	1982	0.428	0	0
+"Waltham Forest"	1978	0.408	0	0
+"Waltham Forest"	1971	0.39	0	0
+"Waltham Forest"	1968	0.383	0	0
+"Waltham Forest"	2018	0.378	0	0
+"Waltham Forest"	2006	0.377	0	0
+"Waltham Forest"	2014	0.376	0	0
+"Waltham Forest"	2002	0.344	0	0
+"Waltham Forest"	1998	0.342	0	0
+"Waltham Forest"	1964	0.32	0	0
+"Waltham Forest"	1974	0.313	0	0
+"Wandsworth"	2010	0.627	0	0
+"Wandsworth"	1990	0.565	0	0
+"Wandsworth"	1986	0.514	0	0
+"Wandsworth"	1994	0.5	0	0
+"Wandsworth"	1982	0.487	0	0
+"Wandsworth"	1978	0.453	0	0
+"Wandsworth"	2018	0.436	0	0
+"Wandsworth"	1971	0.403	0	0
+"Wandsworth"	1998	0.394	0	0
+"Wandsworth"	2014	0.369	0	0
+"Wandsworth"	1974	0.357	0	0
+"Wandsworth"	1964	0.35	0	0
+"Wandsworth"	1968	0.343	0	0
+"Wandsworth"	2006	0.341	0	0
+"Wandsworth"	2002	0.297	0	0
+"Westminster"	2010	0.532	0	0
+"Westminster"	1990	0.515	0	0
+"Westminster"	1994	0.461	0	0
+"Westminster"	2006	0.427	0	0
+"Westminster"	1986	0.396	0	0
+"Westminster"	2018	0.38	0	0
+"Westminster"	1982	0.374	0	0
+"Westminster"	1978	0.355	0	0
+"Westminster"	1974	0.333	0	0
+"Westminster"	1971	0.332	0	0
+"Westminster"	2014	0.323	0	0
+"Westminster"	1998	0.32	0	0
+"Westminster"	1964	0.28	0	0
+"Westminster"	2002	0.274	0	0
+"Westminster"	1968	0.272	0	0

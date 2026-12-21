@@ -1,0 +1,35 @@
+[
+  {
+    "source_id": "pes",
+    "filename": "national-pes-2022.pdf",
+    "title": "National Census Coverage Estimates for People in the United States by Demographic Characteristics",
+    "edition": "2020 PES, March2022 release",
+    "url": "https://www.govinfo.gov/content/pkg/GOVPUB-C3-PURL-gpo190518/pdf/GOVPUB-C3-PURL-gpo190518.pdf",
+    "sha256": "c832426c5d27ec68747825ec04b607b8fdf9943dace2476a7dc44ea8a626df87",
+    "pages": 19,
+    "bytes": 977984,
+    "retrieved": "2026-11-16"
+  },
+  {
+    "source_id": "gao",
+    "filename": "gao-2024.pdf",
+    "title": "2020 Census: Coverage Errors and Challenges Inform2030 Plans",
+    "edition": "GAO-25-107160, 2024-11-21; five-page highlights/landing-page attachment",
+    "url": "https://docs.house.gov/meetings/JU/JU10/20251119/118665/HHRG-119-JU10-20251119-SD007-U7.pdf",
+    "sha256": "cc99c1f2f4edcdd8bbbcb372a5d3b742abe8708eb49c6e0058faccb183923c7d",
+    "pages": 5,
+    "bytes": 1017898,
+    "retrieved": "2026-11-16"
+  },
+  {
+    "source_id": "law",
+    "filename": "pl94-171.pdf",
+    "title": "Public Law94-171: population tabulations for state legislative districting",
+    "edition": "1975-12-23, 89Stat.1023–1024",
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-89/pdf/STATUTE-89-Pg1023.pdf",
+    "sha256": "aff0088ef97b19a0e764007abfecb9f83702e55866c0fffae7211b6e512d4859",
+    "pages": 2,
+    "bytes": 319230,
+    "retrieved": "2026-11-16"
+  }
+]

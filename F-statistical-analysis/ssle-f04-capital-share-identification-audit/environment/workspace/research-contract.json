@@ -1,0 +1,27 @@
+{
+  "schema": "ssle-capital-research-contract-v5",
+  "baseline_scope": {
+    "return_quarters": [
+      "1963Q3",
+      "2013Q4"
+    ],
+    "groups": [
+      "25sizebm",
+      "longreversal"
+    ],
+    "horizons": [
+      4,
+      8
+    ]
+  },
+  "comparable_targets": {
+    "first_pass": "OLS with intercept: H-quarter separately compounded asset-minus-riskfree gross returns on capital-share gross growth over the same return window.",
+    "window_convention": "The underlying return quarters remain within the scope. Each full H-quarter window is retained; capital-share observation immediately preceding its first return quarter supplies the growth baseline.",
+    "factor_scale": "Decimal net capital-share growth; a gross-growth factor is equivalent with an intercept. Retain the documented original units before converting.",
+    "second_pass": "OLS with a zero-beta intercept: all in-scope one-quarter mean excess returns on H-quarter exposures. Means use the same whole quarterly sample for both horizons.",
+    "covariance_comparison": "For comparable reported delta covariances: centered joint influence HC0 Bartlett on the whole quarterly calendar, weights 1-j/(L+1), maximum lag L=H and 2H; no residual degrees-of-freedom adjustment. Include both estimated-exposure and estimated-mean terms. This is a diagnostic approximation, not weak-identification certification.",
+    "uncertainty_evidence": "Any reported regular-inference approximation must preserve generated-exposure uncertainty and cross-asset dependence; it does not by itself certify weak-identification inference."
+  },
+  "inference": "A scientifically justified joint identification diagnostic, with dependence-respecting reference evidence and known-target operating-characteristic validation; direction open.",
+  "interpretation": "The supplied papers and appendix are working evidence, not a numerical answer key. The analysis is restricted to the selected assets, horizons and sample."
+}

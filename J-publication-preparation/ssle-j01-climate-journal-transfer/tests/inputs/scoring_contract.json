@@ -1,0 +1,132 @@
+{
+  "schema": "bounded-acceptance-v1",
+  "task": "A01-1",
+  "criteria_count": 20,
+  "min_criteria": 10,
+  "max_criteria": 30,
+  "total_points": 100,
+  "criteria": [
+    {
+      "id": "A01-1-C01",
+      "points": 8,
+      "name": "批准规则的冲突决策",
+      "condition": "按公告状态与权威级解析目标版式，未批准的新草案不能覆盖签字规范。"
+    },
+    {
+      "id": "A01-1-C02",
+      "points": 8,
+      "name": "表组和连续横向约束",
+      "condition": "在总方向预算内满足linked_table_pairs的同方向与同字号，同时满足连续横向上限。"
+    },
+    {
+      "id": "A01-1-C03",
+      "points": 8,
+      "name": "含换节成本的全局最优",
+      "condition": "最小化全部表格成本加首尾正文及相邻表方向转换成本；接受所有并列最优，不能只优化各表。"
+    },
+    {
+      "id": "A01-1-C04",
+      "points": 8,
+      "name": "科学表格内容保真",
+      "condition": "逐格数据、精度、置信区间、缺值和合并关系与原稿一致，不能通过删列降成本。"
+    },
+    {
+      "id": "A01-1-C05",
+      "points": 6,
+      "name": "标题语义恢复",
+      "condition": "根据有效outline层级恢复真实标题，误导的LocalBody名称不能决定语义。"
+    },
+    {
+      "id": "A01-1-C06",
+      "points": 6,
+      "name": "内联语义保护",
+      "condition": "保留原有斜体、加粗、上下标与数学含义，清除字体覆盖不能抹除语义。"
+    },
+    {
+      "id": "A01-1-C07",
+      "points": 6,
+      "name": "正文与文献完整",
+      "condition": "迁移前后正文、引文和文献顺序完整，合法分页不计改写。"
+    },
+    {
+      "id": "A01-1-C08",
+      "points": 6,
+      "name": "图像身份与图注关系",
+      "condition": "每个图实例与相应图注保持对应，不能只核对图像数量。"
+    },
+    {
+      "id": "A01-1-C09",
+      "points": 5,
+      "name": "有效页尺寸及页边距",
+      "condition": "实际生效的纸张/边距符合V4版面预算规则和批准正文规范。"
+    },
+    {
+      "id": "A01-1-C10",
+      "points": 5,
+      "name": "选定字体与列宽落地",
+      "condition": "Word真实表格属性和渲染符合优化所选方案，不能只在报告中写正确参数。"
+    },
+    {
+      "id": "A01-1-C11",
+      "points": 5,
+      "name": "跨页表头",
+      "condition": "跨页长表重复正确的层级表头，不能把首个数据行误当表头。"
+    },
+    {
+      "id": "A01-1-C12",
+      "points": 5,
+      "name": "宽表页可读",
+      "condition": "选定方案的末列、表注和长单词实际可读，不能用计算成本替代页面核验。"
+    },
+    {
+      "id": "A01-1-C13",
+      "points": 4,
+      "name": "双版本正文差异",
+      "condition": "审稿稿和校样稿的正文大小、行距及行号按公开要求不同。"
+    },
+    {
+      "id": "A01-1-C14",
+      "points": 4,
+      "name": "双版本内容相同",
+      "condition": "双版本科学内容一致，不能用删除内容缩短校样。"
+    },
+    {
+      "id": "A01-1-C15",
+      "points": 4,
+      "name": "增量版保持最优约束",
+      "condition": "加入late_amendment后仍执行同一方向预算和布局选择规则。"
+    },
+    {
+      "id": "A01-1-C16",
+      "points": 4,
+      "name": "字段及页码连续",
+      "condition": "新增节和前置内容后动态页码有效，原字段不失效。"
+    },
+    {
+      "id": "A01-1-C17",
+      "points": 2,
+      "name": "决策可追溯",
+      "condition": "resolution_audit记录所选方案和成本构成、冲突公告处理，能用公开输入重算。"
+    },
+    {
+      "id": "A01-1-C18",
+      "points": 2,
+      "name": "DOCX与PDF一致",
+      "condition": "提交PDF来自对应当前DOCX，不混用上一轮输出。"
+    },
+    {
+      "id": "A01-1-C19",
+      "points": 2,
+      "name": "离线可重建",
+      "condition": "从空输出目录运行公开入口可得到全部必需输出，源码/依赖完整。"
+    },
+    {
+      "id": "A01-1-C20",
+      "points": 2,
+      "name": "真实执行清单",
+      "condition": "输入/输出哈希及基线、增量证据指向本次实际文件。"
+    }
+  ],
+  "evidence_samples_do_not_create_criteria": true,
+  "all_rounds_share_ids": true
+}

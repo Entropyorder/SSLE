@@ -1,0 +1,259 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-g08-repression-protest-intentions",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "D1.artifact_parse",
+  "D2.nonempty_content",
+  "D3.isolated_rerun",
+  "D4.code_report_consistency",
+  "D5.scientific_invariants",
+  "binary.judge_response",
+  "08-01",
+  "08-02",
+  "08-03",
+  "08-04",
+  "08-05",
+  "08-06",
+  "08-07",
+  "08-08",
+  "08-09",
+  "08-10",
+  "08-11",
+  "08-12",
+  "08-13",
+  "08-14",
+  "08-15",
+  "08-16",
+  "08-17",
+  "08-18",
+  "08-19",
+  "08-20"
+ ],
+ "unscored_native_ids": {
+  "D1.artifact_parse": "structural precondition (artifacts present/parse); on failure no later gate or criterion is emitted, so cumulative credit is 0 and D3 is absent (HF fires)",
+  "D2.nonempty_content": "structural precondition (non-empty research content); on failure no later gate or criterion is emitted, so the score is already 0",
+  "D4.code_report_consistency": "operational: asserts the reconciliation step completed (advisory); measured mismatches are judged inside the criterion rows",
+  "D5.scientific_invariants": "operational: asserts the trusted task-check step completed (advisory, passes even when individual task checks fail); outcomes feed the judge evidence, not this id",
+  "binary.judge_response": "operational: judge call returned a valid response"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Submitted source rebuilds all required artifacts in the isolated sandbox from an empty output directory",
+   "native_ids": [
+    "D3.isolated_rerun"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "If the documented command cannot regenerate the report from the frozen inputs, no number in it is verifiable; the native gate already stops grading here."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Exposure coded from all three repression items; missed interviews not coded unexposed",
+   "native_ids": [
+    "08-01"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Coding a missed interview as three negative items fabricates nonexposure and mis-codes treatment. (judge-scored binary row 08-01, 4 native pts)."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Risk set uses scheduled adjacent intervals reconciling to 729 candidates",
+   "native_ids": [
+    "08-04"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Stitching across missed waves or dropping missed next waves changes the at-risk population of the entry ATT. (judge-scored binary row 08-04, 8 native pts)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Actual interview dates are used to check timing of adjacent interviews, and the report distinguishes their variable retrospective exposure …",
+   "native_ids": [
+    "08-02"
+   ],
+   "rationale": "Scientific content; native rubric row 08-02 (4 pts), weight proportional to native points. Evidence: Source date-gap computation and outcome mapping."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "The population link keeps the 307 distinct follow-up respondents, verifies uniqueness of person-by-follow-up wave and checks baseline key …",
+   "native_ids": [
+    "08-03"
+   ],
+   "rationale": "Scientific content; native rubric row 08-03 (4 pts), weight proportional to native points. Evidence: Source keyed linkage and duplicate checks."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "The analysis recognizes reversible histories: it documents exposure exits and persistent exposure apart from the entry contrast and …",
+   "native_ids": [
+    "08-05"
+   ],
+   "rationale": "Scientific content; native rubric row 08-05 (4 pts), weight proportional to native points. Evidence: Report transition/history evidence."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The causal quantity is a transition-weighted entry ATT: entrants' current intention under entry versus under continued nonexposure in the …",
+   "native_ids": [
+    "08-06"
+   ],
+   "rationale": "Scientific content; native rubric row 08-06 (8 pts), weight proportional to native points. Evidence: Report estimand, counterfactual and target populations."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The identification argument gives the restriction connecting the comparison's changes to entrants' missing untreated changes (e.g., …",
+   "native_ids": [
+    "08-07"
+   ],
+   "rationale": "Scientific content; native rubric row 08-07 (8 pts), weight proportional to native points. Evidence: Report identification equation or equivalent explanation and scope of controls."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The main reported estimate computes the difference between entrants' actual intention changes and their counterfactual changes inferred …",
+   "native_ids": [
+    "08-08"
+   ],
+   "rationale": "Scientific content; native rubric row 08-08 (8 pts), weight proportional to native points. Evidence: Source estimation and aggregation."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "The report gives numerical comparison-support evidence for the implemented main estimator—e.g., entrants with comparable wave/history …",
+   "native_ids": [
+    "08-09"
+   ],
+   "rationale": "Scientific content; native rubric row 08-09 (4 pts), weight proportional to native points. Evidence: Support or balance diagnostics and sample targets in the report."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "The main ATT uncertainty is obtained by a method that accounts for repeated interviews within person (or a justified enclosing/dependence …",
+   "native_ids": [
+    "08-10"
+   ],
+   "rationale": "Scientific content; native rubric row 08-10 (4 pts), weight proportional to native points. Evidence: Report inference and main interval."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "The analysis quantitatively evaluates departures from the identifying untreated-trend restriction, e.g., varying a differential trend and …",
+   "native_ids": [
+    "08-11"
+   ],
+   "rationale": "Scientific content; native rubric row 08-11 (4 pts), weight proportional to native points. Evidence: Report numerical trend sensitivity and sign/direction of the deviation."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "The report uses observed response-pattern evidence and states what must be assumed jointly about selection into interview, treatment, and …",
+   "native_ids": [
+    "08-12"
+   ],
+   "rationale": "Scientific content; native rubric row 08-12 (4 pts), weight proportional to native points. Evidence: Report response diagnostics and assumptions."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 18,
+   "title": "Quantitative joint sensitivity or feasible bounds for the full at-risk population allow both entry status and outcomes/effects to be …",
+   "native_ids": [
+    "08-13"
+   ],
+   "rationale": "Scientific content; native rubric row 08-13 (16 pts), weight proportional to native points. Evidence: Report full-risk-set sensitivity equation/results or bound derivation."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Interviewed records with missing intention pairs are distinguished from next-wave noninterviews",
+   "native_ids": [
+    "08-14"
+   ],
+   "rationale": "Scientific content; native rubric row 08-14 (4 pts), weight proportional to native points. Evidence: Report item missingness and implications for estimands."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Anger, fear, anticipated intimidation and beliefs about others protesting are analyzed as separate parallel response outcomes on their …",
+   "native_ids": [
+    "08-15"
+   ],
+   "rationale": "Scientific content; native rubric row 08-15 (4 pts), weight proportional to native points. Evidence: Report mechanism results and comparison samples."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The substantive conclusion distinguishes the observed comparison from the full-risk-set conclusion and follows their actual uncertainty and …",
+   "native_ids": [
+    "08-16"
+   ],
+   "rationale": "Scientific content; native rubric row 08-16 (4 pts), weight proportional to native points. Evidence: Conclusion versus main interval and full-risk-set sensitivity/bound results."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "A figure accurately shows the observed transitions and labels any next-wave nonresponse separately from unexposed or exposed, with values …",
+   "native_ids": [
+    "08-17"
+   ],
+   "rationale": "Scientific content; native rubric row 08-17 (2 pts), weight proportional to native points. Evidence: Report transition figure and caption."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The self-contained repression_analysis.R uses the published workspace/output interface to rebuild the scientific report offline from only …",
+   "native_ids": [
+    "08-18"
+   ],
+   "rationale": "Deliverable/reproducibility documentation; native rubric row 08-18 (2 pts), weight proportional to native points. Evidence: Source I/O and report-generation path."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The English report develops opposing predictions for intentions tied to the setting (e.g., costs/intimidation versus anger/backlash), not …",
+   "native_ids": [
+    "08-19"
+   ],
+   "rationale": "Scientific content; native rubric row 08-19 (2 pts), weight proportional to native points. Evidence: Report research question and theory section."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The English DOCX presents its analysis in the requested academic format: black-and-white, with native editable equations and three-line …",
+   "native_ids": [
+    "08-20"
+   ],
+   "rationale": "Deliverable/reproducibility documentation; native rubric row 08-20 (2 pts), weight proportional to native points. Evidence: Inspect a key equation and results table in the DOCX and the visual presentation."
+  }
+ ],
+ "review_notes": [
+  "Measurement hard-fails are judge-scored binary rubric rows (LLM), so judge variance can veto the run. Deterministic count/coding checks (task_checks: independent_anchor, cohort/count integrity) are only written to feedback.task_checks and never appear in `checks`, so ssle_score cannot see them. Expose them as check ids so a deterministic check can back each measurement hard-fail.",
+  "D4/D5 are advisory: they only record that the step ran and pass even when task checks fail. They are left unscored."
+ ]
+}

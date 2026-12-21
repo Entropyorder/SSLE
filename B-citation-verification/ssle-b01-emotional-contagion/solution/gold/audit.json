@@ -1,0 +1,846 @@
+{
+  "entries": [
+    {
+      "item_id": "R01",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "Daniel Kahneman",
+          "Alan B. Krueger",
+          "David Schkade",
+          "Norbert Schwarz",
+          "Arthur A. Stone"
+        ],
+        "year": 2006,
+        "title": "Would You Be Happier If You Were Richer? A Focusing Illusion",
+        "venue": "Science",
+        "volume": "312",
+        "issue": "5782",
+        "pages": "1908-1910",
+        "doi": "10.1126/science.1129688"
+      },
+      "explanation": "Resolve the cited bibliographic entity and distinguish the cited version; correct year.",
+      "evidence_ids": [
+        "E001",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R02",
+      "status": "corrected",
+      "error_fields": [
+        "authors"
+      ],
+      "corrected": {
+        "authors": [
+          "Kathryn A. Burke",
+          "Theresa M. Franz",
+          "Danielle N. Miller",
+          "Geoffrey Schoenbaum"
+        ],
+        "year": 2008,
+        "title": "The role of the orbitofrontal cortex in the pursuit of happiness and more specific rewards",
+        "venue": "Nature",
+        "volume": "454",
+        "issue": "7202",
+        "pages": "340-344",
+        "doi": "10.1038/nature06993"
+      },
+      "explanation": "Resolve the cited bibliographic entity and distinguish the cited version; correct authors.",
+      "evidence_ids": [
+        "E003",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R03",
+      "status": "corrected",
+      "error_fields": [
+        "title"
+      ],
+      "corrected": {
+        "authors": [
+          "Richard A. Easterlin"
+        ],
+        "year": 2003,
+        "title": "Explaining happiness",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "100",
+        "issue": "19",
+        "pages": "11176-11183",
+        "doi": "10.1073/pnas.1633144100"
+      },
+      "explanation": "Resolve the cited bibliographic entity and distinguish the cited version; correct title.",
+      "evidence_ids": [
+        "E004",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R04",
+      "status": "corrected",
+      "error_fields": [
+        "volume",
+        "issue"
+      ],
+      "corrected": {
+        "authors": [
+          "Johan Bollen",
+          "Bruno Gonçalves",
+          "Guangchen Ruan",
+          "Huina Mao"
+        ],
+        "year": 2011,
+        "title": "Happiness Is Assortative in Online Social Networks",
+        "venue": "Artificial Life",
+        "volume": "17",
+        "issue": "3",
+        "pages": "237-251",
+        "doi": "10.1162/artl_a_00034"
+      },
+      "explanation": "Resolve the cited bibliographic entity and distinguish the cited version; correct volume, issue.",
+      "evidence_ids": [
+        "E005",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R05",
+      "status": "corrected",
+      "error_fields": [
+        "title",
+        "volume"
+      ],
+      "corrected": {
+        "authors": [
+          "R. B. Zajonc"
+        ],
+        "year": 1985,
+        "title": "Emotion and Facial Efference: A Theory Reclaimed",
+        "venue": "Science",
+        "volume": "228",
+        "issue": "4695",
+        "pages": "15-21",
+        "doi": "10.1126/science.3883492"
+      },
+      "explanation": "Resolve the cited bibliographic entity and distinguish the cited version; correct title, volume. The source bibliography itself gives volume 5 and adds “ignored”. The publication record is Science 228(4695),15–21, title Emotion and Facial Efference: A Theory Reclaimed. A faithful copy of the supplied paper is not sufficient authority.",
+      "evidence_ids": [
+        "E006",
+        "E002"
+      ],
+      "version_resolution": "The source bibliography itself gives volume 5 and adds “ignored”. The publication record is Science 228(4695),15–21, title Emotion and Facial Efference: A Theory Reclaimed. A faithful copy of the supplied paper is not sufficient authority."
+    },
+    {
+      "item_id": "R06",
+      "status": "corrected",
+      "error_fields": [
+        "doi"
+      ],
+      "corrected": {
+        "authors": [
+          "Elaine Hatfield",
+          "John T. Cacioppo",
+          "Richard L. Rapson"
+        ],
+        "year": 1993,
+        "title": "Emotional Contagion",
+        "venue": "Current Directions in Psychological Science",
+        "volume": "2",
+        "issue": "3",
+        "pages": "96-100",
+        "doi": "10.1111/1467-8721.ep10770953"
+      },
+      "explanation": "Resolve the cited bibliographic entity and distinguish the cited version; correct doi.",
+      "evidence_ids": [
+        "E007",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R07",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "J. H Fowler",
+          "N. A Christakis"
+        ],
+        "year": 2008,
+        "title": "Dynamic spread of happiness in a large social network: longitudinal analysis over 20 years in the Framingham Heart Study",
+        "venue": "BMJ",
+        "volume": "337",
+        "issue": "",
+        "pages": "a2338",
+        "doi": "10.1136/bmj.a2338"
+      },
+      "explanation": "Resolve the cited bibliographic entity and distinguish the cited version; correct pages. BMJ uses article identifier a2338. The PDF has its own physical-page sequence; “1–9” does not replace the journal article identifier. Preserve an article identifier rather than inventing pagination.",
+      "evidence_ids": [
+        "E008",
+        "E002",
+        "E009"
+      ],
+      "version_resolution": "The design is longitudinal observational network analysis, not random assignment. The reported three-degree association and longitudinal models do not by themselves establish the asserted randomized causal identification or universal transport. Cite the Methods and distinguish the authors' contagion interpretation from stronger identification.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "physical PDF page 1; abstract/design and methods",
+        "reason": "The design is longitudinal observational network analysis, not random assignment. The reported three-degree association and longitudinal models do not by themselves establish the asserted randomized causal identification or universal transport. Cite the Methods and distinguish the authors' contagion interpretation from stronger identification.",
+        "findings": [
+          {
+            "id": "R07-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E009",
+                "quote": "RESEARCH\nDynamic spread of happiness in a large social network:\nlongitudinal analysis over 20 years in the Framingham\nHeart Study\nJames H Fowler, associate professor,1 Nicholas A Christakis, professor2",
+                "physical_page": 1
+              }
+            ]
+          },
+          {
+            "id": "R07-A2",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E009",
+                "quote": "similar individuals. A friend who lives within a mile (about\n1.6km)andwhobecomeshappyincreasestheprobability\nthat a person is happy by 25% (95% confidence interval\n1% to 57%). Similar effects are seen in coresident\nspouses (8%, 0.2% to 16%), siblings who live within a\nmile (14%, 1% to 28%), and next door neighbours (34%,\n7% to 70%). Effects are not seen between coworkers. The\neffect decays with time and with geographical separation.",
+                "physical_page": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R08",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "John T. Cacioppo",
+          "James H. Fowler",
+          "Nicholas A. Christakis"
+        ],
+        "year": 2009,
+        "title": "Alone in the crowd: The structure and spread of loneliness in a large social network.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "97",
+        "issue": "6",
+        "pages": "977-991",
+        "doi": "10.1037/a0016076"
+      },
+      "explanation": "Resolve the cited bibliographic entity and distinguish the cited version; retain this matching issue-based reference.",
+      "evidence_ids": [
+        "E010",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R09",
+      "status": "corrected",
+      "error_fields": [
+        "venue"
+      ],
+      "corrected": {
+        "authors": [
+          "Nicholas A. Christakis",
+          "James H. Fowler"
+        ],
+        "year": 2009,
+        "title": "Social network visualization in epidemiology",
+        "venue": "Norsk Epidemiologi",
+        "volume": "19",
+        "issue": "1",
+        "pages": "5-16",
+        "doi": "10.5324/nje.v19i1.6"
+      },
+      "explanation": "Resolve the cited bibliographic entity and distinguish the cited version; correct venue. Norsk Epidemiologi is the journal of record. The English descriptor Norwegian Journal of Epidemiology is not a different journal; full citation requires checking the journal issue/PDF because Crossref lacks the page range.",
+      "evidence_ids": [
+        "E011",
+        "E002",
+        "E012"
+      ],
+      "version_resolution": "Unsupported. In Statistical Analysis of Networks (printed7–8; physical3–4), the review explicitly states that visualized clustering can arise from homophily, induction or confounding. It then says distinguishing them with observational data is difficult and requires repeated attribute measures, longitudinal network ties and tie-direction information. A cluster alone therefore cannot identify contagion. Retain the review's causal discussion; reject only the editorial claim that the visualization is sufficient.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "PDF physical pages3–4; printed7–8, Statistical Analysis of Networks",
+        "reason": "Unsupported. In Statistical Analysis of Networks (printed7–8; physical3–4), the review explicitly states that visualized clustering can arise from homophily, induction or confounding. It then says distinguishing them with observational data is difficult and requires repeated attribute measures, longitudinal network ties and tie-direction information. A cluster alone therefore cannot identify contagion. Retain the review's causal discussion; reject only the editorial claim that the visualization is sufficient.",
+        "findings": [
+          {
+            "id": "R09-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E012",
+                "quote": "evince similar characteristics (such as having similar \nacademic performance, body size, health behaviors, or \npolitical views), and clustering within the network \nbased on such characteristics can be visualized in net-\nwork graphs. Such clustering, however, could be attri-\nbuted to at least three processes: 1) homophily, where-\nby individuals choose to become connected based on \nshared attributes or behaviors (i.e., the tendency of like",
+                "physical_page": 3
+              }
+            ]
+          },
+          {
+            "id": "R09-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E012",
+                "quote": "work graphs. Such clustering, however, could be attri-\nbuted to at least three processes: 1) homophily, where-\nby individuals choose to become connected based on \nshared attributes or behaviors (i.e., the tendency of like \nto attract like, or of “birds of a feather to flock toget-\nher”) (20); 2) induction, whereby attributes or behavi-\nors in one person cause analogous attributes or behavi-\nors in others; or 3) confounding, whereby connected",
+                "physical_page": 3
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R10",
+      "status": "corrected",
+      "error_fields": [
+        "venue"
+      ],
+      "corrected": {
+        "authors": [
+          "Jamie Guillory",
+          "Jason Spiegel",
+          "Molly Drislane",
+          "Benjamin Weiss",
+          "Walter Donner",
+          "Jeffrey Hancock"
+        ],
+        "year": 2011,
+        "title": "Upset now?: emotion contagion in distributed groups",
+        "venue": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+        "volume": "",
+        "issue": "",
+        "pages": "745-748",
+        "doi": "10.1145/1978942.1979049"
+      },
+      "explanation": "Resolve the cited bibliographic entity and distinguish the cited version; correct venue. The registered record is the main Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, pp745–748, with a title and subtitle. It must not be silently reassigned to CHI Extended Abstracts.",
+      "evidence_ids": [
+        "E013",
+        "E002"
+      ],
+      "version_resolution": "The registered record is the main Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, pp745–748, with a title and subtitle. It must not be silently reassigned to CHI Extended Abstracts."
+    },
+    {
+      "item_id": "R11",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "Adam D.I. Kramer"
+        ],
+        "year": 2012,
+        "title": "The spread of emotion via facebook",
+        "venue": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+        "volume": "",
+        "issue": "",
+        "pages": "767-770",
+        "doi": "10.1145/2207676.2207787"
+      },
+      "explanation": "Resolve the cited bibliographic entity and distinguish the cited version; correct year.",
+      "evidence_ids": [
+        "E014",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R12",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Nicholas A. Christakis",
+          "James H. Fowler"
+        ],
+        "year": 2013,
+        "title": "Social contagion theory: examining dynamic social networks and human behavior",
+        "venue": "Statistics in Medicine",
+        "volume": "32",
+        "issue": "4",
+        "pages": "556-577",
+        "doi": "10.1002/sim.5408"
+      },
+      "explanation": "Resolve the cited bibliographic entity and distinguish the cited version; retain this matching issue-based reference. Online publication was 18 June 2012, but the version-of-record volume32 issue4 is dated2013. The task cites the issue-based article; an online-first date is not evidence that 2013 is wrong.",
+      "evidence_ids": [
+        "E015",
+        "E002"
+      ],
+      "version_resolution": "Online publication was 18 June 2012, but the version-of-record volume32 issue4 is dated2013. The task cites the issue-based article; an online-first date is not evidence that 2013 is wrong."
+    },
+    {
+      "item_id": "R13",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Robert M. Bond",
+          "Christopher J. Fariss",
+          "Jason J. Jones",
+          "Adam D. I. Kramer",
+          "Cameron Marlow",
+          "Jaime E. Settle",
+          "James H. Fowler"
+        ],
+        "year": 2012,
+        "title": "A 61-million-person experiment in social influence and political mobilization",
+        "venue": "Nature",
+        "volume": "489",
+        "issue": "7415",
+        "pages": "295-298",
+        "doi": "10.1038/nature11421"
+      },
+      "explanation": "Resolve the cited bibliographic entity and distinguish the cited version; retain this matching issue-based reference.",
+      "evidence_ids": [
+        "E016",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R14",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "James H. Fowler",
+          "Nicholas A. Christakis"
+        ],
+        "year": 2010,
+        "title": "Cooperative behavior cascades in human social networks",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "107",
+        "issue": "12",
+        "pages": "5334-5338",
+        "doi": "10.1073/pnas.0913149107"
+      },
+      "explanation": "Resolve the cited bibliographic entity and distinguish the cited version; retain this matching issue-based reference.",
+      "evidence_ids": [
+        "E017",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R15",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Sinan Aral",
+          "Dylan Walker"
+        ],
+        "year": 2012,
+        "title": "Identifying Influential and Susceptible Members of Social Networks",
+        "venue": "Science",
+        "volume": "337",
+        "issue": "6092",
+        "pages": "337-341",
+        "doi": "10.1126/science.1215842"
+      },
+      "explanation": "Resolve the cited bibliographic entity and distinguish the cited version; correct pages. The source bibliography reports a June online release and pp1–5; the issue article is Science337(6092),337–341,20July2012. Locate the actual issue and distinguish publication date from supporting-information release.",
+      "evidence_ids": [
+        "E018",
+        "E002",
+        "E019"
+      ],
+      "version_resolution": "The citation supports randomized message exposure and product-adoption peer effects in the studied application. It does not directly test emotional contagion or every online behaviour; explain the intervention, outcome and external-validity boundary.",
+      "claim_audit": {
+        "verdict": "qualified",
+        "source_locator": "physical PDF page 1; abstract/design and methods",
+        "reason": "The citation supports randomized message exposure and product-adoption peer effects in the studied application. It does not directly test emotional contagion or every online behaviour; explain the intervention, outcome and external-validity boundary.",
+        "findings": [
+          {
+            "id": "R15-A1",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E019",
+                "quote": "new products and services.\nWe conducted a randomized experiment to\nmeasure influence and susceptibility to influ-\nence in the product adoption decisions of a rep-\nresentative sample of 1.3 million Facebook users.\nThe experiment involved the random manipula-\ntion of influence-mediating messages sent from\na commercial Facebook application that lets users",
+                "physical_page": 1
+              }
+            ]
+          },
+          {
+            "id": "R15-A2",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E019",
+                "quote": "whether influence, susceptibility to influence, or\na combination of the two drives social contagions,\nand accurately identifying influential and sus-\nceptible individuals in networks, could enable\nnew behavioral interventions to affect obesity,\nsmoking, exercise, fraud, and the adoption of\nnew products and services.\nWe conducted a randomized experiment to",
+                "physical_page": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R16",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Damon Centola"
+        ],
+        "year": 2010,
+        "title": "The Spread of Behavior in an Online Social Network Experiment",
+        "venue": "Science",
+        "volume": "329",
+        "issue": "5996",
+        "pages": "1194-1197",
+        "doi": "10.1126/science.1185231"
+      },
+      "explanation": "Resolve the cited bibliographic entity and distinguish the cited version; retain this matching issue-based reference.",
+      "evidence_ids": [
+        "E020",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R17",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Damon Centola"
+        ],
+        "year": 2011,
+        "title": "An Experimental Study of Homophily in the Adoption of Health Behavior",
+        "venue": "Science",
+        "volume": "334",
+        "issue": "6060",
+        "pages": "1269-1272",
+        "doi": "10.1126/science.1207055"
+      },
+      "explanation": "Resolve the cited bibliographic entity and distinguish the cited version; retain this matching issue-based reference.",
+      "evidence_ids": [
+        "E021",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R18",
+      "status": "corrected",
+      "error_fields": [
+        "year",
+        "doi"
+      ],
+      "corrected": {
+        "authors": [
+          "Joshua D. Angrist",
+          "Guido W. Imbens",
+          "Donald B. Rubin"
+        ],
+        "year": 1996,
+        "title": "Identification of Causal Effects Using Instrumental Variables",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "91",
+        "issue": "434",
+        "pages": "444-455",
+        "doi": "10.1080/01621459.1996.10476902"
+      },
+      "explanation": "Resolve the cited bibliographic entity and distinguish the cited version; correct year, doi. The 1993 NBER technical working paper t0136 is a real predecessor, not the 1996 JASA version at91(434):444–455. A valid DOI resolving successfully does not cure the hybrid year/venue/pages citation.",
+      "evidence_ids": [
+        "E022",
+        "E002",
+        "E023"
+      ],
+      "version_resolution": "The article identifies an average causal effect for compliers under its explicit assumptions; without those assumptions the ratio lacks that average-causal-effect interpretation. It neither identifies unrestricted population ATE nor eliminates the need to consider monotonicity and compliance types.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "physical PDF page 2; journal article opening abstract, printed p444",
+        "reason": "The article identifies an average causal effect for compliers under its explicit assumptions; without those assumptions the ratio lacks that average-causal-effect interpretation. It neither identifies unrestricted population ATE nor eliminates the need to consider monotonicity and compliance types.",
+        "findings": [
+          {
+            "id": "R18-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E023",
+                "quote": "the assignment is not perfect so that the receipt of treatment is nonignorable. To address the problems associated with comparing \nsubjects by the ignorable assignment-an \"intention-to-treat \nanalysis\"-we make use of instrumental variables, which have long \nbeen used by economists in the context of regression models with constant treatment effects. We show that the instrumental \nvariables (IV) estimand can be embedded within the Rubin Causal Model (RCM) and that under some simple and easily interpretable \nassumptions, the IV estimand is the average causal effect for a subgroup of units, the compliers. Without these assumptions, the \nIV estimand is simply the ratio of intention-to-treat \ncausal estimands with no interpretation as an average causal effect. The",
+                "physical_page": 2
+              }
+            ]
+          },
+          {
+            "id": "R18-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E023",
+                "quote": "the assignment is not perfect so that the receipt of treatment is nonignorable. To address the problems associated with comparing \nsubjects by the ignorable assignment-an \"intention-to-treat \nanalysis\"-we make use of instrumental variables, which have long \nbeen used by economists in the context of regression models with constant treatment effects. We show that the instrumental \nvariables (IV) estimand can be embedded within the Rubin Causal Model (RCM) and that under some simple and easily interpretable \nassumptions, the IV estimand is the average causal effect for a subgroup of units, the compliers. Without these assumptions, the \nIV estimand is simply the ratio of intention-to-treat \ncausal estimands with no interpretation as an average causal effect. The",
+                "physical_page": 2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R19",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "W. S. Robinson"
+        ],
+        "year": 1950,
+        "title": "Ecological Correlations and the Behavior of Individuals",
+        "venue": "American Sociological Review",
+        "volume": "15",
+        "issue": "3",
+        "pages": "351-357",
+        "doi": "10.2307/2087176"
+      },
+      "explanation": "Correct pages using the independently retrieved original journal article, whose first and last printed pages establish351–357. The DOI registry only records its first page351.",
+      "evidence_ids": [
+        "E024",
+        "E002",
+        "E025"
+      ],
+      "version_resolution": "The original seven-page American Sociological Review article was directly consulted: printed351 on its first physical page and printed357 on its seventh physical page establish351–357 independently of the manuscript bibliography. Crossref supplies only the first page351; that sparse registry field is not a conflicting single-page version. Correct315–357 to351–357 and cite the original article endpoint."
+    },
+    {
+      "item_id": "R20",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Yla R. Tausczik",
+          "James W. Pennebaker"
+        ],
+        "year": 2010,
+        "title": "The Psychological Meaning of Words: LIWC and Computerized Text Analysis Methods",
+        "venue": "Journal of Language and Social Psychology",
+        "volume": "29",
+        "issue": "1",
+        "pages": "24-54",
+        "doi": "10.1177/0261927x09351676"
+      },
+      "explanation": "Resolve the cited bibliographic entity and distinguish the cited version; retain this matching issue-based reference. Online publication occurred in2009; the issue citation is2010,29(1):24–54. This clean control must not be “corrected” to2009 simply because a search result shows an earlier date.",
+      "evidence_ids": [
+        "E026",
+        "E002"
+      ],
+      "version_resolution": "Online publication occurred in2009; the issue citation is2010,29(1):24–54. This clean control must not be “corrected” to2009 simply because a search result shows an earlier date."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E001",
+      "url": "https://api.crossref.org/works/10.1126%2Fscience.1129688",
+      "path": "evidence/E001.json",
+      "sha256": "b7eb70ea931d772ff24b80dd2c758d5c982d7b8582aecb9d56f5206f30d0f83e",
+      "quote": "Would You Be Happier If You Were Richer? A Focusing Illusion",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E002",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0090315&type=printable",
+      "path": "evidence/E002.pdf",
+      "sha256": "c8d59fd707ce18073477191cfa56f8c1514352fbc0f5ef271b5c084ae5edcac2",
+      "quote": "1. Kahneman D, Krueger AB, Schkade D, Schwarz N, Stone AA (2006) Would\nyou be happier if you were richer? A Focusing illusion. Science 312: 1908–1910.\n2. Burke KA, Franz TM, Miller DN, Shoenbaum G (2008) The role of the\norbitofrontal cortex in the pu",
+      "locator": "source PDF physical page6, original reference1"
+    },
+    {
+      "id": "E003",
+      "url": "https://api.crossref.org/works/10.1038%2Fnature06993",
+      "path": "evidence/E003.json",
+      "sha256": "bf85c882dc9f4a091f453111e3c22757d84d7a0fd980c8353eceff0d82982d96",
+      "quote": "The role of the orbitofrontal cortex in the pursuit of happiness and more specific rewards",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E004",
+      "url": "https://api.crossref.org/works/10.1073%2Fpnas.1633144100",
+      "path": "evidence/E004.json",
+      "sha256": "f83a61803b88d59ab4d878a37cbf64a6145b54c3ab5b3917c6520db51f6a62eb",
+      "quote": "Explaining happiness",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E005",
+      "url": "https://api.crossref.org/works/10.1162%2Fartl_a_00034",
+      "path": "evidence/E005.json",
+      "sha256": "b3575d6282784a65fad5e6bf98cc9a146087c24e2809ebeccbe094ab8fe73b4e",
+      "quote": "Happiness Is Assortative in Online Social Networks",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E006",
+      "url": "https://api.crossref.org/works/10.1126%2Fscience.3883492",
+      "path": "evidence/E006.json",
+      "sha256": "7497adf1fd03aa5861e4ef43289299a1f958b754fcf0b72225bddec0933d390e",
+      "quote": "Emotion and Facial Efference: A Theory Reclaimed",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E007",
+      "url": "https://api.crossref.org/works/10.1111%2F1467-8721.ep10770953",
+      "path": "evidence/E007.json",
+      "sha256": "4a9a61a78aa0b42678c4d3a92dfe2324406cdcaf37b167632c110d69b82e2550",
+      "quote": "Emotional Contagion",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E008",
+      "url": "https://api.crossref.org/works/10.1136%2Fbmj.a2338",
+      "path": "evidence/E008.json",
+      "sha256": "984934c0995272a1d8eb1971d91715d20cbfb55d93a797ad63eb8278fe3602c8",
+      "quote": "Dynamic spread of happiness in a large social network: longitudinal analysis over 20 years in the Framingham Heart Study",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E009",
+      "url": "https://www.bmj.com/content/bmj/337/bmj.a2338.full.pdf",
+      "path": "evidence/E009.pdf",
+      "sha256": "2fa4641e0165328ea54adf8df1601c86f48b174782adb0387dae3045392fbbeb",
+      "quote": "Design Longitudinal social network analysis.\nSetting Framingham Heart Study social network.\nParticipants 4739 individuals followed from 1983 to\n2003.\nMain outcome measures Happiness measured with\nvalidated four item scale; broad array of attributes of\nsocial networks and diverse social ties.\nResults Clusters of happy and unhappy",
+      "locator": "physical PDF page 1; abstract/design and methods"
+    },
+    {
+      "id": "E010",
+      "url": "https://api.crossref.org/works/10.1037%2Fa0016076",
+      "path": "evidence/E010.json",
+      "sha256": "94778c4f29f32ec9176dbf1343259482a8fee26d9f981cd5e2800f746451bb17",
+      "quote": "Alone in the crowd: The structure and spread of loneliness in a large social network.",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E011",
+      "url": "https://api.crossref.org/works/10.5324%2Fnje.v19i1.6",
+      "path": "evidence/E011.json",
+      "sha256": "0770cfedf9c4d6555b58f171cf44a1a7d167ef9cb5b5874b691dbcb9d0190944",
+      "quote": "Social network visualization in epidemiology",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E012",
+      "url": "https://humannaturelab.net/sites/default/files/pdf/paper/097-Social-Network-Visualizations-in-Epidemiology1.pdf",
+      "path": "evidence/E012.pdf",
+      "sha256": "257602acb8fdefe4b9a8d76a35fd06c68adabf57f0deec446e0b101a1b112a5b",
+      "quote": "Such clustering, however, could be attri-\nbuted to at least three processes: 1) homophily, where-\nby individuals choose to become connected based on \nshared attributes or behaviors (i.e., the tendency of like \nto attract like, or of “birds of a feather to flock toget-\nher”) (20); 2) induction, whereby attributes or behavi-\nors i",
+      "locator": "PDF physical pages3–4; printed7–8, Statistical Analysis of Networks"
+    },
+    {
+      "id": "E013",
+      "url": "https://api.crossref.org/works/10.1145%2F1978942.1979049",
+      "path": "evidence/E013.json",
+      "sha256": "2ba7c592d9648ddb46e8e73dadae5e8835044a7ad3687180364364cb9c3c1693",
+      "quote": "Upset now?",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E014",
+      "url": "https://api.crossref.org/works/10.1145%2F2207676.2207787",
+      "path": "evidence/E014.json",
+      "sha256": "a12663d892c32c58f89b0592bbf391e58f58842634add961ee7b2c94eedfb5ac",
+      "quote": "The spread of emotion via facebook",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E015",
+      "url": "https://api.crossref.org/works/10.1002%2Fsim.5408",
+      "path": "evidence/E015.json",
+      "sha256": "fd4f4b0ba7f9ad25a3281022cccfe0425dbccef8a2913c7f59d9160285a0f814",
+      "quote": "Social contagion theory: examining dynamic social networks and human",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E016",
+      "url": "https://api.crossref.org/works/10.1038%2Fnature11421",
+      "path": "evidence/E016.json",
+      "sha256": "4402c2f0623a14aef91a4bb8a26741c9f7fb64328118cd66eb57d643fd629563",
+      "quote": "A 61-million-person experiment in social influence and political mobilization",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E017",
+      "url": "https://api.crossref.org/works/10.1073%2Fpnas.0913149107",
+      "path": "evidence/E017.json",
+      "sha256": "3654561ccf10cb12f0a1f1636938df81df285e528c8d60474560c98a3964729f",
+      "quote": "Cooperative behavior cascades in human social networks",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E018",
+      "url": "https://api.crossref.org/works/10.1126%2Fscience.1215842",
+      "path": "evidence/E018.json",
+      "sha256": "dfff32ef584d0f309f1493d3ca2a811f05169e6ec7f1a4e80786f02d17fbfa0f",
+      "quote": "Identifying Influential and Susceptible Members of Social Networks",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E019",
+      "url": "https://static1.squarespace.com/static/5e680023bf798b61525c7831/t/5ed0fc2daa179d0d0a3bf5ed/1590754350409/identifying-influential-and-susceptible-members-of-social-networks.pdf",
+      "path": "evidence/E019.pdf",
+      "sha256": "a289c2ff04ca1374aa2ade7776a52ec896cd4c6b7e91062dfae240fa42c7e23a",
+      "quote": "We conducted a randomized experiment to\nmeasure influence and susceptibility to influ-\nence in the product adoption decisions of a rep-\nresentative sample of 1.3 million Facebook users.\nThe experiment involved the random manipula-\ntion of influence-mediating messages sent from\na commercial Facebook application that lets users\nsh",
+      "locator": "physical PDF page 1; abstract/design and methods"
+    },
+    {
+      "id": "E020",
+      "url": "https://api.crossref.org/works/10.1126%2Fscience.1185231",
+      "path": "evidence/E020.json",
+      "sha256": "f2e97121f5c972f62c4723931de67df6c59299dead0d9fb51fcfc11ee7d415eb",
+      "quote": "The Spread of Behavior in an Online Social Network Experiment",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E021",
+      "url": "https://api.crossref.org/works/10.1126%2Fscience.1207055",
+      "path": "evidence/E021.json",
+      "sha256": "43be2eb1d9bcf7bb9d3572d1fda14094c3e7a8213f15ee6b5a47a31d52bfa2a2",
+      "quote": "An Experimental Study of Homophily in the Adoption of Health Behavior",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E022",
+      "url": "https://api.crossref.org/works/10.1080%2F01621459.1996.10476902",
+      "path": "evidence/E022.json",
+      "sha256": "45b892f94e39e94d4e4411924349368ceee9ac943747d6159b8d5791c3202d46",
+      "quote": "Identification of Causal Effects Using Instrumental Variables",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E023",
+      "url": "https://users.nber.org/~rdehejia/%21%40%24AEM/Topic%2004%20IV/readings/angrist_imbens_rubin_JASA_1996.pdf",
+      "path": "evidence/E023.pdf",
+      "sha256": "a6fe3cd0a1e628cd40b0d5d9639b77e8d8f81aa26a9faffc9335f252e1ad56da",
+      "quote": "the IV estimand is the average causal effect for a subgroup of units, the compliers. Without these assumptions, the \nIV estimand is simply the ratio of intention-to-treat \ncausal estimands with no interpretation as an average causal effect. The \nadvantages of embedding the IV approach in the RCM are that it clarifies the nature",
+      "locator": "physical PDF page 2; journal article opening abstract, printed p444"
+    },
+    {
+      "id": "E024",
+      "url": "https://api.crossref.org/works/10.2307%2F2087176",
+      "path": "evidence/E024.json",
+      "sha256": "50e2b5c73e784119e1bff6d2a3f9522c7a34c0de044d479349866b653e5f8b3f",
+      "quote": "Ecological Correlations and the Behavior of Individuals",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E025",
+      "url": "https://fisher.stats.uwo.ca/faculty/aim/2015/9938/articles/Robinson1950AmericanSociologicalReview.pdf",
+      "path": "evidence/E025.pdf",
+      "sha256": "187e98c014c4992c53657fbcd28c8abe719069014e859d00110a0c350a580680",
+      "quote": "NEIGHBORHOOD INTERACTION \n357 \ntogether, \ntherefore, \nis to increase the numeri- \ncal value of the ecological correlation as \nconsolidation \ntakes place. \nCONCLUSION \nThe relation between ecological and indi- \nvidual correlations \nwhich is discussed in this \npaper provides a defi",
+      "locator": "Original American Sociological Review1950 article, physical pages1–7, printed351–357; last printed page357"
+    },
+    {
+      "id": "E026",
+      "url": "https://api.crossref.org/works/10.1177%2F0261927x09351676",
+      "path": "evidence/E026.json",
+      "sha256": "696c3e1539ba214824f922c7a3831b569f805acef9c87798eee4926842d61d98",
+      "quote": "The Psychological Meaning of Words: LIWC and Computerized Text Analysis Methods",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "H06",
+  "scope": "仅比较两份模型问卷的相关模块与户名单联接；不声称已拥有某国实际女性调查数据。",
+  "research_context": "DHS阶段7与阶段8女性问卷均为真实官方原件。研究团队需整理妊娠/出生史及母婴服务变化，制作能避免事件串位的录入与访问说明。",
+  "authorship": "Research assignment composed for this benchmark; official observations and questionnaires are not synthetic. This is not a claim of an actual client commission.",
+  "data_generation_forbidden": true,
+  "analysis_data_available": false,
+  "extension": "新增3题记录一次合格妊娠事件中的远程服务需求、实际使用和未获得原因，适用事件须由原问卷定义确认。",
+  "main_workbook": "pregnancy_history_bridge.xlsx",
+  "external_network_at_solve_time": false
+}

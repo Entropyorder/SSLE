@@ -1,0 +1,239 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-j18-housing-table-reconstruction",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "A09-1-C01",
+  "A09-1-C02",
+  "A09-1-C03",
+  "A09-1-C04",
+  "A09-1-C05",
+  "A09-1-C06",
+  "A09-1-C07",
+  "A09-1-C08",
+  "A09-1-C09",
+  "A09-1-C10",
+  "A09-1-C11",
+  "A09-1-C12",
+  "A09-1-C13",
+  "A09-1-C14",
+  "A09-1-C15",
+  "A09-1-C16",
+  "A09-1-C17",
+  "A09-1-C18",
+  "A09-1-C19",
+  "A09-1-C20",
+  "candidate-execution"
+ ],
+ "unscored_native_ids": {
+  "candidate-execution": "operational fallback emitted only when the scoring contract is unreadable (replaced by zero-point criteria otherwise)"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Fragment coordinate reassembly with exact display-string fidelity",
+   "native_ids": [
+    "A09-1-C01"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Every one of the 10 reconstructed tables must reproduce the published display-string matrix exactly (decimals, blanks, intervals, missing markers, percent signs); a single altered cell corrupts reported research results."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Amended edition keeps table data and merges without loss/duplication",
+   "native_ids": [
+    "A09-1-C15"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Adding the amendment must not lose or duplicate table data or merge relations; corrupted cells in the amended edition make it unusable."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Semantic grouping derivation of merges",
+   "native_ids": [
+    "A09-1-C02"
+   ],
+   "rationale": "Core structural fidelity: merges must follow semantic groups, not equal values."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Parent-group boundaries truncate child merges",
+   "native_ids": [
+    "A09-1-C03"
+   ],
+   "rationale": "Merges crossing model/sample groups misattribute results."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Whole-manuscript layout feasibility (orientation budget, linked pairs)",
+   "native_ids": [
+    "A09-1-C04"
+   ],
+   "rationale": "Layout feasibility under the global constraints."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Cost-optimal layout including section-switch costs",
+   "native_ids": [
+    "A09-1-C05"
+   ],
+   "rationale": "Optimisation quality of the layout decision."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Native merged Word grid reflects derived spans",
+   "native_ids": [
+    "A09-1-C06"
+   ],
+   "rationale": "Native editable grid is the substantive deliverable."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Multi-level headers map to correct data columns",
+   "native_ids": [
+    "A09-1-C07"
+   ],
+   "rationale": "Header-to-column mapping determines what each number means."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Header rows repeat across pages",
+   "native_ids": [
+    "A09-1-C08"
+   ],
+   "rationale": "Presentation: repeated headers."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Captions and original labels attached to the right tables",
+   "native_ids": [
+    "A09-1-C09"
+   ],
+   "rationale": "Caption/label misplacement misattributes tables (also re-checks grid content)."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Units and table notes attached to the right tables",
+   "native_ids": [
+    "A09-1-C10"
+   ],
+   "rationale": "Units and significance notes are part of the research content."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Chosen column widths and 9/10pt fonts actually applied",
+   "native_ids": [
+    "A09-1-C11"
+   ],
+   "rationale": "Layout realisation in OOXML."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Physical readability (no clipping)",
+   "native_ids": [
+    "A09-1-C12"
+   ],
+   "rationale": "Presentation: physical readability."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Single rows not split across pages",
+   "native_ids": [
+    "A09-1-C13"
+   ],
+   "rationale": "Presentation: page boundaries."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Input type stated truthfully (display strings, not recomputed research)",
+   "native_ids": [
+    "A09-1-C14"
+   ],
+   "rationale": "Claim calibration: display strings must not be presented as recomputed research."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Layout cost evidence recomputable",
+   "native_ids": [
+    "A09-1-C16"
+   ],
+   "rationale": "Decision evidence documentation."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Table inventory reflects generated tables",
+   "native_ids": [
+    "A09-1-C17"
+   ],
+   "rationale": "Deliverable contract: inventory."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "PDF exported from the current native appendix",
+   "native_ids": [
+    "A09-1-C18"
+   ],
+   "rationale": "Deliverable contract: PDF provenance."
+  },
+  {
+   "id": "R19",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Offline rebuild from public matrices and semantics",
+   "native_ids": [
+    "A09-1-C19"
+   ],
+   "rationale": "Reproducibility of the reconstruction from public inputs (secondary to content fidelity here)."
+  },
+  {
+   "id": "R20",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Run receipt with correct hashes and tool records",
+   "native_ids": [
+    "A09-1-C20"
+   ],
+   "rationale": "Deliverable contract: run receipt."
+  }
+ ],
+ "review_notes": [
+  "A09-1-C01 pools the 10 per-table exact-matrix samples with one run.sh invalid-record rejection control (duplicate/missing coordinates); the control is within the C01 condition but a verifier split (fidelity vs. input validation) would make the hard-fail purely about content.",
+  "A09-1-C19 (offline rebuild) is scored cumulative because this is a table-reconstruction, not portable-build, task."
+ ]
+}

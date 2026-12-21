@@ -1,0 +1,384 @@
+---
+title: "Crossing the Two-Child Threshold and Maternal Nonwork"
+subtitle: "Instrumental-Variable Local Effects by Age at First Birth"
+author: ""
+date: ""
+lang: en-US
+output:
+  pdf_document:
+    latex_engine: xelatex
+    keep_tex: false
+    number_sections: false
+    fig_caption: true
+    highlight: monochrome
+    toc: false
+params:
+  workspace: "../Workspace"
+fontsize: 11pt
+geometry: "a4paper,margin=24mm"
+mainfont: "Liberation Serif"
+sansfont: "Liberation Serif"
+mathfont: "TeX Gyre Termes Math"
+header-includes:
+  - \usepackage{booktabs,float,caption,fancyhdr,indentfirst}
+  - \pagestyle{fancy}
+  - \fancyhf{}
+  - \fancyfoot[C]{\thepage}
+  - \renewcommand{\headrulewidth}{0pt}
+  - \renewcommand{\footrulewidth}{0pt}
+  - \fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0pt}\renewcommand{\footrulewidth}{0pt}}
+  - \captionsetup{labelsep=space,font=small,skip=5pt}
+  - \captionsetup[table]{position=top}
+  - \captionsetup[figure]{position=bottom}
+  - '\newcommand{\tabnote}[1]{\par\nobreak\vspace{2pt}{\footnotesize\raggedright\noindent Note: #1\par}}'
+  - \newenvironment{references}{\begingroup\small\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\everypar{\hangindent=2em\hangafter=1}}{\par\endgroup}
+  - \renewcommand{\figurename}{Figure}
+  - \renewcommand{\tablename}{Table}
+  - \usepackage{fvextra}
+  - \DefineVerbatimEnvironment{Highlighting}{Verbatim}{breaklines,commandchars=\\\{\}}
+  - \usepackage{titlesec}
+  - \titleformat{\section}{\fontsize{12}{17}\selectfont\sffamily\bfseries}{}{0pt}{}
+  - \titleformat{\subsection}{\normalsize\sffamily\bfseries}{}{0pt}{}
+  - \titlespacing*{\section}{0pt}{12pt plus 2pt minus 2pt}{6pt}
+  - \usepackage{titling}
+  - \pretitle{\begin{center}\sffamily\bfseries\fontsize{17}{23}\selectfont}
+  - \posttitle{\par\end{center}\vspace{-8pt}}
+  - \setlength{\droptitle}{-12mm}
+  - \setlength{\parindent}{2em}
+  - \setlength{\parskip}{0pt plus 1pt}
+  - \linespread{1.35}
+  - \floatplacement{figure}{H}
+  - \floatplacement{table}{H}
+---
+
+```{r setup, include=FALSE}
+# Render: Rscript -e 'rmarkdown::render("iv_late.Rmd", params=list(workspace="/app/workspace"), output_dir="/app/output")'
+# R >= 4.3; rmarkdown, knitr; Pandoc >= 2.19; XeLaTeX; fonts named above.
+# All numerical work uses base R. Input is an observed, recoded mother-level table.
+knitr::opts_chunk$set(echo=FALSE, message=FALSE, warning=FALSE,
+                     dev="cairo_pdf", dev.args=list(family="Liberation Serif"),
+                     fig.width=6.3, fig.height=3.1,
+                     fig.pos="H", out.width="100%", cache=FALSE)
+options(width=100, scipen=8)
+f <- file.path(params$workspace, "angev80_recode_run1_line525.csv.xz")
+stopifnot(file.exists(f))
+d <- read.csv(xzfile(f), check.names=FALSE)
+needed <- c("twoa.agefstm", "twoa.agem", "twoa.kidcount", "twoa.samesex", "twoa.workedm")
+stopifnot(all(needed %in% names(d)), nrow(d)>0L,
+          !anyNA(d[needed]), all(d$twoa.kidcount>=2),
+          all(d$twoa.agefstm %in% 15:34), all(d$twoa.agem %in% 21:35),
+          all(d$twoa.samesex %in% c(FALSE,TRUE)),
+          all(d$twoa.workedm %in% c(FALSE,TRUE)))
+x <- data.frame(row=seq_len(nrow(d)), Y=1-as.integer(d$twoa.workedm),
+                W=as.integer(d$twoa.kidcount>=3), Z=as.integer(d$twoa.samesex),
+                age_first=d$twoa.agefstm, age_now=d$twoa.agem)
+# Fixed life-course groups: teenage, early twenties, and later first births.
+# Fixed census-age bands describe elapsed time, not post-birth economic choices.
+x$G <- cut(x$age_first, c(14,19,24,34), labels=c("15–19", "20–24", "25–34"))
+x$A <- cut(x$age_now, c(20,25,30,35), labels=c("21–25", "26–30", "31–35"))
+stopifnot(!anyNA(x), nrow(x)==nrow(d))
+
+# Each row is retained. Empty G x A cells have no observed mothers or mass.
+cells <- split(x, interaction(x$G,x$A,drop=TRUE))
+cell_stats <- function(z) {
+  a <- as.matrix(z[z$Z==1,c("Y","W")]); b <- as.matrix(z[z$Z==0,c("Y","W")])
+  stopifnot(nrow(a)>1,nrow(b)>1)
+  list(n=nrow(z), n1=nrow(a), n0=nrow(b),
+       delta=colMeans(a)-colMeans(b),
+       V=stats::cov(a)/nrow(a)+stats::cov(b)/nrow(b),
+       mu0=colMeans(b), mu1=colMeans(a), G=as.character(z$G[1]),
+       A=as.character(z$A[1]))
+}
+cs <- lapply(cells,cell_stats)
+# A standardized RF/FS vector, with estimated composition included in its variance.
+combine <- function(cc) {
+  ns <- vapply(cc,`[[`,numeric(1),"n"); N <- sum(ns); q <- ns/N
+  D <- do.call(rbind,lapply(cc,`[[`,"delta")); m <- colSums(D*q)
+  V <- matrix(0,2,2)
+  for(s in seq_along(cc)) {
+    u <- D[s,]-m
+    V <- V + q[s]^2*cc[[s]]$V + ns[s]*tcrossprod(u)/N^2
+  }
+  tau <- m[1]/m[2]
+  list(n=N,r=unname(m[1]),p=unname(m[2]),V=V,tau=unname(tau),
+       se=sqrt(drop(c(1,-tau)%*%V%*%c(1,-tau)))/abs(m[2]),
+       F=unname(m[2]^2/V[2,2]))
+}
+gnames <- levels(x$G)
+by_g <- lapply(gnames,function(g) combine(cs[vapply(cs,function(s)s$G==g,logical(1))]))
+names(by_g) <- gnames
+total <- combine(cs)
+fit <- c(list("Overall"=total),by_g)
+
+# Solve A*b^2+B*b+C <= 0 on the entire real line.
+# Sets are matrices of closed intervals; Inf and disconnected components survive.
+quad_set <- function(A,B,C) {
+  empty <- matrix(numeric(),ncol=2)
+  tol <- 1e-12*max(abs(c(A,B,C)),.Machine$double.xmin)
+  if(abs(A)<=tol) {
+    if(abs(B)<=tol) return(if(C<=0) matrix(c(-Inf,Inf),ncol=2) else empty)
+    t <- -C/B
+    return(if(B>0) matrix(c(-Inf,t),ncol=2) else matrix(c(t,Inf),ncol=2))
+  }
+  disc <- B*B-4*A*C
+  dtol <- 1e-12*max(B*B,abs(4*A*C),.Machine$double.xmin)
+  if(disc< -dtol) return(if(A<0) matrix(c(-Inf,Inf),ncol=2) else empty)
+  if(abs(disc)<=dtol) {
+    t <- -B/(2*A)
+    return(if(A<0) matrix(c(-Inf,Inf),ncol=2) else matrix(c(t,t),ncol=2))
+  }
+  z <- -0.5*(B+if(B>=0) sqrt(disc) else -sqrt(disc))
+  roots <- sort(c(z/A,C/z))
+  if(A>0) matrix(roots,ncol=2) else rbind(c(-Inf,roots[1]),c(roots[2],Inf))
+}
+ar_set <- function(s,alpha=.05) {
+  c <- qchisq(1-alpha,1)
+  quad_set(s$p^2-c*s$V[2,2], -2*s$r*s$p+2*c*s$V[1,2], s$r^2-c*s$V[1,1])
+}
+ar_stat <- function(s,b) (s$r-b*s$p)^2/(s$V[1,1]-2*b*s$V[1,2]+b*b*s$V[2,2])
+merge_set <- function(M) {
+  if(!nrow(M))return(M)
+  M <- M[order(M[,1]),,drop=FALSE]; out <- M[1,,drop=FALSE]
+  if(nrow(M)>1) for(i in 2:nrow(M)) {
+    k <- nrow(out)
+    if(M[i,1]<=out[k,2]) out[k,2] <- max(out[k,2],M[i,2]) else out <- rbind(out,M[i,])
+  }
+  out
+}
+subtract_set <- function(A,B) {
+  if(!nrow(A)||!nrow(B))return(matrix(numeric(),ncol=2))
+  merge_set(do.call(rbind,lapply(seq_len(nrow(A)),function(i)
+    do.call(rbind,lapply(seq_len(nrow(B)),function(j)c(A[i,1]-B[j,2],A[i,2]-B[j,1]))))))
+}
+# Weak-identification edge cases: two rays, all real, half-line, and empty set.
+stopifnot(identical(quad_set(-1,0,1),rbind(c(-Inf,-1),c(1,Inf))),
+          identical(quad_set(0,0,-1),matrix(c(-Inf,Inf),ncol=2)),
+          identical(quad_set(0,1,-1),matrix(c(-Inf,1),ncol=2)),
+          nrow(quad_set(1,0,1))==0L)
+ci <- lapply(fit,ar_set)
+# A 95% joint rectangular AR region: union bound over exactly three subgroups.
+# Project this one joint region onto all three contrasts; no interval-overlap rule.
+sim <- lapply(by_g,ar_set,alpha=.05/3)
+pairs <- combn(3,2)
+contrasts <- lapply(seq_len(ncol(pairs)),function(k) {
+  i<-pairs[1,k]; j<-pairs[2,k]; a<-by_g[[i]]; b<-by_g[[j]]
+  se<-sqrt(a$se^2+b$se^2); delta<-a$tau-b$tau
+  list(i=i,j=j,delta=delta,se=se,p=2*pnorm(-abs(delta/se)),
+       set=subtract_set(sim[[i]],sim[[j]]))
+})
+holm <- p.adjust(vapply(contrasts,`[[`,numeric(1),"p"),"holm")
+beta <- vapply(by_g,`[[`,numeric(1),"tau")
+Vbeta <- diag(vapply(by_g,function(s)s$se^2,numeric(1)))
+H <- rbind(c(1,-1,0),c(0,1,-1))
+wald_joint <- drop(t(H%*%beta)%*%solve(H%*%Vbeta%*%t(H),H%*%beta))
+p_joint <- pchisq(wald_joint,2,lower.tail=FALSE)
+contains0 <- function(M) nrow(M)>0 && any(M[,1]<=0 & M[,2]>=0)
+weak_reject <- vapply(contrasts,function(s)!contains0(s$set),logical(1))
+weight <- vapply(by_g,`[[`,numeric(1),"n")/nrow(x)*vapply(by_g,`[[`,numeric(1),"p")/total$p
+stopifnot(abs(sum(weight)-1)<1e-12, abs(sum(weight*beta)-total$tau)<1e-12)
+
+# A fixed, unadjusted comparison retaining exactly the same mothers.
+unadjusted <- lapply(split(x,x$G),function(s)combine(list(cell_stats(s))))
+raw_total <- combine(list(cell_stats(x)))
+fmt <- function(v,digits=2) formatC(v,format="f",digits=digits)
+np <- function(v) format(v,big.mark=",",scientific=FALSE,trim=TRUE)
+pp <- function(v) fmt(100*v)
+pfmt <- function(v) ifelse(v<.001,"<0.001",fmt(v,3))
+set_text <- function(M,scale=100) {
+ if(!nrow(M))return("Empty set")
+ end <- function(v) if(is.infinite(v)) if(v>0) "$+\\infty$" else "$-\\infty$" else fmt(scale*v)
+ paste(apply(M,1,function(v) paste0(if(is.finite(v[1]))"[" else "(",
+       end(v[1]),", ",end(v[2]),if(is.finite(v[2]))"]" else ")")),collapse=" $\\cup$ ")
+}
+tab <- function(M,caption,align=NULL,note="") {
+  cat("\\begin{table}[H]\\centering\n\\begingroup\\small\n\\setlength{\\tabcolsep}{4pt}\n")
+  cat("\\caption{",caption,"}\n",sep="")
+  cat(as.character(knitr::kable(M,format="latex",booktabs=TRUE,escape=FALSE,
+                               align=align,linesep="")),sep="\n")
+  if(nzchar(note)) cat("\n\\tabnote{",note,"}\n",sep="")
+  cat("\n\\endgroup\\end{table}\n")
+}
+```
+
+## Abstract
+
+Whether crossing the two-child threshold increases the probability that a mother does not work, and whether this local effect varies with age at first birth, are two connected questions in research on family size and labor supply. This study uses `r np(nrow(x))` recoded mother-level records from the 1980 Census. The same sex of the first two children serves as an instrument for fertility. Age at first birth is divided into three fixed subgroups, 15–19, 20–24, and 25–34 years, with standardization by census-age bands within each group. The overall first stage is `r pp(total$p)` percentage points and the reduced form is `r pp(total$r)` percentage points. The resulting local effect on nonwork is `r pp(total$tau)` percentage points, with a 95% weak-instrument-robust confidence set of `r set_text(ci[[1]])`. The three subgroup point estimates are `r paste(vapply(by_g,function(s)pp(s$tau),character(1)),collapse=", ")` percentage points, respectively. Direct comparisons show that `r if(any(weak_reject)) "some between-group differences receive statistical support from the joint confidence projections" else "the 95% joint confidence projections for all three between-group differences include zero"`; the conventional joint equality test has a $p$-value of `r pfmt(p_joint)`. The evidence supports an increase in maternal nonwork due to additional fertility induced by sex composition, while reliable differences between age subgroups `r if(any(weak_reject)) "are confined to the contrasts in Table 3" else "receive no statistical support"`.
+
+## 1. Study Population and Local Counterfactual
+
+The study population comprises mothers with at least two children in the supplied analysis table, aged 21–35 at the census and 15–34 at first birth. Each row represents one mother, and all observations are retained in their source-row order. Census-time marital status, paternal income, and maternal education are not used to select the sample. Age at first birth precedes the sex of the second child and subsequent fertility decisions. Fixed cutoffs at 19 and 24 years represent three life-course stages: teenage, early-twenties, and later first births. These groups are defined before effects are calculated. Census age is divided into 21–25, 26–30, and 31–35 years to represent age and the time context following childbirth.
+
+Define treatment as $W_i=\mathbf{1}\{\text{number of children}\geq3\}$, with exactly two children as the control state; the outcome is $Y_i=1-\text{worked in the year before the census}_i$; and the instrument is $Z_i=\mathbf{1}\{\text{first two children of the same sex}\}$. A positive effect means an increase in the probability of nonwork. Let $G_i$ be the age-at-first-birth group, $A_i$ the census-age band, and $X_i=(G_i,A_i)$. Conditional IV identification uses the following assumptions: given $X$, sex composition is independent of potential fertility and labor outcomes, and both sex compositions have positive probability; $Z$ affects $Y$ through crossing the two-child threshold; $W_i(1)\geq W_i(0)$; there is no interference across families; and the treatment category of three or more children adequately defines the local outcome under study. Instrument assignment probabilities are estimated in each observed cell.
+
+Under these assumptions, compliers satisfy $W_i(1)=1,W_i(0)=0$. The counterfactual question is: for mothers who cross the two-child threshold because their first two children have the same sex, how would their work outcome in the year before the census change if they instead remained in the two-child state? The estimand is
+
+\begin{equation}
+\tau_g=E\{Y_i(1)-Y_i(0)\mid W_i(1)>W_i(0),G_i=g\}.
+\tag{1}
+\end{equation}
+
+Here $Y_i(w)$ is the labor outcome under threshold state $w$. The treatment-version assumption incorporates sex-composition-induced changes at higher parities into this binary state. Each age group has its own complier population, so between-group differences concern differences in average responses across these local populations. Census-time marital status, education, and paternal income are excluded from the main estimation to preserve the temporal ordering of adjustment and stratification.
+
+## 2. Standardized Estimation and Weak-Identification Inference
+
+In every observed $(g,a)$ cell, calculate the observed mean differences $r_{ga}=\bar Y_{1,ga}-\bar Y_{0,ga}$ and $p_{ga}=\bar W_{1,ga}-\bar W_{0,ga}$, always taking same-sex minus different-sex children. Standardize for the age context using $q_{a\mid g}=n_{ga}/n_g$:
+
+\begin{equation}
+ r_g=\sum_a q_{a\mid g}r_{ga},\qquad
+ p_g=\sum_a q_{a\mid g}p_{ga},\qquad
+ \widehat\tau_g=\frac{r_g}{p_g}.
+\tag{2}
+\end{equation}
+
+There are `r length(cs)` nonempty cells. The first-birth-age group 25–34 has no observations in the census-age band 21–25, so that cell has zero weight. Both instrument states occur in every observed cell. Under conditional independence and monotonicity, $p_{ga}$ identifies the complier share in that cell, and equation (2) weights by complier mass. The overall estimate standardizes using sample shares across all cells. If $q_g=n_g/n$, then
+
+\begin{equation}
+ \widehat\tau=\sum_g\widehat\omega_g\widehat\tau_g,\qquad
+ \widehat\omega_g=\frac{q_g p_g}{\sum_h q_h p_h}.
+\tag{3}
+\end{equation}
+
+The covariance of $(r,p)$ in each cell is the sum of the sample covariance matrices for the two instrument groups, each divided by its own sample size. The covariance of the standardized vector also incorporates variation in the estimated sample composition. Specifically, for cells $s$ included in an aggregate, let $m_s=(r_s,p_s)'$, $q_s=n_s/N$, and $m=\sum_s q_s m_s$, and calculate
+
+\begin{equation}
+ V=\sum_s q_s^2\left(\frac{S_{1s}}{n_{1s}}+\frac{S_{0s}}{n_{0s}}\right)
+ +\frac{1}{N^2}\sum_s n_s(m_s-m)(m_s-m)'.
+\tag{4}
+\end{equation}
+
+Here $S_{zs}$ is the within-cell sample covariance of $(Y,W)$. Inference uses a large-sample heteroskedasticity-robust framework with independent mother-level observations. The first-stage information measure is $F=p^2/V_{pp}$. Effect sets directly invert a standardized Anderson–Rubin-type moment condition (Anderson and Rubin, 1949):
+
+\begin{equation}
+ \mathcal C(\alpha)=\left\{b\in\mathbb R:
+ \frac{(r-bp)^2}{V_{rr}-2bV_{rp}+b^2V_{pp}}
+ \leq\chi^2_{1,1-\alpha}\right\}.
+\tag{5}
+\end{equation}
+
+Equation (5) uses the null moment $r-bp=0$ and retains asymptotic coverage when the first stage is close to zero. The program solves the quadratic inequality over the entire real line, preserving possible disconnected, unbounded, all-real, or empty sets. All computed sets in this sample are bounded intervals. Mother-level independence and the stated large-sample framework apply to every interval in this study.
+
+Between-group inference follows two explicit computational paths. The first uses the sum of the two estimated variances for $\widehat\tau_j-\widehat\tau_k$ and applies the Holm correction to the three $p$-values (Holm, 1979). A Wald statistic based on two linear contrasts tests joint equality. The second forms a joint region with at least 95% coverage from each subgroup's $\mathcal C_g(.05/3)$ and projects it directly onto the differences:
+
+\begin{equation}
+ \mathcal D_{jk}=\{b_j-b_k:(b_1,b_2,b_3)\in
+ \mathcal C_1(.05/3)\times\mathcal C_2(.05/3)\times\mathcal C_3(.05/3)\}.
+\tag{6}
+\end{equation}
+
+Equation (6) provides conservative simultaneous 95% weak-instrument-robust sets for all three differences. Testing a given difference is equivalent to checking whether any parameter combination in the joint region satisfies that difference. These projected sets are used to assess differences here.
+
+## 3. How Much Information Does the Instrument Provide?
+
+```{r support-table, results='asis'}
+S <- do.call(rbind,lapply(seq_along(by_g),function(i) {
+ s<-x[x$G==gnames[i],]; a<-by_g[[i]]
+ c(gnames[i],np(a$n),fmt(100*mean(s$Z)),fmt(100*mean(s$W)),fmt(100*mean(s$Y)),fmt(100*weight[i]))
+}))
+colnames(S)<-c("Age at first birth","Mothers","Same sex (\\%)",
+               "$W=1$ (\\%)","$Y=1$ (\\%)","Weight (\\%)")
+tab(S,"Sample support, observed proportions, and weights in the overall local effect",align=c("l",rep("r",5)),
+    note="Same-sex, $W=1$ (three or more children), and $Y=1$ (nonwork) columns are observed proportions. Weights are the complier-mass weights in equation (3). Age is in years.")
+```
+
+The instrument rates in Table 1 are empirical proportions. Across nonempty age-context cells, the same-sex share ranges from `r pp(min(vapply(cs,function(s)s$n1/s$n,numeric(1))))`% to `r pp(max(vapply(cs,function(s)s$n1/s$n,numeric(1))))`%. The estimated overall complier mass is `r pp(total$p)`%. The three groups receive weights of `r paste(pp(weight),collapse="%, ")`% in the overall local effect. These weights depend jointly on sample shares and the extent to which the instrument increases fertility.
+
+```{r estimates-table, results='asis'}
+M <- do.call(rbind,lapply(seq_along(fit),function(i) {
+ s<-fit[[i]]
+ c(names(fit)[i],paste0(pp(s$p)," (",pp(sqrt(s$V[2,2])),")"),
+   paste0(pp(s$r)," (",pp(sqrt(s$V[1,1])),")"),fmt(s$F,1),pp(s$tau),set_text(ci[[i]]))
+}))
+colnames(M)<-c("Age at first birth","First stage (SE)","Reduced form (SE)","Robust $F$","LATE","95\\% AR set")
+tab(M,"Standardized instrumental-variable results",align=c("l",rep("r",4),"l"),
+    note="First stage, reduced form, and local average treatment effect (LATE) are in percentage points; standard errors (SE) are in parentheses. AR denotes an Anderson–Rubin-type weak-instrument-robust confidence set. Robust $F$ is dimensionless.")
+```
+
+The first stage is positive in all three age groups: the estimated same-sex instrument increases the probability of crossing the two-child threshold in each group. The smallest subgroup robust $F$ is `r fmt(min(vapply(by_g,function(s)s$F,numeric(1))),1)`. The reduced form for nonwork is also positive in every group. The overall effect is an increase of `r pp(total$tau)` percentage points in nonwork, with 95% AR endpoints of `r pp(ci[[1]][1,1])` and `r pp(ci[[1]][1,2])` percentage points. The 25–34 group has the fewest mothers and a wider LATE interval. Precision differs because of sample sizes, first stages, and outcome variation.
+
+```{r effect-figure, fig.cap='Local effects and 95% weak-instrument-robust sets'}
+lo <- vapply(ci,function(z) if(nrow(z)) min(z[,1]) else NA_real_,numeric(1))*100
+hi <- vapply(ci,function(z) if(nrow(z)) max(z[,2]) else NA_real_,numeric(1))*100
+pt <- vapply(fit,`[[`,numeric(1),"tau")*100
+ypos <- 4:1
+par(mar=c(3.8,5.3,.6,.8),family="Liberation Serif",cex=.95)
+plot(pt,ypos,type="n",xlim=range(c(lo,hi,0),finite=TRUE)+c(-2,2),ylim=c(.6,4.4),
+     yaxt="n",ylab="",xlab="Change in nonwork probability (percentage points)",bty="n")
+axis(2,at=ypos,labels=c("Overall","15–19 years","20–24 years","25–34 years"),las=1,tick=FALSE)
+abline(v=0,lty=2,col="grey45")
+segments(lo,ypos,hi,ypos,lwd=1.2)
+segments(lo,ypos-.07,lo,ypos+.07);segments(hi,ypos-.07,hi,ypos+.07)
+points(pt,ypos,pch=c(1,16,16,16),cex=1.1)
+```
+
+\tabnote{The horizontal axis shows the change in nonwork probability in percentage points. The open point denotes the overall estimate, filled points denote age-at-first-birth subgroups, and segments show 95\% weak-instrument-robust confidence sets. The vertical dashed line marks zero effect.}
+
+## 4. Are Differences between Age Subgroups Reliable?
+
+```{r contrast-table, results='asis'}
+M <- do.call(rbind,lapply(seq_along(contrasts),function(k) {
+ s<-contrasts[[k]]
+ c(paste0(gnames[s$i]," minus ",gnames[s$j]),pp(s$delta),
+   paste0("[",pp(s$delta-qnorm(.975)*s$se),", ",pp(s$delta+qnorm(.975)*s$se),"]"),
+   pfmt(holm[k]),set_text(s$set))
+}))
+colnames(M)<-c("Age-group contrast","Difference","95\\% Wald interval","Holm $p$","Joint 95\\% AR projection")
+tab(M,"Direct between-group contrasts",align=c("l","r","l","r","l"),
+    note="Differences and intervals are in percentage points. Wald intervals are pointwise 95\\% intervals. The Holm column gives adjusted $p$-values for the three tests; AR projections use the joint region in equation (6).")
+```
+
+The joint equality test statistic is `r fmt(wald_joint,3)` with 2 degrees of freedom and a $p$-value of `r pfmt(p_joint)`. After Holm adjustment, the three differences `r if(all(holm>.05)) "all fail to reach the 5% significance level" else "have the significance levels shown in Table 3"`. The weak-instrument-robust joint projections also `r if(all(!weak_reject)) "retain zero for every difference" else "exclude zero for the differences identified in Table 3"`. The age gradient in point estimates must therefore be read together with its estimation error: this sample `r if(all(!weak_reject)) "supports a positive overall local response in nonwork, while equality of effects across age subgroups remains compatible with the data" else "provides evidence of the differences between local populations listed in Table 3"`.
+
+Comparing subgroup LATEs has a specific population interpretation. For example, the 15–19 effect concerns early-childbearing mothers who would cross the two-child threshold because of sex composition, whereas the 25–34 effect concerns later-childbearing mothers with the same compliance rule. Between-group differences reflect both life-course stages and changes in complier composition. Equation (3) aggregates these responses into the overall effect. A simple average of the three groups would weight the small group differently from its complier mass.
+
+## 5. Sensitivity to Standardization for Time Context
+
+To show the role of census-age composition, mean-difference ratios are calculated again using only age-at-first-birth strata, keeping the same three groups and all mothers. This calculation assumes instrument independence conditional on age-at-first-birth group. The main estimate additionally accounts for sex-composition proportions within census-age bands in each group.
+
+```{r sensitivity-table, results='asis'}
+ua_total <- combine(lapply(split(x,x$G),cell_stats))
+ua <- c(list("Overall"=ua_total),unadjusted)
+M <- do.call(rbind,lapply(seq_along(fit),function(i) {
+ c(names(fit)[i],pp(fit[[i]]$tau),pp(ua[[i]]$tau),set_text(ar_set(ua[[i]])))
+}))
+colnames(M)<-c("Age at first birth","Time-standardized","First-birth strata only","Latter 95\\% AR set")
+tab(M,"Comparison of prespecified treatments of time context",align=c("l","r","r","l"),
+    note="Effects and confidence sets describe changes in nonwork probability in percentage points. Both specifications retain the same mothers and first-birth-age groups; the final column uses first-birth-age stratification only.")
+```
+
+The overall estimates under the two treatments of time context differ by `r pp(total$tau-ua_total$tau)` percentage points. Together, the main result and this fixed sensitivity calculation indicate a positive overall local response in nonwork to additional fertility. A precise ranking of age subgroups must be judged against the statistical resolution expressed by the difference sets.
+
+## 6. Conclusions
+
+In this analysis population of mothers with at least two children, the same sex of the first two children increases fertility in every age group. Standardized estimates indicate that crossing the two-child threshold, as identified by this variation, increases the probability of nonwork among compliers by an average of `r pp(total$tau)` percentage points, with a 95% weak-instrument-robust set of `r set_text(ci[[1]])` percentage points. Local effects for ages 15–19, 20–24, and 25–34 at first birth are `r paste(pp(beta),collapse=", ")` percentage points, respectively. Direct contrasts and joint confidence projections show that `r if(all(!weak_reject)) "the sample does not yet provide statistical support for differences among the three local responses" else "support for age-subgroup differences is as reported in Table 3"`. These results provide the research team with a coherent set of key IV analyses, with clearly defined target populations and fully reported uncertainty.
+
+## Computational and Inferential Details
+
+The source document reads the analysis XZ only from the directory specified by `workspace`, performs calculations in base R, and generates this PDF using knitr, rmarkdown, Pandoc, and XeLaTeX. Text and figures use Liberation Serif, with TeX Gyre Termes Math for mathematics. The complete render command follows. Run it from the directory containing this Rmd; input and output paths may be adapted to the environment.
+
+```{r render-command, echo=TRUE, eval=FALSE}
+rmarkdown::render("iv_late.Rmd",
+  params = list(workspace = "/app/workspace"),
+  output_dir = "/app/output")
+```
+
+The first stage, reduced form, LATE, and covariance are computed on exactly the same sample with the same instrument direction. Equation (5) can be written as $A b^2+B b+C\leq0$, where
+
+\begin{align*}
+ A&=p^2-cV_{pp},\\
+ B&=-2rp+2cV_{rp},\\
+ C&=r^2-cV_{rr},\qquad c=\chi^2_{1,1-\alpha}.
+\end{align*}
+
+When $A>0$ and the discriminant is nonnegative, the set lies between the two roots; when $A<0$ and the discriminant is positive, both exterior rays are retained. The same solver handles linear, repeated-root, and no-real-root cases. Difference projection enumerates interval components of the subgroup sets, takes the Minkowski difference of each interval pair, and merges intersecting components. Unbounded or disconnected sets therefore propagate fully to between-group comparisons without truncation to a plotting range.
+
+The Wald intervals in Table 3 are pointwise intervals without multiplicity adjustment. The Holm column contains adjusted $p$-values for three tests. The final column comes from equation (6) and covers all three differences simultaneously. All coverage statements are large-sample statements conditional on independent observations and the stated IV identification assumptions.
+
+## References
+
+\begin{references}
+
+\noindent Anderson, T. W., and H. Rubin. 1949. Estimation of the Parameters of a Single Equation in a Complete System of Stochastic Equations. \textit{The Annals of Mathematical Statistics}, 20(1): 46–63.
+
+\noindent Holm, S. 1979. A Simple Sequentially Rejective Multiple Test Procedure. \textit{Scandinavian Journal of Statistics}, 6: 65–70.
+
+\end{references}

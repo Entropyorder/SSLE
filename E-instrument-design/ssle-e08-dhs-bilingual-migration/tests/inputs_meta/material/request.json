@@ -1,0 +1,11 @@
+{
+  "id": "H20",
+  "scope": "以两版家庭背景、生育/妊娠史及适用服务模块为核心，跨语言引用整份问卷检查同号/跳题关系。",
+  "research_context": "DHS8官方英文与法文女性问卷是实际文件。任务是形成跨语言结构核对表和中文编辑版模块，识别数字选项、单位与跳转引用是否一致，而不是声称机器翻译已验证文化等值。",
+  "authorship": "Research assignment composed for this benchmark; official observations and questionnaires are not synthetic. This is not a claim of an actual client commission.",
+  "data_generation_forbidden": true,
+  "analysis_data_available": false,
+  "extension": "新增3题围绕远程健康信息的获取、可理解性与希望使用的语言，英法各给新编措辞，明确待认知访谈验证。",
+  "main_workbook": "dhs_language_bridge.xlsx",
+  "external_network_at_solve_time": false
+}

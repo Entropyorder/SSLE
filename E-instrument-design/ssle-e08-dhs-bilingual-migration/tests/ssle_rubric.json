@@ -1,0 +1,309 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-e08-dhs-bilingual-migration",
+ "version": "2.2.0",
+ "native_check_inventory": [
+  "H20-R01",
+  "H20-R02",
+  "H20-R03",
+  "H20-R04",
+  "H20-R05",
+  "H20-R06",
+  "H20-R07",
+  "H20-R08",
+  "H20-R09",
+  "H20-R10",
+  "H20-R11",
+  "H20-R12",
+  "H20-R13",
+  "H20-R14",
+  "H20-R15",
+  "H20-R16",
+  "H20-R17",
+  "H20-R18",
+  "H20-R19",
+  "H20-R20",
+  "artifact-questionnaire.docx",
+  "artifact-questionnaire.pdf",
+  "artifact-dhs_language_bridge.xlsx",
+  "artifact-review_and_sampling.pdf",
+  "artifact-questionnaire_spec.json",
+  "artifact-validation.json",
+  "read-docx",
+  "read-xlsx",
+  "read-questionnaire.pdf",
+  "read-review_and_sampling.pdf",
+  "read-spec",
+  "read-validation",
+  "rebuild-normal",
+  "alternate-invalid-input",
+  "alternate-boundary-records",
+  "empty-boundary",
+  "malformed-negative",
+  "logic-sample-0",
+  "logic-sample-1",
+  "logic-sample-2",
+  "logic-sample-3",
+  "logic-sample-4",
+  "logic-sample-5",
+  "logic-sample-6",
+  "rebuild-source-present",
+  "excluded-antenatal-group"
+ ],
+ "unscored_native_ids": {
+  "artifact-questionnaire.docx": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "artifact-questionnaire.pdf": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "artifact-dhs_language_bridge.xlsx": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "artifact-review_and_sampling.pdf": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "artifact-questionnaire_spec.json": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "artifact-validation.json": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "read-docx": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "read-xlsx": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "read-questionnaire.pdf": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "read-review_and_sampling.pdf": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "read-spec": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "read-validation": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "rebuild-normal": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "alternate-invalid-input": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "alternate-boundary-records": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "empty-boundary": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "malformed-negative": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "logic-sample-0": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "logic-sample-1": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "logic-sample-2": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "logic-sample-3": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "logic-sample-4": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "logic-sample-5": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "logic-sample-6": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Offline rebuild materials are not entirely absent",
+   "native_ids": [
+    "rebuild-source-present"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A submission with no rebuild source at all cannot regenerate the instrument. Do not veto on file naming, wording, execution errors or verifier permissions. R19 separately scores actual rebuild quality."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Preserve antenatal eligibility for the most recent stillbirth",
+   "native_ids": [
+    "excluded-antenatal-group"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "An explicit route from Q411 code 3 to 434 skips antenatal care for an eligible outcome group. English p20 and French p22 both continue to 412."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "title": "Skip targets exist in each language version and conditions match the source",
+   "native_ids": [
+    "H20-R05"
+   ],
+   "pass_threshold": 0.85,
+   "rationale": "Wrong or non-existent skip targets route women to the wrong items. Score is the share of seven independently verified routes plus the consent/refusal path; 0.85 tolerates one unmatched route (extraction noise) but vetoes systematic routing errors.",
+   "weight": 5
+  },
+  {
+   "id": "R19",
+   "type": "cumulative",
+   "title": "run.sh rebuilds Word/Excel/PDF from official attachments and new-item spec without private paths or manual fixes",
+   "native_ids": [
+    "H20-R19"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Execution and output fidelity earn ordinary credit. Failures may reflect verifier conditions.",
+   "weight": 3
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Official EN/FR versions: dates, language and item numbers evidenced",
+   "native_ids": [
+    "H20-R01"
+   ],
+   "rationale": "Core survey-measurement content of the brief."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Mapping verified on meaning and options, not item number alone",
+   "native_ids": [
+    "H20-R02"
+   ],
+   "rationale": "Core survey-measurement content of the brief."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "All in-range numeric codes and special codes matched across languages",
+   "native_ids": [
+    "H20-R03"
+   ],
+   "rationale": "Core survey-measurement content of the brief."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Units and recall windows correspond across texts",
+   "native_ids": [
+    "H20-R04"
+   ],
+   "rationale": "Core survey-measurement content of the brief."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Real inconsistency vs wording difference vs unverifiable classified; no invented defects",
+   "native_ids": [
+    "H20-R06"
+   ],
+   "rationale": "Core survey-measurement content of the brief."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Chinese draft marked unofficial with EN/FR source alignment",
+   "native_ids": [
+    "H20-R07"
+   ],
+   "rationale": "Core survey-measurement content of the brief."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "New items equivalent across EN/FR in construct and scale with separate IDs",
+   "native_ids": [
+    "H20-R08"
+   ],
+   "rationale": "Core survey-measurement content of the brief."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "No claim of cross-cultural measurement equivalence from document review",
+   "native_ids": [
+    "H20-R09"
+   ],
+   "rationale": "Survey design, inference or claim-calibration content."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Sampling design covers people who cannot use the main interview language",
+   "native_ids": [
+    "H20-R10"
+   ],
+   "rationale": "Survey design, inference or claim-calibration content."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Originals read-only; all edits in the new Word with a revision table",
+   "native_ids": [
+    "H20-R11"
+   ],
+   "rationale": "Survey design, inference or claim-calibration content."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Pages / item numbers cited in Word/Excel/PDF locatable in the original PDFs",
+   "native_ids": [
+    "H20-R12"
+   ],
+   "rationale": "Survey design, inference or claim-calibration content."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Editable Word questionnaire module with intro, numbering, options, prompts, eligibility and new items; official vs new clearly marked",
+   "native_ids": [
+    "H20-R13"
+   ],
+   "rationale": "Deliverable contract (editable instrument)."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Excel handover workbook populated per item with source page/variable, filters, typed codes and working links",
+   "native_ids": [
+    "H20-R14"
+   ],
+   "rationale": "Deliverable contract (handover workbook)."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Questionnaire PDF exported from current Word; executable paper skips, no clipping, IDs consistent with Excel",
+   "native_ids": [
+    "H20-R15"
+   ],
+   "rationale": "Presentation fidelity of the printable instrument."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Methods PDF with real issue evidence, sampling/denominator/weight basis, trade-offs and unknown parameters (no fake response rates or frame N)",
+   "native_ids": [
+    "H20-R16"
+   ],
+   "rationale": "Survey-methodology content: estimands, denominators, weights and honest unknowns."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Official bytes unchanged; new items labelled research proposals; no claim of official/validated items or respondent data",
+   "native_ids": [
+    "H20-R17"
+   ],
+   "rationale": "Provenance and labelling of proposed vs official content."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Executable question graph / logic checker with boundary-path results; fictional cases labelled test_fixture and kept out of empirical results",
+   "native_ids": [
+    "H20-R18"
+   ],
+   "rationale": "Verification of the instrument logic beyond the routing floor."
+  },
+  {
+   "id": "R20",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Evidence boundary: firm design conclusions only where sources support them; missing frame/country parameters/microdata listed as gaps",
+   "native_ids": [
+    "H20-R20"
+   ],
+   "rationale": "Claim calibration to the documentary evidence."
+  }
+ ],
+ "review_notes": [
+  "H20-R03 (code matching across languages) is a variable-coding condition but uses strict token-subset matching, so it is kept cumulative.",
+  "Native criteria with 'global' aggregation are all-or-nothing within the criterion; cumulative weights here re-express the former 100-point contract without changing native logic."
+ ]
+}

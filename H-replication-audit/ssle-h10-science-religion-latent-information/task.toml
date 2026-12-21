@@ -1,0 +1,27 @@
+schema_version = "1.4"
+artifacts = ["/app/reproduction", "/app/results"]
+[task]
+name = "entro-ai/h10-science-religion-latent-information"
+[metadata.ssle]
+id = "ssle-h10-science-religion-latent-information"
+domain = "H"
+domain_name = "Replication & audit"
+legacy_domain = "F"
+legacy_name = "science/goal-science-latent-information-fair-v12"
+legacy_dir = "science-religion"
+scoring = "ssle-rubric-v1"
+
+[agent]
+timeout_sec = 7200
+[environment]
+build_timeout_sec = 1800
+network_mode = "no-network"
+[verifier]
+timeout_sec = 7600
+environment_mode = "separate"
+[verifier.environment]
+build_timeout_sec = 1800
+network_mode = "no-network"
+[metadata.taskgen]
+verifier_engine = "pytest"
+evaluation_mode = "static"

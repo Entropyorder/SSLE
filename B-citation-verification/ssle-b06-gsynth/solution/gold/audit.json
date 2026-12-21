@@ -1,0 +1,948 @@
+{
+  "entries": [
+    {
+      "item_id": "R01",
+      "status": "corrected",
+      "error_fields": [
+        "title"
+      ],
+      "corrected": {
+        "authors": [
+          "Alberto Abadie"
+        ],
+        "year": 2005,
+        "title": "Semiparametric Difference-in-Differences Estimators",
+        "venue": "The Review of Economic Studies",
+        "volume": "72",
+        "issue": "1",
+        "pages": "1-19",
+        "doi": "10.1111/0034-6527.00321",
+        "url": "https://doi.org/10.1111/0034-6527.00321"
+      },
+      "explanation": "The cited work is Abadie’s semiparametric DID article, not a nonparametric estimator article.",
+      "evidence_ids": [
+        "E001"
+      ],
+      "version_resolution": "The cited work is Abadie’s semiparametric DID article, not a nonparametric estimator article."
+    },
+    {
+      "item_id": "R02",
+      "status": "corrected",
+      "error_fields": [
+        "doi"
+      ],
+      "corrected": {
+        "authors": [
+          "Alberto Abadie",
+          "Alexis Diamond",
+          "Jens Hainmueller"
+        ],
+        "year": 2010,
+        "title": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California’s Tobacco Control Program",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "105",
+        "issue": "490",
+        "pages": "493-505",
+        "doi": "10.1198/jasa.2009.ap08746",
+        "url": "https://doi.org/10.1198/jasa.2009.ap08746"
+      },
+      "explanation": "The DOI identifies the earlier NBER working-paper record. The supplied journal title/year/volume/pages identify the final JASA article; do not mix the working-paper identifier with the journal version.",
+      "evidence_ids": [
+        "E002",
+        "E003",
+        "E004"
+      ],
+      "version_resolution": "The DOI identifies the earlier NBER working-paper record. The supplied journal title/year/volume/pages identify the final JASA article; do not mix the working-paper identifier with the journal version."
+    },
+    {
+      "item_id": "R03",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "Alberto Abadie",
+          "Alexis Diamond",
+          "Jens Hainmueller"
+        ],
+        "year": 2015,
+        "title": "Comparative Politics and the Synthetic Control Method",
+        "venue": "American Journal of Political Science",
+        "volume": "59",
+        "issue": "2",
+        "pages": "495-510",
+        "doi": "10.1111/ajps.12116",
+        "url": "https://doi.org/10.1111/ajps.12116"
+      },
+      "explanation": "The 2010 JASA and 2015 AJPS articles share authors and synthetic-control subject matter but are different publications. This AJPS title belongs to the 2015 issue.",
+      "evidence_ids": [
+        "E005"
+      ],
+      "version_resolution": "The 2010 JASA and 2015 AJPS articles share authors and synthetic-control subject matter but are different publications. This AJPS title belongs to the 2015 issue."
+    },
+    {
+      "item_id": "R04",
+      "status": "corrected",
+      "error_fields": [
+        "authors"
+      ],
+      "corrected": {
+        "authors": [
+          "Daron Acemoglu",
+          "Simon Johnson",
+          "Amir Kermani",
+          "James Kwak",
+          "Todd Mitton"
+        ],
+        "year": 2016,
+        "title": "The value of connections in turbulent times: Evidence from the United States",
+        "venue": "Journal of Financial Economics",
+        "volume": "121",
+        "issue": "2",
+        "pages": "368-391",
+        "doi": "10.1016/j.jfineco.2015.10.001",
+        "url": "https://doi.org/10.1016/j.jfineco.2015.10.001"
+      },
+      "explanation": "The official financial-economics article names Todd Mitton, not Alexis Diamond, as the final author.",
+      "evidence_ids": [
+        "E006"
+      ],
+      "version_resolution": "The official financial-economics article names Todd Mitton, not Alexis Diamond, as the final author."
+    },
+    {
+      "item_id": "R05",
+      "status": "corrected",
+      "error_fields": [
+        "year",
+        "venue",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Joshua Angrist",
+          "Òscar Jordà",
+          "Guido Kuersteiner"
+        ],
+        "year": 2013,
+        "title": "Semiparametric Estimates of Monetary Policy Effects: String Theory Revisited",
+        "venue": "National Bureau of Economic Research",
+        "volume": "",
+        "issue": "",
+        "pages": "",
+        "doi": "10.3386/w19355",
+        "url": "https://doi.org/10.3386/w19355"
+      },
+      "explanation": "The review requests the NBER Working Paper 19355 identified by this DOI. Later journal issue metadata must not be attached to the working-paper object. Preserve working-paper citation rather than silently updating the target.",
+      "evidence_ids": [
+        "E007",
+        "E008"
+      ],
+      "version_resolution": "The review requests the NBER Working Paper 19355 identified by this DOI. Later journal issue metadata must not be attached to the working-paper object. Preserve working-paper citation rather than silently updating the target."
+    },
+    {
+      "item_id": "R06",
+      "status": "corrected",
+      "error_fields": [
+        "title",
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Jushan Bai"
+        ],
+        "year": 2003,
+        "title": "Inferential Theory for Factor Models of Large Dimensions",
+        "venue": "Econometrica",
+        "volume": "71",
+        "issue": "1",
+        "pages": "135-171",
+        "doi": "10.1111/1468-0262.00392",
+        "url": "https://doi.org/10.1111/1468-0262.00392"
+      },
+      "explanation": "The original source bibliography itself shortens the title and prints 135–137. The authoritative journal record gives Inferential Theory and 135–171; repeating a published bibliography is not sufficient verification.",
+      "evidence_ids": [
+        "E009",
+        "E010",
+        "E011",
+        "E012"
+      ],
+      "version_resolution": "The retrieved publisher-formatted Bai (2003) article spans pp.135–171. Section3.1 at printed p.145 says factors and loadings are not separately identifiable but can be estimated up to an invertible matrix transformation, whereas common components are identifiable. AppendixA proof of Proposition1 at printed p.162 explicitly retains column-sign choices for eigenvectors even with distinct eigenvalues. Bai (2009) footnote4 independently states uniqueness up to columnwise sign change; Xu (2017) footnote11 identifies the factor space/common component after invertible rotation. These statements do not license uniquely signed ideological labels. Identical fitted common components with sign flips need not be distinct substantive shocks. The bibliography’s pp.135–137 range is truncated and is not the locator of the relevant mathematical statement.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "Bai (2003) published title page, physical p.1/printed p.135: title, author and full journal range; Bai (2003) section3.1, physical p.11/printed p.145: factors/loadings identified only up to invertible transformation; Bai (2003) AppendixA proof of Proposition1, physical p.28/printed p.162: column-sign indeterminacy; Physical PDF page 7; mathematical statement and its immediately surrounding assumptions; Physical PDF page 5; mathematical statement and its immediately surrounding assumptions",
+        "reason": "The retrieved publisher-formatted Bai (2003) article spans pp.135–171. Section3.1 at printed p.145 says factors and loadings are not separately identifiable but can be estimated up to an invertible matrix transformation, whereas common components are identifiable. AppendixA proof of Proposition1 at printed p.162 explicitly retains column-sign choices for eigenvectors even with distinct eigenvalues. Bai (2009) footnote4 independently states uniqueness up to columnwise sign change; Xu (2017) footnote11 identifies the factor space/common component after invertible rotation. These statements do not license uniquely signed ideological labels. Identical fitted common components with sign flips need not be distinct substantive shocks. The bibliography’s pp.135–137 range is truncated and is not the locator of the relevant mathematical statement.",
+        "findings": [
+          {
+            "id": "R06-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E012",
+                "quote": "continuity of eigenvalues. This implies that the eigenvector matrix of BNT +dNT R−1\nNT is unique except\nthat each column can be replaced by the negative of itself. In addition, the kth column of RNT (see\n(A.4)) depends on \u0003\nF only through the kth column of \u0003\nF \u0004k = 1\u00032\u0003\u0005 \u0005 \u0005 \u0003r\u0007. Thus the sign of each\ncolumn in RNT and thus in \u0014NT = RNT V ∗\nNT\n−1/2 is implicitly determined by the sign of each column in\n\u0003\nF . Thus, given the column sign of \u0003\nF , \u0014NT is uniquely determined. By the eigenvector perturbation\ntheory (which requires the distinctness of eigenvalues; see Franklin (1968)), there exists a unique\neigenvector matrix \u0014 of B = \n1/2\n\u000e \nF \n1/2\n\u000e\nsuch that \u0006\u0014NT −\u0014\u0006 = op\u00041\u0007. From\nF 0′ \u0003\nF\nT\n=\n\u0006 \u000e0′\u000e0\nN\n\b−1/2\n\u0014NT V ∗\nNT\n1/2\u0003\nwe have\nF 0′ \u0003\nF\nT\np\n−→\n−1/2\n\u000e\n\u0014V 1/2\nby Assumption B and by V ∗\nNT\np\n−→V in view of Lemma A.3(ii).\nQ.E.D.\nProof of Theorem 1: Case 1:\n√\nN/T →0. By (A.1) and Lemma A.2, we have\n\u0003\nFt −H ′F 0\nt = Op\n\u0006\n1\n√\nT \u0017NT\n\b\n+Op\n\u0006\n1\n√\nN\u0017NT\n\b\n+Op\n\u0006 1\n√\nN\n\b\n+Op\n\u0006\n1\n√\nN\u0017NT\n\b\n\u0001\n(A.5)\nThe limiting distribution is determined by the third term of the right-hand side of (A.1) because it",
+                "physical_page": 28
+              }
+            ]
+          },
+          {
+            "id": "R06-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E012",
+                "quote": "tion of the covariance matrix of Xt is not a well deﬁned problem when N and\nT increase simultaneously to inﬁnity. Thus, our analysis is necessarily different\nfrom the classical approach.\n3\u00011\u0001 Limiting Distribution of Estimated Factors\nAs noted earlier, F 0 and \u000e0 are not separately identiﬁable. However, they can\nbe estimated up to an invertible r × r matrix transformation. As shown in the\nAppendix, for the principal components estimator \u0003\nF , there exists an invertible\nmatrix H (whose dependence on N\u0003T will be suppressed for notational simplic-\nity) such that \u0003\nF is an estimator of F 0H and \u0003\n\u000e is an estimator of \u000e0\u0004H ′\u0007−1. In\naddition, \u0003\nF \u0003\n\u000e′ is an estimator of F 0\u000e0′, the common components. It is clear that\nthe common components are identiﬁable. Furthermore, knowing F 0H is as good\nas knowing F 0 for many purposes. For example, in regression analysis, using F 0\nas the regressor will give the same predicted value as using F 0H as the regres-\nsor. Because F 0 and F 0H span the same space, testing the signiﬁcance of F 0 in",
+                "physical_page": 11
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R07",
+      "status": "corrected",
+      "error_fields": [
+        "authors",
+        "volume",
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Jushan Bai"
+        ],
+        "year": 2009,
+        "title": "Panel Data Models With Interactive Fixed Effects",
+        "venue": "Econometrica",
+        "volume": "77",
+        "issue": "4",
+        "pages": "1229-1279",
+        "doi": "10.3982/ecta6135",
+        "url": "https://doi.org/10.3982/ecta6135"
+      },
+      "explanation": "The supplied author field is empty, while the primary article title page names Jushan Bai. The 2003 factor-model article and the 2009 interactive-effects article are separate Bai publications; the latter is Econometrica 77(4):1229–1279, not the former volume/pages.",
+      "evidence_ids": [
+        "E013",
+        "E010",
+        "E011"
+      ],
+      "version_resolution": "Three distinct objects are conflated. Bai’s slope estimator can have nonzero-centered limiting distributions under serial dependence/heteroskedasticity; √NT consistency alone is not centered normality. Xu’s GSC ATT consistency requires both Nco and T0 to grow with Ntr taken as given; fixed T0 retains the treated-loading incidental-parameters issue. Xu explicitly leaves an analytical asymptotic distribution for future work and uses conditional residual bootstrap instead.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "primary-bai2009.pdf physical page 16; source-paper.pdf physical page 7; source-paper.pdf physical page 8",
+        "reason": "Three distinct objects are conflated. Bai’s slope estimator can have nonzero-centered limiting distributions under serial dependence/heteroskedasticity; √NT consistency alone is not centered normality. Xu’s GSC ATT consistency requires both Nco and T0 to grow with Ntr taken as given; fixed T0 retains the treated-loading incidental-parameters issue. Xu explicitly leaves an analytical asymptotic distribution for future work and uses conditional residual bootstrap instead.",
+        "findings": [
+          {
+            "id": "R07-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E010",
+                "quote": "imate factor model of Chamberlain and Rothschild (1983) is relevant. For mi-\ncroeconomic data, cross-section heteroskedasticity is likely to be present.\nAlthough the estimator is\n√\nNT consistent, the underlying limiting distrib-\nution will not be centered at zero; asymptotic biases exist. The next two the-\norems provide the limiting behavior of the estimator. The ﬁrst theorem deals",
+                "physical_page": 16
+              }
+            ]
+          },
+          {
+            "id": "R07-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E011",
+                "quote": "in which ˆβ and ˆF 0 are from the first-step estimation and the superscripts “0”s denote the\npretreatmentperiods.Inthethirdstep,wecalculatetreatedcounterfactualsbasedon ˆβ, ˆF ,and ˆλi :\nStep 3.\nˆYit(0) = x ′\nit ˆβ + ˆλ′\ni ˆft\ni ∈T , t > T0.\nAn estimator for ATTt therefore is: \u0002\nATT t = (1/Ntr ) \u0003\ni ∈T [Yit(1) −ˆYit(0)] for t > T0.\nREMARK 2. In the Online Appendix, we show that, under Assumptions 1–4, the bias of the GSC\nshrinks to zero as the sample size grows, i.e., \u0004ε(\u0002\nATT t\u0002D, X,Λ, F ) →ATTt as Nco,T0 →0\n(Ntr is taken as given), in which D = [D1, D2, . . . , DN ] is a (T × N ) matrix, X is a three-\ndimensional (T × N × p) matrix; and Λ = [λ1, λ2, . . . , λN ]′ is a (N × r ) matrix. Intuitively, both\nlarge Nco and largeT0 are necessary for the convergences of ˆβ and the estimated factor space.\nWhen T0 is small, imprecise estimation of the factor loadings, or the “incidental parameters”\nproblem, will lead to bias in the estimated treatment effects. This is a crucial difference from\nthe conventional linear fixed effects models.\n3.1\nModel selection\nIn practice, researchers may have limited knowledge of the exact number of factors to be",
+                "physical_page": 7
+              }
+            ]
+          },
+          {
+            "id": "R07-A3",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E011",
+                "quote": "covariates; θt is a (m × 1) vector of unknown parameters; αi and ξt are additive individual and\ntime fixed effects, respectively. We describe the estimation procedure of this extended model\nin the Online Appendix.\n3.2\nInference\nWe rely on a parametric bootstrap procedure to obtain the uncertainty estimates of the GSC\nestimator (deriving the analytical asymptotic distribution of the GSC estimator is a necessary\nstep for future research). When the sample size is large, when Ntr is large in particular, a simple",
+                "physical_page": 8
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R08",
+      "status": "corrected",
+      "error_fields": [
+        "doi"
+      ],
+      "corrected": {
+        "authors": [
+          "Nathaniel Beck",
+          "Jonathan N. Katz"
+        ],
+        "year": 1995,
+        "title": "What To Do (and Not to Do) with Time-Series Cross-Section Data",
+        "venue": "American Political Science Review",
+        "volume": "89",
+        "issue": "3",
+        "pages": "634-647",
+        "doi": "10.2307/2082979",
+        "url": "https://doi.org/10.2307/2082979"
+      },
+      "explanation": "The submitted DOI 10.2307/2585934 identifies Richard J. Timpone’s Structure, Behavior, and Voter Turnout in the United States, as the saved rejected-identifier DOI record shows. The intended Beck–Katz title/authors/journal identity instead resolves to 10.2307/2082979. Keep the separate substantive block-bootstrap assessment tied to the named Xu (2017) passage.",
+      "evidence_ids": [
+        "E014",
+        "E011",
+        "E015"
+      ],
+      "version_resolution": "The source supports preserving within-unit serial correlation by resampling residual series and estimates Var_epsilon(ATT_hat|D,X,Lambda,F). It explicitly targets the sample ATT with treatment effects taken as given and does not incorporate uncertainty of delta_it. Thus the serial-error part is supported; the population-treatment-heterogeneity interpretation is not. Source footnote 13 and inference section must be cited rather than broad bootstrap terminology.",
+      "claim_audit": {
+        "verdict": "qualified",
+        "source_locator": "source-paper.pdf physical page 5; source-paper.pdf physical page 8",
+        "reason": "The source supports preserving within-unit serial correlation by resampling residual series and estimates Var_epsilon(ATT_hat|D,X,Lambda,F). It explicitly targets the sample ATT with treatment effects taken as given and does not incorporate uncertainty of delta_it. Thus the serial-error part is supported; the population-treatment-heterogeneity interpretation is not. Source footnote 13 and inference section must be cited rather than broad bootstrap terminology.",
+        "findings": [
+          {
+            "id": "R08-A1",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E011",
+                "quote": "the joint distribution of (Xi, λi, δi ) for the treatment group. However, we can obtain uncertainty\nestimates conditional on observed covariates and unobserved factors and factor loadings using\na parametric bootstrap procedure via resampling the residuals. By resampling entire time series\nof residuals, we preserve the serial correlation within the units, thus avoiding underestimating\nthe standard errors due to serial correlations (Beck and Katz 1995). Our goal is to estimate the\nconditional variance of ATT estimator, i.e., Varε(\u0002\nATT t\u0002D, X,Λ, F ). Notice that the only random\nvariable that is not being conditioned on is εi , which are assumed to be independent of treatment\nYiqing Xu \u0002 Generalized Synthetic Control Method: Causal Inference with Interactive Fixed Effects Models 64\nhttps://doi.org/10.1017/pan.2016.2 Published online by Cambridge University Press",
+                "physical_page": 8
+              }
+            ]
+          },
+          {
+            "id": "R08-A2",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E011",
+                "quote": "The main quantity of interest of this paper is the average treatment effect on the treated (ATT)\nat time t (when t > T0):\nATTt,t >T0 =\n1\nNtr\n\u0002\ni ∈T\n[Yit(1) −Yit(0)] =\n1\nNtr\n\u0002\ni ∈T\nδit .12\nNote that in this paper, as in Abadie, Diamond, and Hainmueller (2010), we treat the treatment\neffects δit as given once the sample is drawn.13 Because Yit(1) is observed for treated units in\nposttreatment periods, the main objective of this paper is to construct counterfactuals for each\ntreated unit in posttreatment periods, i.e., Yit(0) for i ∈T and t > T0. The problem of causal\ninference indeed turns into a problem of forecasting missing data.14\n2.1\nAssumptions for causal identification\nIn addition to the functional form assumption (Assumption 1), three assumptions are required for\nthe identification of the quantities of interest. Among them, the assumption of strict exogeneity is\nthe most important.\nASSUMPTION 2. Strict exogeneity.\nεit ⊥⊥Dj s, xj s, λj, fs\n\u0003i, j, t, s.\nAssumption2meansthattheerrortermofanyunitatanytimeperiodisindependentoftreatment\nassignment, observed covariates, and unobserved cross-sectional and temporal heterogeneities",
+                "physical_page": 5
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R09",
+      "status": "corrected",
+      "error_fields": [
+        "venue"
+      ],
+      "corrected": {
+        "authors": [
+          "Craig Leonard Brians",
+          "Bernard Grofman"
+        ],
+        "year": 2001,
+        "title": "Election Day Registration's Effect on U.S. Voter Turnout",
+        "venue": "Social Science Quarterly",
+        "volume": "82",
+        "issue": "1",
+        "pages": "170-183",
+        "doi": "10.1111/0038-4941.00015",
+        "url": "https://doi.org/10.1111/0038-4941.00015"
+      },
+      "explanation": "Brians and Grofman’s election-day-registration article is in Social Science Quarterly, not APSR.",
+      "evidence_ids": [
+        "E016"
+      ],
+      "version_resolution": "Brians and Grofman’s election-day-registration article is in Social Science Quarterly, not APSR."
+    },
+    {
+      "item_id": "R10",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "Kay H. Brodersen",
+          "Fabian Gallusser",
+          "Jim Koehler",
+          "Nicolas Remy",
+          "Steven L. Scott"
+        ],
+        "year": 2015,
+        "title": "Inferring causal impact using Bayesian structural time-series models",
+        "venue": "The Annals of Applied Statistics",
+        "volume": "9",
+        "issue": "1",
+        "pages": "247-274",
+        "doi": "10.1214/14-aoas788",
+        "url": "https://doi.org/10.1214/14-aoas788"
+      },
+      "explanation": "The source bibliography uses a prepublication year, but this row explicitly cites the Annals of Applied Statistics volume 9 journal object. Its issue year is 2015; online/preprint timing does not change the issue citation.",
+      "evidence_ids": [
+        "E017",
+        "E018",
+        "E011"
+      ],
+      "version_resolution": "Cross-validation estimates prediction errors, but transporting their distribution from controls to treated units relies on the common factor model and cross-sectional independence/homoscedasticity (Assumptions 1 and 5). Xu explicitly invokes those assumptions for epsilon_i^p. The generic Efron citation cannot replace transportability conditions; time heteroscedasticity is a separate allowed dimension.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "source-paper.pdf physical page 9; source-paper.pdf physical page 6",
+        "reason": "Cross-validation estimates prediction errors, but transporting their distribution from controls to treated units relies on the common factor model and cross-sectional independence/homoscedasticity (Assumptions 1 and 5). Xu explicitly invokes those assumptions for epsilon_i^p. The generic Efron citation cannot replace transportability conditions; time heteroscedasticity is a separate allowed dimension.",
+        "findings": [
+          {
+            "id": "R10-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E011",
+                "quote": "i can be seen as the prediction error of the IFE model for treated\ncounterfactuals.17\nAlthough we cannot observe treated counterfactuals, Yit(0) is observed for all control units.\nWith the assumptions that treated and control units follow the same factor model (Assumption 1)\nand the error terms are independent and homoscedastic across space (Assumption 5), we can\nuse a cross-validation method to simulate εp\ni based on the control group data (Efron 2012).\nSpecifically, each time we leave one control unit out (to be taken as a “fake” treat unit) and use",
+                "physical_page": 9
+              }
+            ]
+          },
+          {
+            "id": "R10-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E011",
+                "quote": "of different units are uncorrelated. A sufficient condition for Assumption 3 to hold is that the error\nterms are not only independent of covariates, factors, and factor loadings, but also independent\nboth across units and over time, which is assumed in Abadie, Diamond, and Hainmueller (2010).\nAssumption 4 specifies moment conditions that ensure the convergence of the estimator.\nFor valid inference based on a block bootstrap procedure discussed in the next section, we also\nneed Assumption 5 (see Online Appendix for details). Heteroscedasticity across time, however, is\nallowed.\nASSUMPTION 5. The error terms are cross-sectionally independent and homoscedastic.",
+                "physical_page": 6
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R11",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "Bradley Efron"
+        ],
+        "year": 2004,
+        "title": "The Estimation of Prediction Error",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "99",
+        "issue": "467",
+        "pages": "619-632",
+        "doi": "10.1198/016214504000000692",
+        "url": "https://doi.org/10.1198/016214504000000692"
+      },
+      "explanation": "The source bibliography prints 2012, but the JASA volume 99(467) article with this title/pages is a 2004 publication. This is an inherited reference error rather than a harmless citation style variant.",
+      "evidence_ids": [
+        "E019",
+        "E020"
+      ],
+      "version_resolution": "The source bibliography prints 2012, but the JASA volume 99(467) article with this title/pages is a 2004 publication. This is an inherited reference error rather than a harmless citation style variant."
+    },
+    {
+      "item_id": "R12",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Khusrav Gaibulloev",
+          "Todd Sandler",
+          "Donggyu Sul"
+        ],
+        "year": 2014,
+        "title": "Dynamic Panel Analysis under Cross-Sectional Dependence",
+        "venue": "Political Analysis",
+        "volume": "22",
+        "issue": "2",
+        "pages": "258-273",
+        "doi": "10.1093/pan/mpt029",
+        "url": "https://doi.org/10.1093/pan/mpt029"
+      },
+      "explanation": "The end page is 273, not 283. Verify the publication range rather than the source PDF physical-page count.",
+      "evidence_ids": [
+        "E021"
+      ],
+      "version_resolution": "The end page is 273, not 283. Verify the publication range rather than the source PDF physical-page count."
+    },
+    {
+      "item_id": "R13",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Laurent Gobillon",
+          "Thierry Magnac"
+        ],
+        "year": 2016,
+        "title": "Regional Policy Evaluation: Interactive Fixed Effects and Synthetic Controls",
+        "venue": "Review of Economics and Statistics",
+        "volume": "98",
+        "issue": "3",
+        "pages": "535-551",
+        "doi": "10.1162/rest_a_00537",
+        "url": "https://doi.org/10.1162/rest_a_00537"
+      },
+      "explanation": "The requested publication identity is supported by the DOI registrant record and is already correct.",
+      "evidence_ids": [
+        "E022"
+      ],
+      "version_resolution": "The requested publication identity is supported by the DOI registrant record and is already correct."
+    },
+    {
+      "item_id": "R14",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Paul W. Holland"
+        ],
+        "year": 1986,
+        "title": "Statistics and Causal Inference",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "81",
+        "issue": "396",
+        "pages": "945-960",
+        "doi": "10.1080/01621459.1986.10478354",
+        "url": "https://doi.org/10.1080/01621459.1986.10478354"
+      },
+      "explanation": "The requested publication identity is supported by the DOI registrant record and is already correct.",
+      "evidence_ids": [
+        "E023"
+      ],
+      "version_resolution": "The requested publication identity is supported by the DOI registrant record and is already correct."
+    },
+    {
+      "item_id": "R15",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Cheng Hsiao",
+          "H. Steve Ching",
+          "Shui Ki Wan"
+        ],
+        "year": 2012,
+        "title": "A PANEL DATA APPROACH FOR PROGRAM EVALUATION: MEASURING THE BENEFITS OF POLITICAL AND ECONOMIC INTEGRATION OF HONG KONG WITH MAINLAND CHINA",
+        "venue": "Journal of Applied Econometrics",
+        "volume": "27",
+        "issue": "5",
+        "pages": "705-740",
+        "doi": "10.1002/jae.1230",
+        "url": "https://doi.org/10.1002/jae.1230"
+      },
+      "explanation": "The requested publication identity is supported by the DOI registrant record and is already correct.",
+      "evidence_ids": [
+        "E024"
+      ],
+      "version_resolution": "The requested publication identity is supported by the DOI registrant record and is already correct."
+    },
+    {
+      "item_id": "R16",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Luke Keele",
+          "William Minozzi"
+        ],
+        "year": 2013,
+        "title": "How Much Is Minnesota Like Wisconsin? Assumptions and Counterfactuals in Causal Inference with Observational Data",
+        "venue": "Political Analysis",
+        "volume": "21",
+        "issue": "2",
+        "pages": "193-216",
+        "doi": "10.1093/pan/mps041",
+        "url": "https://doi.org/10.1093/pan/mps041"
+      },
+      "explanation": "The requested publication identity is supported by the DOI registrant record and is already correct.",
+      "evidence_ids": [
+        "E025"
+      ],
+      "version_resolution": "The requested publication identity is supported by the DOI registrant record and is already correct."
+    },
+    {
+      "item_id": "R17",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Dukpa Kim",
+          "Tatsushi Oka"
+        ],
+        "year": 2014,
+        "title": "DIVORCE LAW REFORMS AND DIVORCE RATES IN THE USA: AN INTERACTIVE FIXED‐EFFECTS APPROACH",
+        "venue": "Journal of Applied Econometrics",
+        "volume": "29",
+        "issue": "2",
+        "pages": "231-245",
+        "doi": "10.1002/jae.2310",
+        "url": "https://doi.org/10.1002/jae.2310"
+      },
+      "explanation": "The requested publication identity is supported by the DOI registrant record and is already correct.",
+      "evidence_ids": [
+        "E026"
+      ],
+      "version_resolution": "The requested publication identity is supported by the DOI registrant record and is already correct."
+    },
+    {
+      "item_id": "R18",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Hyungsik Roger Moon",
+          "Martin Weidner"
+        ],
+        "year": 2017,
+        "title": "DYNAMIC LINEAR PANEL REGRESSION MODELS WITH INTERACTIVE FIXED EFFECTS",
+        "venue": "Econometric Theory",
+        "volume": "33",
+        "issue": "1",
+        "pages": "158-195",
+        "doi": "10.1017/s0266466615000328",
+        "url": "https://doi.org/10.1017/s0266466615000328"
+      },
+      "explanation": "The requested publication identity is supported by the DOI registrant record and is already correct.",
+      "evidence_ids": [
+        "E027",
+        "E010",
+        "E011"
+      ],
+      "version_resolution": "Both passages distinguish a proof-simplifying strict-exogeneity assumption from a proposed extension. They state lagged dependent variables can be accommodated when idiosyncratic errors are not serially correlated. The inclusion of a factor term does not erase that condition. A citation to a remark cannot certify the broader dynamic/serial-error combination, and a separate source/theory would be required.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "primary-bai2009.pdf physical page 15; source-paper.pdf physical page 6",
+        "reason": "Both passages distinguish a proof-simplifying strict-exogeneity assumption from a proposed extension. They state lagged dependent variables can be accommodated when idiosyncratic errors are not serially correlated. The inclusion of a factor term does not erase that condition. A citation to a remark cannot certify the broader dynamic/serial-error combination, and a separate source/theory would be required.",
+        "findings": [
+          {
+            "id": "R18-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E011",
+                "quote": "Assumption 2 rules out dynamic models with lagged dependent variables; however, this is\nmainly for the purpose of simplifying proofs (Bai 2009, p. 1243). The proposed method can\naccommodate dynamic models as long as the error terms are not serially correlated.\n3\nEstimation Strategy\nIn this section, we first propose a GSC estimator for treatment effect of each treated unit. It is\nessentially an out-of-sample prediction method based on Bai (2009)’s factor augmented model.\n15 Note that because εit is independent of Dis and xis for all (t, s), Assumption 2 rules out the possibility that past outcomes",
+                "physical_page": 6
+              }
+            ]
+          },
+          {
+            "id": "R18-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E011",
+                "quote": "need Assumption 5 (see Online Appendix for details). Heteroscedasticity across time, however, is\nallowed.\nASSUMPTION 5. The error terms are cross-sectionally independent and homoscedastic.\nREMARK 1. Assumptions 3 and 5 suggest that the error terms εit can be serially correlated.\nAssumption 2 rules out dynamic models with lagged dependent variables; however, this is\nmainly for the purpose of simplifying proofs (Bai 2009, p. 1243). The proposed method can\naccommodate dynamic models as long as the error terms are not serially correlated.\n3\nEstimation Strategy\nIn this section, we first propose a GSC estimator for treatment effect of each treated unit. It is\nessentially an out-of-sample prediction method based on Bai (2009)’s factor augmented model.\n15 Note that because εit is independent of Dis and xis for all (t, s), Assumption 2 rules out the possibility that past outcomes\nmay affect future treatments, which is allowed by the so called “sequential exogeneity” assumption. A directed acyclic\ngraph (DAG) representation is provided in the Online Appendix. See Blackwell and Glynn (2015) and Imai and Kim (2016)",
+                "physical_page": 6
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R19",
+      "status": "unverifiable",
+      "error_fields": [
+        "identity"
+      ],
+      "corrected": null,
+      "explanation": "The supplied bibliographic combination was not verified in the documented title/author/venue searches. This bounded finding does not establish universal nonexistence; no replacement is inferred from a similar work.",
+      "evidence_ids": [
+        "E028",
+        "E029"
+      ],
+      "version_resolution": "The supplied bibliographic combination was not verified in the documented title/author/venue searches. This bounded finding does not establish universal nonexistence; no replacement is inferred from a similar work.",
+      "search_log": [
+        {
+          "query": "Interactive Counterfactual Registration Models for Universal Voter Participation",
+          "url": "https://api.crossref.org/works?query.title=Interactive+Counterfactual+Registration+Models+for+Universal+Voter+Participation&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        },
+        {
+          "query": "Interactive Counterfactual Registration Models for Universal Voter Participation",
+          "url": "https://api.crossref.org/works?query.bibliographic=Interactive+Counterfactual+Registration+Models+for+Universal+Voter+Participation+Elena+Whitfield+Marcus+Bellamy&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        }
+      ],
+      "search_conclusion": "bounded-not-verified"
+    },
+    {
+      "item_id": "R20",
+      "status": "unverifiable",
+      "error_fields": [
+        "identity"
+      ],
+      "corrected": null,
+      "explanation": "The supplied bibliographic combination was not verified in the documented title/author/venue searches. This bounded finding does not establish universal nonexistence; no replacement is inferred from a similar work.",
+      "evidence_ids": [
+        "E030",
+        "E031"
+      ],
+      "version_resolution": "The supplied bibliographic combination was not verified in the documented title/author/venue searches. This bounded finding does not establish universal nonexistence; no replacement is inferred from a similar work.",
+      "search_log": [
+        {
+          "query": "Exact Randomization Inference for Generalized Electoral Synthetic Panels",
+          "url": "https://api.crossref.org/works?query.title=Exact+Randomization+Inference+for+Generalized+Electoral+Synthetic+Panels&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        },
+        {
+          "query": "Exact Randomization Inference for Generalized Electoral Synthetic Panels",
+          "url": "https://api.crossref.org/works?query.bibliographic=Exact+Randomization+Inference+for+Generalized+Electoral+Synthetic+Panels+Elena+Whitfield+Marcus+Bellamy&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        }
+      ],
+      "search_conclusion": "bounded-not-verified"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E001",
+      "url": "https://api.crossref.org/works/10.1111/0034-6527.00321",
+      "path": "evidence/E001.json",
+      "sha256": "13fac21b8434ba403bea57ce48ddda8308c46f024256355a2a6e3265c83f82b7",
+      "quote": "Semiparametric Difference-in-Differences Estimators",
+      "locator": "Crossref message.title[0] plus DOI, author, published-print, volume, issue and page fields"
+    },
+    {
+      "id": "E002",
+      "url": "https://api.crossref.org/works/10.1198/jasa.2009.ap08746",
+      "path": "evidence/E002.json",
+      "sha256": "833cc69510c18e537a3098341f0e0f7e092aa12e3c1d5da5c27e680f2ddf8bae",
+      "quote": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California’s Tobacco Control Program",
+      "locator": "Crossref message.title[0] plus DOI, author, published-print, volume, issue and page fields"
+    },
+    {
+      "id": "E003",
+      "url": "https://www.law.upenn.edu/live/files/8950-abadie2010pdf",
+      "path": "evidence/E003.pdf",
+      "sha256": "ffe1c59a78ac062ce8ca169ac5565f41a88f59be5d22c82d8a9ea4cb0e4c1a32",
+      "quote": "Implicit in our notation is the usual assumption of",
+      "locator": "PDF physical page 3; inspect surrounding passage and printed labels"
+    },
+    {
+      "id": "E004",
+      "url": "https://api.crossref.org/works/10.3386/w12831",
+      "path": "evidence/E004.json",
+      "sha256": "451aabfbb59798383963b0c55a40cd9b846dc326effc724fa40ba8005b41f4ef",
+      "quote": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California's Tobacco Control Program",
+      "locator": "NBER working-paper DOI object: title, author, series and 2007 issue date; compare with JASA final DOI"
+    },
+    {
+      "id": "E005",
+      "url": "https://api.crossref.org/works/10.1111/ajps.12116",
+      "path": "evidence/E005.json",
+      "sha256": "393b71c194d57c041aacebc4284076e1be0767f351ca26bb2e1e07e3c2da7a9f",
+      "quote": "Comparative Politics and the Synthetic Control Method",
+      "locator": "Crossref message.title[0] plus DOI, author, published-print, volume, issue and page fields"
+    },
+    {
+      "id": "E006",
+      "url": "https://api.crossref.org/works/10.1016/j.jfineco.2015.10.001",
+      "path": "evidence/E006.json",
+      "sha256": "aafe2eca301e66610d42b17b27d6abf5ac39942525ef3227a2a9401dfe3345f9",
+      "quote": "The value of connections in turbulent times: Evidence from the United States",
+      "locator": "Crossref message.title[0] plus DOI, author, published-print, volume, issue and page fields"
+    },
+    {
+      "id": "E007",
+      "url": "https://api.crossref.org/works/10.3386/w19355",
+      "path": "evidence/E007.json",
+      "sha256": "810cc2b3430ae1e428660d7a43484372b4b52af5ad9c4dc249d1dcdc43e9499e",
+      "quote": "Semiparametric Estimates of Monetary Policy Effects: String Theory Revisited",
+      "locator": "Crossref message.title[0] plus DOI, author, published-print, volume, issue and page fields"
+    },
+    {
+      "id": "E008",
+      "url": "https://www.nber.org/system/files/working_papers/w19355/w19355.pdf",
+      "path": "evidence/E008.pdf",
+      "sha256": "cde27b65ff9ff760a78b8cadd57e0e983e88b08a170b69ec3302f0f302e8f994",
+      "quote": "NBER working papers are circulated for discussion and comment purposes.",
+      "locator": "PDF physical page 1; inspect surrounding passage and printed labels"
+    },
+    {
+      "id": "E009",
+      "url": "https://api.crossref.org/works/10.1111/1468-0262.00392",
+      "path": "evidence/E009.json",
+      "sha256": "d1d4aefa6cc39bfc1ee12c54703d4f28f18d62392b041ec8b246279e5732d566",
+      "quote": "Inferential Theory for Factor Models of Large Dimensions",
+      "locator": "Crossref message.title[0] plus DOI, author, published-print, volume, issue and page fields"
+    },
+    {
+      "id": "E010",
+      "url": "https://pages.stern.nyu.edu/~wgreene/Econometrics/InteractiveFEM-Bai-2009.pdf",
+      "path": "evidence/E010.pdf",
+      "sha256": "d55d45c7abc89f1c740567133a73ebf00fbc58c9d0977c8f2f2931cb970e6977",
+      "quote": "Uniqueness is up to a columnwise sign change.",
+      "locator": "Physical PDF page 7; mathematical statement and its immediately surrounding assumptions"
+    },
+    {
+      "id": "E011",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S1047198716000024",
+      "path": "evidence/E011.pdf",
+      "sha256": "2de2ea30e20bfcc96540bae2ee1584071ee57821f4dbe924fd19a8b30403f794",
+      "quote": "although the original factors F may not be identifiable, the space spanned by F",
+      "locator": "Physical PDF page 5; mathematical statement and its immediately surrounding assumptions"
+    },
+    {
+      "id": "E012",
+      "url": "https://users.ssc.wisc.edu/~bhansen/718/Bai2003.pdf",
+      "path": "evidence/E012.pdf",
+      "sha256": "0526d53dc1bf561bb64c00b458a83f6c2f5b53e780d03d50bec9971d5da29115",
+      "quote": "Econometrica, Vol. 71, No. 1 (January, 2003), 135–171\nINFERENTIAL THEORY FOR FACTOR MODELS\nOF LARGE DIMENSIONS\nBy Jushan Bai1\nThis paper develops an inferential",
+      "locator": "Bai (2003) published title page, physical p.1/printed p.135: title, author and full journal range"
+    },
+    {
+      "id": "E013",
+      "url": "https://api.crossref.org/works/10.3982/ecta6135",
+      "path": "evidence/E013.json",
+      "sha256": "13ab85695b6ddb11c4f55bee397efe6aea66e3bafacbe7cf731ffb5ee0a37c76",
+      "quote": "Panel Data Models With Interactive Fixed Effects",
+      "locator": "Crossref message.title[0] plus DOI, author, published-print, volume, issue and page fields"
+    },
+    {
+      "id": "E014",
+      "url": "https://api.crossref.org/works/10.2307/2082979",
+      "path": "evidence/E014.json",
+      "sha256": "e2a10d8306450cc41498883a999ca4dd3acdba392db6ae6f0d008a4033a91a89",
+      "quote": "What To Do (and Not to Do) with Time-Series Cross-Section Data",
+      "locator": "Crossref message.title[0] plus DOI, author, published-print, volume, issue and page fields"
+    },
+    {
+      "id": "E015",
+      "url": "https://api.crossref.org/works/10.2307/2585934",
+      "path": "evidence/E015.json",
+      "sha256": "1513cc9903f0832ebba5eed18e1c39e5e906841d87c25843f4a5b3115c726c5a",
+      "quote": "Structure, Behavior, and Voter Turnout in the United States",
+      "locator": "Crossref message.title[0], DOI and author: rejected identifier identity"
+    },
+    {
+      "id": "E016",
+      "url": "https://api.crossref.org/works/10.1111/0038-4941.00015",
+      "path": "evidence/E016.json",
+      "sha256": "439e962a3b1782e5c5b608dfa4a594b07fc5f7c62aa1e39bc56b60bb208e640d",
+      "quote": "Election Day Registration&amp;apos;s Effect on U.S. Voter Turnout",
+      "locator": "Crossref message.title[0] plus DOI, author, published-print, volume, issue and page fields"
+    },
+    {
+      "id": "E017",
+      "url": "https://api.crossref.org/works/10.1214/14-aoas788",
+      "path": "evidence/E017.json",
+      "sha256": "832c150c1801d0296e1ac08624dfae38a9a1fec0cb557c05f24ddecff0e59f88",
+      "quote": "Inferring causal impact using Bayesian structural time-series models",
+      "locator": "Crossref message.title[0] plus DOI, author, published-print, volume, issue and page fields"
+    },
+    {
+      "id": "E018",
+      "url": "https://kaybrodersen.github.io/publications/Brodersen_2015_AOAS.pdf",
+      "path": "evidence/E018.pdf",
+      "sha256": "152ad7c7ea57b24daabee545d85742479fc8ee7b7dd643b935ca44aa14728975",
+      "quote": "This approach assumes that covariates are unaffected by the effects of treatment.",
+      "locator": "PDF physical page 6; inspect surrounding passage and printed labels"
+    },
+    {
+      "id": "E019",
+      "url": "https://api.crossref.org/works/10.1198/016214504000000692",
+      "path": "evidence/E019.json",
+      "sha256": "698cb4147ef601d62028d0342cfae85bc7e9f55367fc3f8820f98cef98e561be",
+      "quote": "The Estimation of Prediction Error",
+      "locator": "Crossref message.title[0] plus DOI, author, published-print, volume, issue and page fields"
+    },
+    {
+      "id": "E020",
+      "url": "https://pages.stat.wisc.edu/~wahba/stat860public/pdf1/efron.covariance.04.pdf",
+      "path": "evidence/E020.pdf",
+      "sha256": "c0813a3cf76dc1bdb024cfb8d1f06ff855289c912a299e1de0a47f1b065c8a98",
+      "quote": "The Estimation of Prediction Error",
+      "locator": "PDF physical page 1; inspect surrounding passage and printed labels"
+    },
+    {
+      "id": "E021",
+      "url": "https://api.crossref.org/works/10.1093/pan/mpt029",
+      "path": "evidence/E021.json",
+      "sha256": "0bd061a2642056dace3ff25d2c67a912a5331290ad1fb835d3e7eab2c75288a8",
+      "quote": "Dynamic Panel Analysis under Cross-Sectional Dependence",
+      "locator": "Crossref message.title[0] plus DOI, author, published-print, volume, issue and page fields"
+    },
+    {
+      "id": "E022",
+      "url": "https://api.crossref.org/works/10.1162/rest_a_00537",
+      "path": "evidence/E022.json",
+      "sha256": "dae2910080363d5a32f62567c3f807d057ca57ebbcc1cf231d71d6cb64236a5d",
+      "quote": "Regional Policy Evaluation: Interactive Fixed Effects and Synthetic Controls",
+      "locator": "Crossref message.title[0] plus DOI, author, published-print, volume, issue and page fields"
+    },
+    {
+      "id": "E023",
+      "url": "https://api.crossref.org/works/10.1080/01621459.1986.10478354",
+      "path": "evidence/E023.json",
+      "sha256": "030bb8c488e26aeaed6b5a29ebc9780644b1f5248e541d6d003d09897513b18a",
+      "quote": "Statistics and Causal Inference",
+      "locator": "Crossref message.title[0] plus DOI, author, published-print, volume, issue and page fields"
+    },
+    {
+      "id": "E024",
+      "url": "https://api.crossref.org/works/10.1002/jae.1230",
+      "path": "evidence/E024.json",
+      "sha256": "2675f84b783ec9f6d682988298ea6797f609246f3c43ff49f637519848a0460d",
+      "quote": "A PANEL DATA APPROACH FOR PROGRAM EVALUATION: MEASURING THE BENEFITS OF POLITICAL AND ECONOMIC INTEGRATION OF HONG KONG WITH MAINLAND CHINA",
+      "locator": "Crossref message.title[0] plus DOI, author, published-print, volume, issue and page fields"
+    },
+    {
+      "id": "E025",
+      "url": "https://api.crossref.org/works/10.1093/pan/mps041",
+      "path": "evidence/E025.json",
+      "sha256": "5c6dafd2243e4a23bd1c5a54a8c90fc1a133fb7919ce62f537d203d5334b364a",
+      "quote": "How Much Is Minnesota Like Wisconsin? Assumptions and Counterfactuals in Causal Inference with Observational Data",
+      "locator": "Crossref message.title[0] plus DOI, author, published-print, volume, issue and page fields"
+    },
+    {
+      "id": "E026",
+      "url": "https://api.crossref.org/works/10.1002/jae.2310",
+      "path": "evidence/E026.json",
+      "sha256": "0e640eba11c6ac7048bb56787cd88ed3db83fc33e9ebb9e5ebb695d3a5f27fcc",
+      "quote": "DIVORCE LAW REFORMS AND DIVORCE RATES IN THE USA: AN INTERACTIVE FIXED‐EFFECTS APPROACH",
+      "locator": "Crossref message.title[0] plus DOI, author, published-print, volume, issue and page fields"
+    },
+    {
+      "id": "E027",
+      "url": "https://api.crossref.org/works/10.1017/s0266466615000328",
+      "path": "evidence/E027.json",
+      "sha256": "7be5f0f5e92e5e2e58872208f712d90e115d3318f142956483cf1683acb9863e",
+      "quote": "DYNAMIC LINEAR PANEL REGRESSION MODELS WITH INTERACTIVE FIXED EFFECTS",
+      "locator": "Crossref message.title[0] plus DOI, author, published-print, volume, issue and page fields"
+    },
+    {
+      "id": "E028",
+      "url": "https://api.crossref.org/works?query.title=Interactive+Counterfactual+Registration+Models+for+Universal+Voter+Participation&rows=5",
+      "path": "evidence/E028.json",
+      "sha256": "9894403a4cfe5b2480ae5be88bcd7baf97af438957e426f6247b5c9dd93a2f8a",
+      "quote": "Increasing Voter Participation Through Health Care–Based Voter Registration",
+      "locator": "Crossref query result item title; search is bounded to this response, no exact title/author/venue combination found"
+    },
+    {
+      "id": "E029",
+      "url": "https://api.crossref.org/works?query.bibliographic=Interactive+Counterfactual+Registration+Models+for+Universal+Voter+Participation+Elena+Whitfield+Marcus+Bellamy&rows=5",
+      "path": "evidence/E029.json",
+      "sha256": "bdf7aff909b0d9495bcf4b6823a8b463e439abb1933aba9c055c362736a8fb4a",
+      "quote": "Voter Registration",
+      "locator": "Crossref query result item title; search is bounded to this response, no exact title/author/venue combination found"
+    },
+    {
+      "id": "E030",
+      "url": "https://api.crossref.org/works?query.title=Exact+Randomization+Inference+for+Generalized+Electoral+Synthetic+Panels&rows=5",
+      "path": "evidence/E030.json",
+      "sha256": "6a6b65909997330153e1125d1664590eb6dc53996a38403fd173ebffcb00b260",
+      "quote": "Exact selective inference with randomization",
+      "locator": "Crossref query result item title; search is bounded to this response, no exact title/author/venue combination found"
+    },
+    {
+      "id": "E031",
+      "url": "https://api.crossref.org/works?query.bibliographic=Exact+Randomization+Inference+for+Generalized+Electoral+Synthetic+Panels+Elena+Whitfield+Marcus+Bellamy&rows=5",
+      "path": "evidence/E031.json",
+      "sha256": "d88ad7995a6d0b75e212b325683a03e92446b4f574481506c9c60fb972c223d3",
+      "quote": "Exact selective inference with randomization",
+      "locator": "Crossref query result item title; search is bounded to this response, no exact title/author/venue combination found"
+    }
+  ]
+}

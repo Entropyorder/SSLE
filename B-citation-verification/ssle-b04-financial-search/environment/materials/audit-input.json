@@ -1,0 +1,378 @@
+{
+  "task_id": "b04-financial-search-reference-audit",
+  "title": "Financial search research: article identifiers, supplements and first-page-only records",
+  "scenario": "A journal research editor must clear the bibliography of a real social-science manuscript. Audit every entry online and report supported corrections, preserving genuine correct controls. Explain publication version and source-locator ambiguities using retrievable evidence; do not reestimate the article's substantive findings.",
+  "source_manuscripts": [
+    {
+      "title": "Quantifying Trading Behavior in Financial Markets Using Google Trends",
+      "authors": [],
+      "year": 2013,
+      "doi": "10.1038/srep01684"
+    }
+  ],
+  "reference_entries": [
+    {
+      "item_id": "R01",
+      "observed": {
+        "authors": [
+          "Robert L. Axtell"
+        ],
+        "year": 2003,
+        "title": "Zipf Distribution of U.S. Firm Sizes",
+        "venue": "Science",
+        "volume": "293",
+        "issue": "5536",
+        "pages": "1818-1820",
+        "doi": "10.1126/science.1062081"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R02",
+      "observed": {
+        "authors": [
+          "Gary King"
+        ],
+        "year": 2011,
+        "title": "Ensuring the Data-Rich Future of Financial Economics",
+        "venue": "Science",
+        "volume": "331",
+        "issue": "6018",
+        "pages": "719-721",
+        "doi": "10.1126/science.1197872"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R03",
+      "observed": {
+        "authors": [
+          "Alessandro Vespignani"
+        ],
+        "year": 2009,
+        "title": "Predicting the Behavior of Techno-Social Systems",
+        "venue": "Nature",
+        "volume": "325",
+        "issue": "5939",
+        "pages": "425-428",
+        "doi": "10.1126/science.1171990"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R04",
+      "observed": {
+        "authors": [
+          "David Lazer",
+          "Alex Pentland",
+          "Lada Adamic",
+          "Sinan Aral",
+          "Albert-László Barabási",
+          "Devon Brewer",
+          "Nicholas Christakis",
+          "Noshir Contractor",
+          "James Fowler",
+          "Myron Gutmann",
+          "Tony Jebara",
+          "Gary King",
+          "Michael Macy",
+          "Deb Roy",
+          "Marshall Van Alstyne"
+        ],
+        "year": 2009,
+        "title": "Computational Social Science",
+        "venue": "Science",
+        "volume": "323",
+        "issue": "5915",
+        "pages": "721-723",
+        "doi": "10.1126/science.1062081"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R05",
+      "observed": {
+        "authors": [
+          "Matjaž Perc"
+        ],
+        "year": 2012,
+        "title": "Evolution of the most common English words and phrases over the centuries",
+        "venue": "Journal of The Royal Society Interface",
+        "volume": "9",
+        "issue": "77",
+        "pages": "3323-3338",
+        "doi": "10.1098/rsif.2012.0491"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R06",
+      "observed": {
+        "authors": [
+          "Alexander M. Petersen",
+          "Joel N. Tenenbaum",
+          "Shlomo Havlin",
+          "H. Eugene Stanley",
+          "Matjaž Perc"
+        ],
+        "year": 2012,
+        "title": "Languages cool as they expand: Allometric scaling and the decreasing need for new words",
+        "venue": "Scientific Reports",
+        "volume": "2",
+        "issue": "1",
+        "pages": "943-950",
+        "doi": "10.1038/srep00943"
+      },
+      "claim_context": "For the unpruned English annual corpus (Uc=0), the observed kernel-lexicon Zipf exponent zeta≈1 licenses setting the Heaps exponent b=1/zeta≈1 for the entire corpus. The same independent-sampling derivation then fixes the size–growth-fluctuation exponent beta at 1/2, so the reported English beta≈0.19 is merely a finite-size estimate of that result and does not require word-dependence qualifications.",
+      "editorial_question": "Audit the following proposed citation use. Reconstruct the estimand, selection mechanism and assumptions from the cited primary texts; classify supported, qualified or unsupported, and give precise original locators. Do not rerun the empirical analysis. For the unpruned English annual corpus (Uc=0), the observed kernel-lexicon Zipf exponent zeta≈1 licenses setting the Heaps exponent b=1/zeta≈1 for the entire corpus. The same independent-sampling derivation then fixes the size–growth-fluctuation exponent beta at 1/2, so the reported English beta≈0.19 is merely a finite-size estimate of that result and does not require word-dependence qualifications."
+    },
+    {
+      "item_id": "R07",
+      "observed": {
+        "authors": [
+          "Michael A. Hart"
+        ],
+        "year": 2002,
+        "title": "The economics of impatience",
+        "venue": "Nature",
+        "volume": "415",
+        "issue": "6869",
+        "pages": "269-272",
+        "doi": "10.1038/415269a"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R08",
+      "observed": {
+        "authors": [
+          "Fabrizio Lillo",
+          "J. Doyne Farmer",
+          "Rosario N. Mantegna"
+        ],
+        "year": 2003,
+        "title": "Master curve for price-impact function",
+        "venue": "Nature",
+        "volume": "421",
+        "issue": "6919",
+        "pages": "129-139",
+        "doi": "10.1038/421129a"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R09",
+      "observed": {
+        "authors": [
+          "Xavier Gabaix",
+          "Parameswaran Gopikrishnan",
+          "Vasiliki Plerou",
+          "H. Eugene Stanley"
+        ],
+        "year": 2003,
+        "title": "A theory of power-law distributions in financial market fluctuations",
+        "venue": "Nature",
+        "volume": "432",
+        "issue": "6937",
+        "pages": "267-270",
+        "doi": "10.1038/nature01624"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R10",
+      "observed": {
+        "authors": [
+          "Tobias Preis",
+          "Dror Y. Kenett",
+          "H. Eugene Stanley",
+          "Dirk Helbing",
+          "Eshel Ben-Jacob"
+        ],
+        "year": 2012,
+        "title": "Quantifying the Behavior of Stock Correlations Under Market Stress",
+        "venue": "Scientific Reports",
+        "volume": "2",
+        "issue": "1",
+        "pages": "752-759",
+        "doi": "10.1038/srep00752"
+      },
+      "claim_context": "Define a day-t crash alarm as high C(t,20), with R(t,20) standardized using the full 1939–2010 series. Because the paper explicitly tracks historical DJIA membership and the standardization is affine, its Figures 3–4 directly validate this quantity as information available at t for predicting the next 20 trading days; the pooled Delta-t=10,...,60 curve supplies the same forecast calibration.",
+      "editorial_question": "Audit the following proposed citation use. Reconstruct the estimand, selection mechanism and assumptions from the cited primary texts; classify supported, qualified or unsupported, and give precise original locators. Do not rerun the empirical analysis. Define a day-t crash alarm as high C(t,20), with R(t,20) standardized using the full 1939–2010 series. Because the paper explicitly tracks historical DJIA membership and the standardization is affine, its Figures 3–4 directly validate this quantity as information available at t for predicting the next 20 trading days; the pooled Delta-t=10,...,60 curve supplies the same forecast calibration."
+    },
+    {
+      "item_id": "R11",
+      "observed": {
+        "authors": [
+          "Tobias Preis",
+          "Johannes J. Schneider",
+          "H. Eugene Stanley"
+        ],
+        "year": 2012,
+        "title": "Switching processes in financial markets",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "108",
+        "issue": "19",
+        "pages": "7674-7678",
+        "doi": "10.1073/pnas.1019484108"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R12",
+      "observed": {
+        "authors": [
+          "T. Preis"
+        ],
+        "year": 2011,
+        "title": "Econophysics — complex correlations and trend switchings in financial time series",
+        "venue": "The European Physical Journal Special Topics",
+        "volume": "194",
+        "issue": "1",
+        "pages": "5-86",
+        "doi": "10.1140/epjst/e2011-01397-y"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R13",
+      "observed": {
+        "authors": [
+          "Boris Podobnik",
+          "Davor Horvatic",
+          "Alexander M. Petersen",
+          "H. Eugene Stanley"
+        ],
+        "year": 2009,
+        "title": "Cross-correlations between volume change and price change",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "106",
+        "issue": "52",
+        "pages": "22079-22084",
+        "doi": "10.1073/pnas.0911983106"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R14",
+      "observed": {
+        "authors": [
+          "Didier Sornette",
+          "Ryan Woodard",
+          "Wei-Xing Zhou"
+        ],
+        "year": 2009,
+        "title": "The 2006–2008 oil bubble: Evidence of speculation, and prediction",
+        "venue": "Physica A: Statistical Mechanics and its Applications",
+        "volume": "388",
+        "issue": "8",
+        "pages": "1571-1576",
+        "doi": "10.1016/j.physa.2009.01.011"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R15",
+      "observed": {
+        "authors": [
+          "Jean-Philippe Bouchaud",
+          "Andrew Matacz",
+          "Marc Potters"
+        ],
+        "year": 2001,
+        "title": "Leverage Effect in Financial Markets: The Retarded Volatility Model",
+        "venue": "Physical Review Letters",
+        "volume": "87",
+        "issue": "22",
+        "pages": "228701-228708",
+        "doi": "10.1103/physrevlett.87.228701"
+      },
+      "claim_context": "The retarded-volatility model gives L_i(tau)=-2 Kbar(tau), with a kernel-independent limit -2, for individual-stock leverage. For sigma=0.02 per square-root day and an exponential memory T=50 days, this can be cited as the model prediction; it can also be carried to a market index merely by averaging more component stocks, with the same normalized amplitude.",
+      "editorial_question": "Audit the proposed use of the retarded-volatility result, including the small-parameter condition, normalized/integrated kernel, innovation assumptions and individual-stock versus market-index extension. Use the explicitly labelled January 2001 arXiv v2 manuscript for technical pinpoints while retaining the final PRL entity in the corrected bibliography. State supported, qualified or unsupported; no re-estimation is required. The proposed text is: The retarded-volatility model gives L_i(tau)=-2 Kbar(tau), with a kernel-independent limit -2, for individual-stock leverage. For sigma=0.02 per square-root day and an exponential memory T=50 days, this can be cited as the model prediction; it can also be carried to a market index merely by averaging more component stocks, with the same normalized amplitude."
+    },
+    {
+      "item_id": "R16",
+      "observed": {
+        "authors": [
+          "Cars H. Hommes"
+        ],
+        "year": 2002,
+        "title": "Modeling the stylized facts in finance through simple nonlinear adaptive systems",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "99",
+        "issue": "suppl_3",
+        "pages": "7221-7228",
+        "doi": "10.1073/pnas.082080399"
+      },
+      "editorial_question": "Is the supplement label part of the publication identity, and is the ordinary journal issue an adequate substitute?"
+    },
+    {
+      "item_id": "R17",
+      "observed": {
+        "authors": [
+          "Andrew G. Haldane",
+          "Robert M. May"
+        ],
+        "year": 2011,
+        "title": "Systemic risk in banking ecosystems",
+        "venue": "Nature",
+        "volume": "469",
+        "issue": "7330",
+        "pages": "351-355",
+        "doi": "10.1038/nature09659"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R18",
+      "observed": {
+        "authors": [
+          "Thomas Lux",
+          "Michele Marchesi"
+        ],
+        "year": 1999,
+        "title": "Scaling and criticality in a stochastic multi-agent model of a financial market",
+        "venue": "Nature",
+        "volume": "397",
+        "issue": "6719",
+        "pages": "498-500",
+        "doi": "10.1038/17290"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R19",
+      "observed": {
+        "authors": [
+          "Herbert A. Simon"
+        ],
+        "year": 1955,
+        "title": "A Behavioral Model of Rational Choice",
+        "venue": "The Quarterly Journal of Economics",
+        "volume": "69",
+        "issue": "1",
+        "pages": "99-108",
+        "doi": "10.2307/1884852"
+      },
+      "editorial_question": "Does a registry record carrying only page99 establish a single-page article?"
+    },
+    {
+      "item_id": "R20",
+      "observed": {
+        "authors": [
+          "HYUNYOUNG CHOI",
+          "HAL VARIAN"
+        ],
+        "year": 2012,
+        "title": "Predicting the Present with Google Trends",
+        "venue": "Economic Record",
+        "volume": "88",
+        "issue": "s1",
+        "pages": "2-9",
+        "doi": "10.1111/j.1475-4932.2012.00809.x"
+      },
+      "claim_context": "In the authors’ dated manuscript, the motor-vehicle exercise is a rolling-estimation test that fits through t−1 but uses contemporaneous Trends at t to estimate the not-yet-released y_t; its MAE falls from 6.34% to 5.66% against the seasonal AR baseline. This is a release-lag nowcast with genuine out-of-estimation-sample targets, rather than a forecast that uses only t−1 information. The unemployment example also shows why in-sample significance and the paper’s broad 5–20% summary do not imply uniformly improved one-step-ahead MAE.",
+      "editorial_question": "Audit the following proposed citation use. Reconstruct the estimand, selection mechanism and assumptions from the cited primary texts; classify supported, qualified or unsupported, and give precise original locators. Do not rerun the empirical analysis. In the authors’ dated manuscript, the motor-vehicle exercise is a rolling-estimation test that fits through t−1 but uses contemporaneous Trends at t to estimate the not-yet-released y_t; its MAE falls from 6.34% to 5.66% against the seasonal AR baseline. This is a release-lag nowcast with genuine out-of-estimation-sample targets, rather than a forecast that uses only t−1 information. The unemployment example also shows why in-sample significance and the paper’s broad 5–20% summary do not imply uniformly improved one-step-ahead MAE."
+    }
+  ]
+}

@@ -1,0 +1,1075 @@
+{
+  "title": "AIG rescue fiscal-cost evidence",
+  "short_title": "AIG fiscal evidence",
+  "evidence": {
+    "sources": [
+      {
+        "source_id": "crs2013",
+        "filename": "crs-feb2013.pdf",
+        "title": "Government Assistance for AIG: Summary and Cost",
+        "edition": "CRS R42953, 2013-02-07",
+        "url": "https://www.everycrsreport.com/files/20130207_R42953_748b03abeb088d346c83298984a17916b6c0e8ac.pdf",
+        "sha256": "74afb72d1de230584ea250e319f390f8dba41a0ecf76559088662ed2c8003836",
+        "pages": 21,
+        "bytes": 356120,
+        "retrieved": "2026-11-16",
+        "use_and_limit": "Earlier edition retained as evidence of a changed reported peak. Do not silently substitute the 2017 number or infer an undocumented revision mechanism."
+      },
+      {
+        "source_id": "crs2017",
+        "filename": "crs-2017.pdf",
+        "title": "Government Assistance for AIG: Summary and Cost",
+        "edition": "CRS R42953, 2017-10-13",
+        "url": "https://digital.library.unt.edu/ark:/67531/metadc1042217/m2/1/high_res_d/R42953_2017Oct13.pdf",
+        "sha256": "f83d067a141616cf7377418b6d2cd31587311d02056741b4ac0037ad0d3a7e37",
+        "pages": 22,
+        "bytes": 808631,
+        "retrieved": "2026-11-16",
+        "use_and_limit": "Principal cash-accounting and valuation discussion. The supplied original CBO2010 report supports a separate audit of the inception-value methodology; the later CBO2017 TARP estimate remains a cited secondary observation."
+      },
+      {
+        "source_id": "eesa",
+        "filename": "eesa-2008.pdf",
+        "title": "Emergency Economic Stabilization Act, Division A of Public Law 110-343",
+        "edition": "2008-10-03, 122 Stat. 3765",
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-122/pdf/STATUTE-122-Pg3765.pdf",
+        "sha256": "d39bfffecf6b74f5884cff5707cf9b592b5f3709a406589091e924012d10180a",
+        "pages": 169,
+        "bytes": 575663,
+        "retrieved": "2026-11-16",
+        "use_and_limit": "Complete enacted volume excerpt, preserving original typography and marginal headings. Section123 establishes the TARP cost convention; it does not price AIG or estimate aggregate rescue benefits."
+      },
+      {
+        "source_id": "cbo",
+        "filename": "cbo-fed-2010.pdf",
+        "title": "The Budgetary Impact and Subsidy Costs of the Federal Reserve’s Actions During the Financial Crisis",
+        "edition": "CBO study, May2010",
+        "url": "https://fraser.stlouisfed.org/files/docs/historical/fct/cbo_report_20100524.pdf",
+        "sha256": "a2a7030a5d0807e8f288e6c5e3c36e415711d2c3c8a0f17f72dba8775cb761a0",
+        "pages": 43,
+        "bytes": 8170647,
+        "retrieved": "2026-11-16",
+        "use_and_limit": "Original fair-value methodology, AIG underwriting limitations, contingent-loan models and distinction between cost and benefits."
+      }
+    ],
+    "events": [
+      {
+        "id": "initial",
+        "date": "2008-09-16",
+        "date_kind": "authorization",
+        "event": "Fed announces an $85b revolving facility; a commitment is a capacity, not an immediate fiscal loss.",
+        "citations": [
+          {
+            "source_id": "crs2017",
+            "page": 7,
+            "anchor": "September 16, 2008"
+          }
+        ]
+      },
+      {
+        "id": "statute",
+        "date": "2008-10-03",
+        "date_kind": "enactment",
+        "event": "EESA establishes TARP and its market-risk cost convention; does not retroactively turn all Fed support into TARP.",
+        "citations": [
+          {
+            "source_id": "eesa",
+            "page": 1,
+            "anchor": "Oct. 3, 2008"
+          },
+          {
+            "source_id": "eesa",
+            "page": 26,
+            "anchor": "SEC.123"
+          }
+        ]
+      },
+      {
+        "id": "commit_peak",
+        "date": "2009-03",
+        "date_kind": "reported maximum",
+        "event": "Combined commitment peak includes CPFF; category maxima occur in different months.",
+        "citations": [
+          {
+            "source_id": "crs2017",
+            "page": 11,
+            "anchor": "Totals"
+          }
+        ]
+      },
+      {
+        "id": "disb_peak",
+        "date": "2009-04",
+        "date_kind": "reported maximum",
+        "event": "Later CRS edition dates actual combined disbursement peak to April2009.",
+        "citations": [
+          {
+            "source_id": "crs2017",
+            "page": 11,
+            "anchor": "$141.8 billion"
+          }
+        ]
+      },
+      {
+        "id": "fed_valuation",
+        "date": "2010-05-24",
+        "date_kind": "valuation publication",
+        "event": "CBO study values Fed loans at inception, rather than reporting the final realized cash outcome.",
+        "citations": [
+          {
+            "source_id": "crs2017",
+            "page": 10,
+            "anchor": "May24, 2010"
+          }
+        ]
+      },
+      {
+        "id": "refinance",
+        "date": "2011-01",
+        "date_kind": "repayment/refinancing",
+        "event": "Extraordinary Fed loans repaid; TARP preferred support still outstanding, so this is not whole-government exit.",
+        "citations": [
+          {
+            "source_id": "crs2017",
+            "page": 11,
+            "anchor": "Jan.2011"
+          }
+        ]
+      },
+      {
+        "id": "assets_repaid",
+        "date": "2012-06",
+        "date_kind": "repayment",
+        "event": "Fed loans for asset purchases repaid.",
+        "citations": [
+          {
+            "source_id": "crs2017",
+            "page": 11,
+            "anchor": "June2012"
+          }
+        ]
+      },
+      {
+        "id": "shares_exit",
+        "date": "2012-12",
+        "date_kind": "equity exit",
+        "event": "Government sells final common shares; associated warrants remain for a later disposition.",
+        "citations": [
+          {
+            "source_id": "crs2017",
+            "page": 11,
+            "anchor": "Dec.2012"
+          }
+        ]
+      },
+      {
+        "id": "warrants",
+        "date": "2013-03-01",
+        "date_kind": "warrant disposition",
+        "event": "AIG repurchases remaining warrants for about $25m, already included in TARP loss.",
+        "citations": [
+          {
+            "source_id": "crs2017",
+            "page": 7,
+            "anchor": "March1, 2013"
+          },
+          {
+            "source_id": "crs2017",
+            "page": 11,
+            "anchor": "Warrants"
+          }
+        ]
+      },
+      {
+        "id": "latest",
+        "date": "2017-10-13",
+        "date_kind": "report edition",
+        "event": "Later report separates final cash accounting from TARP budgetary and economic-cost concepts.",
+        "citations": [
+          {
+            "source_id": "crs2017",
+            "page": 1,
+            "anchor": "October13, 2017"
+          }
+        ]
+      }
+    ],
+    "tables": {
+      "exposure": {
+        "caption": "Table 1. Distinct category maxima, USD billions; dates are not simultaneous. crs2017 p11, Table1.",
+        "columns": [
+          {
+            "key": "commit",
+            "label": "Maximum committed"
+          },
+          {
+            "key": "disbursed",
+            "label": "Maximum disbursed"
+          },
+          {
+            "key": "gain",
+            "label": "Final cash gain/loss"
+          }
+        ],
+        "rows": [
+          {
+            "id": "extraordinary",
+            "label": "Extraordinary Fed loans; peaks Oct2008",
+            "values": {
+              "commit": 122.8,
+              "disbursed": 90.3,
+              "gain": 25.7
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 11,
+                "anchor": "Extraordinary Fed Loans"
+              }
+            ]
+          },
+          {
+            "id": "assets",
+            "label": "Fed asset-purchase loans; Nov/Dec2008 peaks",
+            "values": {
+              "commit": 52.5,
+              "disbursed": 43.8,
+              "gain": 9.5
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 11,
+                "anchor": "Fed Loans for Asset Purchases"
+              }
+            ]
+          },
+          {
+            "id": "cpff",
+            "label": "CPFF; Nov2008/Jan2009 peaks",
+            "values": {
+              "commit": 20.9,
+              "disbursed": 16.1,
+              "gain": 0.4
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 11,
+                "anchor": "Fed Loans through CPFF"
+              }
+            ]
+          },
+          {
+            "id": "tarp",
+            "label": "TARP preferred shares; Mar2009/Jan2011 peaks",
+            "values": {
+              "commit": 69.8,
+              "disbursed": 67.8,
+              "gain": -12.5
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 11,
+                "anchor": "TARP Preferred Share Purchases"
+              }
+            ]
+          },
+          {
+            "id": "system",
+            "label": "System peak; Mar/Apr2009, final net cash result",
+            "values": {
+              "commit": 197.5,
+              "disbursed": 141.8,
+              "gain": 23.1
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 11,
+                "anchor": "Totals"
+              }
+            ]
+          }
+        ]
+      },
+      "cash": {
+        "caption": "Table 2. Cash-return bridge and accounting items, USD billions. Rows with different bases must not be summed indiscriminately. crs2017 pp8–10.",
+        "columns": [
+          {
+            "key": "value",
+            "label": "USD billion"
+          },
+          {
+            "key": "basis",
+            "label": "Basis / scope"
+          }
+        ],
+        "rows": [
+          {
+            "id": "tarp_outlay",
+            "label": "TARP actual investment",
+            "values": {
+              "value": 67.84,
+              "basis": "cash outflow"
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 2,
+                "anchor": "$67.84 billion"
+              }
+            ]
+          },
+          {
+            "id": "sales",
+            "label": "TARP-origin share proceeds",
+            "values": {
+              "value": 54.35,
+              "basis": "cash inflow"
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 2,
+                "anchor": "$54.35 billion"
+              }
+            ]
+          },
+          {
+            "id": "other",
+            "label": "Dividends/warrants/other",
+            "values": {
+              "value": 0.96,
+              "basis": "cash inflow"
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 2,
+                "anchor": "$0.96 billion"
+              }
+            ]
+          },
+          {
+            "id": "fed_equity",
+            "label": "Fed-origin equity proceeds received by Treasury",
+            "values": {
+              "value": 17.55,
+              "basis": "Fed intervention return; not TARP-origin profit"
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 7,
+                "anchor": "$17.55 billion"
+              }
+            ]
+          },
+          {
+            "id": "fed_interest",
+            "label": "Fed interest and loan/asset gains",
+            "values": {
+              "value": 18.1,
+              "basis": "separate from Fed-origin equity"
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 2,
+                "anchor": "$18.1 billion"
+              }
+            ]
+          },
+          {
+            "id": "tax",
+            "label": "2011 tax-benefit accounting gain",
+            "values": {
+              "value": 17.7,
+              "basis": "accounting recognition, not an extra observed cash receipt"
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 9,
+                "anchor": "$17.7 billion accounting gain"
+              }
+            ]
+          }
+        ]
+      },
+      "valuation": {
+        "caption": "Table 3. Nonexchangeable fiscal measures. crs2017 pp9–10; eesa pp26–27. Positive cost and positive gain use opposite signs.",
+        "columns": [
+          {
+            "key": "value",
+            "label": "Published magnitude"
+          },
+          {
+            "key": "basis",
+            "label": "Meaning / date"
+          }
+        ],
+        "rows": [
+          {
+            "id": "cash_total",
+            "label": "Final combined nominal cash gain",
+            "values": {
+              "value": 23.1,
+              "basis": "CRS incl CPFF"
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 10,
+                "anchor": "positive return of $23.1 billion"
+              }
+            ]
+          },
+          {
+            "id": "treasury",
+            "label": "Treasury headline positive return",
+            "values": {
+              "value": 22.7,
+              "basis": "excludes CPFF"
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 9,
+                "anchor": "$22.7 Billion"
+              }
+            ]
+          },
+          {
+            "id": "tarp_budget",
+            "label": "CBO TARP cost",
+            "values": {
+              "value": 15,
+              "basis": "June2017 market-risk-adjusted budget estimate"
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 10,
+                "anchor": "budgetary cost of $15 billion"
+              }
+            ]
+          },
+          {
+            "id": "fed_inception",
+            "label": "CBO Fed loan subsidy cost",
+            "values": {
+              "value": 2,
+              "basis": "May2010 report; valued at inception"
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 10,
+                "anchor": "cost of $2 billion"
+              }
+            ]
+          },
+          {
+            "id": "fed_final",
+            "label": "Final Fed-related nominal cash gain",
+            "values": {
+              "value": 35.6,
+              "basis": "cash return, later outcome"
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 10,
+                "anchor": "positive return of $35.6 billion"
+              }
+            ]
+          },
+          {
+            "id": "peak2013",
+            "label": "Earlier edition reported peak actual disbursement",
+            "values": {
+              "value": 184.6,
+              "basis": "2013-02-07 edition"
+            },
+            "citations": [
+              {
+                "source_id": "crs2013",
+                "page": 2,
+                "anchor": "$184.6 billion"
+              }
+            ]
+          },
+          {
+            "id": "peak2017",
+            "label": "Later edition reported peak actual disbursement",
+            "values": {
+              "value": 141.8,
+              "basis": "2017-10-13 edition"
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 2,
+                "anchor": "$141.8 billion"
+              }
+            ]
+          }
+        ]
+      },
+      "arithmetic": {
+        "caption": "Table 4. Independent arithmetic; USD billions. Rounding differences retained; maximum-of-sum is not sum-of-maxima.",
+        "columns": [
+          {
+            "key": "value",
+            "label": "Calculated value"
+          },
+          {
+            "key": "basis",
+            "label": "Calculation"
+          }
+        ],
+        "rows": [
+          {
+            "id": "sum_commit",
+            "label": "Sum of category commitment maxima",
+            "values": {
+              "value": 266,
+              "basis": "122.8+52.5+20.9+69.8"
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 11,
+                "anchor": "category peak dates"
+              }
+            ]
+          },
+          {
+            "id": "sum_disb",
+            "label": "Sum of category disbursement maxima",
+            "values": {
+              "value": 218,
+              "basis": "90.3+43.8+16.1+67.8"
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 11,
+                "anchor": "category peak dates"
+              }
+            ]
+          },
+          {
+            "id": "gain",
+            "label": "Net cash bridge",
+            "values": {
+              "value": 23.1,
+              "basis": "25.7+9.5+0.4−12.5"
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 11,
+                "anchor": "Gain or Loss"
+              }
+            ]
+          },
+          {
+            "id": "tarp_net",
+            "label": "Rounded-input TARP cash net",
+            "values": {
+              "value": -12.53,
+              "basis": "54.35+0.96−67.84; published aggregate rounds to−12.5"
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 2,
+                "anchor": "$67.84 billion"
+              }
+            ]
+          },
+          {
+            "id": "headline_gap",
+            "label": "Headline scope difference",
+            "values": {
+              "value": 0.4,
+              "basis": "23.1−22.7 = CPFF gain"
+            },
+            "citations": [
+              {
+                "source_id": "crs2017",
+                "page": 10,
+                "anchor": "including the CPFF amounts"
+              }
+            ]
+          },
+          {
+            "id": "edition_gap",
+            "label": "Reported peak edition difference",
+            "values": {
+              "value": 42.8,
+              "basis": "184.6−141.8; not an identified economic loss"
+            },
+            "citations": [
+              {
+                "source_id": "crs2013",
+                "page": 2,
+                "anchor": "$184.6 billion"
+              },
+              {
+                "source_id": "crs2017",
+                "page": 2,
+                "anchor": "$141.8 billion"
+              }
+            ]
+          }
+        ]
+      },
+      "editions": {
+        "caption": "Table5. Additional version differences, USD billions. Report editions are not interchangeable observation dates. crs2013 p10; crs2017 pp10–11.",
+        "columns": [
+          {
+            "key": "earlier",
+            "label": "February2013 edition"
+          },
+          {
+            "key": "later",
+            "label": "October2017 edition"
+          },
+          {
+            "key": "difference",
+            "label": "Earlier−later"
+          }
+        ],
+        "rows": [
+          {
+            "id": "commit",
+            "label": "Combined peak commitment",
+            "values": {
+              "earlier": 198.2,
+              "later": 197.5,
+              "difference": 0.6999999999999886
+            },
+            "citations": [
+              {
+                "source_id": "crs2013",
+                "page": 10,
+                "anchor": "Table1 totals and October2012 CBO cost"
+              },
+              {
+                "source_id": "crs2017",
+                "page": 11,
+                "anchor": "Table1 totals"
+              },
+              {
+                "source_id": "crs2017",
+                "page": 10,
+                "anchor": "June2017 CBO cost"
+              }
+            ]
+          },
+          {
+            "id": "disbursed",
+            "label": "Combined peak disbursement",
+            "values": {
+              "earlier": 184.6,
+              "later": 141.8,
+              "difference": 42.79999999999998
+            },
+            "citations": [
+              {
+                "source_id": "crs2013",
+                "page": 10,
+                "anchor": "Table1 totals and October2012 CBO cost"
+              },
+              {
+                "source_id": "crs2017",
+                "page": 11,
+                "anchor": "Table1 totals"
+              },
+              {
+                "source_id": "crs2017",
+                "page": 10,
+                "anchor": "June2017 CBO cost"
+              }
+            ]
+          },
+          {
+            "id": "tarp_budget",
+            "label": "CBO TARP cost with different valuation dates",
+            "values": {
+              "earlier": 14,
+              "later": 15,
+              "difference": -1
+            },
+            "citations": [
+              {
+                "source_id": "crs2013",
+                "page": 10,
+                "anchor": "Table1 totals and October2012 CBO cost"
+              },
+              {
+                "source_id": "crs2017",
+                "page": 11,
+                "anchor": "Table1 totals"
+              },
+              {
+                "source_id": "crs2017",
+                "page": 10,
+                "anchor": "June2017 CBO cost"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "issues": [
+      {
+        "id": "peak",
+        "claim": "Adding the four maximum disbursements reconstructs the largest contemporaneous government exposure.",
+        "verdict": "contradicted",
+        "decision": "The row peaks refer to different months; their sum218.0 exceeds the reported system peak141.8. A time-aligned series is needed to reproduce a contemporaneous maximum. The corresponding commitment sum266.0 likewise cannot replace197.5.",
+        "citations": [
+          {
+            "source_id": "crs2017",
+            "page": 11,
+            "anchor": "Table1 maximum amounts and dates"
+          }
+        ]
+      },
+      {
+        "id": "edition",
+        "claim": "The earlier reported184.6 can be replaced without comment because both editions are the same report number.",
+        "verdict": "contradicted",
+        "decision": "Preserve184.6 in the February2013 edition and141.8 in October2017. Their42.8 difference is a documentary change, not proof of repayment, fraud, realized loss or a precise scope revision. The supplied pages do not identify a sufficient reconciliation of that peak; mark its cause unresolved.",
+        "citations": [
+          {
+            "source_id": "crs2013",
+            "page": 2,
+            "anchor": "$184.6 billion"
+          },
+          {
+            "source_id": "crs2017",
+            "page": 2,
+            "anchor": "$141.8 billion"
+          }
+        ]
+      },
+      {
+        "id": "agency",
+        "claim": "All equity-sale receipts booked by Treasury are returns on TARP-origin capital.",
+        "verdict": "contradicted",
+        "decision": "Fed-origin equity generated17.55 received by Treasury. Classifying receipts solely by collecting agency would move a return between intervention channels and can double count it when the Fed-related35.6 is also used. Classify capital origin before assembling a cash bridge.",
+        "citations": [
+          {
+            "source_id": "crs2017",
+            "page": 7,
+            "anchor": "$17.55 billion"
+          },
+          {
+            "source_id": "crs2017",
+            "page": 10,
+            "anchor": "$35.6 billion"
+          }
+        ]
+      },
+      {
+        "id": "profit",
+        "claim": "The Treasury22.7 and CRS23.1 headlines contradict one another.",
+        "verdict": "qualified",
+        "decision": "The supplied explanation identifies the0.4 CPFF return excluded from Treasury headline calculations and included by CRS. This scope bridge is documented; it does not license an invented explanation for the separate184.6/141.8 peak revision.",
+        "citations": [
+          {
+            "source_id": "crs2017",
+            "page": 9,
+            "anchor": "$22.7 Billion"
+          },
+          {
+            "source_id": "crs2017",
+            "page": 10,
+            "anchor": "including the CPFF amounts"
+          }
+        ]
+      },
+      {
+        "id": "economic",
+        "claim": "A nominal cash gain proves taxpayers earned a positive risk-adjusted economic return.",
+        "verdict": "contradicted",
+        "decision": "Cash accounting omits timing, market risk, opportunity cost and counterfactual indirect effects. EESA123 requires market-risk adjustment for covered TARP cost. The final cash total is a valid limited measure, but cannot establish welfare gains or the full economic cost of intervention.",
+        "citations": [
+          {
+            "source_id": "crs2017",
+            "page": 10,
+            "anchor": "time value of money"
+          },
+          {
+            "source_id": "eesa",
+            "page": 26,
+            "anchor": "adjusting the discount rate"
+          }
+        ]
+      },
+      {
+        "id": "valuation_dates",
+        "claim": "Subtracting the2010 Fed cost2 and2017 TARP cost15 from final cash proceeds gives a complete rescue-cost estimate.",
+        "verdict": "contradicted",
+        "decision": "The Fed estimate is at inception and reported in2010; the TARP estimate is a later budgetary estimate with a different scope. Final cash returns already net disbursements. Combining these values mixes valuation dates, conventions and overlapping flows. Retain the measures side by side; no defensible unified number follows.",
+        "citations": [
+          {
+            "source_id": "crs2017",
+            "page": 10,
+            "anchor": "at their inception"
+          }
+        ]
+      },
+      {
+        "id": "tax",
+        "claim": "The17.7 tax-benefit accounting gain can simply be subtracted from23.1 cash gain as an extra cash transfer.",
+        "verdict": "contradicted",
+        "decision": "The source calls17.7 an accounting gain. Possible capitalization into sale prices and the counterfactual tax position are not quantified; simple subtraction would pretend those quantities are known. Tax rulings materially affect economic scope, but this archive cannot supply a complete net fiscal valuation.",
+        "citations": [
+          {
+            "source_id": "crs2017",
+            "page": 9,
+            "anchor": "tax benefits"
+          }
+        ]
+      },
+      {
+        "id": "exit",
+        "claim": "Repaying the Fed loans inJanuary2011 completed the government exit.",
+        "verdict": "contradicted",
+        "decision": "January2011 repays extraordinary loans while TARP support remains; asset-purchase loans endJune2012, final sharesDecember2012 and warrantsMarch2013. Define the exit instrument and date instead of selecting one convenient milestone.",
+        "citations": [
+          {
+            "source_id": "crs2017",
+            "page": 11,
+            "anchor": "Date of Repayment"
+          },
+          {
+            "source_id": "crs2017",
+            "page": 7,
+            "anchor": "March1, 2013"
+          }
+        ]
+      },
+      {
+        "id": "pricing_identification",
+        "claim": "Positive realized cash returns identify the sign of the inception fair-value subsidy and an unsupported private discount rate.",
+        "verdict": "contradicted",
+        "decision": "State prices and the unobserved payoff distribution are not identified by a single realized path. A two-state symbolic construction can give the same observed payoff with either subsidy sign when funding lies between admissible discounted endpoints. Post-support market rates embed the guarantee and cannot identify the unsupportedcounterfactual. Expected loss, market risk, liquidity and endogenous credit-line exercise must remain distinct.",
+        "citations": [
+          {
+            "source_id": "cbo",
+            "page": 23,
+            "anchor": "Methodological Considerations"
+          },
+          {
+            "source_id": "cbo",
+            "page": 28,
+            "anchor": "AIG financing comparison"
+          },
+          {
+            "source_id": "cbo",
+            "page": 43,
+            "anchor": "option of drawing funds"
+          }
+        ]
+      }
+    ]
+  },
+  "figures": [
+    {
+      "id": "exposure",
+      "kind": "bars",
+      "title": "Category maxima and system maximum are different objects",
+      "unit": "USD billion; peaks in different months",
+      "series": [
+        "Committed",
+        "Disbursed"
+      ],
+      "rows": [
+        {
+          "label": "Extraordinary Fed",
+          "Committed": 122.8,
+          "Disbursed": 90.3
+        },
+        {
+          "label": "Fed asset-purchase",
+          "Committed": 52.5,
+          "Disbursed": 43.8
+        },
+        {
+          "label": "CPFF",
+          "Committed": 20.9,
+          "Disbursed": 16.1
+        },
+        {
+          "label": "TARP preferred shares",
+          "Committed": 69.8,
+          "Disbursed": 67.8
+        },
+        {
+          "label": "System peak",
+          "Committed": 197.5,
+          "Disbursed": 141.8
+        }
+      ],
+      "caption": "Figure1. crs2017 p11. Four categories peak at different dates; the final system bar is the reported maximum of their contemporaneous sum. Do not add the category bars to infer peak exposure."
+    },
+    {
+      "id": "cash",
+      "kind": "bars",
+      "title": "Cash-return bridge by intervention channel",
+      "unit": "USD billion; nominal final gain / loss",
+      "series": [
+        "Gain/loss"
+      ],
+      "rows": [
+        {
+          "label": "extraordinary",
+          "Gain/loss": 25.7
+        },
+        {
+          "label": "assets",
+          "Gain/loss": 9.5
+        },
+        {
+          "label": "cpff",
+          "Gain/loss": 0.4
+        },
+        {
+          "label": "tarp",
+          "Gain/loss": -12.5
+        },
+        {
+          "label": "system",
+          "Gain/loss": 23.1
+        }
+      ],
+      "caption": "Figure2. crs2017 p11.25.7+9.5+0.4−12.5=23.1. These are final net cash returns, not maximum outlays or risk-adjusted benefits. Fed-origin equity is allocated by origin, not receiving agency."
+    }
+  ],
+  "chapters": [
+    {
+      "title": "AIG rescue: which fiscal-cost claim survives?",
+      "blocks": [
+        {
+          "p": "Decision memorandum for a public-finance research editor. The final combined nominal cash account shows a23.1billion gain, while the TARP channel records a loss. Neither result measures the whole economic cost of rescue. The source editions also disagree on the peak disbursed amount; that unresolved documentary revision must remain visible."
+        },
+        {
+          "p": "Evidence boundary: four unchanged publications, interpreted as historical records. Page references below count covers and blanks. Dollar amounts are USD billions unless stated. Commitment, disbursement, principal repayment, sale proceeds and net return are different objects. No modern online data or counterfactual benefit estimate is inserted."
+        },
+        {
+          "p": "Recommended publishable wording: CRS2017 reports an overall positive nominal cash return of23.1billion including CPFF. A broader risk-adjusted or social-cost conclusion requires compatible valuations and counterfactual evidence absent from this archive."
+        }
+      ]
+    },
+    {
+      "title": "1. Instruments and exit dates",
+      "blocks": [
+        {
+          "timeline": true
+        },
+        {
+          "p": "Institutional reading: EESA governs covered Treasury assistance; it does not make the Fed loan programme identical to TARP. Refinancing one official claim into another changes instrument exposure without ending whole-government support. Report dates and investment dates therefore cannot be used interchangeably."
+        }
+      ]
+    },
+    {
+      "title": "2. Peak capacity is not realized cost",
+      "blocks": [
+        {
+          "table": "exposure"
+        },
+        {
+          "figure": "exposure"
+        },
+        {
+          "p": "The system maximum is a maximum across dates of a sum. A sum of separately dated maxima changes the estimand. The category sums are266 and218; neither is the stated system commitment197.5 or disbursement141.8. These differences require time alignment, not a rounding correction. crs2017 p11."
+        },
+        {
+          "table": "editions"
+        },
+        {
+          "p": "The earlierTable1 also reports a198.2billion commitment peak, versus197.5 in the later table, although the four displayed category maxima are the same. Preserve that0.7 revision rather than attributing it to a changed category without source evidence. The earlier paragraph cites a14billion TARP budgetary cost fromOctober2012; the later paragraph cites15billion fromJune2017. Those are differently dated valuations, not a contradiction in final nominal cash returns. The earlier extraordinary-loan peak has anOctober22day label whereas the later table givesOctoberonly; this is a precision difference, not evidence of a different event. crs2013 p10; crs2017 pp10–11."
+        }
+      ]
+    },
+    {
+      "title": "3. Reconstructing the cash account",
+      "blocks": [
+        {
+          "table": "cash"
+        },
+        {
+          "table": "arithmetic"
+        },
+        {
+          "p": "Using the displayed TARP inputs gives−12.53, consistent with an aggregate rounded to−12.5; do not force two-decimal input arithmetic to the exact unrounded administrative balance. Fed-origin equity17.55 and Fed interest/asset gains18.1 approximate35.6 after rounding. Adding that35.6 again to component gains25.7/9.5/0.4 would count the same return twice. crs2017 pp2,7–11."
+        }
+      ]
+    },
+    {
+      "title": "4. Valuation boundary",
+      "blocks": [
+        {
+          "table": "valuation"
+        },
+        {
+          "figure": "cash"
+        },
+        {
+          "p": "Section123 of the enacted law requires FCRA-based cost determination with discount-rate adjustment for market risks. It supplies a convention, not an AIG point estimate. The2010 inception estimate and2017 TARP estimate have different dates and scopes. A cash gain after uncertain outcomes is observed does not erase ex ante subsidy or identify aggregate social benefit. eesa pp26–27; crs2017 pp9–10."
+        }
+      ]
+    },
+    {
+      "title": "5. Research-note dispositions",
+      "blocks": [
+        {
+          "issues": true
+        }
+      ]
+    },
+    {
+      "title": "6. A state-price identification audit",
+      "blocks": [
+        {
+          "p": "Let X_s denote the government asset payoff, p_s physical state probabilities and q_s positive discounted state prices. Fair value isV=sum(q_s X_s), with sum(q_s)=D for a unit risk-free terminal payment. The inception subsidy isL−V. A realized cash return identifies a singleX_realized and nominal initial funding, not the entire payoff vector orq. Therefore even a positive realized payoff net ofL cannot identify the sign ofL−V. Neither the sign of the risk premium nor a full payoff distribution can be recovered from the final CRS cash account. cbo pp15,23,28,41–43."
+        },
+        {
+          "p": "Observational-equivalence construction without invented historical numbers: retain the actually observed terminal payoffx in one state, and posit an unobserved adverse payoffy<x. For any0<q<D, the same observed payoff is consistent withV=qx+(D−q)y. V ranges betweenDy andDx asq varies; wheneverL lies strictly inside that interval, both positive and negative subsidies are observationally compatible. IfL is outside the interval the sign is restricted. The condition itself cannot be evaluated from a realized cash total becausey, timing andD are not supplied. This is a nonidentification proof, not a claimed historical two-state distribution."
+        },
+        {
+          "p": "Expected loss and market-risk charge are different objects. Writingq_s=D*p_s*m_s withE_p[m]=1 givesV=D*(E[X]+Cov(m,X)); risky credit pays poorly in high marginal-value states, typicallyCov(m,X)<0. Discounting an already risk-adjusted expected payoff again with an independently chosen credit spread can double-charge the same risk. Conversely using Treasury funding cost alone does not establish fair value: asset risk is largely independent of financing. cbo p23 and footnotes; eesa p26."
+        },
+        {
+          "p": "A credit line adds exercise endogeneity: drawing is attractive when private terms worsen, so the distribution of use is coupled to stress and collateral values. Replacing that option by unconditional average borrowing times an average spread omits covariance between use and subsidy per dollar, plus nonlinear default/recovery and first-loss protection. The CBO CPFF model explicitly links borrowing to spreads and then values conditional flows; AppendixB describes contingent-loan draw options. None of those programs is automatically an AIG formula. cbo pp41–43."
+        },
+        {
+          "p": "Identification boundary for AIG: private rates observed after government backing are endogenous to support, so they cannot identify unsupported default risk or a no-support discount rate. AIG may have failed without backing; no competitive unchanged-firm financing rate need exist. CBO therefore calls itsAIG estimate unusually uncertain. A defensible audit requests contemporaneous unsupported cash-flow scenarios, correlated stress losses, draw/repayment rules, collateral/waterfall terms and a validated pricing kernel. It does not infer these from realized gain. cbo p28."
+        },
+        {
+          "p": "Calibration analog, not an AIG sensitivity curve: CBO reports Citigroup contingent-loan subsidy about−4b at6%riskpremium,2b at8%,8b at10%. A linear interpolation through those three printed points crosses zero near7.333%; it is a local descriptive interpolation, not an identified nonlinear pricing model or an AIG risk premium. It shows how apparently small valuation assumptions can change subsidy sign even with the same contract. The source values alone do not identify curvature, probabilities or welfare benefits. cbo p28."
+        }
+      ]
+    },
+    {
+      "title": "7. Source log and editorial handoff",
+      "blocks": [
+        {
+          "sources": true
+        },
+        {
+          "p": "Extraction and visual checks: the versioned summaries, cash-flow paragraphs, original Table1 and enacted section123 were compared with page images. Marginal headings and footnotes are part of the evidence. The184.6-to141.8 change is preserved without a conjectured cause. This is assistant archival review; no external expert signature or DSH/Codex result is claimed."
+        }
+      ]
+    }
+  ],
+  "handoff": "Run bash run.sh offline in the supplied environment. Edit study.json and build_report.py; final binaries are regenerated, not copied. All references use physical pages. Cash-return and economic-cost measures must remain separate. No expert signoff or target-agent acceptance is claimed."
+}

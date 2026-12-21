@@ -1,0 +1,29 @@
+{
+  "scope": "Short quotations only, tied to exact original scan bytes and physical page",
+  "passages": [
+    {
+      "source_url": "https://labs.psychology.illinois.edu/~ediener/Documents/Diener-Emmons-Larsen-Griffin_1985.pdf",
+      "pdf_sha256": "216f3d690536789000dd3bfdd13c2d8244bdd5c840aa0503c7f0996f51031491",
+      "verification": "Visually checked against the unchanged original scan; no generated OCR layer or modified source PDF.",
+      "physical_page": 2,
+      "printed_page": "72",
+      "text": "The two-month test-retest correlation coefficient was .82, and coefficient alpha was .87."
+    },
+    {
+      "source_url": "https://labs.psychology.illinois.edu/~ediener/Documents/Diener-Emmons-Larsen-Griffin_1985.pdf",
+      "pdf_sha256": "216f3d690536789000dd3bfdd13c2d8244bdd5c840aa0503c7f0996f51031491",
+      "verification": "Visually checked against the unchanged original scan; no generated OCR layer or modified source PDF.",
+      "physical_page": 3,
+      "printed_page": "73",
+      "text": "Both studies above were limited to college student populations. In the present study we assessed the psychometric properties of the SWLS on a geriatric population."
+    },
+    {
+      "source_url": "https://labs.psychology.illinois.edu/~ediener/Documents/Diener-Emmons-Larsen-Griffin_1985.pdf",
+      "pdf_sha256": "216f3d690536789000dd3bfdd13c2d8244bdd5c840aa0503c7f0996f51031491",
+      "verification": "Visually checked against the unchanged original scan; no generated OCR layer or modified source PDF.",
+      "physical_page": 2,
+      "printed_page": "72",
+      "text": "Subjects were 176 undergraduates at the University of Illinois who were enrolled in introductory psychology classes."
+    }
+  ]
+}

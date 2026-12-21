@@ -1,0 +1,99 @@
+{
+  "source_xml_sha256": "7eaf5d3c0f33a8b6cc679cacbb6face746934137240cf3116fdcf5b7d0808712",
+  "complete_paper_sha256": "ad0fda8a894a9c312ba38024294ea0e7c8dc85d84b4df87bc3e6c8a582bba58b",
+  "doi": "10.1371/journal.pone.0196068",
+  "source_bundle": "/Users/zhangrongzhou/Desktop/SJZX/tb4-prd/runs/abstractpack-first-20261117/bundle",
+  "targets": {
+    "abstract": {
+      "source_ids": [
+        "front/article-meta/abstract"
+      ],
+      "gold_sha256": "731ea8382ece2212fd3e615a893e13ce2832759b5f5f89308a02efa85f20629b",
+      "words": 258
+    },
+    "results": {
+      "source_ids": [
+        "p022",
+        "p024",
+        "p030"
+      ],
+      "gold_sha256": "2df26cf22db80c7cf94dcebeaff3f1ff096d0724af602da9f1e1007141939460",
+      "words": 413
+    },
+    "closing": {
+      "source_ids": [
+        "p042",
+        "p043",
+        "p048"
+      ],
+      "gold_sha256": "a4de9c2989e68afc82591a723ad562a0e74252dadaf8a15c1c51a1dd12c6a2de",
+      "words": 521
+    }
+  },
+  "removed_context": [
+    {
+      "paragraph_id": "p004",
+      "text_sha256": "bea9a61fd61d9cdaf113ad309bd4f936a36b661e73e54465f2b05bceb4d70e80"
+    },
+    {
+      "paragraph_id": "p005",
+      "text_sha256": "29fc955594d65b03893853275896bd27fad7e786b36abe964a817b0856ea2c05"
+    },
+    {
+      "paragraph_id": "p022",
+      "text_sha256": "ef56bd1082f061014f580f206dcc0d6ab876fbe433543a61b88c19800e776112"
+    },
+    {
+      "paragraph_id": "p024",
+      "text_sha256": "6c59a19fc69a0000697605693a10b4d2b971b8cedf93af3dc6efc9abed2288b5"
+    },
+    {
+      "paragraph_id": "p025",
+      "text_sha256": "56186f0da947e3fada31e4cf4d926d8aa36e20964a13e53eb2f434cba16ac443"
+    },
+    {
+      "paragraph_id": "p030",
+      "text_sha256": "22e0392354ef275310be1ccef012f83c85fabae2a24966794b1190e0a3983be8"
+    },
+    {
+      "paragraph_id": "p031",
+      "text_sha256": "b2ef0e0aae1df9cfbe3edc71cdce88900979174db516ef213a4e5a0dfeeea5a8"
+    },
+    {
+      "paragraph_id": "p032",
+      "text_sha256": "20dbf06184a44397fafc3635d47e406629df15af88c35380025a8379d3650416"
+    },
+    {
+      "paragraph_id": "p033",
+      "text_sha256": "1b26d97adc7d57926e5bb708027e55a344c127deec309840c7f833bb298eade6"
+    },
+    {
+      "paragraph_id": "p034",
+      "text_sha256": "45c8e76b8bc630235d21cb61953209f8edec70a434100c2db5dcc5421bdb7002"
+    },
+    {
+      "paragraph_id": "p035",
+      "text_sha256": "38eef062cf4cbee1c2ddbc85f13077f675367da4af4850ef38c7dae1af7f3f30"
+    },
+    {
+      "paragraph_id": "p038",
+      "text_sha256": "dc6f84f4bc26d19fe8397044def0015b7e27df89cf6cf4a02d2fd0f22c07e0be"
+    },
+    {
+      "paragraph_id": "p041",
+      "text_sha256": "008e8c821894e9d6c528d1337a79354c42b833e059bccd483e3f3b6ddfadc5fd"
+    },
+    {
+      "paragraph_id": "p042",
+      "text_sha256": "907f55462656b645c0c1793c0301d04a233dc924396ffe0c8bb7e3a7e5b465ca"
+    },
+    {
+      "paragraph_id": "p043",
+      "text_sha256": "172caaf358ddbe369eaaccfac9ea8cbf99cc79a255ca0607b0721bc78de27f4b"
+    },
+    {
+      "paragraph_id": "p048",
+      "text_sha256": "52d27147eb12cc13a665d0daac5528aaa16076eff5e91987b4a3fe97c0f1ec9d"
+    }
+  ]
+}

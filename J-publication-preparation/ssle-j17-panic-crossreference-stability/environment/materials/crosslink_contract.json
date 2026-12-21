@@ -1,0 +1,4 @@
+{
+  "policy": "For each of the five native footnotes add an editorial navigation paragraph immediately after its host paragraph. It must contain a live NOTEREF hyperlink to a bookmark enclosing the native footnote reference mark, with a cached displayed number matching current reference order. The visible prose is exactly \"Editorial navigation: see note \" followed by that field. Keep source body and original note content unchanged. Recompute after insertion and table reordering. Different note bodies cannot be merged by old IDs; bookmark names are implementation-defined, unique and referenced. Plain text or REF to note prose does not count.",
+  "expected_notes": 5
+}

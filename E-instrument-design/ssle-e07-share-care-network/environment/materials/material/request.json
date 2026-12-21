@@ -1,0 +1,11 @@
+{
+  "id": "H19",
+  "scope": "实际问卷中social support、care及相关家庭网络/服务使用题；如果某类项目未提供则注明，不造官方题。",
+  "research_context": "将SHARE9照护/帮助与家庭网络模块整理为可执行研究问卷，防止把多位受助者的帮助事件重复当作多名受访者。",
+  "authorship": "Research assignment composed for this benchmark; official observations and questionnaires are not synthetic. This is not a claim of an actual client commission.",
+  "data_generation_forbidden": true,
+  "analysis_data_available": false,
+  "extension": "新增3题分别记录远程协调照护方式、协助者所在地点和无法协调的原因，保留时间窗与对象身份。",
+  "main_workbook": "care_network_crosswalk.xlsx",
+  "external_network_at_solve_time": false
+}

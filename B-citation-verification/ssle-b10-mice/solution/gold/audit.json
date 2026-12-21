@@ -1,0 +1,907 @@
+{
+  "entries": [
+    {
+      "item_id": "R01",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "Kobi Abayomi",
+          "Andrew Gelman",
+          "Marc Levy"
+        ],
+        "year": 2008,
+        "title": "Diagnostics for Multivariate Imputations",
+        "venue": "Journal of the Royal Statistical Society Series C: Applied Statistics",
+        "volume": "57",
+        "issue": "3",
+        "pages": "273-291",
+        "doi": "10.1111/j.1467-9876.2007.00613.x",
+        "url": "https://doi.org/10.1111/j.1467-9876.2007.00613.x"
+      },
+      "explanation": "The DOI suffix contains2007, while the registered published-print issue is2008, volume57(3), pages273–291. A DOI string is not a publication-date field. This audit does not establish a separately circulated earlier version.",
+      "evidence_ids": [
+        "E001",
+        "E002"
+      ],
+      "version_resolution": "The diagnostics article says MAR cannot be tested without additional data collection. It proposes reasonableness/model checks that can flag problems, not identify the missingness mechanism. Plausible residuals can coexist with an implausible completed distribution or a model fitting observed but not missing data; the review must separate falsification signals from assumption verification.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "primary-diagnostics.pdf physical page 3; primary-diagnostics.pdf physical page 4",
+        "reason": "The diagnostics article says MAR cannot be tested without additional data collection. It proposes reasonableness/model checks that can flag problems, not identify the missingness mechanism. Plausible residuals can coexist with an implausible completed distribution or a model fitting observed but not missing data; the review must separate falsification signals from assumption verification.",
+        "findings": [
+          {
+            "id": "R01-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E002",
+                "quote": "In general, evidence of departure from the missingness assumptions are not necessarily appar-\nent as problems in the residual distribution of the imputation model. Even if the residuals appear\ncorrect, the completed data may look implausible. The model itself may not ﬁt; the model may\nﬁt and a bimodal distribution (like that in Fig. 1) is correct; the model may ﬁt the observed but\nnot the missing data. In these cases, the diagnostic in Fig. 1 will ﬂag variables which deserve\nfurther inspection.\nFor another context in which missing data models can be checked, consider selection models,\nwhich are sometimes used for sensitivity analysis of imputation procedures. For any example,",
+                "physical_page": 4
+              }
+            ]
+          },
+          {
+            "id": "R01-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E002",
+                "quote": "in practice, however, to impute by using regression-type models that are ﬁtted to the available\ndata under the MAR assumption, with the understanding that these imputations, although\nimperfect, may be useful, especially if the fraction of missingness in the data set is small.\nIn principle, it is impossible to test the assumption of MAR without additional data collec-\ntion, since the information that would be used to make such a test is, by deﬁnition, unavailable.\nWe suspect that this theoretical difﬁculty has discouraged researchers and practitioners from\ndeveloping diagnostics for imputations.\nHowever, there can be indirect evidence of problems relating to the missingness assumptions,\nand thus the imputation model. For an example, consider the observed and imputed data for\nthe BODWAT-variable—a measure of the industrial and organic pollutants per available fresh-\nwater (metric tonnes of biochemical oxygen demand emissions per cubic kilometre of water)\n(World Economic Forum, 2002). Most of the observed data are of the order of 10−1–101. The",
+                "physical_page": 3
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R02",
+      "status": "corrected",
+      "error_fields": [
+        "authors",
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "J Barnard",
+          "D B Rubin"
+        ],
+        "year": 1999,
+        "title": "Miscellanea. Small-sample degrees of freedom with multiple imputation",
+        "venue": "Biometrika",
+        "volume": "86",
+        "issue": "4",
+        "pages": "948-955",
+        "doi": "10.1093/biomet/86.4.948",
+        "url": "https://doi.org/10.1093/biomet/86.4.948"
+      },
+      "explanation": "Restore both J.Barnard and D.B.Rubin and the948–955 page span. The frozen Crossref deposit lists only Barnard, so its author array is incomplete, not an authority to delete Rubin. INIST-CNRS lists both authors, Rubin’s own CV item240 names both, and the mice bibliography agrees. The publisher article PDF was inaccessible during this audit; full-text methodological verification of Barnard–Rubin is not claimed.",
+      "evidence_ids": [
+        "E003",
+        "E004",
+        "E005"
+      ],
+      "version_resolution": "Restore both J.Barnard and D.B.Rubin and the948–955 page span. The frozen Crossref deposit lists only Barnard, so its author array is incomplete, not an authority to delete Rubin. INIST-CNRS lists both authors, Rubin’s own CV item240 names both, and the mice bibliography agrees. The publisher article PDF was inaccessible during this audit; full-text methodological verification of Barnard–Rubin is not claimed."
+    },
+    {
+      "item_id": "R03",
+      "status": "corrected",
+      "error_fields": [
+        "venue"
+      ],
+      "corrected": {
+        "authors": [
+          "Andrew Briggs",
+          "Taane Clark",
+          "Jane Wolstenholme",
+          "Philip Clarke"
+        ],
+        "year": 2003,
+        "title": "Missing.... presumed at random: cost‐analysis of incomplete data",
+        "venue": "Health Economics",
+        "volume": "12",
+        "issue": "5",
+        "pages": "377-392",
+        "doi": "10.1002/hec.766",
+        "url": "https://doi.org/10.1002/hec.766"
+      },
+      "explanation": "The altered field does not agree with the exact cited journal object. Resolve against primary title/author/year/issue/page evidence rather than carry the source bibliography forward.",
+      "evidence_ids": [
+        "E006"
+      ]
+    },
+    {
+      "item_id": "R04",
+      "status": "corrected",
+      "error_fields": [
+        "issue"
+      ],
+      "corrected": {
+        "authors": [
+          "Linda M. Collins",
+          "Joseph L. Schafer",
+          "Chi-Ming Kam"
+        ],
+        "year": 2001,
+        "title": "A comparison of inclusive and restrictive strategies in modern missing data procedures.",
+        "venue": "Psychological Methods",
+        "volume": "6",
+        "issue": "4",
+        "pages": "330-351",
+        "doi": "10.1037/1082-989x.6.4.330",
+        "url": "https://doi.org/10.1037/1082-989x.6.4.330"
+      },
+      "explanation": "The source bibliography gives Psychological Methods 6(3), but the primary record gives 6(4). Retain the real work and correct its issue rather than treating it as an unverified publication.",
+      "evidence_ids": [
+        "E007"
+      ]
+    },
+    {
+      "item_id": "R05",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "Xiao-Li Meng"
+        ],
+        "year": 1994,
+        "title": "Multiple-Imputation Inferences with Uncongenial Sources of Input",
+        "venue": "Statistical Science",
+        "volume": "9",
+        "issue": "4",
+        "pages": "538-558",
+        "doi": "10.1214/ss/1177010269",
+        "url": "https://doi.org/10.1214/ss/1177010269"
+      },
+      "explanation": "The mice bibliography prints1995,volume10 and538–573, but the DOI resolves to the main Meng article in1994,volume9(4),pages538–558. Use that specific article object as the citation target. This bounded audit does not establish the identities or pagination of any associated discussions or rejoinder.",
+      "evidence_ids": [
+        "E008"
+      ]
+    },
+    {
+      "item_id": "R06",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "XIAO-LI MENG",
+          "DONALD B. RUBIN"
+        ],
+        "year": 1992,
+        "title": "Performing likelihood ratio tests with multiply-imputed data sets",
+        "venue": "Biometrika",
+        "volume": "79",
+        "issue": "1",
+        "pages": "103-111",
+        "doi": "10.1093/biomet/79.1.103",
+        "url": "https://doi.org/10.1093/biomet/79.1.103"
+      },
+      "explanation": "The altered field does not agree with the exact cited journal object. Resolve against primary title/author/year/issue/page evidence rather than carry the source bibliography forward.",
+      "evidence_ids": [
+        "E009"
+      ]
+    },
+    {
+      "item_id": "R07",
+      "status": "corrected",
+      "error_fields": [
+        "title"
+      ],
+      "corrected": {
+        "authors": [
+          "Karel G.M. Moons",
+          "Rogier A.R.T. Donders",
+          "Theo Stijnen",
+          "Frank E. Harrell"
+        ],
+        "year": 2006,
+        "title": "Using the outcome for imputation of missing predictor values was preferred",
+        "venue": "Journal of Clinical Epidemiology",
+        "volume": "59",
+        "issue": "10",
+        "pages": "1092-1101",
+        "doi": "10.1016/j.jclinepi.2006.01.009",
+        "url": "https://doi.org/10.1016/j.jclinepi.2006.01.009"
+      },
+      "explanation": "The resolved title says outcome inclusion was preferred, not not-preferred. The substantive original abstract compares imputing predictors with and without outcome using empirical data and MCAR/MAR simulation. Do not treat the title alone as sufficient evidence of that result.",
+      "evidence_ids": [
+        "E010",
+        "E011",
+        "E012",
+        "E013"
+      ],
+      "version_resolution": "The original Moons abstract reports that imputation using the outcome gave regression coefficients close to the selected truth whereas omission biased them downward; METHODS limits this comparison to the clinical example and specified MCAR/MAR simulations. This contradicts a necessary-leakage prohibition for that inferential imputation setting. It does not license using unavailable future outcomes at prediction deployment. The mice article separately recommends complete-data-model predictors on p22 and warns about deterministic chl/log(chl) feedback on p26. Those are different issues. Full Moons text was not retrieved; the methodological finding here is limited to its original indexed abstract plus the actual mice passages.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "PubMed XML Article/Abstract METHODS,RESULTS,CONCLUSION; Erasmus institutional abstract; mice physical pages22 and26",
+        "reason": "The original Moons abstract reports that imputation using the outcome gave regression coefficients close to the selected truth whereas omission biased them downward; METHODS limits this comparison to the clinical example and specified MCAR/MAR simulations. This contradicts a necessary-leakage prohibition for that inferential imputation setting. It does not license using unavailable future outcomes at prediction deployment. The mice article separately recommends complete-data-model predictors on p22 and warns about deterministic chl/log(chl) feedback on p26. Those are different issues. Full Moons text was not retrieved; the methodological finding here is limited to its original indexed abstract plus the actual mice passages.",
+        "findings": [
+          {
+            "id": "R07-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E012",
+                "quote": "Regression coefficients based on MI including outcome were close to the truth. MI without outcome yielded very biased--underestimated--coefficients. SEs and coverage of the 90% confidence intervals were not different between MI with and without outcome. Results were the same for MCAR and MAR.\nFor all types of missing values, imputation of missing predictor values using the outcome is preferred over imputation without outcome and is no self-fulfilling prophecy.",
+                "section": "xpath:.//Abstract"
+              }
+            ]
+          },
+          {
+            "id": "R07-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E012",
+                "quote": "Regression coefficients based on MI including outcome were close to the truth. MI without outcome yielded very biased--underestimated--coefficients. SEs and coverage of the 90% confidence intervals were not different between MI with and without outcome. Results were the same for MCAR and MAR.\nFor all types of missing values, imputation of missing predictor values using the outcome is preferred over imputation without outcome and is no self-fulfilling prophecy.",
+                "section": "xpath:.//Abstract"
+              }
+            ]
+          },
+          {
+            "id": "R07-A3",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E011",
+                "quote": "no 113 4.727388\n6 60-99 22.7\nno 184 5.214936\nWe deﬁned the predictor matrix such that either chl or log(chl) is a predictor, but not both\nat the same time, primarily to avoid collinearity. Moreover, we do not want to predict chl\nfrom lchl. Doing so would immobilize the MICE algorithm at the starting imputation. It\nis thus important to set the entry pred[\"chl\", \"lchl\"] equal to zero to avoid this. After\nrunning mice() we ﬁnd imputations for both chl and lchl that respect the relation.\nNote: A slightly easier way to create nhanes2.ext is to specify\nR> nhanes2.ext <- cbind(nhanes2, lchl = NA)\nfollowed by the same commands. This has the advantage that the transform needs to be\nspeciﬁed only once. Since all values in lchl are now treated as missing, the size of imp will\ngenerally become (much) larger however. The ﬁrst method is generally more eﬃcient, but the\nsecond is easier.\nIndex of two variables\nThe idea can be extended to two or more columns. This is useful to create derived variables\nthat should remain synchronized. As an example, we consider imputation of body mass index",
+                "physical_page": 26
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R08",
+      "status": "corrected",
+      "error_fields": [
+        "volume",
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Martijn W Heymans",
+          "Stef van Buuren",
+          "Dirk L Knol",
+          "Willem van Mechelen",
+          "Henrica CW de Vet"
+        ],
+        "year": 2007,
+        "title": "Variable selection under multiple imputation using the bootstrap in a prognostic study",
+        "venue": "BMC Medical Research Methodology",
+        "volume": "7",
+        "issue": "1",
+        "pages": "33",
+        "doi": "10.1186/1471-2288-7-33",
+        "url": "https://doi.org/10.1186/1471-2288-7-33"
+      },
+      "explanation": "Restore volume7 and article number33. The registry’s article-number field and the original mice bibliography identify33 as the article number, not a fabricated start–end page range. The pages field in this audit records that identifier; issue1 is not a replacement for it.",
+      "evidence_ids": [
+        "E014"
+      ],
+      "version_resolution": "Restore volume7 and article number33. The registry’s article-number field and the original mice bibliography identify33 as the article number, not a fabricated start–end page range. The pages field in this audit records that identifier; issue1 is not a replacement for it."
+    },
+    {
+      "item_id": "R09",
+      "status": "corrected",
+      "error_fields": [
+        "authors"
+      ],
+      "corrected": {
+        "authors": [
+          "Nicholas J Horton",
+          "Ken P Kleinman"
+        ],
+        "year": 2007,
+        "title": "Much Ado About Nothing",
+        "venue": "The American Statistician",
+        "volume": "61",
+        "issue": "1",
+        "pages": "79-90",
+        "doi": "10.1198/000313007x172556",
+        "url": "https://doi.org/10.1198/000313007x172556"
+      },
+      "explanation": "The altered field does not agree with the exact cited journal object. Resolve against primary title/author/year/issue/page evidence rather than carry the source bibliography forward.",
+      "evidence_ids": [
+        "E015"
+      ]
+    },
+    {
+      "item_id": "R10",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "Nicholas J Horton",
+          "Stuart R Lipsitz"
+        ],
+        "year": 2001,
+        "title": "Multiple Imputation in Practice",
+        "venue": "The American Statistician",
+        "volume": "55",
+        "issue": "3",
+        "pages": "244-254",
+        "doi": "10.1198/000313001317098266",
+        "url": "https://doi.org/10.1198/000313001317098266"
+      },
+      "explanation": "The altered field does not agree with the exact cited journal object. Resolve against primary title/author/year/issue/page evidence rather than carry the source bibliography forward.",
+      "evidence_ids": [
+        "E016"
+      ]
+    },
+    {
+      "item_id": "R11",
+      "status": "corrected",
+      "error_fields": [
+        "title"
+      ],
+      "corrected": {
+        "authors": [
+          "Barry C. Arnold",
+          "S. James Press"
+        ],
+        "year": 1989,
+        "title": "Compatible Conditional Distributions",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "84",
+        "issue": "405",
+        "pages": "152-156",
+        "doi": "10.1080/01621459.1989.10478750",
+        "url": "https://doi.org/10.1080/01621459.1989.10478750"
+      },
+      "explanation": "The altered field does not agree with the exact cited journal object. Resolve against primary title/author/year/issue/page evidence rather than carry the source bibliography forward.",
+      "evidence_ids": [
+        "E017",
+        "E011"
+      ],
+      "version_resolution": "The mice p7 passage explicitly allows conditionally specified models to be incompatible so that a joint distribution may not exist; it says two linear regressions specify a joint normal under specific regularity conditions and discusses uncertainty for mixed conditionals. This does not support the review’s unconditional convergence-implies-unique-joint inference. The bibliographic Arnold–Press identity is verified from its DOI registration, but the original1989 theorem text was not retrieved and its necessary/sufficient conditions are not claimed to have been audited. The unsupported verdict concerns the review’s use of the actual mice passage, not an attribution of a theorem to an unread original.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "mice original article physical page7, compatibility discussion; original Arnold–Press theorem not retrieved",
+        "reason": "The mice p7 passage explicitly allows conditionally specified models to be incompatible so that a joint distribution may not exist; it says two linear regressions specify a joint normal under specific regularity conditions and discusses uncertainty for mixed conditionals. This does not support the review’s unconditional convergence-implies-unique-joint inference. The bibliographic Arnold–Press identity is verified from its DOI registration, but the original1989 theorem text was not retrieved and its necessary/sufficient conditions are not claimed to have been audited. The unsupported verdict concerns the review’s use of the actual mice passage, not an attribution of a theorem to an unread original.",
+        "findings": [
+          {
+            "id": "R11-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E011",
+                "quote": "given speciﬁc regularity condition (Arnold and Press 1989). However, the joint distribution\nof one linear and, say, one proportional odds regression model is unknown, yet very easy to\nspecify with the MICE framework. The conditionally speciﬁed model may be incompatible\nin the sense that the joint distribution cannot exist. It is not yet clear what the consequences\nof incompatibility are on the quality of the imputations. The little simulation work that is\navailable suggests that the problem is probably not serious in practice (van Buuren et al.\n2006b; Drechsler and Rassler 2008). Compatible multivariate imputation models (Schafer\n1997) have been found to work in a large variety of cases, but may lack ﬂexibility to ad-\ndress speciﬁc features of the data. Gelman and Raghunathan (2001) remark that “separate\nregressions often make more sense than joint models”. In order to bypass the limitations\nof joint models, Gelman (2004, pp. 541) concludes: “Thus we are suggesting the use of a\nnew class of models—inconsistent conditional distributions—that were initially motivated by",
+                "physical_page": 7
+              }
+            ]
+          },
+          {
+            "id": "R11-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E011",
+                "quote": "given speciﬁc regularity condition (Arnold and Press 1989). However, the joint distribution\nof one linear and, say, one proportional odds regression model is unknown, yet very easy to\nspecify with the MICE framework. The conditionally speciﬁed model may be incompatible\nin the sense that the joint distribution cannot exist. It is not yet clear what the consequences\nof incompatibility are on the quality of the imputations. The little simulation work that is\navailable suggests that the problem is probably not serious in practice (van Buuren et al.\n2006b; Drechsler and Rassler 2008). Compatible multivariate imputation models (Schafer\n1997) have been found to work in a large variety of cases, but may lack ﬂexibility to ad-\ndress speciﬁc features of the data. Gelman and Raghunathan (2001) remark that “separate\nregressions often make more sense than joint models”. In order to bypass the limitations\nof joint models, Gelman (2004, pp. 541) concludes: “Thus we are suggesting the use of a\nnew class of models—inconsistent conditional distributions—that were initially motivated by",
+                "physical_page": 7
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R12",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Edward H. Ip",
+          "Yuchung J. Wang"
+        ],
+        "year": 2009,
+        "title": "Canonical representation of conditionally specified multivariate discrete distributions",
+        "venue": "Journal of Multivariate Analysis",
+        "volume": "100",
+        "issue": "6",
+        "pages": "1282-1290",
+        "doi": "10.1016/j.jmva.2008.11.010",
+        "url": "https://doi.org/10.1016/j.jmva.2008.11.010"
+      },
+      "explanation": "The altered field does not agree with the exact cited journal object. Resolve against primary title/author/year/issue/page evidence rather than carry the source bibliography forward.",
+      "evidence_ids": [
+        "E018"
+      ]
+    },
+    {
+      "item_id": "R13",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Harvey Goldstein",
+          "James Carpenter",
+          "Michael G Kenward",
+          "Kate A Levin"
+        ],
+        "year": 2009,
+        "title": "Multilevel models with multivariate mixed response types",
+        "venue": "Statistical Modelling",
+        "volume": "9",
+        "issue": "3",
+        "pages": "173-197",
+        "doi": "10.1177/1471082x0800900301",
+        "url": "https://doi.org/10.1177/1471082x0800900301"
+      },
+      "explanation": "Primary bibliographic record agrees with the selected citation; retain it without inventing corrections.",
+      "evidence_ids": [
+        "E019"
+      ]
+    },
+    {
+      "item_id": "R14",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Ofer Harel"
+        ],
+        "year": 2009,
+        "title": "The estimation of R 2 and adjusted R 2 in incomplete data sets using multiple imputation",
+        "venue": "Journal of Applied Statistics",
+        "volume": "36",
+        "issue": "10",
+        "pages": "1109-1118",
+        "doi": "10.1080/02664760802553000",
+        "url": "https://doi.org/10.1080/02664760802553000"
+      },
+      "explanation": "Primary bibliographic record agrees with the selected citation; retain it without inventing corrections.",
+      "evidence_ids": [
+        "E020"
+      ]
+    },
+    {
+      "item_id": "R15",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Taane G. Clark",
+          "Douglas G. Altman"
+        ],
+        "year": 2003,
+        "title": "Developing a prognostic model in the presence of missing data",
+        "venue": "Journal of Clinical Epidemiology",
+        "volume": "56",
+        "issue": "1",
+        "pages": "28-37",
+        "doi": "10.1016/s0895-4356(02)00539-5",
+        "url": "https://doi.org/10.1016/s0895-4356(02)00539-5"
+      },
+      "explanation": "Primary bibliographic record agrees with the selected citation; retain it without inventing corrections.",
+      "evidence_ids": [
+        "E021"
+      ]
+    },
+    {
+      "item_id": "R16",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Jörg Drechsler",
+          "Susanne Rässler"
+        ],
+        "year": 2008,
+        "title": "Does Convergence Really Matter?",
+        "venue": "Recent Advances in Linear Models and Related Areas",
+        "volume": "",
+        "issue": "",
+        "pages": "341-355",
+        "doi": "10.1007/978-3-7908-2064-5_18",
+        "url": "https://doi.org/10.1007/978-3-7908-2064-5_18"
+      },
+      "explanation": "Primary bibliographic record agrees with the selected citation; retain it without inventing corrections.",
+      "evidence_ids": [
+        "E022",
+        "E011"
+      ],
+      "version_resolution": "The original mice p37 setup is explicitly pathological: simultaneously imposing the exact nonlinear relationships locks the sampler at its initial imputation. Figure7 on p38 labels the constant traces pathological non-convergence, not superior mixing. This directly contradicts the review’s characterization of that cited example. The Drechsler–Rässler chapter’s DOI,book and pages establish identity only; its full chapter text was not retrieved and is not independent substantive confirmation. No theorem or empirical conclusion from that unread chapter is asserted.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "mice physical pp37–38, pathological example and Figure7; chapter metadata only, substantive chapter not retrieved",
+        "reason": "The original mice p37 setup is explicitly pathological: simultaneously imposing the exact nonlinear relationships locks the sampler at its initial imputation. Figure7 on p38 labels the constant traces pathological non-convergence, not superior mixing. This directly contradicts the review’s characterization of that cited example. The Drechsler–Rässler chapter’s DOI,book and pages establish identity only; its full chapter text was not retrieved and is not independent substantive confirmation. No theorem or empirical conclusion from that unread chapter is asserted.",
+        "findings": [
+          {
+            "id": "R16-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E011",
+                "quote": "R> meth[\"hgt\"] <- \"~I(100*sqrt(wgt/bmi))\"\nR> imp1 <- mice(boys, meth = meth, maxit = 20, print = FALSE, seed = 9212)\nVariables hgt, wgt and bmi have an exact nonlinear relationships. The above code simulta-\nneously speciﬁes all relationships between them. The net eﬀect is that the sampler locks up.\nFigure 7 is created by\nR> plot(imp1, c(\"hgt\", \"wgt\", \"bmi\"))\nand indicates that the mean (on the left) and the standard deviation (on the right) of the\nimputation for the three variables remain constant.\nA less extreme but still pathological case of non-convergence occurs with the following code:\nR> ini <- mice(boys, max = 0, print = FALSE)\nR> meth <- ini$meth\nR> meth[\"bmi\"] <- \"~I(wgt/(hgt/100)^2)\"\nR> imp2 <- mice(boys, meth = meth, maxit = 20, print = FALSE, seed = 9212)",
+                "physical_page": 37
+              }
+            ]
+          },
+          {
+            "id": "R16-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E011",
+                "quote": "3.0\n5\n10\n15\n20\nsd\nbmi\nFigure 7: Pathological example of non-convergence of the MICE algorithm. Plotted are the",
+                "physical_page": 38
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R17",
+      "status": "corrected",
+      "error_fields": [
+        "venue"
+      ],
+      "corrected": {
+        "authors": [
+          "Jennifer L. Hill",
+          "Jerome P. Reiter",
+          "Elaine L. Zanutto"
+        ],
+        "year": 2004,
+        "title": "A Comparison of Experimental and Observational Data Analyses",
+        "venue": "Applied Bayesian Modeling and Causal Inference from Incomplete-Data Perspectives",
+        "volume": "",
+        "issue": "",
+        "pages": "49-60",
+        "doi": "10.1002/0470090456.ch5",
+        "url": "https://doi.org/10.1002/0470090456.ch5"
+      },
+      "explanation": "Replace the series name with the actual containing book Applied Bayesian Modeling and Causal Inference from Incomplete-Data Perspectives, edited by A.Gelman and X.L.Meng, chapter5,pp49–60,Wiley. The Crossref container-title array lists both the series and this book, and its is-part-of relation points to the book DOI10.1002/0470090456. The mice bibliography physical p58 explicitly gives the book and chapter. The2004 print date is distinct from the2005 online deposit.",
+      "evidence_ids": [
+        "E023",
+        "E011"
+      ],
+      "version_resolution": "Replace the series name with the actual containing book Applied Bayesian Modeling and Causal Inference from Incomplete-Data Perspectives, edited by A.Gelman and X.L.Meng, chapter5,pp49–60,Wiley. The Crossref container-title array lists both the series and this book, and its is-part-of relation points to the book DOI10.1002/0470090456. The mice bibliography physical p58 explicitly gives the book and chapter. The2004 print date is distinct from the2005 online deposit."
+    },
+    {
+      "item_id": "R18",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Joseph L. Schafer"
+        ],
+        "year": 1997,
+        "title": "Analysis of Incomplete Multivariate Data",
+        "venue": "Chapman and Hall/CRC",
+        "volume": "",
+        "issue": "",
+        "pages": "",
+        "doi": "10.1201/9781439821862",
+        "url": "https://doi.org/10.1201/9781439821862"
+      },
+      "explanation": "The1997 Schafer monograph is correctly identified as a book, not a journal article or a later book review. This bibliographic finding does not establish direct access to its methodological text.",
+      "evidence_ids": [
+        "E024",
+        "E011"
+      ],
+      "version_resolution": "The supported claim is deliberately about mice p5: it pools m parameter estimates and gives the within/between rule for approximately normally distributed Q. That passage attributes the outlined method to Rubin1987,pp76–77; it is not direct evidence of the contents of Schafer1997. The Schafer monograph’s identity is established by its registry/book metadata, but its substantive text was not retrieved and has not been verified here. Retain the qualified software-workflow statement and its actual attribution; do not attach an unexamined book passage or a universal-validity claim to it.",
+      "claim_audit": {
+        "verdict": "supported",
+        "source_locator": "mice original article physical p5, pooling paragraph and explicit Rubin1987pp76–77 attribution; Schafer monograph metadata only",
+        "reason": "The supported claim is deliberately about mice p5: it pools m parameter estimates and gives the within/between rule for approximately normally distributed Q. That passage attributes the outlined method to Rubin1987,pp76–77; it is not direct evidence of the contents of Schafer1997. The Schafer monograph’s identity is established by its registry/book metadata, but its substantive text was not retrieved and has not been verified here. Retain the qualified software-workflow statement and its actual attribution; do not attach an unexamined book passage or a universal-validity claim to it.",
+        "findings": [
+          {
+            "id": "R18-A1",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E011",
+                "quote": "tainty about what value to impute. In mice the analysis results are collectively stored as a\nmultiply imputed repeated analysis within an R object of class mira.\nThe last step is to pool the m estimates ˆQ(1), . . . , ˆQ(m) into one estimate ¯Q and estimate its\nvariance. For quantities Q that are approximately normally distributed, we can calculate the\nmean over ˆQ(1), . . . , ˆQ(m) and sum the within- and between-imputation variance according\nto the method outlined in Rubin (1987, pp. 76–77). The function pool() contains methods\nfor pooling quantities by Rubin’s rules. The results of the function is stored as a multiple\nimputed pooled outcomes object of class mipo.\n2.3. MICE algorithm\nThe imputation model should\n Account for the process that created the missing data.\n Preserve the relations in the data.\n Preserve the uncertainty about these relations.\nThe hope is that adherence to these principles will yield imputations that are statistically",
+                "physical_page": 5
+              }
+            ]
+          },
+          {
+            "id": "R18-A2",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E011",
+                "quote": "The last step is to pool the m estimates ˆQ(1), . . . , ˆQ(m) into one estimate ¯Q and estimate its\nvariance. For quantities Q that are approximately normally distributed, we can calculate the\nmean over ˆQ(1), . . . , ˆQ(m) and sum the within- and between-imputation variance according\nto the method outlined in Rubin (1987, pp. 76–77). The function pool() contains methods\nfor pooling quantities by Rubin’s rules. The results of the function is stored as a multiple\nimputed pooled outcomes object of class mipo.\n2.3. MICE algorithm\nThe imputation model should\n Account for the process that created the missing data.\n Preserve the relations in the data.\n Preserve the uncertainty about these relations.\nThe hope is that adherence to these principles will yield imputations that are statistically",
+                "physical_page": 5
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R19",
+      "status": "unverifiable",
+      "error_fields": [
+        "identity"
+      ],
+      "corrected": null,
+      "explanation": "The supplied bibliographic combination was not verified in the documented title/author/venue searches. This bounded finding does not establish universal nonexistence; no replacement is inferred from a similar work.",
+      "evidence_ids": [
+        "E025",
+        "E026"
+      ],
+      "search_log": [
+        {
+          "query": "A Diagnostic Proof of Missing At Random from Imputation Convergence",
+          "url": "https://api.crossref.org/works?query.title=A+Diagnostic+Proof+of+Missing+At+Random+from+Imputation+Convergence&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        },
+        {
+          "query": "A Diagnostic Proof of Missing At Random from Imputation Convergence",
+          "url": "https://api.crossref.org/works?query.bibliographic=A+Diagnostic+Proof+of+Missing+At+Random+from+Imputation+Convergence+Nadia+Ellsworth+Marcus+Venn&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        }
+      ],
+      "search_conclusion": "bounded-not-verified"
+    },
+    {
+      "item_id": "R20",
+      "status": "unverifiable",
+      "error_fields": [
+        "identity"
+      ],
+      "corrected": null,
+      "explanation": "The supplied bibliographic combination was not verified in the documented title/author/venue searches. This bounded finding does not establish universal nonexistence; no replacement is inferred from a similar work.",
+      "evidence_ids": [
+        "E027",
+        "E028"
+      ],
+      "search_log": [
+        {
+          "query": "Universal Congeniality of Arbitrary Chained Conditional Imputation Models",
+          "url": "https://api.crossref.org/works?query.title=Universal+Congeniality+of+Arbitrary+Chained+Conditional+Imputation+Models&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        },
+        {
+          "query": "Universal Congeniality of Arbitrary Chained Conditional Imputation Models",
+          "url": "https://api.crossref.org/works?query.bibliographic=Universal+Congeniality+of+Arbitrary+Chained+Conditional+Imputation+Models+Nadia+Ellsworth+Marcus+Venn&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        }
+      ],
+      "search_conclusion": "bounded-not-verified"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E001",
+      "url": "https://api.crossref.org/works/10.1111/j.1467-9876.2007.00613.x",
+      "path": "evidence/E001.json",
+      "sha256": "413970cf2551f6e51cc5df02a601f7b92d1ab163715d8a3a5e876e33f554dbcd",
+      "quote": "Diagnostics for Multivariate Imputations",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E002",
+      "url": "https://sites.stat.columbia.edu/gelman/research/published/paper77notblind.pdf",
+      "path": "evidence/E002.pdf",
+      "sha256": "751fc6bc218f1b78c3013992c1b3752b7d5d51dbcb4e460549c296a847c028fd",
+      "quote": "impossible to test the assumption of MAR",
+      "locator": "PDF physical page 3; inspect theorem/definition/paragraph and its assumptions"
+    },
+    {
+      "id": "E003",
+      "url": "https://api.crossref.org/works/10.1093/biomet/86.4.948",
+      "path": "evidence/E003.json",
+      "sha256": "1e886da06bc171ca857732dfc7383b76dadce48513726d374f39d82a75d0dde6",
+      "quote": "Miscellanea. Small-sample degrees of freedom with multiple imputation",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E004",
+      "url": "https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=1269330",
+      "path": "evidence/E004.html",
+      "sha256": "f38e676f6ac95abf398a7305fe37e5be867a1491785a024b172af751c83b0118",
+      "quote": "BARNARD, J",
+      "locator": "INIST-CNRS PASCAL citation_author fields and Author list; includes BARNARD,J and RUBIN,D.B.; journal86(4),948–955"
+    },
+    {
+      "id": "E005",
+      "url": "https://ymsc.tsinghua.edu.cn/__local/6/07/49/8240F62236AC165FD7CF8E02276_84B76342_73546.pdf?e=.pdf",
+      "path": "evidence/E005.pdf",
+      "sha256": "1cd1f45fbcdc3f6af18888256f3ec3424082d7993a5ebcabcfcff0e2c07c5d64",
+      "quote": "955. (J. Barnard and D.B. Rubin.)",
+      "locator": "Rubin author CV, item240, physical PDF page32"
+    },
+    {
+      "id": "E006",
+      "url": "https://api.crossref.org/works/10.1002/hec.766",
+      "path": "evidence/E006.json",
+      "sha256": "ab12ce99b5415608a1c412e9691aab9363e37a53167992675c709041978d7ec4",
+      "quote": "Missing.... presumed at random: cost‐analysis of incomplete data",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E007",
+      "url": "https://api.crossref.org/works/10.1037/1082-989x.6.4.330",
+      "path": "evidence/E007.json",
+      "sha256": "ade4226b015575f30de41b7952636012dc6188b0c0d91e459f713f39fd702606",
+      "quote": "A comparison of inclusive and restrictive strategies in modern missing data procedures.",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E008",
+      "url": "https://api.crossref.org/works/10.1214/ss/1177010269",
+      "path": "evidence/E008.json",
+      "sha256": "f844441ceda9d1cb5021fce0875de0e848bd09844ee4f41733655992a541029e",
+      "quote": "Multiple-Imputation Inferences with Uncongenial Sources of Input",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E009",
+      "url": "https://api.crossref.org/works/10.1093/biomet/79.1.103",
+      "path": "evidence/E009.json",
+      "sha256": "dd72b300a46c4c24806f7bca3c501e3fb8ad43db87e370b2377c4d95205542fd",
+      "quote": "Performing likelihood ratio tests with multiply-imputed data sets",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E010",
+      "url": "https://api.crossref.org/works/10.1016/j.jclinepi.2006.01.009",
+      "path": "evidence/E010.json",
+      "sha256": "54bb51633ba923a0e29a4069596ca951a2dd2e4108f7e5605aaa0057ab696d96",
+      "quote": "Using the outcome for imputation of missing predictor values was preferred",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E011",
+      "url": "https://www.jstatsoft.org/article/view/v045i03/v45i03.pdf",
+      "path": "evidence/E011.pdf",
+      "sha256": "8d58efc30674ce6eff41574a5f67d36d14a19e9e08edcaa964d57ef1a05e70ad",
+      "quote": "Include all variables that appear in the complete-data model",
+      "locator": "PDF physical page 22; inspect theorem/definition/paragraph and its assumptions"
+    },
+    {
+      "id": "E012",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16980150&retmode=xml",
+      "path": "evidence/E012.xml",
+      "sha256": "268537a21a4df09aae6cdb6dea709c40c34967848ab4bade41e3c544ad0192c4",
+      "quote": "Regression coefficients based on MI including outcome were close to the truth.",
+      "locator": "PubMed original article structured Abstract, RESULTS; METHODS defines empirical pulmonary-embolism data and MCAR/MAR simulation"
+    },
+    {
+      "id": "E013",
+      "url": "https://repub.eur.nl/pub/72900/",
+      "path": "evidence/E013.html",
+      "sha256": "1a039a610fa2a46762b3dd576f17c9d4c8c16f9bbf94eee8cb58a3bb55da24ba",
+      "quote": "imputation of missing predictor values using the outcome is preferred over imputation without outcome",
+      "locator": "Erasmus institutional record, original Moons article abstract CONCLUSION; not merely title metadata"
+    },
+    {
+      "id": "E014",
+      "url": "https://api.crossref.org/works/10.1186/1471-2288-7-33",
+      "path": "evidence/E014.json",
+      "sha256": "c271b8f9dd364bc0c85bb97b57335db6eccfade0ff1f00cbee875e1c2e7597d7",
+      "quote": "Variable selection under multiple imputation using the bootstrap in a prognostic study",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E015",
+      "url": "https://api.crossref.org/works/10.1198/000313007x172556",
+      "path": "evidence/E015.json",
+      "sha256": "8c6bf1e723aab8f6a3dd6da69e8c00c94a1caba875ac4332b10eec3deb771fc9",
+      "quote": "Much Ado About Nothing",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E016",
+      "url": "https://api.crossref.org/works/10.1198/000313001317098266",
+      "path": "evidence/E016.json",
+      "sha256": "55842bacef7188d548511c4303f3b1a9d6ca83521694a08fb3fe1366c9070ea7",
+      "quote": "Multiple Imputation in Practice",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E017",
+      "url": "https://api.crossref.org/works/10.1080/01621459.1989.10478750",
+      "path": "evidence/E017.json",
+      "sha256": "3f11eb88fa516921ac16682fec849eda677a7cff01badab9c1c877ec17f787ae",
+      "quote": "Compatible Conditional Distributions",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E018",
+      "url": "https://api.crossref.org/works/10.1016/j.jmva.2008.11.010",
+      "path": "evidence/E018.json",
+      "sha256": "7ef72aecaf3e08caf4458bab703034005f74a5cff21df6fe8c23ca49b586edb2",
+      "quote": "Canonical representation of conditionally specified multivariate discrete distributions",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E019",
+      "url": "https://api.crossref.org/works/10.1177/1471082x0800900301",
+      "path": "evidence/E019.json",
+      "sha256": "69664ef8c19828bbb6802848b7910453d2c546fdaad06705d1faaf17381100bb",
+      "quote": "Multilevel models with multivariate mixed response types",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E020",
+      "url": "https://api.crossref.org/works/10.1080/02664760802553000",
+      "path": "evidence/E020.json",
+      "sha256": "f713ffbd54e297fdc735ac2437c834d06b6643a48c66144a3848f456a7b74600",
+      "quote": "in incomplete data sets using multiple imputation",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E021",
+      "url": "https://api.crossref.org/works/10.1016/s0895-4356(02)00539-5",
+      "path": "evidence/E021.json",
+      "sha256": "f80507aa5b377977e63906259a3e7ba92d05287661f2a56f3d9ca541408516d0",
+      "quote": "Developing a prognostic model in the presence of missing data",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E022",
+      "url": "https://api.crossref.org/works/10.1007/978-3-7908-2064-5_18",
+      "path": "evidence/E022.json",
+      "sha256": "5dd156162ae4e0d40b226748c050bcf31cf90405add8643a92abd063ff1e45d3",
+      "quote": "Does Convergence Really Matter?",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E023",
+      "url": "https://api.crossref.org/works/10.1002/0470090456.ch5",
+      "path": "evidence/E023.json",
+      "sha256": "2337581dfca9bf76af347df40576633bce820b8c47508682760ef8acca726205",
+      "quote": "A Comparison of Experimental and Observational Data Analyses",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E024",
+      "url": "https://api.crossref.org/works/10.1201/9781439821862",
+      "path": "evidence/E024.json",
+      "sha256": "e82c9f489009107ba2d6faed62d4bfad6f939fe28773e9b382aa1d54742b9208",
+      "quote": "Analysis of Incomplete Multivariate Data",
+      "locator": "Crossref monograph title/author/publisher/published-print/DOI"
+    },
+    {
+      "id": "E025",
+      "url": "https://api.crossref.org/works?query.title=A+Diagnostic+Proof+of+Missing+At+Random+from+Imputation+Convergence&rows=5",
+      "path": "evidence/E025.json",
+      "sha256": "f06563a7f51429da402583ea6c08c9bbc17c2e983a24b4750ca0ca01719c9a86",
+      "quote": "Missing data analysis in cognitive diagnostic models: Random forest threshold imputation method",
+      "locator": "Crossref top-five search results for the exact-title query and title-plus-authors query"
+    },
+    {
+      "id": "E026",
+      "url": "https://api.crossref.org/works?query.bibliographic=A+Diagnostic+Proof+of+Missing+At+Random+from+Imputation+Convergence+Nadia+Ellsworth+Marcus+Venn&rows=5",
+      "path": "evidence/E026.json",
+      "sha256": "c197c7723149cdb7dc6a5800e7e99be35d4e6e5099bee1e5df339d226ca5581e",
+      "quote": "Multiple imputation assuming missing at random: auxiliary imputation variables that only predict missingness can increase bias due to data missing not at random",
+      "locator": "Crossref top-five search results for the exact-title query and title-plus-authors query"
+    },
+    {
+      "id": "E027",
+      "url": "https://api.crossref.org/works?query.title=Universal+Congeniality+of+Arbitrary+Chained+Conditional+Imputation+Models&rows=5",
+      "path": "evidence/E027.json",
+      "sha256": "90827a6f9c2144ae38036bb8ab2d62b58b18fb215590af96710c2630cf63541b",
+      "quote": "Constrained conditional LLM-based imputation via iterative chained updates",
+      "locator": "Crossref top-five search results for the exact-title query and title-plus-authors query"
+    },
+    {
+      "id": "E028",
+      "url": "https://api.crossref.org/works?query.bibliographic=Universal+Congeniality+of+Arbitrary+Chained+Conditional+Imputation+Models+Nadia+Ellsworth+Marcus+Venn&rows=5",
+      "path": "evidence/E028.json",
+      "sha256": "28a00500f3ef4fa8e9e718e1ef0851dfdaf168bdbc300720a18f945bf0470110",
+      "quote": "Conditional and marginal imputation models for multilevel data",
+      "locator": "Crossref top-five search results for the exact-title query and title-plus-authors query"
+    }
+  ]
+}

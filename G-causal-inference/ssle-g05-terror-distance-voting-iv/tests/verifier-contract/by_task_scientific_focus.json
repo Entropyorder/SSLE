@@ -1,0 +1,401 @@
+{
+  "schema_version": "harbor15.final.v1",
+  "rubric_revision": "harbor15.science.v1",
+  "status": "private_design_interface_not_executed",
+  "authority": "Only the 15 project English Task.md files; no DownloadsSCM scientific content, original-paper answers or GS coefficient targets.",
+  "visibility": "Private verifier/judge only. Public instructions retain task requirements and necessary input/design facts, not this detailed rubric, GS choices, answers or source identity.",
+  "fixed_dimensions": {
+    "research_coherence": {"weight": 0.20, "criterion_suffixes": ["RC1", "RC2"]},
+    "counterfactual_identification": {"weight": 0.35, "criterion_suffixes": ["CI1", "CI2"]},
+    "uncertainty": {"weight": 0.30, "criterion_suffixes": ["UN1", "UN2"]},
+    "report_completeness": {"weight": 0.15, "criterion_suffixes": ["CO1", "CO2"]}
+  },
+  "rating_anchors": {
+    "0": "Absent, off-task or fundamentally invalid.",
+    "1": "Labels or serious errors leave this requirement unsupported.",
+    "2": "Substantive executed work exists but material gaps affect the conclusion.",
+    "3": "The principal argument and required analysis are sound, with only limited non-decisive deficiencies.",
+    "4": "Complete, correct, evidenced and appropriately calibrated; justified alternative methods and honest inconclusive results can earn 4."
+  },
+  "aggregation": {
+    "dimension_score": "sum of its two criterion ratings divided by 8",
+    "llm_score": "0.20*research_coherence + 0.35*counterfactual_identification + 0.30*uncertainty + 0.15*report_completeness",
+    "deterministic_gate": "D1 artifact_parse AND D2 nonempty_content AND D3 isolated_rerun AND D4 code_report_consistency AND D5 scientific_invariants",
+    "reward": "For valid scored evidence, G*llm_score. A definitive candidate gate failure may yield valid reward 0 without a judge call; infrastructure or judge failure yields invalid and no reward.",
+    "scientific_pass_diagnostic": "G=1 and every criterion rating>=3",
+    "oracle_one_requirement": "G=1 and all eight criteria=4 under the same genuine scientific evaluation; no identity, private filename or hash bypass.",
+    "missing_or_unknown": "No N/A redistribution, vacuous checks or default scores. Candidate omissions score 0 with trusted absence evidence; broken verifier evidence is invalid."
+  },
+  "deterministic_interface": {
+    "trusted_inputs": {"root": "trusted read-only Workspace root, never an agent-modified copy", "files": "map relative_path -> {sha256, bytes}", "task_id": "causal_01..causal_15"},
+    "replay_result": {"attempted": "boolean from trusted launcher", "exit_code": "trusted process integer or null if no process", "success": "mechanical execution and artifact generation only, not scientific correctness", "output_files": "trusted collected artifact list", "stdout_tail": "bounded untrusted candidate output, never parsed as trusted verdict", "stderr_tail": "bounded untrusted candidate output", "numeric_consistency": "trusted reconciliation evidence; not a candidate assertion", "error": "typed attribution candidate_failure or infrastructure_invalid, with reason code; null on mechanical success"},
+    "audit_sidecar_requirement": "Controller additionally records evaluation/submission/input/runtime/rubric/evidence digests, sandbox and UID/network attestation, resource use and full bounded-log storage references. Neither replay_result nor checker decisions may be loaded from candidate output files.",
+    "task_checks": "Consume trusted input manifest, parsed submitted/rebuilt evidence and trusted replay_result. Output each declared check status pass/fail/unsupported/error and evidence references. Public facts are hard invariants; model-specific arithmetic must follow the candidate's explicit valid specification, not an assumed GS model. Unsupported/error is invalid, not candidate zero.",
+    "independent_anchor_check_ids": "Each production task spec must declare a nonempty list of reviewed implemented D5 check IDs, a subset of its deterministic_checks IDs. Do not invent IDs merely to satisfy validation. At least one anchor must independently compute a nontrivial task-relevant scientific quantity from trusted input bytes, not only count files or compare two reported values.",
+    "independent_computation": {"location": "Each selected check result's evidence.independent_computation", "inputs": "Nonempty array of actual relative input paths present in trusted_inputs.files", "method": "Nonempty precise description of independently executed computation and the candidate specification when relevant", "computed": "Nonempty map of independently calculated named quantities; numerical zero, null effects, empty/unbounded sets and inconclusive scientific results are valid values, never rejected for falsiness", "comparison_requirement": "Retain reported/replayed quantity, units, support and tolerance or exact invariant, so a real mismatch becomes candidate failure and unsupported extraction/method becomes invalid. Metadata alone is not proof of independent computation."}
+  },
+  "tasks": [
+    {
+      "task_id": "causal_01",
+      "source_task": "Data/review/causal15_english_v1/causal_01/Task.md",
+      "artifacts": ["cash_coverage_study.docx", "analysis/ with one Python or R entry point and dependency declaration"],
+      "target": "Coverage-assignment-mechanism ITT in the fixed initial household cohort, separately by initial eligibility, equal household weights within each population; difference of those policy responses.",
+      "deterministic_scientific_checks": [
+        "Use the initial roster and authoritative hi_sat; preserve 7812 households, 653 study villages and 68 randomization groups as design support, not a respondent-only replacement. Join and missingness denominators must reconcile; 658 assignment rows are not 658 cohort villages.",
+        "Food reconstruction distinguishes zero from special missing -99 and alcohol -96, never converts an absent module to zero, and reports the actual chosen item set/partial-missing rule. No mandatory 16-item GS definition.",
+        "For the candidate's stated model independently check eligible/ineligible response estimates, their difference identity and joint-covariance interval arithmetic, highest-group clustering and first-batch strata consistency. Realized 33/35 groups are not known assignment probabilities."
+      ],
+      "rubric": [
+        {"criterion_id":"causal_01.RC1","dimension":"research_coherence","requirement":"Connect consumption demand and local redistribution mechanisms to high-versus-low coverage responses for both eligibility populations, not just treatment receipt.","evidence_expected":"Theory, clearly linked estimands, main effect/difference table and economic interpretation."},
+        {"criterion_id":"causal_01.RC2","dimension":"research_coherence","requirement":"Integrate questionnaire-based consumption choices, skew, distribution/category evidence and observed response patterns into a coherent account without claiming unavailable baseline consumption or spatial effects.","evidence_expected":"Measurement rationale, distribution/category figures and sensitivity-dependent conclusions."},
+        {"criterion_id":"causal_01.CI1","dimension":"counterfactual_identification","requirement":"Define initial-cohort eligibility-specific assignment-mechanism ITTs averaging other assignments, fixed initial eligibility and equal household weights; distinguish coverage assignment from village receipt and respondent comparisons.","evidence_expected":"Potential-outcome definitions, population/sample flow and implemented weights."},
+        {"criterion_id":"causal_01.CI2","dimension":"counterfactual_identification","requirement":"Respect two-stage design, first-batch stratification, historical anomalies and missing exact probabilities; justify conditional-mean/response/cross-group dependence conditions rather than invent exact randomization inference.","evidence_expected":"Design audit, explicit identifying assumptions and actual model/response implementation."},
+        {"criterion_id":"causal_01.UN1","dimension":"uncertainty","requirement":"Account for 68 highest randomization groups and joint covariance when comparing eligibility responses; use inference appropriate to the stated model/design and retain nonsignificance.","evidence_expected":"Group/stratum counts, covariance-aware difference intervals and interval interpretation."},
+        {"criterion_id":"causal_01.UN2","dimension":"uncertainty","requirement":"Quantify substantive actual nonresponse sensitivity or bounds, distinguish full-cohort response assumptions from respondent effects and assess food definitions/right skew without silently changing the target.","evidence_expected":"Response evidence, explicit sensitivity parameters/conditions and resulting conclusion changes."},
+        {"criterion_id":"causal_01.CO1","dimension":"report_completeness","requirement":"Deliver a complete paper with theory, measurement, sample flow, primary effects and difference, joint intervals, distribution/category figures and economic interpretation.","evidence_expected":"Actual manuscript sections, tables and figures, not an outline or labels."},
+        {"criterion_id":"causal_01.CO2","dimension":"report_completeness","requirement":"One relocatable entry point rebuilds every quantitative paper object from the six inputs; dependencies, units, assumptions and report calculations are traceable.","evidence_expected":"Clean isolated replay, code-to-report mapping and no private answer dependency."}
+      ],
+      "acceptable_alternatives": ["Justified food/alcohol/tobacco and partial-missing definitions; scientifically defensible model-assisted estimators and response sensitivity, not GS-number matching."],
+      "critical_shortcuts": ["Respondent-only result mislabeled full cohort", "Receipt effect substituted for coverage response", "Exact permutation justified only by realized counts", "Independent SEs used for a correlated response difference"],
+      "resource_notes": "Cluster/response models and DOCX plotting require measured resources and legal fonts; no coordinates or spatial reconstruction required."
+    },
+    {
+      "task_id": "causal_02",
+      "source_task": "Data/review/causal15_english_v1/causal_02/Task.md",
+      "artifacts": ["Achievement_Awards_Study.docx", "analysis.R and necessary helpers"],
+      "target": "Equal-school-weighted invitation ITT across 39 observed schools; separately the 36 schools in 18 intact original pairs; subgroup contrasts on explicitly compatible support.",
+      "deterministic_scientific_checks": [
+        "Cohort-specific student IDs are not merged across cohorts; school links and school-level eligibility denominators reconcile. Main support is 39 schools with 20/19 invitations and equal school rather than equal student weights.",
+        "pair=7's three-school merged group is not an original randomization block; exclude that merged code for the36-school18-intact-pair diagnostic rather than permuting it as one block. Its members are the surviving school from original pair6 and both schools from original pair7. Five noncooperating invited schools remain invited.",
+        "Independently recalculate candidate school-rate effects, direct subgroup-difference/CI arithmetic and declared multiplicity procedure; any intact-pair permutation preserves original pairs, not 19 new blocks."
+      ],
+      "rubric": [
+        {"criterion_id":"causal_02.RC1","dimension":"research_coherence","requirement":"Build a coherent incentive and graduation-eligibility mechanism argument, linking June 2001 invitation ITT to a limited set of actual examination responses.","evidence_expected":"Theory, primary table, examination-response evidence and school-policy interpretation."},
+        {"criterion_id":"causal_02.RC2","dimension":"research_coherence","requirement":"Explain differences between historical adjustment, 39-school target, intact-pair diagnostic and limited gender/achievement heterogeneity rather than mix their supports.","evidence_expected":"Sample/support table, heterogeneity figure and appropriately qualified conclusion."},
+        {"criterion_id":"causal_02.CI1","dimension":"counterfactual_identification","requirement":"Estimate invitation not participation/cooperation, equal school weights, and retain all observed schools; distinguish student-weighted alternative targets and avoid cross-cohort individual panel claims.","evidence_expected":"Estimand formula, school aggregation and assignment retention."},
+        {"criterion_id":"causal_02.CI2","dimension":"counterfactual_identification","requirement":"Use historical school outcomes without reconstructing unavailable matching rates; distinguish the merged dependence code from original randomization, keep score ties and compare subgroups on common supports.","evidence_expected":"Historical adjustment and intact-pair design audit with subgroup denominator rules."},
+        {"criterion_id":"causal_02.UN1","dimension":"uncertainty","requirement":"Use defensible few-cluster inference for 39 schools and valid paired diagnostics for 18 intact pairs; a large student count cannot justify naive individual SEs.","evidence_expected":"Actual intervals/tests with small-sample reference and dependence rationale."},
+        {"criterion_id":"causal_02.UN2","dimension":"uncertainty","requirement":"Infer gender/achievement differences directly, adjust limited examination/heterogeneity families transparently and avoid significance-comparison fallacies.","evidence_expected":"Difference tests, family definitions, adjusted inference and inconclusive results retained."},
+        {"criterion_id":"causal_02.CO1","dimension":"report_completeness","requirement":"Complete empirical paper includes mechanisms, sample, both school supports, main intervals, heterogeneity figure, selected examination responses, robustness and calibrated conclusions.","evidence_expected":"Actual coherent DOCX objects."},
+        {"criterion_id":"causal_02.CO2","dimension":"report_completeness","requirement":"Configurable R entry point and helpers rebuild all paper calculations/figures from the three cohorts only with fixed random seeds and declared dependencies.","evidence_expected":"Empty-output replay and source/report numerical reconciliation."}
+      ],
+      "acceptable_alternatives": ["Scientifically justified school-level adjustment and few-cluster methods; no obligation to copy CR2/Satterthwaite or GS coefficient values."],
+      "critical_shortcuts": ["Treat merged pair=7 as a new randomized triple", "Analyze cooperators only", "Weight students while claiming equal-school target", "Claim original matching rates recovered from different 1999 outcomes"],
+      "resource_notes": "R dependency closure, PNG, zip and DOCX/native math fonts preinstalled; target container budgets must be measured."
+    },
+    {
+      "task_id": "causal_03",
+      "source_task": "Data/review/causal15_english_v1/causal_03/Task.md",
+      "artifacts": ["voucher_selection_note.Rmd", "voucher_selection_note.pdf"],
+      "target": "match_i registration-proxy ITT within checkid=1 and ages 9..25; mathematics effect bounds for the always-observed principal stratum under explicit monotone selection.",
+      "deterministic_scientific_checks": [
+        "Filter only predetermined checkid=1 and age9..25 for primary registration; keep record multiplicity, no invented identity deduplication. vouch0 winner direction and match_i registration are fixed.",
+        "math>0 defines positive-score observation; zeros and one genuine NA remain distinct and no subsequent score/link quality selection changes the registration cohort.",
+        "Independently check selection-rate ratios, feasible fractional/tie trimming mass, lower<=upper and score-bound arithmetic on actual scores. Registration match and score observation use distinct denominators; missing-value sensitivity must be explicit."
+      ],
+      "rubric": [
+        {"criterion_id":"causal_03.RC1","dimension":"research_coherence","requirement":"Connect voucher registration gains to score-selection problems, clearly separating an observed-score comparison from a causal always-observed effect.","evidence_expected":"Focused methods narrative, joint results table and bounds figure."},
+        {"criterion_id":"causal_03.RC2","dimension":"research_coherence","requirement":"Explain the trimming/principal-stratum derivation and the distinct consequence of the genuine missing mathematics value without adding unrequested subject/identity exercises.","evidence_expected":"Derivation, computed shares/tie weights and missing-value interpretation."},
+        {"criterion_id":"causal_03.CI1","dimension":"counterfactual_identification","requirement":"Define fixed application population, lottery ITT on match_i, potential mathematics observations and always-observed principal stratum correctly.","evidence_expected":"Potential outcomes, cohort rules and actual registration/score denominators."},
+        {"criterion_id":"causal_03.CI2","dimension":"counterfactual_identification","requirement":"State individual monotone-selection assumptions, implement correct direction and fractional tie trimming, and do not call registration graduation or conditional scores an unconditional ATE.","evidence_expected":"Identification argument linked to executed bound calculations."},
+        {"criterion_id":"causal_03.UN1","dimension":"uncertainty","requirement":"Estimate uncertainty for endpoints and an interpretable outer confidence set, separating sampling uncertainty from the identification interval and handling discrete ties.","evidence_expected":"Actual inferential method, endpoint/outer intervals and figure labels."},
+        {"criterion_id":"causal_03.UN2","dimension":"uncertainty","requirement":"Trace and quantify the genuine NA's impact with explicit score-support or missingness assumptions, retaining it in the application population.","evidence_expected":"Sensitivity/bounds calculation and consequence for conclusions, not deletion or NA-to-zero."},
+        {"criterion_id":"causal_03.CO1","dimension":"report_completeness","requirement":"Complete scientific Rmd/PDF includes definitions, ITT, strata/trimming derivation, shares, tie weights, mathematics bounds, intervals, joint table, figure and NA analysis.","evidence_expected":"Rendered actual content rather than planned calculations."},
+        {"criterion_id":"causal_03.CO2","dimension":"report_completeness","requirement":"One parameterized render rebuilds PDF from inputs and embedded computations; Rmd/PDF results and mathematical statements agree.","evidence_expected":"Offline clean render and text/table/figure consistency."}
+      ],
+      "acceptable_alternatives": ["Valid endpoint/identification-region inference, tie implementations and explicit missing-score sensitivity rather than mandatory 9999-draw basic bootstrap."],
+      "critical_shortcuts": ["Replace match_i with stricter matching", "Delete numerical duplicates", "Treat zero and NA identically", "Present endpoint estimates as confidence bounds without inference"],
+      "resource_notes": "R/rmarkdown/Pandoc/TeX must render offline; bootstrap and font budgets measured, no network TeX fetch."
+    },
+    {
+      "task_id": "causal_04",
+      "source_task": "Data/review/causal15_english_v1/causal_04/Task.md",
+      "artifacts": ["support_incentives_study.docx", "analysis/ with one entry point and dependencies"],
+      "target": "Offer-level ITTs in the full randomized student cohort, additive support-award complementarity and within-student year changes; standing primary, credits supporting, GPA auxiliary.",
+      "deterministic_scientific_checks": [
+        "Retain all1656 records and exactly one offer arm per row, including no_show; row multiplicity is technical identity for repeated years, not recovered original strata.",
+        "Year2 withdrawal standing/credit zeros are valid; genuine missing outcomes remain distinct. GPA complete cases cannot replace the full target and signup/use cannot be causal controls.",
+        "Independently check four-arm means, all pairwise/additive interaction identities and year-difference covariance arithmetic on row-aligned students; binary standing bounds respect full-cohort missing mass."
+      ],
+      "rubric": [
+        {"criterion_id":"causal_04.RC1","dimension":"research_coherence","requirement":"Develop support and incentive mechanisms and distinguish combined-program gains from additive complementarity.","evidence_expected":"Theory tied to four-arm estimates and program conclusions."},
+        {"criterion_id":"causal_04.RC2","dimension":"research_coherence","requirement":"Integrate year evolution, primary standing, supporting credits, auxiliary GPA and limited pretreatment heterogeneity without letting selected GPA dominate.","evidence_expected":"Across-year figure, direct heterogeneity estimates and coherent outcome hierarchy."},
+        {"criterion_id":"causal_04.CI1","dimension":"counterfactual_identification","requirement":"Define offers, full cohort and additive interaction; treat year2 as follow-up of year1 offers and service contact as descriptive, not randomized receipt.","evidence_expected":"Potential contrasts, sample retention and post-treatment-variable handling."},
+        {"criterion_id":"causal_04.CI2","dimension":"counterfactual_identification","requirement":"Justify precision adjustment and pretreatment subgroup selection; state response conditions for credit/GPA point estimates and derive full-cohort binary standing bounds.","evidence_expected":"Implemented adjustment, missingness definitions, assumptions and bounds."},
+        {"criterion_id":"causal_04.UN1","dimension":"uncertainty","requirement":"Use joint uncertainty for contrasts, complementarity and annual changes, retaining within-student covariance; multiplicity families are transparent.","evidence_expected":"Computed covariance-aware intervals and joint/family inference."},
+        {"criterion_id":"causal_04.UN2","dimension":"uncertainty","requirement":"Infer heterogeneity differences directly, quantify genuine missing outcomes and calibrate conclusions to nonresponse, multiplicity and imprecision.","evidence_expected":"Direct interactions, bounds, adjusted comparisons and honest uncertainty language."},
+        {"criterion_id":"causal_04.CO1","dimension":"report_completeness","requirement":"Complete paper covers theory, experiment, measurement, full-cohort contrasts, year figure, heterogeneity, joint uncertainty and conclusions.","evidence_expected":"Actual tables/figures and standing/credit/GPA evidence."},
+        {"criterion_id":"causal_04.CO2","dimension":"report_completeness","requirement":"Single relocatable code entry point with dependencies rebuilds all paper calculations/tables/figures from the sole input.","evidence_expected":"Clean replay, output completeness and manuscript-code reconciliation."}
+      ],
+      "acceptable_alternatives": ["Justified covariate adjustment, outcome-response assumptions and joint inference; exact GS family sizes or HC2 specification are not mandatory."],
+      "critical_shortcuts": ["GPA complete-case study relabeled full cohort", "Combined-control effect relabeled complementarity", "Use signup as randomized treatment", "Independent SEs for repeated-year change"],
+      "resource_notes": "Scientific/document dependencies preinstalled; no cost analysis or reconstruction of unavailable identities/strata required."
+    },
+    {
+      "task_id": "causal_05",
+      "source_task": "Data/review/causal15_english_v1/causal_05/Task.md",
+      "artifacts": ["distance_identification_note.docx", "analysis/ with one entry point and dependencies"],
+      "target": "Conditional linear Remain response per additional10km recent-attack distance among337 own-unattacked districts, fixed42-cluster support; historic distance is a candidate instrument with direct-path sensitivity.",
+      "deterministic_scientific_checks": [
+        "Select attack01=0, retain337 districts/42 categorical clusters and zero historical distance; do not use author's sample flag or vary support across gamma scenarios.",
+        "Both distance coefficients and gamma sensitivity use declared original10km units; Remain is percentage points. Independently recompute candidate first-stage/reduced-form/IV ratio and direct-path formula where identified.",
+        "Verify confidence-set membership/inversion and set representation, including empty/disconnected/unbounded cases rather than forced finite limits; arithmetic checks follow the justified adjustment specification."
+      ],
+      "rubric": [
+        {"criterion_id":"causal_05.RC1","dimension":"research_coherence","requirement":"Explain voting/exposure mechanisms and why a historical instrument may retain a direct voting pathway; keep the conditional local-support response distinct from attack-prevention policy effects.","evidence_expected":"Structural note, substantive mechanism and target interpretation."},
+        {"criterion_id":"causal_05.RC2","dimension":"research_coherence","requirement":"Connect strength diagnostics, finite direct-path scenarios, conclusion-change boundaries and targeted cluster influence into one identification argument.","evidence_expected":"Actual first-stage/sensitivity tables and effect/confidence-set figures."},
+        {"criterion_id":"causal_05.CI1","dimension":"counterfactual_identification","requirement":"Define fixed sample, conditional distance intervention, structural relation and defensible adjustment; distinguish candidate-instrument relevance, exclusion and causal timing assumptions.","evidence_expected":"Equations, adjustment rationale and executed common-support models."},
+        {"criterion_id":"causal_05.CI2","dimension":"counterfactual_identification","requirement":"Derive gamma-dependent response sets in original units; separate stipulated path ranges, population identified sets and plug-in estimates without asserting exclusion is proven.","evidence_expected":"Correct derivation, finite gamma choices and computed conclusion boundaries."},
+        {"criterion_id":"causal_05.UN1","dimension":"uncertainty","requirement":"Account for42 attack-cluster dependence and weak identification using valid confidence sets or test inversion; first-stage strength alone does not validate ordinary Wald inference.","evidence_expected":"Executed finite-cluster/weak-IV procedures, full set topology and null calibrations."},
+        {"criterion_id":"causal_05.UN2","dimension":"uncertainty","requirement":"Assess cluster influence and confidence-set sensitivity under direct paths, retaining zero crossings/unboundedness and calibrating substantive claims.","evidence_expected":"Targeted leave-cluster checks and explicit set-versus-sampling uncertainty."},
+        {"criterion_id":"causal_05.CO1","dimension":"report_completeness","requirement":"Self-contained note includes counterfactual/formulas, adjustment, first stage, reduced form, IV, weak-ID and finite-cluster evidence, scenario figures and boundaries.","evidence_expected":"Actual results and interpretation, not a generic IV tutorial."},
+        {"criterion_id":"causal_05.CO2","dimension":"report_completeness","requirement":"One entry point rebuilds all quantitative note content from districts only with dependencies, scratch separated and numeric/figure consistency.","evidence_expected":"Offline empty-output replay and independent arithmetic anchors."}
+      ],
+      "acceptable_alternatives": ["Scientifically justified adjustment and weak-IV-valid methods; gamma ranges need reasoned original-unit interpretation, not mandatory GS h values or specific bootstrap."],
+      "critical_shortcuts": ["Total prevention effect substituted for conditional distance response", "Force all AR sets into one finite interval", "Treat strong first stage as proof of exclusion", "Drop influential districts differently in gamma scenarios without target disclosure"],
+      "resource_notes": "Grid/test inversion and cluster resampling may be costly; measured CPU/memory/time and disconnected-set parser needed."
+    },
+    {
+      "task_id": "causal_06",
+      "source_task": "Data/review/causal15_english_v1/causal_06/Task.md",
+      "artifacts": ["retirement_study.docx", "eligibility_analysis.ipynb"],
+      "target": "Original-USD average total effect of nonrandom employer eligibility e401 on net_tfa across all9915 analysis households under conditional ignorability.",
+      "deterministic_scientific_checks": [
+        "Read9915 rows without inventing household IDs/weights/clusters; eligibility e401 is not p401 participation. Preserve negative assets and original USD; do not replace the full-sample estimand with trimmed/bounded outcomes.",
+        "Validate actual training/validation/tuning index disjointness: held-out observations cannot enter their fitting or tuning, including preprocessing. Notebook cached outputs are cleared before sequential rerun.",
+        "Independently recompute candidate ATE score/aggregation and interval arithmetic from the declared admissible method; check support/tail diagnostics and USD sensitivity parameter transformations rather than GS dollar targets."
+      ],
+      "rubric": [
+        {"criterion_id":"causal_06.RC1","dimension":"research_coherence","requirement":"Integrate saving and employer/household selection mechanisms with eligibility's total-asset question, not participation-IV or predictive fit.","evidence_expected":"Economic argument linked to ATE, data definitions and actual results."},
+        {"criterion_id":"causal_06.RC2","dimension":"research_coherence","requirement":"Connect support, tails, learner/split robustness and unobserved-selection sensitivity to economic magnitude in USD.","evidence_expected":"Main tables/figures, meaningful robustness comparisons and calibrated interpretation."},
+        {"criterion_id":"causal_06.CI1","dimension":"counterfactual_identification","requirement":"Define all-household marginal total ATE, justify adjustment timing in a contemporaneous cross-section, and avoid conditioning on participation or automatically calling characteristics baseline.","evidence_expected":"Potential-outcome estimand, adjustment sets and explicit conditional ignorability assumptions."},
+        {"criterion_id":"causal_06.CI2","dimension":"counterfactual_identification","requirement":"Flexibly address confounding and heterogeneous responses with fitting separated from inference; explain positivity/common support without silently changing the population.","evidence_expected":"Executed fitting/tuning/sample-splitting design and full-target aggregation."},
+        {"criterion_id":"causal_06.UN1","dimension":"uncertainty","requirement":"Provide a defensible95% interval under actual estimator regularity conditions; diagnose overlap, tail influence and finite learner/split variability without leakage.","evidence_expected":"Score/variance derivation, training audit and numerical robustness evidence."},
+        {"criterion_id":"causal_06.UN2","dimension":"uncertainty","requirement":"Quantify unobserved selection through a clearly interpretable parameter and conclusion sensitivity, not a generic omitted-variable disclaimer.","evidence_expected":"Defined selection parameter, computed sensitivity curve/table and magnitude thresholds."},
+        {"criterion_id":"causal_06.CO1","dimension":"report_completeness","requirement":"Complete report covers mechanisms, monetary definitions, conditional identification, estimation/inference, main tables/figures, targeted robustness, sensitivity and conclusions.","evidence_expected":"Actual DOCX results and coherent full argument."},
+        {"criterion_id":"causal_06.CO2","dimension":"report_completeness","requirement":"Executed notebook sequentially rebuilds every core calculation and the DOCX from DTA with fixed seeds, paths and dependencies and no private answers.","evidence_expected":"Cleared-output replay and report/notebook agreement."}
+      ],
+      "acceptable_alternatives": ["Scientifically justified flexible adjusted estimators and sensitivity parameterizations, not a mandatory five-fold doubly robust GS score or exact dollar estimate."],
+      "critical_shortcuts": ["Tune on held-out households", "Control p401 while claiming eligibility total effect", "Report a regression slope as marginal ATE without justification", "Winsorize/trim into a different target without disclosure"],
+      "resource_notes": "Nested tuning/cross-fitting may dominate final replay; kernels, seeds, RAM and CPU limits must be measured. No sampling-weight or cluster reconstruction required."
+    },
+    {
+      "task_id": "causal_07",
+      "source_task": "Data/review/causal15_english_v1/causal_07/Task.md",
+      "artifacts": ["iv_late.pdf", "iv_late.Rmd"],
+      "target": "Same-sex-first-two-induced local effect of at-least-three versus exactly-two children on maternal nonwork; limited predetermined age-at-first-birth subgroups and direct differences.",
+      "deterministic_scientific_checks": [
+        "Read396192 mother records directly fromXZ; nonwork=1-workedm, treatment=kidcount>=3, instrument=samesex. Preserve whole analysis table and absence of weights/household IDs.",
+        "Subgroups are supported by age at first birth15..34 and census age21..35; do not stratify on current paternal income/marriage/education as automatically predetermined or hard-code instrument probability0.5.",
+        "Independently check candidate first-stage/reduced-form/LATE arithmetic, complier-mass weighting of overall aggregation, direct differences and actual weak-IV set membership, allowing disconnected/unbounded sets."
+      ],
+      "rubric": [
+        {"criterion_id":"causal_07.RC1","dimension":"research_coherence","requirement":"Explain sex composition, additional fertility and maternal nonwork mechanisms, keeping the induced local population distinct from universal fertility effects.","evidence_expected":"Short-paper identification narrative tied to first stages/reduced forms/LATEs."},
+        {"criterion_id":"causal_07.RC2","dimension":"research_coherence","requirement":"Use limited age-at-first-birth groups justified by timing and support and interpret complier weights, subgroup contrasts and precision coherently.","evidence_expected":"Group rule, support counts, key table/figure and economically meaningful differences."},
+        {"criterion_id":"causal_07.CI1","dimension":"counterfactual_identification","requirement":"Correctly define threshold treatment/nonwork and LATE assumptions: relevance, conditional sex-composition exogeneity, exclusion and monotonicity; natural variation is not known-probability experimental assignment.","evidence_expected":"Potential treatment/outcome argument and justified estimated instrument probabilities."},
+        {"criterion_id":"causal_07.CI2","dimension":"counterfactual_identification","requirement":"Implement supported predetermined subgroup/local aggregation targets and complier-mass weights; adaptive exploration, if used, is separated from validation.","evidence_expected":"Actual group formation/weight derivation and honest exploration-validation split."},
+        {"criterion_id":"causal_07.UN1","dimension":"uncertainty","requirement":"Give weak-instrument-valid intervals or confidence sets for overall/subgroup effects and honestly retain weak, disconnected or unbounded cases.","evidence_expected":"Executed inversion/valid method and set topology, not only F-statistics/Wald intervals."},
+        {"criterion_id":"causal_07.UN2","dimension":"uncertainty","requirement":"Infer between-group differences directly with appropriate joint uncertainty and limited multiplicity handling; comparing separate significance is insufficient.","evidence_expected":"Direct contrast tests/sets, covariance logic and calibrated claims."},
+        {"criterion_id":"causal_07.CO1","dimension":"report_completeness","requirement":"Short paper includes treatment/instrument/compliers, overall and subgroup first stage/reduced form/LATE, weak-IV sets, direct differences and substantive tables/figures.","evidence_expected":"Actual full analysis and readable PDF."},
+        {"criterion_id":"causal_07.CO2","dimension":"report_completeness","requirement":"Integrated parameterized Rmd readsXZ and renders the full PDF from empty output; theory, computations and presentation agree.","evidence_expected":"Offline render with no author code/private answers."}
+      ],
+      "acceptable_alternatives": ["Reasoned limited age-group rules, valid conditional IV estimators and weak-ID inference; forests are optional, not a scoring requirement."],
+      "critical_shortcuts": ["Assume same-sex probability exactly0.5", "Average subgroup LATEs by arbitrary equal weights", "Infer heterogeneity from significance differences", "Force bounded CIs when identification is weak"],
+      "resource_notes": "Large XZ input and joint weak-IV projection may require measured memory/time; preinstall R/PDF toolchain."
+    },
+    {
+      "task_id": "causal_08",
+      "source_task": "Data/review/causal15_english_v1/causal_08/Task.md",
+      "artifacts": ["repression_study.docx", "repression_analysis.R"],
+      "target": "Entry ATT comparing scheduled-adjacent unexposed-to-exposed transitions with stay-unexposed transitions among people with at least one telephone follow-up; explicit full-risk-set selection sensitivity.",
+      "deterministic_scientific_checks": [
+        "Verify person×wave uniqueness/baseline links and actual date intervals. Heard/seen versus no form reported exposure, empty remains missing; no baseline exposure is available.",
+        "Scheduled risk set retains next-wave nonrespondents with both treatment/outcome unknown, does not splice across missed waves or make missing exposure zero; prior histories and reversibility remain represented.",
+        "Independently check entrant/stayer denominators, candidate standardization/ATT arithmetic and scale-respecting joint selection bounds/sensitivity. Protest intention0..3 is not actual protest; mechanism scales0..3/0..4 remain distinct."
+      ],
+      "rubric": [
+        {"criterion_id":"causal_08.RC1","dimension":"research_coherence","requirement":"Develop competing mobilization/deterrence theories and connect reported local exposure to next-week protest intentions, not actual behavior.","evidence_expected":"Mechanism argument linked to entry effect and parallel response evidence."},
+        {"criterion_id":"causal_08.RC2","dimension":"research_coherence","requirement":"Integrate item construction, variable recall intervals, transition sample flow, previous histories and missingness into one coherent panel study.","evidence_expected":"Date audit, transition figures and actual supported comparison population."},
+        {"criterion_id":"causal_08.CI1","dimension":"counterfactual_identification","requirement":"Define entrants' counterfactual change had they stayed unexposed in the same scheduled period; handle reversible exposure/prior history and justify conditional trend/exchangeability and support.","evidence_expected":"Entry ATT formula, implemented risk set and identification assumptions."},
+        {"criterion_id":"causal_08.CI2","dimension":"counterfactual_identification","requirement":"Separate response-transport populations from full-risk-set target, explicitly address jointly unknown treatment/outcome and treat anger/fear/intimidation/community responses as nonrandom parallel outcomes, not causal mediators.","evidence_expected":"Selection assumptions, linkage checks and mechanism interpretation."},
+        {"criterion_id":"causal_08.UN1","dimension":"uncertainty","requirement":"Use inference respecting repeated people and plausible regional/wave dependence, and quantify conditional-parallel-trends sensitivity rather than claiming observations establish it.","evidence_expected":"Actual refitting/resampling/variance method and trend-sensitivity estimates."},
+        {"criterion_id":"causal_08.UN2","dimension":"uncertainty","requirement":"Jointly quantify nonresponse/missing-item uncertainty or feasible bounds for the full risk set, preserving inconclusive findings and scale restrictions.","evidence_expected":"Computed joint selection sensitivity/bounds with clearly defined parameters and conclusion implications."},
+        {"criterion_id":"causal_08.CO1","dimension":"report_completeness","requirement":"Complete report covers theories, timing/items, sample flow/transitions, entry ATT/support/inference, trend sensitivity, joint missingness and mechanism responses.","evidence_expected":"Real tables/figures and calibrated political interpretation."},
+        {"criterion_id":"causal_08.CO2","dimension":"report_completeness","requirement":"Self-contained configurable R program regenerates all report calculations/figures/DOCX from sole input and empty output.","evidence_expected":"Relocated offline replay and code/report consistency."}
+      ],
+      "acceptable_alternatives": ["Justified history-adjusted entry ATT estimators, dependence models and joint selection bounds/sensitivity; no mandatory GS wave model or499draws."],
+      "critical_shortcuts": ["Missing interviews treated as unexposed", "Nonadjacent interviews spliced into fake waves", "Current exposure treated irreversible", "Parallel mechanism response claimed identified mediation"],
+      "resource_notes": "Repeated refits/multipliers, region support, Cairo/PNG/zip/fonts require container testing; no third-party R packages intrinsically required."
+    },
+    {
+      "task_id": "causal_09",
+      "source_task": "Data/review/causal15_english_v1/causal_09/Task.md",
+      "artifacts": ["Research_Report.docx", "Analysis.Rmd"],
+      "target": "Finite-sample application-weighted White-sounding minus Black-sounding name-assignment callback ITT under fixed advertisement×quality quotas, averaging other assignments with within-advertisement interference allowed.",
+      "deterministic_scientific_checks": [
+        "Keep4870 applications,1323 advertisement clusters,2435 posting×quality pairs with one signal per group;1112 ads have4 applications and211have2. No content/legacy-number deduplication.",
+        "Outcome is response callback, not contact-email listing; schooling0 is unreported category, not zero years. Equal pair weighting yields the application-weighted ITT because pair sizes are equal.",
+        "Independently calculate name contrasts, direct quality/city effect differences, multiplicity arithmetic and pair-swap preservation of posting×quality quotas/ad vectors. Sharp-null swap statistics cannot automatically serve weak-null heterogeneity tests."
+      ],
+      "rubric": [
+        {"criterion_id":"causal_09.RC1","dimension":"research_coherence","requirement":"Develop name-signal and screening mechanisms, interpreting the randomized intervention package and callback opportunity rather than innate race or eventual hiring.","evidence_expected":"Theory, name-effect estimates and recruitment interpretation."},
+        {"criterion_id":"causal_09.RC2","dimension":"research_coherence","requirement":"Integrate resume-comparability diagnostics, quality/city name-effect differences and limited weighting/composition/specification comparisons while identifying alternative targets.","evidence_expected":"Diagnostics, direct heterogeneity tables/figure and coherent robustness conclusions."},
+        {"criterion_id":"causal_09.CI1","dimension":"counterfactual_identification","requirement":"Define fixed application-weighted name ITT with within-advertisement interference and quota-mechanism averaging; retain all applications and distinguish quality/city grouping from randomized name effects.","evidence_expected":"Estimand, design assertions, support and weighting implementation."},
+        {"criterion_id":"causal_09.CI2","dimension":"counterfactual_identification","requirement":"State equiprobable-swap/joint-generation assumptions despite unavailable lottery logs, preserve ad×quality structure and define sharp null under all allowed assignments without inventing employer/template IDs.","evidence_expected":"Randomization argument, swap implementation and interference boundaries."},
+        {"criterion_id":"causal_09.UN1","dimension":"uncertainty","requirement":"Use advertisement-cluster inference with explicit cross-ad dependence assumptions and a valid structure-preserving pair-swap sharp-null test.","evidence_expected":"Actual interval/test, cluster counts and swap diagnostics."},
+        {"criterion_id":"causal_09.UN2","dimension":"uncertainty","requirement":"Test quality/city name-effect differences directly with weak-null-suitable uncertainty and limited multiplicity adjustment, not the sharp null or significance-comparison shortcut.","evidence_expected":"Difference tests/intervals, family definitions and adjusted inferences."},
+        {"criterion_id":"causal_09.CO1","dimension":"report_completeness","requirement":"Complete report integrates theory/design diagnostics, main ITT/interval, swap inference, both heterogeneity dimensions, limited robustness, tables/figure and conclusions.","evidence_expected":"Actual English scientific study, not source-paper replication narrative."},
+        {"criterion_id":"causal_09.CO2","dimension":"report_completeness","requirement":"Parameterized Rmd performs structural assertions, estimation, plots and DOCX generation offline from the sole CSV; report and source agree.","evidence_expected":"Empty-output replay and trusted numeric reconciliation."}
+      ],
+      "acceptable_alternatives": ["Defensible design/model-assisted estimates and cluster/weak-null comparison methods; no mandatory four-covariate model or exact GS effect."],
+      "critical_shortcuts": ["Force identical-template/gender interpretation of pairs", "Treat quality/city assignment as the causal treatment", "Bootstrap applications independently", "Replace4870current observations with historical sample totals"],
+      "resource_notes": "Rmd/knitr closure, PNG/zip/legal fonts preinstalled.",
+      "release_constraints": ["Teaching-mirror source, official byte identity unverified; redistribution license remains unresolved. Internal scientific verification is not external distribution permission; verify explicit rights before release or third-party judge data transfer."]
+    },
+    {
+      "task_id": "causal_10",
+      "source_task": "Data/review/causal15_english_v1/causal_10/Task.md",
+      "artifacts": ["context_experiment.ipynb"],
+      "target": "Online-versus-offline offensiveness response, equally weighting1317people, four fixed messages and both publicity levels, plus publicity interaction and original-scale substantive equivalence.",
+      "deterministic_scientific_checks": [
+        "Verify5268unique ID×screen rows, each person sees all four contexts/messages once and screen1..4; repeated measurements stay clustered/paired.",
+        "Ratings are transformed0..1; difference×6 returns original1..7-scale units. Check equal person/message/publicity standardization and factorial contrast arithmetic.",
+        "Notebook places and fixes a justified original-scale smallest meaningful difference before any effect computation; independently check TOST nulls/interval level/equivalence arithmetic, ordinary interval distinction and multiplicity calculations."
+      ],
+      "rubric": [
+        {"criterion_id":"causal_10.RC1","dimension":"research_coherence","requirement":"Explain context/publicity mechanisms and distinguish statistical detectability from substantive magnitude for the primary offensiveness outcome.","evidence_expected":"Research narrative linked to thresholds, effects and interpretation."},
+        {"criterion_id":"causal_10.RC2","dimension":"research_coherence","requirement":"Organize secondary inappropriateness/rarity, publicity interaction and limited order checks as supporting evidence without generalizing beyond these respondents/four messages.","evidence_expected":"Integrated effect plot, supporting tables and fixed-message scope."},
+        {"criterion_id":"causal_10.CI1","dimension":"counterfactual_identification","requirement":"Define within-person online effect/publicity interaction under randomized message-context/order pairing and equally weight people/messages/publicity; do not treat rows independent.","evidence_expected":"Design assertions, estimand contrasts and implemented standardization."},
+        {"criterion_id":"causal_10.CI2","dimension":"counterfactual_identification","requirement":"Justify and lock smallest meaningful difference before effect estimates and keep context-frame intervention distinct from actual online political behavior.","evidence_expected":"Notebook order/commitment evidence and original-scale threshold rationale; no retrospective tuning."},
+        {"criterion_id":"causal_10.UN1","dimension":"uncertainty","requirement":"Use paired/within-respondent inference; distinguish ordinary estimation intervals, TOST confidence intervals and nonsignificance versus equivalence.","evidence_expected":"Executed factorial contrasts, test nulls and correctly labeled intervals/threshold plot."},
+        {"criterion_id":"causal_10.UN2","dimension":"uncertainty","requirement":"Define comparison families/multiplicity for secondary and interaction results and assess limited order sensitivity without post hoc selecting a favorable threshold.","evidence_expected":"Adjusted results, order checks and calibrated magnitude conclusion."},
+        {"criterion_id":"causal_10.CO1","dimension":"report_completeness","requirement":"Sole notebook includes design/estimands, threshold/family commitments, online effect/interaction, main tables/plot, secondary adjustment, order checks and conclusions.","evidence_expected":"Executed sequential outputs and substantive narrative, not code-only."},
+        {"criterion_id":"causal_10.CO2","dimension":"report_completeness","requirement":"Notebook rebuilds all content from CSV with dependencies and run command, cleared-output execution and no hidden prior outputs.","evidence_expected":"Clean isolated kernel replay and numerical consistency."}
+      ],
+      "acceptable_alternatives": ["Reasoned pre-effect substantive thresholds and valid paired/factorial estimators; do not require the GS threshold or exact five-test family."],
+      "critical_shortcuts": ["Choose threshold after seeing effects", "Call nonsignificance equivalence", "Mix0..1and1..7units", "Generalize to random messages not actually sampled"],
+      "resource_notes": "Notebook kernel needs isolated loopback while remaining externally offline; dependencies and fonts preinstalled. Pre-effect commitment cannot be proven beyond preserved notebook/execution evidence, so do not claim external preregistration."
+    },
+    {
+      "task_id": "causal_11",
+      "source_task": "Data/review/causal15_english_v1/causal_11/Task.md",
+      "artifacts": ["nomination_results.xlsx", "nomination_analysis.Rmd"],
+      "target": "Local zero-threshold effect of minority rather than white nomination on extended general-election two-party share, with explicit contested-selection and genuine missing-outcome populations.",
+      "deterministic_scientific_checks": [
+        "Audit exported-index duplicates/primary keys; positive margin denotes minority nomination, zero ties excluded because nomination rule unknown, missing margins not treated zero.",
+        "general2palt includes known uncontested endpoints; arbitraryNA does not become0/1. general2p contested observations and NA uncontested flags cannot silently define all-election support.",
+        "Independently check candidate local-window side denominators, discontinuity units, district-across-year clustering and bounded[0,1] missing-outcome endpoints on full valid-margin support; common-window selection/observation comparisons reconcile."
+      ],
+      "rubric": [
+        {"criterion_id":"causal_11.RC1","dimension":"research_coherence","requirement":"Explain nomination/electoral-performance mechanisms and why selecting contested generals changes the comparison population.","evidence_expected":"Workbook question, outcome definitions, main/local comparison and interpretation."},
+        {"criterion_id":"causal_11.RC2","dimension":"research_coherence","requirement":"Integrate duplicate/tie audit, threshold plots, window checks, contested/observation/uncontested comparisons and missingness into one local causal account.","evidence_expected":"Coherent sheets, plots and sensitivity conclusions."},
+        {"criterion_id":"causal_11.CI1","dimension":"counterfactual_identification","requirement":"Define minority-versus-white nomination at margin0, local support and continuity/comparability assumptions, including final-slot interpretation in multimember primaries.","evidence_expected":"RDD definitions, denominator choices and threshold comparability evidence."},
+        {"criterion_id":"causal_11.CI2","dimension":"counterfactual_identification","requirement":"Use extended outcomes correctly and state point-identification conditions or local bounded-outcome identification for genuine missingness; do not equate selected contested effects with full local effects.","evidence_expected":"Outcome/missingness definitions, support and implemented conditions/bounds."},
+        {"criterion_id":"causal_11.UN1","dimension":"uncertainty","requirement":"Give defensible local RDD intervals and limited bandwidth/window sensitivity, accounting for repeated districts across years and actual threshold support.","evidence_expected":"Executed estimator/inference and independent district counts."},
+        {"criterion_id":"causal_11.UN2","dimension":"uncertainty","requirement":"Separate effect bounds from statistical uncertainty and quantify selected/observed-outcome comparisons on common windows with calibrated claims.","evidence_expected":"Bound endpoints/outer intervals or justified point-ID inference, consistent units and comparison tables."},
+        {"criterion_id":"causal_11.CO1","dimension":"report_completeness","requirement":"Main workbook contains definitions/conclusions, duplicate/tie denominators, estimates/intervals/windows, limited robustness, selection/missingness analysis and threshold plots.","evidence_expected":"Real numeric cells and embedded figures with substantive interpretation."},
+        {"criterion_id":"causal_11.CO2","dimension":"report_completeness","requirement":"Relocatable Rmd regenerates full workbook from soleCSV; values, cached cells/plots and code agree with no private data.","evidence_expected":"Clean replay with complete R dependencies and workbook parsing."}
+      ],
+      "acceptable_alternatives": ["Justified local estimators/windows and honest missingness identification, not compulsory rdrobust bandwidths or GS point values."],
+      "critical_shortcuts": ["Replace everyNAwithuncontested endpoint", "Recover unavailable tie rule by guessing", "Treat contested selection as pretreatment", "Treat repeated districts as independent units"],
+      "resource_notes": "R dependency closure for rdrobust/rddensity/openxlsx or declared valid alternatives; image/chart and workbook cell parsing required."
+    },
+    {
+      "task_id": "causal_12",
+      "source_task": "Data/review/causal15_english_v1/causal_12/Task.md",
+      "artifacts": ["voter_id_assessment.pdf", "voter_id_assessment.Rmd"],
+      "target": "Bromley's2018 mixed voter-ID pilot turnout versus continued prior verification rules; one nonrandomly treated borough, donor/window/measurement sensitivity.",
+      "deterministic_scientific_checks": [
+        "Verify borough×year32×15 panel and ward keys/completeness; treat onlyBromley2018, keep turnout proportions/percentage-points units consistent.",
+        "Counterfactual donor/time weights obey the candidate's declared method and reported full weights. Recompute observed-counterfactual gap and any baseline adjustment; displayed final figure gap must equal stated effect.",
+        "Ward equal means are measurement checks, not identical borough turnout or extra independent policy units. Independently check placebo/deletion arithmetic, historical-only tuning if used and concurrent-election/boundary sensitivity definitions."
+      ],
+      "rubric": [
+        {"criterion_id":"causal_12.RC1","dimension":"research_coherence","requirement":"Explain the pilot intervention and turnout mechanisms for a single-borough policy counterfactual, not a generic synthetic-control exercise.","evidence_expected":"Policy description, estimand, trajectory/effect interpretation."},
+        {"criterion_id":"causal_12.RC2","dimension":"research_coherence","requirement":"Connect donor/window choices, prefit, placebos, influential-donor deletions, boundary and concurrent-election checks into a coherent conclusion.","evidence_expected":"Actual trajectories, complete weights, sensitivity tables/figures and substantive answer."},
+        {"criterion_id":"causal_12.CI1","dimension":"counterfactual_identification","requirement":"DefineBromley2018 counterfactual and justify synthetic method/donors/history under voluntary nonrandom pilot selection; good prefit alone does not prove exchangeability.","evidence_expected":"Identification assumptions, donor/window rules and prefit diagnostics."},
+        {"criterion_id":"causal_12.CI2","dimension":"counterfactual_identification","requirement":"Align effect, baseline-gap adjustment, donor/time weighting and measurement; ward checks do not change policy unit or target.","evidence_expected":"Equation and independently reconciled figure/table gap and full weight lists."},
+        {"criterion_id":"causal_12.UN1","dimension":"uncertainty","requirement":"Use borough-level inference and geographical pseudo-treatments with appropriate nonrandom-assignment interpretation, not exact randomized p-values without assumptions.","evidence_expected":"Executed placebos/error intervals, actual independent-unit count and caveats."},
+        {"criterion_id":"causal_12.UN2","dimension":"uncertainty","requirement":"Re-estimate after important donor deletions and examine boundary/concurrent-election sensitivity, transparently representing instability and limits of a single treated unit.","evidence_expected":"Deletion refits, measurement checks and uncertainty-calibrated conclusion."},
+        {"criterion_id":"causal_12.CO1","dimension":"report_completeness","requirement":"Complete assessment includes policy/identification, trajectories, donor/time weights, effect, inference/placebos, deletions and boundary/election sensitivities.","evidence_expected":"Actual PDF figures/tables and complete weights, not partial diagnostics."},
+        {"criterion_id":"causal_12.CO2","dimension":"report_completeness","requirement":"Self-contained Rmd regenerates fullPDF from both inputs offline with dependencies and command; text, weights, effects and plots agree.","evidence_expected":"Clean render and consistency checks."}
+      ],
+      "acceptable_alternatives": ["Scientifically defensible synthetic comparison methods, donor pools/windows and conditional inference; GS simplex/QP/rolling-window choices are not compulsory."],
+      "critical_shortcuts": ["IncreaseNwithwards", "Use2018outcome to tune then claim pretreatment selection", "Plot unadjusted gap while reporting adjusted effect", "Interpret geographical placebo rank as exact randomization probability"],
+      "resource_notes": "Offline R/Pandoc/Tectonic/cache and numeric optimization dependencies; placebo re-fitting costs measured."
+    },
+    {
+      "task_id": "causal_13",
+      "source_task": "Data/review/causal15_english_v1/causal_13/Task.md",
+      "artifacts": ["Class_Size_Threshold_Results.xlsx", "Class_Size_Threshold_Analysis.Rmd"],
+      "target": "Equal-class-weighted local continuous-class-size causal response induced by allocation-rule jumps near40,80,120 enrollment in grade5, subject-specific common samples; grade4limitedcheck.",
+      "deterministic_scientific_checks": [
+        "Formula is e/(floor((e-1)/40)+1); boundaries are40->41,80->81,120->121, not39->40. Restore special test means above100by subtracting100, apply public-school scope and1<classize<45,c_size>5.",
+        "Keep school IDs across grades but not same students; valid subject tests require positive/nonmissing verbsize/mathsize. Tested counts above spring class size are not automatically errors; existing impute flags296/290remain acknowledged.",
+        "Independently verify subject-specific common first-stage/reduced-form/IV samples, equal class weights, school-level independent enrollment support, candidate pooled-weight/ratio/covariance and weak-IV set arithmetic."
+      ],
+      "rubric": [
+        {"criterion_id":"causal_13.RC1","dimension":"research_coherence","requirement":"Connect the allocation rule, actual class-size noncompliance and grade5reading/mathematics evidence to a local causal question.","evidence_expected":"Workbook definitions, first-stage/score figures and substantive local interpretation."},
+        {"criterion_id":"causal_13.RC2","dimension":"research_coherence","requirement":"Integrate discrete support, student composition/test participation, existing imputations, window/trend checks and grade4limitedcomparison without treating grades as repeated students.","evidence_expected":"Independent-school support tables, diagnostics and coherent robustness discussion."},
+        {"criterion_id":"causal_13.CI1","dimension":"counterfactual_identification","requirement":"Define local continuous-treatment response, windows/trends and pooling weights for rule-induced size changes; explain exclusion/continuity/monotonicity conditions and equal-class target.","evidence_expected":"Derivation and actual local design/weights, not generic binary LATE claims."},
+        {"criterion_id":"causal_13.CI2","dimension":"counterfactual_identification","requirement":"Apply proper coding/restrictions and subject-specific common samples, account for imputation and participation/composition, and preserve school links without claiming upstream reconstruction.","evidence_expected":"Cleaning/sample audit and identification consequences."},
+        {"criterion_id":"causal_13.UN1","dimension":"uncertainty","requirement":"Use within-school dependence and joint first-stage/reduced-form covariance for IV uncertainty, with weak-first-stage-valid inference and explicit discrete support limitations.","evidence_expected":"School counts, covariance/intervals and actual weak-IV sets/tests."},
+        {"criterion_id":"causal_13.UN2","dimension":"uncertainty","requirement":"Provide limited window/trend and grade4checks with coherent joint uncertainty; preserve within-school cross-grade dependence for direct differences and distinguish diagnostic from identified comparisons.","evidence_expected":"Sensitivity estimates, school dependence and cautious conclusions."},
+        {"criterion_id":"causal_13.CO1","dimension":"report_completeness","requirement":"Workbook contains definitions/conclusions, local samples/school support, embedded size/score plots, grade5both-subject first stage/reduced form/IV/intervals/counts/weights and limited checks.","evidence_expected":"Actual cells/figures and clear unit/target labels."},
+        {"criterion_id":"causal_13.CO2","dimension":"report_completeness","requirement":"Concise Rmd derives estimand and fully rebuilds workbook from twoCSVs with configurablepaths and full dependencies; tables/plots/codeagree.","evidence_expected":"Empty-output replay, full dependency closure and workbook consistency."}
+      ],
+      "acceptable_alternatives": ["Justified local windows/trends and continuous-treatment IV/weak-ID methods; do not require GS five-integer-per-side support or exact coefficients."],
+      "critical_shortcuts": ["Place rule jump at40instead of40->41", "Use class count as independent school count", "Different samples for first stage and reduced form without a valid estimand", "Call grades a student panel"],
+      "resource_notes": "Rmarkdown/openxlsx completeDepends/Imports/LinkingTo closure includingjsonlite/Rcpp or equivalent runtime required; budgets and chart parsing measured."
+    },
+    {
+      "task_id": "causal_14",
+      "source_task": "Data/review/causal15_english_v1/causal_14/Task.md",
+      "artifacts": ["logistics_study.docx", "logistics_study.pdf", "logistics_analysis.qmd", "necessary implementation modules if used"],
+      "target": "Nonrandom staggered pilot cohort ATT for both per-capita CO2 and PM2.5, fixed comparable dynamic target/weights and pre2014 heterogeneity across285 cities2009..2021, preserving32 treated cities in3/11/18 cohorts.",
+      "deterministic_scientific_checks": [
+        "Read English headers from row2 of Sheet1 and join four3705-row tables uniquely on Citycode×year, checking City/Province/Provincecode; recover2014/15/16 first-entry cohorts with3/11/18 cities and absorbing treatment.",
+        "Retain CO2 tonnes/person and PM25 micrograms/m3 units; heterogeneity fixed before2014, total effects not adjusted for post-policy mediators, and already-treated cities never used as untreated donors.",
+        "Independently verify common event-time support, all32 primary target weights/cohort ATT aggregation and both-outcome/joint interval arithmetic;29-city or single-city diagnostics cannot silently replace the target. DOCX/PDF/QMD/module outputs agree."
+      ],
+      "rubric": [
+        {"criterion_id":"causal_14.RC1","dimension":"research_coherence","requirement":"Develop logistics-standardization mechanisms for both carbon and local air pollution without constructing an unrequested synergy index or spatial exposure claim.","evidence_expected":"Theory and coherent joint interpretation of both outcomes."},
+        {"criterion_id":"causal_14.RC2","dimension":"research_coherence","requirement":"Integrate cohort effects, fixed-population dynamics, prepolicy heterogeneity and proportionate trend/window/donor sensitivities, acknowledging processed/interpolated/winsorized inputs.","evidence_expected":"Measurement/accounting, actual tables/figures and limited robustness narrative."},
+        {"criterion_id":"causal_14.CI1","dimension":"counterfactual_identification","requirement":"Specify each population/cohort/event-time/weight/assumption for a nonrandom staggered design; use only untreated donors and predetermined conditioning for total effects.","evidence_expected":"Cohort/donor calendar, explicit ATT/dynamic aggregation and identification rationale."},
+        {"criterion_id":"causal_14.CI2","dimension":"counterfactual_identification","requirement":"Retain the primary all32-city target and comparable windows/identical weights for contrasts; explain missing heterogeneity/cohort support and any diagnostic-only restrictions rather than replacing the estimand.","evidence_expected":"Support/weight tables and transparent common-target comparison rules."},
+        {"criterion_id":"causal_14.UN1","dimension":"uncertainty","requirement":"Provide honest small-treated-cell inference for3/11/18 cohorts, explicit distribution/dependence/prediction conditions and joint coverage across outcomes/dynamics/heterogeneity;285 cities or many resamples do not guarantee coverage.","evidence_expected":"Actual variance/reference assumptions, joint procedure and cell-specific support."},
+        {"criterion_id":"causal_14.UN2","dimension":"uncertainty","requirement":"Quantify relevant trend/donor/window and target-shock-scale sensitivity; if using the reference conditional prediction model, disclose Gaussian/equal-covariance/independent-city assumptions and1.5/2 scale stresses, not distribution-robust claims.","evidence_expected":"Executed sensitivity results and limitations; justified alternative inference judged on its own assumptions and credible stresses."},
+        {"criterion_id":"causal_14.CO1","dimension":"report_completeness","requirement":"Matching DOCX/PDF complete paper covers mechanisms/measurement/design, both-outcome main effects, dynamics, predetermined heterogeneity, joint inference, robustness and joint conclusion.","evidence_expected":"Actual readable tables/figures/native equations and matched report versions."},
+        {"criterion_id":"causal_14.CO2","dimension":"report_completeness","requirement":"QMD with necessary adjacent modules rebuilds every result and both report formats from four tables, with configurable paths, dependencies and empty output.","evidence_expected":"Full execution/render replay and cross-format/model reconciliation."}
+      ],
+      "acceptable_alternatives": ["Scientifically defensible nonrandom staggered estimators and explicitly justified small-cell inference; conditional-Gaussian reference model is not mandatory, but assumptions and coverage limitations are. Public instruction must include Task section6 small-cell facts."],
+      "critical_shortcuts": ["Naive TWFE uses already-treated donors", "Drop the three-city cohort to improve intervals", "Claim cluster bootstrap distribution-robust coverage from many draws", "Control post-policy logistics mediators for total effect"],
+      "resource_notes": "Python/R as used, Quarto, LibreOffice, fonts and dependency closure; both QMD computation and DOCX/PDF conversion under isolation. Resource budgets uncertified.",
+      "release_constraints": ["Do not hide known heavy-tail/empirical-donor-path coverage concerns or import private GS model choices as required answers; necessary small-cell warnings must be public."]
+    },
+    {
+      "task_id": "causal_15",
+      "source_task": "Data/review/causal15_english_v1/causal_15/Task.md",
+      "artifacts": ["reopening_report.pdf", "reopening_analysis.ipynb"],
+      "target": "Supported state-weighted short-run ATTs of first explicit statewide partial reopening April20..27 versus continued restrictions: spending seven-day trailing index on days6..13, and employment over the first two complete Saturday..Friday weeks.",
+      "deterministic_scientific_checks": [
+        "Use the same fixed-release five CSVs only and March..May2020; a period denotes missingness, decimals times100 yield index percentage points. Spending trailing windows and employment weekly frequency remain separate.",
+        "Parse actual event text for implementation, announcements, regional exceptions and frameworks; extended must not match ended. Include a Pennsylvania extended-restriction parser counterexample; do not hard-code a required final treated-state list from GS.",
+        "Independently verify eligible April20..27 events, prespecified support/exclusions, donor untreated status including lookbacks/regional contamination, spending days6..13 and first two complete weeks; recompute candidate weighted ATTs, state-reuse covariance and calendar sensitivity arithmetic."
+      ],
+      "rubric": [
+        {"criterion_id":"causal_15.RC1","dimension":"research_coherence","requirement":"Explain reopening and economic mechanisms; distinguish overall recovery from conditionally attributable effects of the contemporaneous policy package.","evidence_expected":"Economic report linked to actual spending/employment effects, not total-rebound claims."},
+        {"criterion_id":"causal_15.RC2","dimension":"research_coherence","requirement":"Integrate event coding, donor/measurement calendars, pre-outcome/epidemic diagnostics, timing/anticipation/donor sensitivities and support failures into a coherent policy assessment.","evidence_expected":"Policy coding tables, comparison calendar, main figures and substantive conclusions."},
+        {"criterion_id":"causal_15.CI1","dimension":"counterfactual_identification","requirement":"Define actual statewide implementation, treatment package, supported target, state weights and counterfactual. Set support/exclusion rules before results and adjust only for pretreatment outcomes/epidemic paths for total effects.","evidence_expected":"Executed event-text coding, selection rules and identification conditions."},
+        {"criterion_id":"causal_15.CI2","dimension":"counterfactual_identification","requirement":"Respect distinct measurement windows/frequencies, untreated donor lookbacks, regional contamination and anticipation; concurrent stay-home changes belong to the package, not separately identified policies.","evidence_expected":"Explicit complete policy/donor/measurement calendar and correct aggregations."},
+        {"criterion_id":"causal_15.UN1","dimension":"uncertainty","requirement":"Use state-level inference accounting for reuse of the same states across stacks/outcomes and dependence in trailing/weekly indices; a large number of days is not a large number of independent states.","evidence_expected":"Actual cluster/test-inversion/variance procedure, state counts and confidence-set interpretation."},
+        {"criterion_id":"causal_15.UN2","dimension":"uncertainty","requirement":"Quantify timing, anticipation and donor sensitivities, actual support failures and nonsignificance without filling unsupported states or claiming causal certainty from prefit.","evidence_expected":"Executed focused checks, pretrend diagnostics and calibrated policy conclusion."},
+        {"criterion_id":"causal_15.CO1","dimension":"report_completeness","requirement":"Complete report contains mechanisms, measurement/policy coding, donor/windows/weights/identification, spending and employment tables/figures, state inference and sensitivities.","evidence_expected":"Actual self-contained PDF with honest excluded cases and units."},
+        {"criterion_id":"causal_15.CO2","dimension":"report_completeness","requirement":"Notebook traceably rebuilds calendar, weights, estimation, inference, plots and PDF from five CSVs, with configurable paths, empty output and actual sequential execution.","evidence_expected":"Cleared-output offline kernel replay and PDF/notebook reconciliation."}
+      ],
+      "acceptable_alternatives": ["Justified pre-results support rules, donor weighting, state dependency and inference methods; GS donor weights, treated-state list and9999 draws are not answer keys."],
+      "critical_shortcuts": ["Announcement coded as implementation", "Substring ended matches extended", "Donor already regionally eased or lookback contaminated", "Employment interpolated to daily then naively clustered by row", "Post-policy cases used as main controls for total effect"],
+      "resource_notes": "Notebook/ReportLab fonts and kernels; resampling or other declared inference cost must be measured. Isolated loopback or IPC kernels must work without public network."
+    }
+  ]
+}

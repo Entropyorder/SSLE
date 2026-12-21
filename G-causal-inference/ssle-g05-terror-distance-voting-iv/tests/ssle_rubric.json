@@ -1,0 +1,215 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-g05-terror-distance-voting-iv",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "D1.artifact_parse",
+  "D2.nonempty_content",
+  "D3.isolated_rerun",
+  "D4.code_report_consistency",
+  "D5.scientific_invariants",
+  "binary.judge_response",
+  "05-01",
+  "05-02",
+  "05-03",
+  "05-04",
+  "05-05",
+  "05-06",
+  "05-07",
+  "05-08",
+  "05-09",
+  "05-10",
+  "05-11",
+  "05-12",
+  "05-13",
+  "05-14",
+  "05-15",
+  "05-16"
+ ],
+ "unscored_native_ids": {
+  "D1.artifact_parse": "structural precondition (artifacts present/parse); on failure no later gate or criterion is emitted, so cumulative credit is 0 and D3 is absent (HF fires)",
+  "D2.nonempty_content": "structural precondition (non-empty research content); on failure no later gate or criterion is emitted, so the score is already 0",
+  "D4.code_report_consistency": "operational: asserts the reconciliation step completed (advisory); measured mismatches are judged inside the criterion rows",
+  "D5.scientific_invariants": "operational: asserts the trusted task-check step completed (advisory, passes even when individual task checks fail); outcomes feed the judge evidence, not this id",
+  "binary.judge_response": "operational: judge call returned a valid response"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Submitted source rebuilds all required artifacts in the isolated sandbox from an empty output directory",
+   "native_ids": [
+    "D3.isolated_rerun"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "If the documented command cannot regenerate the report from the frozen inputs, no number in it is verifiable; the native gate already stops grading here."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Core and sensitivity fits use the same 337 attack01=0 districts in 42 clusters",
+   "native_ids": [
+    "05-01"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Author-flag filters, deleting valid zero distances, or changing districts across scenarios changes the analysis population. (judge-scored binary row 05-01, 4 native pts)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The calculation uses correctly dated recent (dist_cent, Jan",
+   "native_ids": [
+    "05-02"
+   ],
+   "rationale": "Scientific content; native rubric row 05-02 (4 pts), weight proportional to native points. Evidence: Variable map and support diagnostics."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The reported counterfactual effect holds backgrounds and the attack environment fixed for unattacked districts and is a conditional linear …",
+   "native_ids": [
+    "05-03"
+   ],
+   "rationale": "Scientific content; native rubric row 05-03 (4 pts), weight proportional to native points. Evidence: Estimand definition, exposure scaling and headline interpretation."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The implemented adjustment structure has a timing and causal rationale: distinguish pre-recent-window backgrounds (including the roles of …",
+   "native_ids": [
+    "05-04"
+   ],
+   "rationale": "Scientific content; native rubric row 05-04 (8 pts), weight proportional to native points. Evidence: Structural equations, adjustment rationale and actual design matrix."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Relevance, conditional instrument–structural error orthogonality and exclusion are distinguished",
+   "native_ids": [
+    "05-05"
+   ],
+   "rationale": "Scientific content; native rubric row 05-05 (4 pts), weight proportional to native points. Evidence: Structural model and limits of interpretation."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The first stage and reduced form are actually estimated using the same conditional comparison and units",
+   "native_ids": [
+    "05-06"
+   ],
+   "rationale": "Scientific content; native rubric row 05-06 (8 pts), weight proportional to native points. Evidence: Main estimates, nuisance adjustment and first-stage diagnostics."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "At exclusion, the IV estimate agrees with the ratio of the matching conditional reduced form and first stage (or equivalent just-identified …",
+   "native_ids": [
+    "05-07"
+   ],
+   "rationale": "Scientific content; native rubric row 05-07 (4 pts), weight proportional to native points. Evidence: Main estimates and code, including unit conversion and structural residuals if using a sandwich SE."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Core uncertainty handles dependence among districts sharing a nearest attacked district via actual attack-cluster scores, resampling, or …",
+   "native_ids": [
+    "05-08"
+   ],
+   "rationale": "Scientific content; native rubric row 05-08 (4 pts), weight proportional to native points. Evidence: Inference implementation and definition of cluster key."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The study actually tests candidate structural slopes by a cluster-aware weak-identification-valid procedure at exclusion, rather than …",
+   "native_ids": [
+    "05-09"
+   ],
+   "rationale": "Scientific content; native rubric row 05-09 (8 pts), weight proportional to native points. Evidence: Weak-ID result, null-score definition and regression or test implementation."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Finite-cluster calibration is addressed quantitatively for the causal effect, with the actual cluster count reflected in the testing or …",
+   "native_ids": [
+    "05-10"
+   ],
+   "rationale": "Scientific content; native rubric row 05-10 (4 pts), weight proportional to native points. Evidence: Finite-cluster test output, test calibration in code and its reported scope."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "For finite, substantively interpretable ranges of γ in voting pp per historical 10 km, derive the population relation ρ = βπ + γ under the …",
+   "native_ids": [
+    "05-11"
+   ],
+   "rationale": "Scientific content; native rubric row 05-11 (8 pts), weight proportional to native points. Evidence: Direct-path equations, path calibrations and finite scenario results."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 17,
+   "title": "The reported sensitivity confidence set is a valid sampling-uncertainty set for the allowed direct path, not just the plug-in set or …",
+   "native_ids": [
+    "05-12"
+   ],
+   "rationale": "Scientific content; native rubric row 05-12 (16 pts), weight proportional to native points. Evidence: Confidence-set derivation, solver logic and reported sets across scenarios."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "The study calculates and distinguishes a point/sign boundary and an inference boundary using the chosen sensitivity law, in original voting …",
+   "native_ids": [
+    "05-13"
+   ],
+   "rationale": "Scientific content; native rubric row 05-13 (8 pts), weight proportional to native points. Evidence: Boundary formulas, numeric values and interpretation of what changes at each."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Influence checks genuinely remove whole attack clusters, re-estimate the conditional IV and relevance calculations and report how leverage …",
+   "native_ids": [
+    "05-14"
+   ],
+   "rationale": "Scientific content; native rubric row 05-14 (8 pts), weight proportional to native points. Evidence: Cluster-influence results and refit loop, contrasted with the main sensitivity sample."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The note includes a legible effect-set and confidence-set visualization on the relevant β and γ scales, visually distinguishes the two and …",
+   "native_ids": [
+    "05-15"
+   ],
+   "rationale": "Scientific content; native rubric row 05-15 (4 pts), weight proportional to native points. Evidence: Direct-path figure, axis labels, accompanying results and summary."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "A documented, offline entry point accepts the trusted workspace and a separate writable destination and rebuilds the calculations and …",
+   "native_ids": [
+    "05-16"
+   ],
+   "rationale": "Deliverable/reproducibility documentation; native rubric row 05-16 (4 pts), weight proportional to native points. Evidence: Entry-point header, dependency file and data-to-note execution path or clean replay."
+  }
+ ],
+ "review_notes": [
+  "Measurement hard-fails are judge-scored binary rubric rows (LLM), so judge variance can veto the run. Deterministic count/coding checks (task_checks: independent_anchor, cohort/count integrity) are only written to feedback.task_checks and never appear in `checks`, so ssle_score cannot see them. Expose them as check ids so a deterministic check can back each measurement hard-fail.",
+  "D4/D5 are advisory: they only record that the step ran and pass even when task checks fail. They are left unscored.",
+  "All 5 replay runs fail D3 with 'no unambiguous documented rebuild command'. The task may be over-strict on the literal-argv contract."
+ ]
+}

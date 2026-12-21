@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = ["/app/influence.py", "/app/reproduce.sh", "/app/reproduction.py", "/app/results"]
+[task]
+name = "entro-ai/h03-business-historical-calibration"
+[metadata.taskgen]
+verifier_engine = "custom"
+evaluation_mode = "hybrid"
+[metadata.ssle]
+id = "ssle-h03-business-historical-calibration"
+domain = "H"
+domain_name = "Replication & audit"
+legacy_domain = "F"
+legacy_name = "science/business-historical-calibration-v16"
+legacy_dir = "business"
+scoring = "ssle-rubric-v1"
+
+[agent]
+timeout_sec = 7200
+[environment]
+build_timeout_sec = 1800
+cpus = 2
+memory_mb = 2048
+network_mode = "no-network"
+[verifier]
+timeout_sec = 1800
+environment_mode = "separate"
+[verifier.environment]
+build_timeout_sec = 1800
+cpus = 2
+memory_mb = 2048
+network_mode = "public"
+[verifier.env]
+JUDGE_BASE_URL = "${JUDGE_BASE_URL}"
+JUDGE_MODEL = "${JUDGE_MODEL}"
+JUDGE_API_KEY = "${JUDGE_API_KEY:-}"
+JUDGE_API_PROTOCOL = "${JUDGE_API_PROTOCOL:-responses}"
+JUDGE_TIMEOUT_SECONDS = "${JUDGE_TIMEOUT_SECONDS:-180}"
+JUDGE_MAX_ATTEMPTS = "${JUDGE_MAX_ATTEMPTS:-2}"

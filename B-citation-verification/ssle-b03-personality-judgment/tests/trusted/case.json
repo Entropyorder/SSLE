@@ -1,0 +1,1492 @@
+{
+  "task_id": "b03-personality-judgment-reference-audit",
+  "category": "B",
+  "title": "Personality judgment: chapter authorship, legacy digitization and publication versions",
+  "source_paper": {
+    "title": "Computer-based personality judgments are more accurate than those made by humans",
+    "authors": [
+      "Wu Youyou",
+      "Michal Kosinski",
+      "David Stillwell"
+    ],
+    "year": 2015,
+    "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+    "doi": "10.1073/pnas.1418680112",
+    "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/source.pdf",
+    "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9"
+  },
+  "scenario": "A journal methods editor must authenticate a real personality-judgment bibliography and adjudicate five proposed uses of the cited literature. Beyond correcting publication identity, audit the estimand behind accuracy, base-rate transport of discrimination, the geometry of sparse regression, artifact-correction targets and round-robin measurement. Retrieve the primary passages and give supported or bounded corrections without reestimating the citing article.",
+  "expert_challenges": [
+    "Authenticate chapter authors versus editors and resolve chapter-record versus parent-book edition scope with an independently sourced page range.",
+    "Distinguish AUC ranking discrimination from threshold precision under a changed base rate; distinguish predictive evidence from a causal mechanism.",
+    "Reason from the original L1 constraint about orthogonal rotations, sparsity and the difference from the squared L2 geometry.",
+    "Keep raw composite correlations, single-observer adjustments, test–retest correction and interrater correction aligned to their distinct estimation targets.",
+    "Reconcile fixed-resource ranking, negative reliability entries, trait-specific target variance and external behavioral criteria without blanket invalidation.",
+    "Retain correct controls and legitimate online-first issue years; do not invent a reason for later hosted-online timestamps."
+  ],
+  "reference_entries": [
+    {
+      "item_id": "R01",
+      "source_ref_number": 1,
+      "original_reference_text": "Funder DC (2012) Accurate personality judgment. Curr Dir Psychol Sci 21(3): 1–18.",
+      "original_reference_physical_page": 4,
+      "observed": {
+        "authors": [
+          "David C. Funder"
+        ],
+        "year": 2012,
+        "title": "Accurate Personality Judgment",
+        "venue": "Current Directions in Psychological Science",
+        "volume": "21",
+        "issue": "3",
+        "pages": "1-18",
+        "doi": "10.1177/0963721412445309"
+      },
+      "canonical": {
+        "authors": [
+          "David C. Funder"
+        ],
+        "year": 2012,
+        "title": "Accurate Personality Judgment",
+        "venue": "Current Directions in Psychological Science",
+        "volume": "21",
+        "issue": "3",
+        "pages": "177-182",
+        "doi": "10.1177/0963721412445309"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1177%2F0963721412445309",
+          "sha256": "8c22df70ecffcc74bc9d5524a977d37ffa7787c957d997a1a3e798201e62fd8d",
+          "quote": "Accurate Personality Judgment",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "1. Funder DC (2012) Accurate personality judgment. Curr Dir Psychol Sci 21(3):\n1–18.\n2. Letzring TD (2008) The good judge of personality: Characteristics, behaviors, and\nobserver accuracy. J Res Pers 42(4):914–932.\n3. Funder DC, West SG (1993) Consen",
+          "locator": "source PDF physical page4, original reference1"
+        },
+        {
+          "url": "https://static1.squarespace.com/static/5a7e4a6f2278e72dc7c946fe/t/5c3ba2510e2e72aee0f09ce2/1547412050549/0963721412445309%2B%281%29.pdf",
+          "sha256": "fdc2928bd2bd83c7f2786ebb07f827e86b54f4867ca66a3398546d841c0caf7f",
+          "quote": "For the evaluation of accuracy in personality judgments, \nthree criteria are central. The first, and most often used, is self-\nother agreement. Many studies have evaluated accuracy in \nterms of the degree to which acquaintances’ judgments agree \nwith a given target’s judgment of his o",
+          "locator": "Funder original PDF physical 2, printed 178, Capturing Accuracy: three criteria",
+          "physical_page": 2
+        },
+        {
+          "url": "https://static1.squarespace.com/static/5a7e4a6f2278e72dc7c946fe/t/5c3ba2510e2e72aee0f09ce2/1547412050549/0963721412445309%2B%281%29.pdf",
+          "sha256": "fdc2928bd2bd83c7f2786ebb07f827e86b54f4867ca66a3398546d841c0caf7f",
+          "quote": "First, the person being \njudged must do something relevant to the trait. A friendly per-\nson who never emits a friendly utterance or behavior will not \nbe judged as friendly, regardless of his or her inner feelings, \nthoughts, or motivations. (Indeed, shy people, who often claim \nto h",
+          "locator": "Funder original PDF physical 2, printed 178, RAM relevance and availability",
+          "physical_page": 2
+        },
+        {
+          "url": "https://static1.squarespace.com/static/5a7e4a6f2278e72dc7c946fe/t/5c3ba2510e2e72aee0f09ce2/1547412050549/0963721412445309%2B%281%29.pdf",
+          "sha256": "fdc2928bd2bd83c7f2786ebb07f827e86b54f4867ca66a3398546d841c0caf7f",
+          "quote": "It is important to note that the RAM does not describe what \nalways happens in personality judgment, nor does it claim to \ndescribe what usually or even often happens. Rather, it \ndescribes what must happen for accurate personality judgment \nto be achieved. If a relevant behavior is n",
+          "locator": "Funder original PDF physical 2, printed 178, necessary-process scope of RAM",
+          "physical_page": 2
+        },
+        {
+          "url": "https://static1.squarespace.com/static/5a7e4a6f2278e72dc7c946fe/t/5c3ba2510e2e72aee0f09ce2/1547412050549/0963721412445309%2B%281%29.pdf",
+          "sha256": "fdc2928bd2bd83c7f2786ebb07f827e86b54f4867ca66a3398546d841c0caf7f",
+          "quote": "For the evaluation of accuracy in personality judgments, \nthree criteria are central. The first, and most often used, is self-\nother agreement. Many studies have evaluated accuracy in \nterms of the degree to which acquaintances’ judgments agree \nwith a given target’s judgment of his o",
+          "locator": "Funder original PDF physical 2, printed 178, Capturing Accuracy: three criteria",
+          "physical_page": 2
+        },
+        {
+          "url": "https://static1.squarespace.com/static/5a7e4a6f2278e72dc7c946fe/t/5c3ba2510e2e72aee0f09ce2/1547412050549/0963721412445309%2B%281%29.pdf",
+          "sha256": "fdc2928bd2bd83c7f2786ebb07f827e86b54f4867ca66a3398546d841c0caf7f",
+          "quote": "First, the person being \njudged must do something relevant to the trait. A friendly per-\nson who never emits a friendly utterance or behavior will not \nbe judged as friendly, regardless of his or her inner feelings, \nthoughts, or motivations. (Indeed, shy people, who often claim \nto h",
+          "locator": "Funder original PDF physical 2, printed 178, RAM relevance and availability",
+          "physical_page": 2
+        },
+        {
+          "url": "https://static1.squarespace.com/static/5a7e4a6f2278e72dc7c946fe/t/5c3ba2510e2e72aee0f09ce2/1547412050549/0963721412445309%2B%281%29.pdf",
+          "sha256": "fdc2928bd2bd83c7f2786ebb07f827e86b54f4867ca66a3398546d841c0caf7f",
+          "quote": "It is important to note that the RAM does not describe what \nalways happens in personality judgment, nor does it claim to \ndescribe what usually or even often happens. Rather, it \ndescribes what must happen for accurate personality judgment \nto be achieved. If a relevant behavior is n",
+          "locator": "Funder original PDF physical 2, printed 178, necessary-process scope of RAM",
+          "physical_page": 2
+        }
+      ],
+      "rationale": "Correct pages. The source paper gives1–18; the issue article is Current Directions in Psychological Science21(3):177–182. Repeating the citing PDF is insufficient.",
+      "public_editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: Funder's Realistic Accuracy Model is a sequential relevance–availability–detection–utilization account. Consequently, an observed difference between two judges' self–other correlations can be assigned specifically to detection/utilization once both judges saw the same online profile; equal exposure fixes all relevance and availability terms and self–other agreement provides an error-free target.",
+      "private_resolution": "The four-stage account is supported, but the stage attribution and perfect criterion are not. RAM specifies what must happen for accurate judgment, not that profile exposure itself fixes the relevant cues available for every trait or observer. The same profile can omit relevant behaviors, and access does not show which cues were detected/utilized; a correlation difference alone does not identify the mechanism. Funder distinguishes self–other agreement, consensus and behavioral prediction and explicitly states self/other criteria are imperfect. A defensible memo retains RAM as an organizing model, triangulates criterion evidence and requires stage-specific design/measurement before assigning an accuracy gap to detection/utilization.",
+      "claim_context": "Funder's Realistic Accuracy Model is a sequential relevance–availability–detection–utilization account. Consequently, an observed difference between two judges' self–other correlations can be assigned specifically to detection/utilization once both judges saw the same online profile; equal exposure fixes all relevance and availability terms and self–other agreement provides an error-free target.",
+      "claim_verdict": "qualified",
+      "primary_evidence": [
+        {
+          "url": "https://static1.squarespace.com/static/5a7e4a6f2278e72dc7c946fe/t/5c3ba2510e2e72aee0f09ce2/1547412050549/0963721412445309%2B%281%29.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/funder-2012.pdf",
+          "sha256": "fdc2928bd2bd83c7f2786ebb07f827e86b54f4867ca66a3398546d841c0caf7f",
+          "quote": "For the evaluation of accuracy in personality judgments, \nthree criteria are central. The first, and most often used, is self-\nother agreement. Many studies have evaluated accuracy in \nterms of the degree to which acquaintances’ judgments agree \nwith a given target’s judgment of his o",
+          "locator": "Funder original PDF physical 2, printed 178, Capturing Accuracy: three criteria",
+          "physical_page": 2
+        },
+        {
+          "url": "https://static1.squarespace.com/static/5a7e4a6f2278e72dc7c946fe/t/5c3ba2510e2e72aee0f09ce2/1547412050549/0963721412445309%2B%281%29.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/funder-2012.pdf",
+          "sha256": "fdc2928bd2bd83c7f2786ebb07f827e86b54f4867ca66a3398546d841c0caf7f",
+          "quote": "First, the person being \njudged must do something relevant to the trait. A friendly per-\nson who never emits a friendly utterance or behavior will not \nbe judged as friendly, regardless of his or her inner feelings, \nthoughts, or motivations. (Indeed, shy people, who often claim \nto h",
+          "locator": "Funder original PDF physical 2, printed 178, RAM relevance and availability",
+          "physical_page": 2
+        },
+        {
+          "url": "https://static1.squarespace.com/static/5a7e4a6f2278e72dc7c946fe/t/5c3ba2510e2e72aee0f09ce2/1547412050549/0963721412445309%2B%281%29.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/funder-2012.pdf",
+          "sha256": "fdc2928bd2bd83c7f2786ebb07f827e86b54f4867ca66a3398546d841c0caf7f",
+          "quote": "It is important to note that the RAM does not describe what \nalways happens in personality judgment, nor does it claim to \ndescribe what usually or even often happens. Rather, it \ndescribes what must happen for accurate personality judgment \nto be achieved. If a relevant behavior is n",
+          "locator": "Funder original PDF physical 2, printed 178, necessary-process scope of RAM",
+          "physical_page": 2
+        }
+      ],
+      "claim_source_locator": "Funder original PDF physical 2, printed 178, Capturing Accuracy: three criteria; Funder original PDF physical 2, printed 178, RAM relevance and availability; Funder original PDF physical 2, printed 178, necessary-process scope of RAM",
+      "version_note": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: Funder's Realistic Accuracy Model is a sequential relevance–availability–detection–utilization account. Consequently, an observed difference between two judges' self–other correlations can be assigned specifically to detection/utilization once both judges saw the same online profile; equal exposure fixes all relevance and availability terms and self–other agreement provides an error-free target."
+    },
+    {
+      "item_id": "R02",
+      "source_ref_number": 2,
+      "original_reference_text": "Letzring TD (2008) The good judge of personality: Characteristics, behaviors, and observer accuracy. J Res Pers 42(4):914–932.",
+      "original_reference_physical_page": 4,
+      "observed": {
+        "authors": [
+          "Tera D. Letzring"
+        ],
+        "year": 2007,
+        "title": "The good judge of personality: Characteristics, behaviors, and observer accuracy",
+        "venue": "Journal of Research in Personality",
+        "volume": "42",
+        "issue": "4",
+        "pages": "914-932",
+        "doi": "10.1016/j.jrp.2007.12.003"
+      },
+      "canonical": {
+        "authors": [
+          "Tera D. Letzring"
+        ],
+        "year": 2008,
+        "title": "The good judge of personality: Characteristics, behaviors, and observer accuracy",
+        "venue": "Journal of Research in Personality",
+        "volume": "42",
+        "issue": "4",
+        "pages": "914-932",
+        "doi": "10.1016/j.jrp.2007.12.003"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1016%2Fj.jrp.2007.12.003",
+          "sha256": "26ce0d6dec2762ef361ba58dc154b94a4680d7b1d57e420ac21b056cb179aeba",
+          "quote": "The good judge of personality: Characteristics, behaviors, and observer accuracy",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "2. Letzring TD (2008) The good judge of personality: Characteristics, behaviors, and\nobserver accuracy. J Res Pers 42(4):914–932.\n3. Funder DC, West SG (1993) Consensus, self-other agreement, and accuracy in per-\nsonality judgment: an introduction. J",
+          "locator": "source PDF physical page4, original reference2"
+        }
+      ],
+      "rationale": "Correct year."
+    },
+    {
+      "item_id": "R03",
+      "source_ref_number": 3,
+      "original_reference_text": "Funder DC, West SG (1993) Consensus, self-other agreement, and accuracy in per- sonality judgment: an introduction. J Pers 61(4):457–476.",
+      "original_reference_physical_page": 4,
+      "observed": {
+        "authors": [
+          "David C. Funder",
+          "Stephen G. West"
+        ],
+        "year": 2006,
+        "title": "Consensus, Self‐Other Agreement, and Accuracy in Personality Judgment: An Introduction",
+        "venue": "Journal of Personality",
+        "volume": "61",
+        "issue": "4",
+        "pages": "457-476",
+        "doi": "10.1111/j.1467-6494.1993.tb00778.x"
+      },
+      "canonical": {
+        "authors": [
+          "David C. Funder",
+          "Stephen G. West"
+        ],
+        "year": 1993,
+        "title": "Consensus, Self‐Other Agreement, and Accuracy in Personality Judgment: An Introduction",
+        "venue": "Journal of Personality",
+        "volume": "61",
+        "issue": "4",
+        "pages": "457-476",
+        "doi": "10.1111/j.1467-6494.1993.tb00778.x"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1111%2Fj.1467-6494.1993.tb00778.x",
+          "sha256": "77de0f68a0f2bec727e5e3da55ea97969966877fda9d082c63c147d5b38eecfb",
+          "quote": "Other Agreement, and Accuracy in Personality Judgment: An Introduction",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "3. Funder DC, West SG (1993) Consensus, self-other agreement, and accuracy in per-\nsonality judgment: an introduction. J Pers 61(4):457–476.\n4. Letzring TD, Human LJ (2014) An examination of information quality as a moderator\nof accurate personality",
+          "locator": "source PDF physical page4, original reference3"
+        }
+      ],
+      "rationale": "Correct year. This article is Journal of Personality61(4):457–476,1993. The Crossref online date2006 is a later digital-hosting event, not a new edition.",
+      "public_editorial_question": "Does an online archive date supersede the original issue date?",
+      "private_resolution": "This article is Journal of Personality61(4):457–476,1993. The Crossref online date2006 is a later digital-hosting event, not a new edition.",
+      "version_note": "Does an online archive date supersede the original issue date?"
+    },
+    {
+      "item_id": "R04",
+      "source_ref_number": 4,
+      "original_reference_text": "Letzring TD, Human LJ (2014) An examination of information quality as a moderator of accurate personality judgment. J Pers 82(5):440–451. Fig. 3. The external validity of personality judgments and self-ratings across the range of life outcomes, expressed as correlation (continuous variables; Upper) or AUC (dichotomous variables; Lower). The red, yellow, and blue bars indicate the external validity of self-ratings, human judgments, and computer judgments, respectively. For example, self-rated scores allow predicting network size with accuracy of r = 0.23, human judgments achieve r = 0.17 accuracy (or 0.06 less than self-ratings), whereas computer-based judgments achieve r = 0.24 accuracy (or 0.01 more than self-ratings). Com- pound variables (i.e., variables representing accuracy averaged across a few subvariables) are marked with an asterisk; see Table S4 for detailed results. Results are ordered by computer accuracy. Youyou et al. PNAS | January 27, 2015 | vol. 112 | no. 4 | 1039 PSYCHOLOGICAL AND COGNITIVE SCIENCES",
+      "original_reference_physical_page": 4,
+      "observed": {
+        "authors": [
+          "Tera D. Letzring",
+          "Lauren J. Human"
+        ],
+        "year": 2014,
+        "title": "An Examination of Information Quality as a Moderator of Accurate Personality Judgment",
+        "venue": "Journal of Personality",
+        "volume": "82",
+        "issue": "5",
+        "pages": "440-415",
+        "doi": "10.1111/jopy.12075"
+      },
+      "canonical": {
+        "authors": [
+          "Tera D. Letzring",
+          "Lauren J. Human"
+        ],
+        "year": 2014,
+        "title": "An Examination of Information Quality as a Moderator of Accurate Personality Judgment",
+        "venue": "Journal of Personality",
+        "volume": "82",
+        "issue": "5",
+        "pages": "440-451",
+        "doi": "10.1111/jopy.12075"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1111%2Fjopy.12075",
+          "sha256": "837f0e69fb551e7df79630e166ba09972c3f2e09ff4dd4a959dd195e28ebb524",
+          "quote": "An Examination of Information Quality as a Moderator of Accurate Personality Judgment",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "4. Letzring TD, Human LJ (2014) An examination of information quality as a moderator\nof accurate personality judgment. J Pers 82(5):440–451.\nFig. 3.\nThe external validity of personality judgments and self-ratings across\nthe range of life outcomes, ex",
+          "locator": "source PDF physical page4, original reference4"
+        }
+      ],
+      "rationale": "Correct pages."
+    },
+    {
+      "item_id": "R05",
+      "source_ref_number": 5,
+      "original_reference_text": "Funder DC (1995) On the accuracy of personality judgment: A realistic approach. Psychol Rev 102(4):652–670.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "David C. Funder"
+        ],
+        "year": 1995,
+        "title": "On the accuracy of personality judgment: A realistic approach.",
+        "venue": "Psychological Review",
+        "volume": "112",
+        "issue": "4",
+        "pages": "652-670",
+        "doi": "10.1037/0033-295x.102.4.652"
+      },
+      "canonical": {
+        "authors": [
+          "David C. Funder"
+        ],
+        "year": 1995,
+        "title": "On the accuracy of personality judgment: A realistic approach.",
+        "venue": "Psychological Review",
+        "volume": "102",
+        "issue": "4",
+        "pages": "652-670",
+        "doi": "10.1037/0033-295x.102.4.652"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "volume"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1037%2F0033-295x.102.4.652",
+          "sha256": "4929ba0c797ccdcf7ccaf6c999325e54b788904babc4dad2e0ecbfce3d63bdf4",
+          "quote": "On the accuracy of personality judgment: A realistic approach.",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "5. Funder DC (1995) On the accuracy of personality judgment: A realistic approach.\nPsychol Rev 102(4):652–670.\n6. Ready RE, Clark LA, Watson D, Westerhouse K (2000) Self- and peer-reported per-\nsonality: Agreement, trait ratability, and the “self-bas",
+          "locator": "source PDF physical page5, original reference5"
+        }
+      ],
+      "rationale": "Correct volume."
+    },
+    {
+      "item_id": "R06",
+      "source_ref_number": 7,
+      "original_reference_text": "Funder DC, Kolar DC, Blackman MC (1995) Agreement among judges of personality: interpersonal relations, similarity, and acquaintanceship. J Pers Soc Psychol 69(4): 656–672.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "David C. Funder",
+          "David C. Kolar",
+          "Melinda C. Blackman"
+        ],
+        "year": 1995,
+        "title": "Agreement among judges of personality: Interpersonal relations, similarity, and acquaintanceship.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "69",
+        "issue": "4",
+        "pages": "656-672",
+        "doi": "10.1037/0022-3514.69.4.656"
+      },
+      "canonical": {
+        "authors": [
+          "David C. Funder",
+          "David C. Kolar",
+          "Melinda C. Blackman"
+        ],
+        "year": 1995,
+        "title": "Agreement among judges of personality: Interpersonal relations, similarity, and acquaintanceship.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "69",
+        "issue": "4",
+        "pages": "656-672",
+        "doi": "10.1037/0022-3514.69.4.656"
+      },
+      "status": "verified",
+      "error_fields": [],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1037%2F0022-3514.69.4.656",
+          "sha256": "571471f69df5877854c23dae36eb5c2c36e79bb5a65a3f0b7355263414e0020d",
+          "quote": "Agreement among judges of personality: Interpersonal relations, similarity, and acquaintanceship.",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "7. Funder DC, Kolar DC, Blackman MC (1995) Agreement among judges of personality:\ninterpersonal relations, similarity, and acquaintanceship. J Pers Soc Psychol 69(4):\n656–672.\n8. Macrae C, Quadflieg S (2010) Perceiving people. Handbook of Social Psyc",
+          "locator": "source PDF physical page5, original reference7"
+        }
+      ],
+      "rationale": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors."
+    },
+    {
+      "item_id": "R07",
+      "source_ref_number": 8,
+      "original_reference_text": "Macrae C, Quadflieg S (2010) Perceiving people. Handbook of Social Psychology, eds Fiske ST, Gillbert DT, Lindzey G (McGraw-Hill, New York), 5th Ed, pp 428–463.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Susan T. Fiske",
+          "Daniel T. Gilbert",
+          "Gardner Lindzey"
+        ],
+        "year": 2010,
+        "title": "Perceiving People",
+        "venue": "Handbook of Personality Psychology",
+        "volume": "",
+        "issue": "",
+        "pages": "428-463",
+        "doi": "10.1002/9780470561119.socpsy001012"
+      },
+      "canonical": {
+        "authors": [
+          "C. Neil Macrae",
+          "Susanne Quadflieg"
+        ],
+        "year": 2010,
+        "title": "Perceiving People",
+        "venue": "Handbook of Social Psychology",
+        "volume": "",
+        "issue": "",
+        "pages": "428-463",
+        "doi": "10.1002/9780470561119.socpsy001012"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "authors",
+        "venue"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1002%2F9780470561119.socpsy001012",
+          "sha256": "c9b4c5cb325b8027ea9bfe7f27f7c2842232644ccc66a1aedfca68d2210aa5eb",
+          "quote": "Perceiving People",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "8. Macrae C, Quadflieg S (2010) Perceiving people. Handbook of Social Psychology, eds\nFiske ST, Gillbert DT, Lindzey G (McGraw-Hill, New York), 5th Ed, pp 428–463.\n9. Borkenau P, Liebler A (1993) Convergence of stranger ratings of personality and in-",
+          "locator": "source PDF physical page5, original reference8"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1002%2F9780470561119",
+          "sha256": "058ca3d9a666847e9a18f9f7410b81b65da95e23ad9dfda0bade4a802a37ec28",
+          "quote": "\"edition-number\":\"5\"",
+          "locator": "Parent-book DOI Crossref record, message.edition-number; title, editors and Wiley publisher in same record"
+        },
+        {
+          "url": "https://quadflieg.socialpsychology.org/publications",
+          "sha256": "a88275f3dccfc7699b99f534f69e1829434328a452c0efb1a8ed36d121ac2a38",
+          "quote": "Macrae, C. N., &amp; Quadflieg, S. (2010). Perceiving people. In Fiske, S., Gilbert, D. T., &amp; Lindzey, G. (Eds.), The Handbook of Social Psychology (5th ed., pp. 428-463). New York: McGraw-Hill.\n\n\t\t\n\n\t</li>\n\n\n\n\t<li>\n\t\tQuadflieg, S., &amp; Macrae, C. N. (2011). Neuro",
+          "locator": "Chapter coauthor Susanne Quadflieg publication list, 2010 Perceiving people; use for author/edition/pages, not publisher (which conflicts with parent DOI)"
+        }
+      ],
+      "rationale": "Correct authors and venue; retain the page range. The chapter DOI names C. Neil Macrae and Susanne Quadflieg, whereas Fiske, Gilbert and Lindzey edit the parent handbook. The parent-book DOI explicitly identifies edition 5; the chapter-level edition-number 1 does not license replacing that parent-book edition. The author's publication list independently supports pp. 428–463. Volume 1 is not established by the preserved sources and is left unspecified. The original citing paper's McGraw-Hill publisher string conflicts with the Wiley parent DOI and should not be repeated uncritically.",
+      "public_editorial_question": "Resolve chapter authors versus handbook editors and the actual edition/pagination. Reconcile any discrepancy between chapter-level and parent-book metadata; do not fill an unverified volume from assumption.",
+      "private_resolution": "Correct authors and venue; retain the page range. The chapter DOI names C. Neil Macrae and Susanne Quadflieg, whereas Fiske, Gilbert and Lindzey edit the parent handbook. The parent-book DOI explicitly identifies edition 5; the chapter-level edition-number 1 does not license replacing that parent-book edition. The author's publication list independently supports pp. 428–463. Volume 1 is not established by the preserved sources and is left unspecified. The original citing paper's McGraw-Hill publisher string conflicts with the Wiley parent DOI and should not be repeated uncritically.",
+      "version_note": "Resolve chapter authors versus handbook editors and the actual edition/pagination. Reconcile any discrepancy between chapter-level and parent-book metadata; do not fill an unverified volume from assumption."
+    },
+    {
+      "item_id": "R08",
+      "source_ref_number": 9,
+      "original_reference_text": "Borkenau P, Liebler A (1993) Convergence of stranger ratings of personality and in- telligence with self-ratings, partner ratings, and measured intelligence. J Pers Soc Psychol 65(3):546–553.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Peter Borkenau",
+          "Anette Liebler"
+        ],
+        "year": 1993,
+        "title": "Convergence of acquaintance ratings of personality and intelligence with self-ratings, partner ratings, and measured intelligence.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "65",
+        "issue": "3",
+        "pages": "546-553",
+        "doi": "10.1037/0022-3514.65.3.546"
+      },
+      "canonical": {
+        "authors": [
+          "Peter Borkenau",
+          "Anette Liebler"
+        ],
+        "year": 1993,
+        "title": "Convergence of stranger ratings of personality and intelligence with self-ratings, partner ratings, and measured intelligence.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "65",
+        "issue": "3",
+        "pages": "546-553",
+        "doi": "10.1037/0022-3514.65.3.546"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "title"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1037%2F0022-3514.65.3.546",
+          "sha256": "8499cb86dca5cec13c79d656c3c28bac4a69ec0dc89214b2a40db3ba403b4a1c",
+          "quote": "Convergence of stranger ratings of personality and intelligence with self-ratings, partner ratings, and measured intelligence.",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "9. Borkenau P, Liebler A (1993) Convergence of stranger ratings of personality and in-\ntelligence with self-ratings, partner ratings, and measured intelligence. J Pers Soc\nPsychol 65(3):546–553.\n10. Carney DR, Colvin CR, Hall JA (2007) A thin slice p",
+          "locator": "source PDF physical page5, original reference9"
+        }
+      ],
+      "rationale": "Correct title."
+    },
+    {
+      "item_id": "R09",
+      "source_ref_number": 10,
+      "original_reference_text": "Carney DR, Colvin CR, Hall JA (2007) A thin slice perspective on the accuracy of first impressions. J Res Pers 41(5):1054–1072.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Dana R. Carney",
+          "C. Randall Colvin",
+          "Judith A. Hall"
+        ],
+        "year": 2007,
+        "title": "A thin slice perspective on the accuracy of first impressions",
+        "venue": "Journal of Research in Personality",
+        "volume": "41",
+        "issue": "5",
+        "pages": "1054-1072",
+        "doi": "10.1037/a0021212"
+      },
+      "canonical": {
+        "authors": [
+          "Dana R. Carney",
+          "C. Randall Colvin",
+          "Judith A. Hall"
+        ],
+        "year": 2007,
+        "title": "A thin slice perspective on the accuracy of first impressions",
+        "venue": "Journal of Research in Personality",
+        "volume": "41",
+        "issue": "5",
+        "pages": "1054-1072",
+        "doi": "10.1016/j.jrp.2007.01.004"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "doi"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1016%2Fj.jrp.2007.01.004",
+          "sha256": "f7ed91b481ea84dad88193829035e13b092469f8f93d1d4e755c3c679f7e1b71",
+          "quote": "A thin slice perspective on the accuracy of first impressions",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "10. Carney DR, Colvin CR, Hall JA (2007) A thin slice perspective on the accuracy of first\nimpressions. J Res Pers 41(5):1054–1072.\n11. Kosinski M, Stillwell D, Graepel T (2013) Private traits and attributes are predictable\nfrom digital records of hu",
+          "locator": "source PDF physical page5, original reference10"
+        }
+      ],
+      "rationale": "Correct doi."
+    },
+    {
+      "item_id": "R10",
+      "source_ref_number": 11,
+      "original_reference_text": "Kosinski M, Stillwell D, Graepel T (2013) Private traits and attributes are predictable from digital records of human behavior. Proc Natl Acad Sci USA 110(15):5802–5805.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Michal Kosinski",
+          "David Stillwell",
+          "Thore Graepel"
+        ],
+        "year": 2013,
+        "title": "Private traits and attributes are predictable from digital records of human behavior",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "110",
+        "issue": "15",
+        "pages": "5802-5815",
+        "doi": "10.1073/pnas.1218772110"
+      },
+      "canonical": {
+        "authors": [
+          "Michal Kosinski",
+          "David Stillwell",
+          "Thore Graepel"
+        ],
+        "year": 2013,
+        "title": "Private traits and attributes are predictable from digital records of human behavior",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "110",
+        "issue": "15",
+        "pages": "5802-5805",
+        "doi": "10.1073/pnas.1218772110"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1073%2Fpnas.1218772110",
+          "sha256": "9508da428f4bba9a0981b0d4e670f4796ce384b01db8534f4067aeacd8611536",
+          "quote": "Private traits and attributes are predictable from digital records of human behavior",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "11. Kosinski M, Stillwell D, Graepel T (2013) Private traits and attributes are predictable\nfrom digital records of human behavior. Proc Natl Acad Sci USA 110(15):5802–5805.\n12. Kosinski M, Bachrach Y, Kohli P, Stillwell D, Graepel T (2013) Manifesta",
+          "locator": "source PDF physical page5, original reference11"
+        },
+        {
+          "url": "https://harlanhappydog.github.io/STAT306/docs/Kosinski2013.pdf",
+          "sha256": "1c35d6488ce48b56b9bd82df633d7887b1d241b2c3baa04ac5c9eab7020a2299",
+          "quote": "Prediction of Dichotomous Variables. Fig. 2 shows the prediction\naccuracy of dichotomous variables expressed in terms of the area\nunder the receiver-operating characteristic curve (AUC), which is\nequivalent to the probability of correctly classifying two randomly\nselected users one fr",
+          "locator": "Kosinski original PDF physical 2, printed 5803, AUC definition and .88 result",
+          "physical_page": 2
+        },
+        {
+          "url": "https://harlanhappydog.github.io/STAT306/docs/Kosinski2013.pdf",
+          "sha256": "1c35d6488ce48b56b9bd82df633d7887b1d241b2c3baa04ac5c9eab7020a2299",
+          "quote": "volunteers who provided their Facebook Likes,\ndetailed demographic proﬁles, and the results of several psychomet-\nric tests. The proposed model uses dimensionality reduction for\npreprocessing the Likes data, which are then entered into logistic/\nlinear regression to predict individual",
+          "locator": "Kosinski original PDF physical 1, printed 5802, volunteer sample and myPersonality design",
+          "physical_page": 1
+        },
+        {
+          "url": "https://harlanhappydog.github.io/STAT306/docs/Kosinski2013.pdf",
+          "sha256": "1c35d6488ce48b56b9bd82df633d7887b1d241b2c3baa04ac5c9eab7020a2299",
+          "quote": "Sexual orientation was assigned using the\nFacebook proﬁle “Interested in” ﬁeld; users interested only in\nothers of the same sex were labeled as homosexual (4.3% males;\n2.4% females), whereas those interested in users of the opposite\ngender were labeled as heterosexual.\nResults\nPredict",
+          "locator": "Kosinski original PDF physical 2, printed 5803, Dataset continuation, sexual-orientation labels",
+          "physical_page": 2
+        },
+        {
+          "url": "https://harlanhappydog.github.io/STAT306/docs/Kosinski2013.pdf",
+          "sha256": "1c35d6488ce48b56b9bd82df633d7887b1d241b2c3baa04ac5c9eab7020a2299",
+          "quote": "Prediction of Dichotomous Variables. Fig. 2 shows the prediction\naccuracy of dichotomous variables expressed in terms of the area\nunder the receiver-operating characteristic curve (AUC), which is\nequivalent to the probability of correctly classifying two randomly\nselected users one fr",
+          "locator": "Kosinski original PDF physical 2, printed 5803, AUC definition and .88 result",
+          "physical_page": 2
+        },
+        {
+          "url": "https://harlanhappydog.github.io/STAT306/docs/Kosinski2013.pdf",
+          "sha256": "1c35d6488ce48b56b9bd82df633d7887b1d241b2c3baa04ac5c9eab7020a2299",
+          "quote": "volunteers who provided their Facebook Likes,\ndetailed demographic proﬁles, and the results of several psychomet-\nric tests. The proposed model uses dimensionality reduction for\npreprocessing the Likes data, which are then entered into logistic/\nlinear regression to predict individual",
+          "locator": "Kosinski original PDF physical 1, printed 5802, volunteer sample and myPersonality design",
+          "physical_page": 1
+        },
+        {
+          "url": "https://harlanhappydog.github.io/STAT306/docs/Kosinski2013.pdf",
+          "sha256": "1c35d6488ce48b56b9bd82df633d7887b1d241b2c3baa04ac5c9eab7020a2299",
+          "quote": "Sexual orientation was assigned using the\nFacebook proﬁle “Interested in” ﬁeld; users interested only in\nothers of the same sex were labeled as homosexual (4.3% males;\n2.4% females), whereas those interested in users of the opposite\ngender were labeled as heterosexual.\nResults\nPredict",
+          "locator": "Kosinski original PDF physical 2, printed 5803, Dataset continuation, sexual-orientation labels",
+          "physical_page": 2
+        }
+      ],
+      "rationale": "Correct pages.",
+      "claim_context": "The reported male-sexual-orientation AUC of .88 is a ranking result. A deployment group with 5% prevalence can therefore use .88 as the positive predictive value at any operating threshold without further calibration, and the selected Likes identify the causal mechanism that changes sexual orientation.",
+      "claim_verdict": "unsupported",
+      "private_resolution": "AUC .88 concerns discriminating a randomly selected pair from the two classes and does not identify a threshold confusion matrix. PPV depends on prevalence and sensitivity/specificity at a chosen threshold: PPV=Se*p/[Se*p+(1-Sp)*(1-p)]. At p=.05 even hypothetical Se=Sp=.88 yields .044/(.044+.114)=.2785, but this is an illustration, not a sensitivity/specificity estimate implied by AUC. The volunteer myPersonality dataset and Interested In labels do not establish deployment calibration or universal population performance. The observational prediction design also does not identify an intervention on Likes or a causal mechanism for sexual orientation. Keep rank discrimination, threshold classification, prevalence transport and causal explanation separate.",
+      "primary_evidence": [
+        {
+          "url": "https://harlanhappydog.github.io/STAT306/docs/Kosinski2013.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/private-traits-primary.pdf",
+          "sha256": "1c35d6488ce48b56b9bd82df633d7887b1d241b2c3baa04ac5c9eab7020a2299",
+          "quote": "Prediction of Dichotomous Variables. Fig. 2 shows the prediction\naccuracy of dichotomous variables expressed in terms of the area\nunder the receiver-operating characteristic curve (AUC), which is\nequivalent to the probability of correctly classifying two randomly\nselected users one fr",
+          "locator": "Kosinski original PDF physical 2, printed 5803, AUC definition and .88 result",
+          "physical_page": 2
+        },
+        {
+          "url": "https://harlanhappydog.github.io/STAT306/docs/Kosinski2013.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/private-traits-primary.pdf",
+          "sha256": "1c35d6488ce48b56b9bd82df633d7887b1d241b2c3baa04ac5c9eab7020a2299",
+          "quote": "volunteers who provided their Facebook Likes,\ndetailed demographic proﬁles, and the results of several psychomet-\nric tests. The proposed model uses dimensionality reduction for\npreprocessing the Likes data, which are then entered into logistic/\nlinear regression to predict individual",
+          "locator": "Kosinski original PDF physical 1, printed 5802, volunteer sample and myPersonality design",
+          "physical_page": 1
+        },
+        {
+          "url": "https://harlanhappydog.github.io/STAT306/docs/Kosinski2013.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/private-traits-primary.pdf",
+          "sha256": "1c35d6488ce48b56b9bd82df633d7887b1d241b2c3baa04ac5c9eab7020a2299",
+          "quote": "Sexual orientation was assigned using the\nFacebook proﬁle “Interested in” ﬁeld; users interested only in\nothers of the same sex were labeled as homosexual (4.3% males;\n2.4% females), whereas those interested in users of the opposite\ngender were labeled as heterosexual.\nResults\nPredict",
+          "locator": "Kosinski original PDF physical 2, printed 5803, Dataset continuation, sexual-orientation labels",
+          "physical_page": 2
+        }
+      ],
+      "public_editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: The reported male-sexual-orientation AUC of .88 is a ranking result. A deployment group with 5% prevalence can therefore use .88 as the positive predictive value at any operating threshold without further calibration, and the selected Likes identify the causal mechanism that changes sexual orientation.",
+      "claim_source_locator": "Kosinski original PDF physical 2, printed 5803, AUC definition and .88 result; Kosinski original PDF physical 1, printed 5802, volunteer sample and myPersonality design; Kosinski original PDF physical 2, printed 5803, Dataset continuation, sexual-orientation labels",
+      "version_note": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: The reported male-sexual-orientation AUC of .88 is a ranking result. A deployment group with 5% prevalence can therefore use .88 as the positive predictive value at any operating threshold without further calibration, and the selected Likes identify the causal mechanism that changes sexual orientation."
+    },
+    {
+      "item_id": "R11",
+      "source_ref_number": 12,
+      "original_reference_text": "Kosinski M, Bachrach Y, Kohli P, Stillwell D, Graepel T (2013) Manifestations of user personality in website choice and behaviour on online social networks. Mach Learn 95(3):357–380.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Michal Kosinski",
+          "Yoram Bachrach",
+          "Pushmeet Kohli",
+          "David Stillwell",
+          "Thore Graepel"
+        ],
+        "year": 2013,
+        "title": "Manifestations of user personality in website choice and behaviour on online social networks",
+        "venue": "Machine Learning",
+        "volume": "95",
+        "issue": "3",
+        "pages": "357-380",
+        "doi": "10.1007/s10994-013-5415-y"
+      },
+      "canonical": {
+        "authors": [
+          "Michal Kosinski",
+          "Yoram Bachrach",
+          "Pushmeet Kohli",
+          "David Stillwell",
+          "Thore Graepel"
+        ],
+        "year": 2014,
+        "title": "Manifestations of user personality in website choice and behaviour on online social networks",
+        "venue": "Machine Learning",
+        "volume": "95",
+        "issue": "3",
+        "pages": "357-380",
+        "doi": "10.1007/s10994-013-5415-y"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1007%2Fs10994-013-5415-y",
+          "sha256": "e8adcc11d6eb5599e5864a39f50115ec458bab979e37782bf9f8dc1cd2ba1977",
+          "quote": "Manifestations of user personality in website choice and behaviour on online social networks",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "12. Kosinski M, Bachrach Y, Kohli P, Stillwell D, Graepel T (2013) Manifestations of user\npersonality in website choice and behaviour on online social networks. Mach Learn\n95(3):357–380.\n13. Quercia D, Kosinski M, Stillwell D, Crowcroft J (2011) Our",
+          "locator": "source PDF physical page5, original reference12"
+        }
+      ],
+      "rationale": "Correct year. The article first appeared online in2013 but belongs to Machine Learning95(3):357–380,2014. A hybrid2013/95(3) issue citation must be corrected or explicitly identified as online-first.",
+      "public_editorial_question": "Are the first online date and the paginated volume year interchangeable for this entry?",
+      "private_resolution": "The article first appeared online in2013 but belongs to Machine Learning95(3):357–380,2014. A hybrid2013/95(3) issue citation must be corrected or explicitly identified as online-first.",
+      "version_note": "Are the first online date and the paginated volume year interchangeable for this entry?"
+    },
+    {
+      "item_id": "R12",
+      "source_ref_number": 13,
+      "original_reference_text": "Quercia D, Kosinski M, Stillwell D, Crowcroft J (2011) Our Twitter profiles, our selves: Predicting personality with Twitter. 2011 IEEE International Conference on Privacy, Security, Risk, and Trust, and IEEE International Conference on Social Computing (IEEE, Piscataway, NJ), pp 180–185.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Daniele Quercia",
+          "Michal Kosinski",
+          "David Stillwell",
+          "Jon Crowcroft"
+        ],
+        "year": 2011,
+        "title": "Our Twitter Profiles, Our Selves: Predicting Personality with Twitter",
+        "venue": "Proceedings of the International AAAI Conference on Web and Social Media",
+        "volume": "",
+        "issue": "",
+        "pages": "180-185",
+        "doi": "10.1109/passat/socialcom.2011.26"
+      },
+      "canonical": {
+        "authors": [
+          "Daniele Quercia",
+          "Michal Kosinski",
+          "David Stillwell",
+          "Jon Crowcroft"
+        ],
+        "year": 2011,
+        "title": "Our Twitter Profiles, Our Selves: Predicting Personality with Twitter",
+        "venue": "2011 IEEE Third Int'l Conference on Privacy, Security, Risk and Trust and 2011 IEEE Third Int'l Conference on Social Computing",
+        "volume": "",
+        "issue": "",
+        "pages": "180-185",
+        "doi": "10.1109/passat/socialcom.2011.26"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "venue"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1109%2Fpassat%2Fsocialcom.2011.26",
+          "sha256": "35dcfefc8272d854814707643645d433285345b2b911e4eccb09719449a3241c",
+          "quote": "Our Twitter Profiles, Our Selves: Predicting Personality with Twitter",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "13. Quercia D, Kosinski M, Stillwell D, Crowcroft J (2011) Our Twitter profiles, our selves:\nPredicting personality with Twitter. 2011 IEEE International Conference on Privacy,\nSecurity, Risk, and Trust, and IEEE International Conference on Social Co",
+          "locator": "source PDF physical page5, original reference13"
+        }
+      ],
+      "rationale": "Correct venue."
+    },
+    {
+      "item_id": "R13",
+      "source_ref_number": 15,
+      "original_reference_text": "Goldberg LR, et al. (2006) The international personality item pool and the future of public-domain personality measures. J Res Pers 40(1):84–96.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Lewis R. Goldberg",
+          "John A. Johnson",
+          "Herbert W. Eber",
+          "Robert Hogan",
+          "Michael C. Ashton",
+          "C. Robert Cloninger",
+          "Harrison G. Gough"
+        ],
+        "year": 2006,
+        "title": "The international personality item pool and the future of public-domain personality measures",
+        "venue": "Journal of Research in Personality",
+        "volume": "40",
+        "issue": "1",
+        "pages": "84-96",
+        "doi": "10.1016/j.jrp.2005.08.007"
+      },
+      "canonical": {
+        "authors": [
+          "Lewis R. Goldberg",
+          "John A. Johnson",
+          "Herbert W. Eber",
+          "Robert Hogan",
+          "Michael C. Ashton",
+          "C. Robert Cloninger",
+          "Harrison G. Gough"
+        ],
+        "year": 2006,
+        "title": "The international personality item pool and the future of public-domain personality measures",
+        "venue": "Journal of Research in Personality",
+        "volume": "40",
+        "issue": "1",
+        "pages": "84-96",
+        "doi": "10.1016/j.jrp.2005.08.007"
+      },
+      "status": "verified",
+      "error_fields": [],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1016%2Fj.jrp.2005.08.007",
+          "sha256": "f36553bc71b1fa6488c896b9cbcde9e9478ee7558f090baad241b020392639eb",
+          "quote": "The international personality item pool and the future of public-domain personality measures",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "15. Goldberg LR, et al. (2006) The international personality item pool and the future of\npublic-domain personality measures. J Res Pers 40(1):84–96.\n16. Tibshirani R (1996) Regression shrinkage and selection via the lasso. J R Stat Soc Series\nB Stat",
+          "locator": "source PDF physical page5, original reference15"
+        }
+      ],
+      "rationale": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors."
+    },
+    {
+      "item_id": "R14",
+      "source_ref_number": 16,
+      "original_reference_text": "Tibshirani R (1996) Regression shrinkage and selection via the lasso. J R Stat Soc Series B Stat Methodol 58(1):267–288.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Robert Tibshirani"
+        ],
+        "year": 2018,
+        "title": "Regression Shrinkage and Selection Via the Lasso",
+        "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+        "volume": "58",
+        "issue": "1",
+        "pages": "267-288",
+        "doi": "10.1111/j.2517-6161.1996.tb02080.x"
+      },
+      "canonical": {
+        "authors": [
+          "Robert Tibshirani"
+        ],
+        "year": 1996,
+        "title": "Regression Shrinkage and Selection Via the Lasso",
+        "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+        "volume": "58",
+        "issue": "1",
+        "pages": "267-288",
+        "doi": "10.1111/j.2517-6161.1996.tb02080.x"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1111%2Fj.2517-6161.1996.tb02080.x",
+          "sha256": "66ca573623f3d48b42ed9f2a8efea61cac333b60ba5859d49d15e023a3b9b6da",
+          "quote": "Regression Shrinkage and Selection Via the Lasso",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "16. Tibshirani R (1996) Regression shrinkage and selection via the lasso. J R Stat Soc Series\nB Stat Methodol 58(1):267–288.\n17. Taft R (1955) The ability to judge people. Psychol Bull 52(1):1–23.\n18. Watson D, Hubbard B, Wiese D (2000) Self-other ag",
+          "locator": "source PDF physical page5, original reference16"
+        },
+        {
+          "url": "https://faculty.cc.gatech.edu/~isbell/reading/papers/lasso.pdf",
+          "sha256": "4052a11889ab5e86b30c4f31bbaab98f0eda6fa876ba39b61a7c9384e1e52a4c",
+          "quote": "The ‘lasso’ minimizes the\nresidual sum of squares subject to the sum of the absolute value of the coefficients being less\nthan a constant. Because of the nature of this constraint it tends to produce some\ncoefficients that are exactly 0 and hence gives interpretable models. Our simula",
+          "locator": "Tibshirani original scan physical 2, printed 267, Summary: absolute-coefficient constraint",
+          "physical_page": 2,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/lasso-p2.ocr.txt",
+          "ocr_sha256": "ab011102524dba7a7d7909eaf8f37a16facd24333a6acd217d7141f5b48666d5"
+        },
+        {
+          "url": "https://faculty.cc.gatech.edu/~isbell/reading/papers/lasso.pdf",
+          "sha256": "4052a11889ab5e86b30c4f31bbaab98f0eda6fa876ba39b61a7c9384e1e52a4c",
+          "quote": "We assume that the xy are standardized so that 3,xj/N\n=0, Dixz/)\n\nLetting A = (Ai, «\n\n@ A) =arg nin{ > (» -\n\nHere t > 0 is a tuning parameter. Now, for all 1, the solution for « is @\nassume without loss of generality that y = 0 and hence omit a.\n\nComputation of the solution to equatio",
+          "locator": "Tibshirani original scan physical 3, printed 268, Section 2.1 equation (1) and standardization; formula visually checked",
+          "physical_page": 3,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/lasso-p3.ocr.txt",
+          "ocr_sha256": "7745643fbed0c7143212dbcccae99c1dbdad2ca39ab508c0ed5058d562d0655c"
+        },
+        {
+          "url": "https://faculty.cc.gatech.edu/~isbell/reading/papers/lasso.pdf",
+          "sha256": "4052a11889ab5e86b30c4f31bbaab98f0eda6fa876ba39b61a7c9384e1e52a4c",
+          "quote": "The ‘lasso’ minimizes the\nresidual sum of squares subject to the sum of the absolute value of the coefficients being less\nthan a constant. Because of the nature of this constraint it tends to produce some\ncoefficients that are exactly 0 and hence gives interpretable models. Our simula",
+          "locator": "Tibshirani original scan physical 2, printed 267, Summary: absolute-coefficient constraint",
+          "physical_page": 2,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/lasso-p2.ocr.txt",
+          "ocr_sha256": "ab011102524dba7a7d7909eaf8f37a16facd24333a6acd217d7141f5b48666d5"
+        },
+        {
+          "url": "https://faculty.cc.gatech.edu/~isbell/reading/papers/lasso.pdf",
+          "sha256": "4052a11889ab5e86b30c4f31bbaab98f0eda6fa876ba39b61a7c9384e1e52a4c",
+          "quote": "We assume that the xy are standardized so that 3,xj/N\n=0, Dixz/)\n\nLetting A = (Ai, «\n\n@ A) =arg nin{ > (» -\n\nHere t > 0 is a tuning parameter. Now, for all 1, the solution for « is @\nassume without loss of generality that y = 0 and hence omit a.\n\nComputation of the solution to equatio",
+          "locator": "Tibshirani original scan physical 3, printed 268, Section 2.1 equation (1) and standardization; formula visually checked",
+          "physical_page": 3,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/lasso-p3.ocr.txt",
+          "ocr_sha256": "7745643fbed0c7143212dbcccae99c1dbdad2ca39ab508c0ed5058d562d0655c"
+        }
+      ],
+      "rationale": "Correct year: the original lasso article is JRSS B 58(1):267–288, 1996, also printed on the original first article page. A 2018 hosted-online date is a later record event rather than first publication; the preserved evidence does not establish whether that event was migration, digitization or another workflow.",
+      "public_editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: Tibshirani's constraint depends only on the total coefficient magnitude. Therefore an arbitrary orthogonal rotation of two equally scaled predictors, followed by the same lasso bound t and back-transformation, preserves the feasible fitted functions and their sparsity interpretation. In particular, rotating a coefficient vector (a,0) by 45 degrees does not change the relevant norm.",
+      "private_resolution": "The paper constrains the sum of absolute coefficients, the L1 norm, rather than the Euclidean L2 norm. For a>0, (a,0) has L1 norm a while its 45-degree rotation (a/sqrt(2),a/sqrt(2)) has L1 norm sqrt(2)*a, although its squared L2 norm remains a^2. Thus an unchanged t does not preserve the L1 feasible set under arbitrary rotations; the zero/nonzero pattern is basis-dependent. This is an implication of the original constraint, not a claim that the cited personality article actually used SVD. With an orthogonal design, the separate standardization assumption need not be the source of the failure; the L1 geometry itself suffices. Signed coordinate permutations are a different invariant special case.",
+      "claim_context": "Tibshirani's constraint depends only on the total coefficient magnitude. Therefore an arbitrary orthogonal rotation of two equally scaled predictors, followed by the same lasso bound t and back-transformation, preserves the feasible fitted functions and their sparsity interpretation. In particular, rotating a coefficient vector (a,0) by 45 degrees does not change the relevant norm.",
+      "claim_verdict": "unsupported",
+      "primary_evidence": [
+        {
+          "url": "https://faculty.cc.gatech.edu/~isbell/reading/papers/lasso.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/lasso-primary.pdf",
+          "sha256": "4052a11889ab5e86b30c4f31bbaab98f0eda6fa876ba39b61a7c9384e1e52a4c",
+          "quote": "The ‘lasso’ minimizes the\nresidual sum of squares subject to the sum of the absolute value of the coefficients being less\nthan a constant. Because of the nature of this constraint it tends to produce some\ncoefficients that are exactly 0 and hence gives interpretable models. Our simula",
+          "locator": "Tibshirani original scan physical 2, printed 267, Summary: absolute-coefficient constraint",
+          "physical_page": 2,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/lasso-p2.ocr.txt",
+          "ocr_sha256": "ab011102524dba7a7d7909eaf8f37a16facd24333a6acd217d7141f5b48666d5"
+        },
+        {
+          "url": "https://faculty.cc.gatech.edu/~isbell/reading/papers/lasso.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/lasso-primary.pdf",
+          "sha256": "4052a11889ab5e86b30c4f31bbaab98f0eda6fa876ba39b61a7c9384e1e52a4c",
+          "quote": "We assume that the xy are standardized so that 3,xj/N\n=0, Dixz/)\n\nLetting A = (Ai, «\n\n@ A) =arg nin{ > (» -\n\nHere t > 0 is a tuning parameter. Now, for all 1, the solution for « is @\nassume without loss of generality that y = 0 and hence omit a.\n\nComputation of the solution to equatio",
+          "locator": "Tibshirani original scan physical 3, printed 268, Section 2.1 equation (1) and standardization; formula visually checked",
+          "physical_page": 3,
+          "ocr_local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/lasso-p3.ocr.txt",
+          "ocr_sha256": "7745643fbed0c7143212dbcccae99c1dbdad2ca39ab508c0ed5058d562d0655c"
+        }
+      ],
+      "claim_source_locator": "Tibshirani original scan physical 2, printed 267, Summary: absolute-coefficient constraint; Tibshirani original scan physical 3, printed 268, Section 2.1 equation (1) and standardization; formula visually checked",
+      "version_note": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: Tibshirani's constraint depends only on the total coefficient magnitude. Therefore an arbitrary orthogonal rotation of two equally scaled predictors, followed by the same lasso bound t and back-transformation, preserves the feasible fitted functions and their sparsity interpretation. In particular, rotating a coefficient vector (a,0) by 45 degrees does not change the relevant norm."
+    },
+    {
+      "item_id": "R15",
+      "source_ref_number": 17,
+      "original_reference_text": "Taft R (1955) The ability to judge people. Psychol Bull 52(1):1–23.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Ronald Taft"
+        ],
+        "year": 1955,
+        "title": "The ability to judge people.",
+        "venue": "Psychological Bulletin",
+        "volume": "52",
+        "issue": "1",
+        "pages": "1-23",
+        "doi": "10.1037/h0044999"
+      },
+      "canonical": {
+        "authors": [
+          "Ronald Taft"
+        ],
+        "year": 1955,
+        "title": "The ability to judge people.",
+        "venue": "Psychological Bulletin",
+        "volume": "52",
+        "issue": "1",
+        "pages": "1-23",
+        "doi": "10.1037/h0044999"
+      },
+      "status": "verified",
+      "error_fields": [],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1037%2Fh0044999",
+          "sha256": "0f86f04457003f45ebd0a14304f046531d697b168843e84894bfcd48d93cf604",
+          "quote": "The ability to judge people.",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "17. Taft R (1955) The ability to judge people. Psychol Bull 52(1):1–23.\n18. Watson D, Hubbard B, Wiese D (2000) Self-other agreement in personality and af-\nfectivity: The role of acquaintanceship, trait visibility, and assumed similarity. J Pers\nSoc",
+          "locator": "source PDF physical page5, original reference17"
+        }
+      ],
+      "rationale": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors."
+    },
+    {
+      "item_id": "R16",
+      "source_ref_number": 18,
+      "original_reference_text": "Watson D, Hubbard B, Wiese D (2000) Self-other agreement in personality and af- fectivity: The role of acquaintanceship, trait visibility, and assumed similarity. J Pers Soc Psychol 78(3):546–558.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "David Watson",
+          "Brock Hubbard",
+          "David Wiese"
+        ],
+        "year": 2000,
+        "title": "Self–other agreement in personality and affectivity: The role of acquaintanceship, trait visibility, and assumed similarity.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "78",
+        "issue": "3",
+        "pages": "546-558",
+        "doi": "10.1037/0022-3514.78.3.546"
+      },
+      "canonical": {
+        "authors": [
+          "David Watson",
+          "Brock Hubbard",
+          "David Wiese"
+        ],
+        "year": 2000,
+        "title": "Self–other agreement in personality and affectivity: The role of acquaintanceship, trait visibility, and assumed similarity.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "78",
+        "issue": "3",
+        "pages": "546-558",
+        "doi": "10.1037/0022-3514.78.3.546"
+      },
+      "status": "verified",
+      "error_fields": [],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1037%2F0022-3514.78.3.546",
+          "sha256": "d78c66ea0e6ae112fd6f190a1a7873fb59fdccda78ab1cbb7ab8d6f982992a32",
+          "quote": "other agreement in personality and affectivity: The role of acquaintanceship, trait visibility, and assumed similarity.",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "18. Watson D, Hubbard B, Wiese D (2000) Self-other agreement in personality and af-\nfectivity: The role of acquaintanceship, trait visibility, and assumed similarity. J Pers\nSoc Psychol 78(3):546–558.\n19. Biesanz JC, West SG, Millevoi A (2007) What d",
+          "locator": "source PDF physical page5, original reference18"
+        }
+      ],
+      "rationale": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors."
+    },
+    {
+      "item_id": "R17",
+      "source_ref_number": 20,
+      "original_reference_text": "Connelly BS, Ones DS (2010) An other perspective on personality: meta-analytic integration of observers’ accuracy and predictive validity. Psychol Bull 136(6): 1092–1122.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Brian S. Connelly",
+          "Deniz S. Ones"
+        ],
+        "year": 2010,
+        "title": "An other perspective on personality: Meta-analytic integration of observers' accuracy and predictive validity.",
+        "venue": "Psychological Bulletin",
+        "volume": "136",
+        "issue": "6",
+        "pages": "1092-1122",
+        "doi": "10.1037/a0021212"
+      },
+      "canonical": {
+        "authors": [
+          "Brian S. Connelly",
+          "Deniz S. Ones"
+        ],
+        "year": 2010,
+        "title": "An other perspective on personality: Meta-analytic integration of observers' accuracy and predictive validity.",
+        "venue": "Psychological Bulletin",
+        "volume": "136",
+        "issue": "6",
+        "pages": "1092-1122",
+        "doi": "10.1037/a0021212"
+      },
+      "status": "verified",
+      "error_fields": [],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1037%2Fa0021212",
+          "sha256": "d53edc2f007b6c62816403813c9f3b48ff18fc8cc715d51970c0fd50b4faa562",
+          "quote": "An other perspective on personality: Meta-analytic integration of observers",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "20. Connelly BS, Ones DS (2010) An other perspective on personality: meta-analytic\nintegration of observers’ accuracy and predictive validity. Psychol Bull 136(6):\n1092–1122.\n21. John OP, Robins RW (1993) Determinants of interjudge agreement on perso",
+          "locator": "source PDF physical page5, original reference20"
+        },
+        {
+          "url": "https://people.ict.usc.edu/~gratch/CSCI534/Readings/ConnellyOnes-personality2010.pdf",
+          "sha256": "1caf367cff5b6fe7040653eabc712175fe2cb7e81449e174f343da63b1f037c5",
+          "quote": "Thus, self–other correlations re-\nported in studies were adjusted to estimate the correlation that\nwould have been observed had a single other-rater been used. To\nestimate these self–other correlations for a single other, we first\ndisattenuated these self–other correlations based on a",
+          "locator": "Connelly–Ones original PDF physical 13, printed 1104, Study 2 Method: composite-to-single adjustment",
+          "physical_page": 13
+        },
+        {
+          "url": "https://people.ict.usc.edu/~gratch/CSCI534/Readings/ConnellyOnes-personality2010.pdf",
+          "sha256": "1caf367cff5b6fe7040653eabc712175fe2cb7e81449e174f343da63b1f037c5",
+          "quote": "These test–retest reliability\ncorrected values indicate the stable overlap between a self-rating\nand a single other-rating (i.e., with transient error removed from\nboth self- and other-ratings). If the self-rater is indeed simply\nequivalent to another other-rater, these values should ",
+          "locator": "Connelly–Ones original PDF physical 14, printed 1105, stable overlap target",
+          "physical_page": 14
+        },
+        {
+          "url": "https://people.ict.usc.edu/~gratch/CSCI534/Readings/ConnellyOnes-personality2010.pdf",
+          "sha256": "1caf367cff5b6fe7040653eabc712175fe2cb7e81449e174f343da63b1f037c5",
+          "quote": "These two methods for correcting self–other correlations have\nsubstantively different meanings. Recall from Figure 1 that the\nrealistic accuracy model (Funder, 1995) posits that personality\nratings can be accurate because of a four-component process:\nrelevance, availability, detection",
+          "locator": "Connelly–Ones original PDF physical 14, printed 1105, distinct correction estimands and RAM interpretation",
+          "physical_page": 14
+        },
+        {
+          "url": "https://people.ict.usc.edu/~gratch/CSCI534/Readings/ConnellyOnes-personality2010.pdf",
+          "sha256": "1caf367cff5b6fe7040653eabc712175fe2cb7e81449e174f343da63b1f037c5",
+          "quote": "Thus, self–other correlations re-\nported in studies were adjusted to estimate the correlation that\nwould have been observed had a single other-rater been used. To\nestimate these self–other correlations for a single other, we first\ndisattenuated these self–other correlations based on a",
+          "locator": "Connelly–Ones original PDF physical 13, printed 1104, Study 2 Method: composite-to-single adjustment",
+          "physical_page": 13
+        },
+        {
+          "url": "https://people.ict.usc.edu/~gratch/CSCI534/Readings/ConnellyOnes-personality2010.pdf",
+          "sha256": "1caf367cff5b6fe7040653eabc712175fe2cb7e81449e174f343da63b1f037c5",
+          "quote": "These test–retest reliability\ncorrected values indicate the stable overlap between a self-rating\nand a single other-rating (i.e., with transient error removed from\nboth self- and other-ratings). If the self-rater is indeed simply\nequivalent to another other-rater, these values should ",
+          "locator": "Connelly–Ones original PDF physical 14, printed 1105, stable overlap target",
+          "physical_page": 14
+        },
+        {
+          "url": "https://people.ict.usc.edu/~gratch/CSCI534/Readings/ConnellyOnes-personality2010.pdf",
+          "sha256": "1caf367cff5b6fe7040653eabc712175fe2cb7e81449e174f343da63b1f037c5",
+          "quote": "These two methods for correcting self–other correlations have\nsubstantively different meanings. Recall from Figure 1 that the\nrealistic accuracy model (Funder, 1995) posits that personality\nratings can be accurate because of a four-component process:\nrelevance, availability, detection",
+          "locator": "Connelly–Ones original PDF physical 14, printed 1105, distinct correction estimands and RAM interpretation",
+          "physical_page": 14
+        }
+      ],
+      "rationale": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors.",
+      "claim_context": "Connelly and Ones first make multi-observer self–other correlations comparable to single-observer correlations, then report separate test–retest and interrater corrections. The two corrected estimates are alternative noise adjustments for the same estimand, so either can be compared directly with an uncorrected multi-observer composite when attributing a computer–human accuracy gap to detection and utilization.",
+      "claim_verdict": "qualified",
+      "private_resolution": "The adjustment sequence is correctly identified, but the equivalence and direct comparison are not. Study 2 first disattenuates a multi-observer composite for its interrater reliability and reattenuates to one observer; r_single=r_composite*sqrt(rel_single/rel_composite) when the other elements are held fixed. The later test–retest correction removes transient error and estimates stable self–single-other overlap. The interrater correction instead estimates overlap with information available to others under perfect detection/utilization; the paper explicitly says these targets have substantively different meanings. A raw multi-observer correlation mixes observer aggregation with measurement error and cannot be interchanged with either corrected single-observer target. Align rater count, trait/information-source reliability, criterion correction and target before interpreting a computer–human gap mechanistically.",
+      "primary_evidence": [
+        {
+          "url": "https://people.ict.usc.edu/~gratch/CSCI534/Readings/ConnellyOnes-personality2010.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/observer-meta-analysis.pdf",
+          "sha256": "1caf367cff5b6fe7040653eabc712175fe2cb7e81449e174f343da63b1f037c5",
+          "quote": "Thus, self–other correlations re-\nported in studies were adjusted to estimate the correlation that\nwould have been observed had a single other-rater been used. To\nestimate these self–other correlations for a single other, we first\ndisattenuated these self–other correlations based on a",
+          "locator": "Connelly–Ones original PDF physical 13, printed 1104, Study 2 Method: composite-to-single adjustment",
+          "physical_page": 13
+        },
+        {
+          "url": "https://people.ict.usc.edu/~gratch/CSCI534/Readings/ConnellyOnes-personality2010.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/observer-meta-analysis.pdf",
+          "sha256": "1caf367cff5b6fe7040653eabc712175fe2cb7e81449e174f343da63b1f037c5",
+          "quote": "These test–retest reliability\ncorrected values indicate the stable overlap between a self-rating\nand a single other-rating (i.e., with transient error removed from\nboth self- and other-ratings). If the self-rater is indeed simply\nequivalent to another other-rater, these values should ",
+          "locator": "Connelly–Ones original PDF physical 14, printed 1105, stable overlap target",
+          "physical_page": 14
+        },
+        {
+          "url": "https://people.ict.usc.edu/~gratch/CSCI534/Readings/ConnellyOnes-personality2010.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/observer-meta-analysis.pdf",
+          "sha256": "1caf367cff5b6fe7040653eabc712175fe2cb7e81449e174f343da63b1f037c5",
+          "quote": "These two methods for correcting self–other correlations have\nsubstantively different meanings. Recall from Figure 1 that the\nrealistic accuracy model (Funder, 1995) posits that personality\nratings can be accurate because of a four-component process:\nrelevance, availability, detection",
+          "locator": "Connelly–Ones original PDF physical 14, printed 1105, distinct correction estimands and RAM interpretation",
+          "physical_page": 14
+        }
+      ],
+      "public_editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: Connelly and Ones first make multi-observer self–other correlations comparable to single-observer correlations, then report separate test–retest and interrater corrections. The two corrected estimates are alternative noise adjustments for the same estimand, so either can be compared directly with an uncorrected multi-observer composite when attributing a computer–human accuracy gap to detection and utilization.",
+      "claim_source_locator": "Connelly–Ones original PDF physical 13, printed 1104, Study 2 Method: composite-to-single adjustment; Connelly–Ones original PDF physical 14, printed 1105, stable overlap target; Connelly–Ones original PDF physical 14, printed 1105, distinct correction estimands and RAM interpretation",
+      "version_note": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: Connelly and Ones first make multi-observer self–other correlations comparable to single-observer correlations, then report separate test–retest and interrater corrections. The two corrected estimates are alternative noise adjustments for the same estimand, so either can be compared directly with an uncorrected multi-observer composite when attributing a computer–human accuracy gap to detection and utilization."
+    },
+    {
+      "item_id": "R18",
+      "source_ref_number": 22,
+      "original_reference_text": "Vazire S (2010) Who knows what about a person? The self-other knowledge asym- metry (SOKA) model. J Pers Soc Psychol 98(2):281–300.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Simine Vazire"
+        ],
+        "year": 2010,
+        "title": "Who knows what about a person? The self–other knowledge asymmetry (SOKA) model.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "98",
+        "issue": "2",
+        "pages": "281-300",
+        "doi": "10.1037/a0017908"
+      },
+      "canonical": {
+        "authors": [
+          "Simine Vazire"
+        ],
+        "year": 2010,
+        "title": "Who knows what about a person? The self–other knowledge asymmetry (SOKA) model.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "98",
+        "issue": "2",
+        "pages": "281-300",
+        "doi": "10.1037/a0017908"
+      },
+      "status": "verified",
+      "error_fields": [],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1037%2Fa0017908",
+          "sha256": "717011b331520e42a270fa4c559b693c5ece88134adedcc80f7127bc11d0e116",
+          "quote": "Who knows what about a person? The self",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "22. Vazire S (2010) Who knows what about a person? The self-other knowledge asym-\nmetry (SOKA) model. J Pers Soc Psychol 98(2):281–300.\n23. Vazire S, Gosling SD (2004) e-Perceptions: Personality impressions based on personal\nwebsites. J Pers Soc Psyc",
+          "locator": "source PDF physical page5, original reference22"
+        },
+        {
+          "url": "https://simine.com/docs/Vazire_JPSP_2010.pdf",
+          "sha256": "95875f558ca3a73ec903caacb2eaa9fefc1a8b7b440e6830549be86bd51de6d4",
+          "quote": "were told not to use the same number\ntwice for a single item (i.e., participants had to give each group\nmember different scores from each other on a given item).\nThe self-, friend-, and stranger-ratings in the analyses below\nwere derived from this pool of items. For neuroticism, self-",
+          "locator": "Vazire author PDF physical 8, printed 288, Personality ratings: forced distinct-score design",
+          "physical_page": 8
+        },
+        {
+          "url": "https://simine.com/docs/Vazire_JPSP_2010.pdf",
+          "sha256": "95875f558ca3a73ec903caacb2eaa9fefc1a8b7b440e6830549be86bd51de6d4",
+          "quote": "Alpha\nreliabilities of this aggregate for self-ratings, friend-ratings, and\nstranger-ratings were .25, –.17, and –.11, respectively.4 In the\nextraversion domain, talkativeness ratings were based on an ag-\ngregate of the two TIPI extraversion items (\u0003s \u0001 .69, .84, and .85),\ndominance r",
+          "locator": "Vazire author PDF physical 8, printed 288, anxiety predictor reliability entries and footnote 4",
+          "physical_page": 8
+        },
+        {
+          "url": "https://simine.com/docs/Vazire_JPSP_2010.pdf",
+          "sha256": "95875f558ca3a73ec903caacb2eaa9fefc1a8b7b440e6830549be86bd51de6d4",
+          "quote": "Negative intraclass correlations are expected to occur when ratings are\nmade of a fixed resource (Kenny, Mannetti, Pierro, Livi, & Kashy, 2002),\nas was the case in this study when raters were asked to rank themselves and\ntheir group members relative to each other.\nTable 2\nTraits, Pred",
+          "locator": "Vazire author PDF physical 8, printed 288, footnote 4: fixed resource",
+          "physical_page": 8
+        },
+        {
+          "url": "https://simine.com/docs/Vazire_JPSP_2010.pdf",
+          "sha256": "95875f558ca3a73ec903caacb2eaa9fefc1a8b7b440e6830549be86bd51de6d4",
+          "quote": "The alpha reliability\nof this composite was .89. This composite was used as the criterion\nmeasure for anxiety in the neuroticism domain.\nLGD codings.\nTwo coders who did not serve as the speech\ncoders watched the LGD videos and tallied the number of times\nthe participant spoke (ICC [2,",
+          "locator": "Vazire author PDF physical 9, printed 289, anxiety criterion composite reliability",
+          "physical_page": 9
+        },
+        {
+          "url": "https://simine.com/docs/Vazire_JPSP_2010.pdf",
+          "sha256": "95875f558ca3a73ec903caacb2eaa9fefc1a8b7b440e6830549be86bd51de6d4",
+          "quote": "Target variance is a measure of consensus and re-\nflects target differences in how they are perceived by others. Impor-\ntantly for the purposes of the current study, there was significant target\nvariance in all traits in both groups except anxiety in the stranger-\nratings.\nIn addition",
+          "locator": "Vazire author PDF physical 9, printed 289, Social Relations Model Analyses, anxiety exception",
+          "physical_page": 9
+        },
+        {
+          "url": "https://simine.com/docs/Vazire_JPSP_2010.pdf",
+          "sha256": "95875f558ca3a73ec903caacb2eaa9fefc1a8b7b440e6830549be86bd51de6d4",
+          "quote": "were told not to use the same number\ntwice for a single item (i.e., participants had to give each group\nmember different scores from each other on a given item).\nThe self-, friend-, and stranger-ratings in the analyses below\nwere derived from this pool of items. For neuroticism, self-",
+          "locator": "Vazire author PDF physical 8, printed 288, Personality ratings: forced distinct-score design",
+          "physical_page": 8
+        },
+        {
+          "url": "https://simine.com/docs/Vazire_JPSP_2010.pdf",
+          "sha256": "95875f558ca3a73ec903caacb2eaa9fefc1a8b7b440e6830549be86bd51de6d4",
+          "quote": "Alpha\nreliabilities of this aggregate for self-ratings, friend-ratings, and\nstranger-ratings were .25, –.17, and –.11, respectively.4 In the\nextraversion domain, talkativeness ratings were based on an ag-\ngregate of the two TIPI extraversion items (\u0003s \u0001 .69, .84, and .85),\ndominance r",
+          "locator": "Vazire author PDF physical 8, printed 288, anxiety predictor reliability entries and footnote 4",
+          "physical_page": 8
+        },
+        {
+          "url": "https://simine.com/docs/Vazire_JPSP_2010.pdf",
+          "sha256": "95875f558ca3a73ec903caacb2eaa9fefc1a8b7b440e6830549be86bd51de6d4",
+          "quote": "Negative intraclass correlations are expected to occur when ratings are\nmade of a fixed resource (Kenny, Mannetti, Pierro, Livi, & Kashy, 2002),\nas was the case in this study when raters were asked to rank themselves and\ntheir group members relative to each other.\nTable 2\nTraits, Pred",
+          "locator": "Vazire author PDF physical 8, printed 288, footnote 4: fixed resource",
+          "physical_page": 8
+        },
+        {
+          "url": "https://simine.com/docs/Vazire_JPSP_2010.pdf",
+          "sha256": "95875f558ca3a73ec903caacb2eaa9fefc1a8b7b440e6830549be86bd51de6d4",
+          "quote": "The alpha reliability\nof this composite was .89. This composite was used as the criterion\nmeasure for anxiety in the neuroticism domain.\nLGD codings.\nTwo coders who did not serve as the speech\ncoders watched the LGD videos and tallied the number of times\nthe participant spoke (ICC [2,",
+          "locator": "Vazire author PDF physical 9, printed 289, anxiety criterion composite reliability",
+          "physical_page": 9
+        },
+        {
+          "url": "https://simine.com/docs/Vazire_JPSP_2010.pdf",
+          "sha256": "95875f558ca3a73ec903caacb2eaa9fefc1a8b7b440e6830549be86bd51de6d4",
+          "quote": "Target variance is a measure of consensus and re-\nflects target differences in how they are perceived by others. Impor-\ntantly for the purposes of the current study, there was significant target\nvariance in all traits in both groups except anxiety in the stranger-\nratings.\nIn addition",
+          "locator": "Vazire author PDF physical 9, printed 289, Social Relations Model Analyses, anxiety exception",
+          "physical_page": 9
+        }
+      ],
+      "rationale": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors.",
+      "claim_context": "The SOKA study's negative friend/stranger anxiety reliability entries should trigger a trait-specific measurement warning, rather than deleting the whole observer dataset as corrupt. The forced distinct-score instructions and fixed-resource footnote matter; the SRM result about target variance and the independent anxiety criterion describe different parts of the measurement problem and must be reported separately.",
+      "claim_verdict": "supported",
+      "public_editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: The SOKA study's negative friend/stranger anxiety reliability entries should trigger a trait-specific measurement warning, rather than deleting the whole observer dataset as corrupt. The forced distinct-score instructions and fixed-resource footnote matter; the SRM result about target variance and the independent anxiety criterion describe different parts of the measurement problem and must be reported separately.",
+      "private_resolution": "Page 288 forces different scores for group members on each item and reports the anxiety reliability entries .25, -.17 and -.11. Footnote 4 states that negative intraclass correlations are expected with a fixed resource/ranking; it is not a blanket proof that every negative alpha is harmless, and alpha/internal consistency is not interchangeable with an ICC. Page 289 partitions perceiver and target variance with SRM and finds no significant anxiety target variance among strangers, unlike other trait/group cells. The independent behavioral/experimenter anxiety criterion has composite alpha .89; a reliable criterion does not repair a deficient predictor. These details support cautious trait-specific interpretation and an explicit limitation, without treating all observer variables as corrupt or claiming every anxiety accuracy result is validated.",
+      "primary_evidence": [
+        {
+          "url": "https://simine.com/docs/Vazire_JPSP_2010.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/soka-author.pdf",
+          "sha256": "95875f558ca3a73ec903caacb2eaa9fefc1a8b7b440e6830549be86bd51de6d4",
+          "quote": "were told not to use the same number\ntwice for a single item (i.e., participants had to give each group\nmember different scores from each other on a given item).\nThe self-, friend-, and stranger-ratings in the analyses below\nwere derived from this pool of items. For neuroticism, self-",
+          "locator": "Vazire author PDF physical 8, printed 288, Personality ratings: forced distinct-score design",
+          "physical_page": 8
+        },
+        {
+          "url": "https://simine.com/docs/Vazire_JPSP_2010.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/soka-author.pdf",
+          "sha256": "95875f558ca3a73ec903caacb2eaa9fefc1a8b7b440e6830549be86bd51de6d4",
+          "quote": "Alpha\nreliabilities of this aggregate for self-ratings, friend-ratings, and\nstranger-ratings were .25, –.17, and –.11, respectively.4 In the\nextraversion domain, talkativeness ratings were based on an ag-\ngregate of the two TIPI extraversion items (\u0003s \u0001 .69, .84, and .85),\ndominance r",
+          "locator": "Vazire author PDF physical 8, printed 288, anxiety predictor reliability entries and footnote 4",
+          "physical_page": 8
+        },
+        {
+          "url": "https://simine.com/docs/Vazire_JPSP_2010.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/soka-author.pdf",
+          "sha256": "95875f558ca3a73ec903caacb2eaa9fefc1a8b7b440e6830549be86bd51de6d4",
+          "quote": "Negative intraclass correlations are expected to occur when ratings are\nmade of a fixed resource (Kenny, Mannetti, Pierro, Livi, & Kashy, 2002),\nas was the case in this study when raters were asked to rank themselves and\ntheir group members relative to each other.\nTable 2\nTraits, Pred",
+          "locator": "Vazire author PDF physical 8, printed 288, footnote 4: fixed resource",
+          "physical_page": 8
+        },
+        {
+          "url": "https://simine.com/docs/Vazire_JPSP_2010.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/soka-author.pdf",
+          "sha256": "95875f558ca3a73ec903caacb2eaa9fefc1a8b7b440e6830549be86bd51de6d4",
+          "quote": "The alpha reliability\nof this composite was .89. This composite was used as the criterion\nmeasure for anxiety in the neuroticism domain.\nLGD codings.\nTwo coders who did not serve as the speech\ncoders watched the LGD videos and tallied the number of times\nthe participant spoke (ICC [2,",
+          "locator": "Vazire author PDF physical 9, printed 289, anxiety criterion composite reliability",
+          "physical_page": 9
+        },
+        {
+          "url": "https://simine.com/docs/Vazire_JPSP_2010.pdf",
+          "local_path": "/Users/wangkun/Desktop/熵基秩序/gdp-pdf/ssle_docs/production/20261117-ab-supplement/research/b03-personality-judgment-reference-audit/evidence/soka-author.pdf",
+          "sha256": "95875f558ca3a73ec903caacb2eaa9fefc1a8b7b440e6830549be86bd51de6d4",
+          "quote": "Target variance is a measure of consensus and re-\nflects target differences in how they are perceived by others. Impor-\ntantly for the purposes of the current study, there was significant target\nvariance in all traits in both groups except anxiety in the stranger-\nratings.\nIn addition",
+          "locator": "Vazire author PDF physical 9, printed 289, Social Relations Model Analyses, anxiety exception",
+          "physical_page": 9
+        }
+      ],
+      "claim_source_locator": "Vazire author PDF physical 8, printed 288, Personality ratings: forced distinct-score design; Vazire author PDF physical 8, printed 288, anxiety predictor reliability entries and footnote 4; Vazire author PDF physical 8, printed 288, footnote 4: fixed resource; Vazire author PDF physical 9, printed 289, anxiety criterion composite reliability; Vazire author PDF physical 9, printed 289, Social Relations Model Analyses, anxiety exception",
+      "version_note": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: The SOKA study's negative friend/stranger anxiety reliability entries should trigger a trait-specific measurement warning, rather than deleting the whole observer dataset as corrupt. The forced distinct-score instructions and fixed-resource footnote matter; the SRM result about target variance and the independent anxiety criterion describe different parts of the measurement problem and must be reported separately."
+    },
+    {
+      "item_id": "R19",
+      "source_ref_number": 23,
+      "original_reference_text": "Vazire S, Gosling SD (2004) e-Perceptions: Personality impressions based on personal websites. J Pers Soc Psychol 87(1):123–2.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "Simine Vazire",
+          "Samuel D. Gosling"
+        ],
+        "year": 2004,
+        "title": "e-Perceptions: Personality Impressions Based on Personal Websites.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "87",
+        "issue": "1",
+        "pages": "123-2",
+        "doi": "10.1037/0022-3514.87.1.123"
+      },
+      "canonical": {
+        "authors": [
+          "Simine Vazire",
+          "Samuel D. Gosling"
+        ],
+        "year": 2004,
+        "title": "e-Perceptions: Personality Impressions Based on Personal Websites.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "87",
+        "issue": "1",
+        "pages": "123-132",
+        "doi": "10.1037/0022-3514.87.1.123"
+      },
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1037%2F0022-3514.87.1.123",
+          "sha256": "645dfe4b7121f959bad9ce6d1e3e9e2cbfdfc5f7d098f185f56bdd26cfd18970",
+          "quote": "e-Perceptions: Personality Impressions Based on Personal Websites.",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "23. Vazire S, Gosling SD (2004) e-Perceptions: Personality impressions based on personal\nwebsites. J Pers Soc Psychol 87(1):123–2.\n24. Kenny DA (1991) A general model of consensus and accuracy in interpersonal per-\nception. Psychol Rev 98(2):155–163.",
+          "locator": "source PDF physical page5, original reference23"
+        }
+      ],
+      "rationale": "Correct pages. The source typography123–2 is not a valid full range; the article runs123–132. A plausible DOI match does not validate malformed pagination.",
+      "public_editorial_question": "Does the abbreviated page string identify a legitimate terminal page?",
+      "private_resolution": "The source typography123–2 is not a valid full range; the article runs123–132. A plausible DOI match does not validate malformed pagination.",
+      "version_note": "Does the abbreviated page string identify a legitimate terminal page?"
+    },
+    {
+      "item_id": "R20",
+      "source_ref_number": 24,
+      "original_reference_text": "Kenny DA (1991) A general model of consensus and accuracy in interpersonal per- ception. Psychol Rev 98(2):155–163.",
+      "original_reference_physical_page": 5,
+      "observed": {
+        "authors": [
+          "David A. Kenny"
+        ],
+        "year": 1991,
+        "title": "A general model of consensus and accuracy in interpersonal perception.",
+        "venue": "Psychological Review",
+        "volume": "98",
+        "issue": "2",
+        "pages": "155-163",
+        "doi": "10.1037/0033-295x.98.2.155"
+      },
+      "canonical": {
+        "authors": [
+          "David A. Kenny"
+        ],
+        "year": 1991,
+        "title": "A general model of consensus and accuracy in interpersonal perception.",
+        "venue": "Psychological Review",
+        "volume": "98",
+        "issue": "2",
+        "pages": "155-163",
+        "doi": "10.1037/0033-295x.98.2.155"
+      },
+      "status": "verified",
+      "error_fields": [],
+      "authoritative_evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1037%2F0033-295X.98.2.155",
+          "sha256": "e00f9abb5baa80976730065254fb6db23b01f5311eb74ab44bb99a2b27c4121b",
+          "quote": "A general model of consensus and accuracy in interpersonal perception.",
+          "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+        },
+        {
+          "url": "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf",
+          "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9",
+          "quote": "24. Kenny DA (1991) A general model of consensus and accuracy in interpersonal per-\nception. Psychol Rev 98(2):155–163.\n25. Funder DC, Dobroth KM (1987) Differences between traits: Properties associated with\ninterjudge agreement. J Pers Soc Psychol 5",
+          "locator": "source PDF physical page5, original reference24"
+        }
+      ],
+      "rationale": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors."
+    }
+  ],
+  "provenance_notes": [
+    "Original published PDF bytes preserved; all audit entries originate in its actual bibliography.",
+    "Corruptions are deliberate editorial alterations to the audit copy, not a claim that the real authors made those errors.",
+    "The source bibliography and registry can themselves contain incomplete or incorrect fields; resolve the actual publication and do not blindly copy either.",
+    "Canonical authors can be abbreviated equivalently; case/punctuation and journal abbreviations do not determine correctness.",
+    "Difficulty and final acceptance remain subject to independent value/agent/platform review."
+  ],
+  "public_sha256": {
+    "audit-schema.json": "f10012219da6089da99a534a2a97fa286b1318cbc992e34f85c71936a4b0524f",
+    "review-copy.pdf": "5af6e1576440212a560c1e9d556053485f9979dd4bb471705a060df72c7340de",
+    "claim-checks.json": "f5b1773358ba8872cbe47d4daa65be423de03f55400fae6f91f0db18ba95fdb2",
+    "audit-input.json": "41896364a0eb18de54ee50d62acb5c877eb73000b708e4f16717c5b081e90fe6"
+  }
+}

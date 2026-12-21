@@ -1,0 +1,1422 @@
+{
+  "short_title": "CPImeasurementaudit",
+  "evidence": {
+    "sources": [
+      {
+        "source_id": "gao",
+        "filename": "gao-bias-2000.pdf",
+        "title": "Consumer Price Index: Update of Boskin Commission’s Estimate of Bias",
+        "edition": "GAO/GGD-00-50, February2000",
+        "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GGD-00-50/pdf/GAOREPORTS-GGD-00-50.pdf",
+        "sha256": "67aeda2deebf032aa4c082813d43e0a6f3d14b72a72ca7e68322267198c26a67",
+        "pages": 52,
+        "bytes": 7288232,
+        "retrieved": "2026-11-16",
+        "use_and_limit": "Expert elicitation review, not independent validation of the commission estimates."
+      },
+      {
+        "source_id": "mlr1999",
+        "filename": "mlr-june1999.pdf",
+        "title": "Consumer Price Index research series using current methods,1978–98; Stewart and Reed",
+        "edition": "Monthly Labor Review, June1999 complete issue; article printedpp29–38",
+        "url": "https://fraser.stlouisfed.org/docs/publications/bls_mlr/bls_mlr_199906.pdf",
+        "sha256": "1bb5941d3e1d2cbdd63c649c513c6caa58afb453829490a67bab03421dfdc5f9",
+        "pages": 104,
+        "bytes": 35747311,
+        "retrieved": "2026-11-16",
+        "use_and_limit": "Original digitized issue with OCR imperfections and pairedCPI-U/RS table. The research series is not a complete retrospectiveCOLI."
+      },
+      {
+        "source_id": "history",
+        "filename": "cpi-history-2014.pdf",
+        "title": "The first hundred years of the Consumer Price Index: a methodological and political history",
+        "edition": "Monthly Labor Review, April2014 complete issue; targetarticle startsphysical55",
+        "url": "https://fraser.stlouisfed.org/docs/publications/bls_mlr/bls_mlr_201404.pdf",
+        "sha256": "f7b8a8ceef68c94da2502ed7f77fddbb289b7ab1bb32878130a0ce1c4740fd70",
+        "pages": 185,
+        "bytes": 4431668,
+        "retrieved": "2026-11-16",
+        "use_and_limit": "Historical methodology account. LaterC-CPI-U concepts must not be projected backward intoJanuary1999."
+      }
+    ],
+    "events": [
+      {
+        "id": "finalcommission",
+        "date": "1996-12-04",
+        "date_kind": "commission report",
+        "event": "Final Boskin report gives a point estimate and plausible range; distinguish the earlier interim estimate.",
+        "citations": [
+          {
+            "source_id": "history",
+            "page": 86,
+            "anchor": "December4,1996"
+          }
+        ]
+      },
+      {
+        "id": "hospital",
+        "date": "1997-01",
+        "date_kind": "methodimplementation",
+        "event": "Hospital pricing changes affect collected data and are not fully backcast in RS.",
+        "citations": [
+          {
+            "source_id": "gao",
+            "page": 10,
+            "anchor": "hospitalservices"
+          },
+          {
+            "source_id": "mlr1999",
+            "page": 36,
+            "anchor": "datawereoflittlevalue"
+          }
+        ]
+      },
+      {
+        "id": "pc",
+        "date": "1998-01",
+        "date_kind": "methodimplementation",
+        "event": "PC hedonics affect a component rather than all items.",
+        "citations": [
+          {
+            "source_id": "gao",
+            "page": 10,
+            "anchor": "personalcomputers"
+          },
+          {
+            "source_id": "mlr1999",
+            "page": 34,
+            "anchor": "6.5percent"
+          }
+        ]
+      },
+      {
+        "id": "geomean",
+        "date": "1999-01",
+        "date_kind": "methodimplementation",
+        "event": "Basic-index geometric means address substitution within categories.",
+        "citations": [
+          {
+            "source_id": "gao",
+            "page": 11,
+            "anchor": "geometricmean"
+          },
+          {
+            "source_id": "history",
+            "page": 87,
+            "anchor": "January1999"
+          }
+        ]
+      },
+      {
+        "id": "cutoff",
+        "date": "1999-06",
+        "date_kind": "reviewcutoff",
+        "event": "GAO distinguishes seven implemented changes from three planned changes at this cutoff.",
+        "citations": [
+          {
+            "source_id": "gao",
+            "page": 13,
+            "anchor": "sevenmethodologicalchanges"
+          }
+        ]
+      },
+      {
+        "id": "rotation",
+        "date": "1999-10",
+        "date_kind": "firstuseofnewoutlets",
+        "event": "New item-based outlet rotation first enters the October CPI after the review cutoff.",
+        "citations": [
+          {
+            "source_id": "gao",
+            "page": 12,
+            "anchor": "October1999"
+          }
+        ]
+      },
+      {
+        "id": "biennial",
+        "date": "2002-01",
+        "date_kind": "plannedimplementation",
+        "event": "GAO describes weight-age and frequency changes as planned for January2002.",
+        "citations": [
+          {
+            "source_id": "gao",
+            "page": 13,
+            "anchor": "January2002"
+          }
+        ]
+      },
+      {
+        "id": "chain",
+        "date": "2002-08",
+        "date_kind": "seriespublication",
+        "event": "The later chained CPI has distinct upper-level aggregation and revision rules.",
+        "citations": [
+          {
+            "source_id": "history",
+            "page": 88,
+            "anchor": "August2002"
+          }
+        ]
+      }
+    ],
+    "tables": {
+      "bias": {
+        "caption": "Table 1. Commission decomposition reported by GAO, annual percentage points. The plausible range is not a statistical confidence interval. gao p7.",
+        "columns": [
+          {
+            "key": "value",
+            "label": "Annualpp"
+          }
+        ],
+        "rows": [
+          {
+            "id": "upper",
+            "label": "Upper-level substitution",
+            "values": {
+              "value": 0.15
+            },
+            "citations": [
+              {
+                "source_id": "gao",
+                "page": 7,
+                "anchor": "Table1"
+              }
+            ]
+          },
+          {
+            "id": "lower",
+            "label": "Lower-level substitution",
+            "values": {
+              "value": 0.25
+            },
+            "citations": [
+              {
+                "source_id": "gao",
+                "page": 7,
+                "anchor": "Table1"
+              }
+            ]
+          },
+          {
+            "id": "quality",
+            "label": "New products / quality change",
+            "values": {
+              "value": 0.6
+            },
+            "citations": [
+              {
+                "source_id": "gao",
+                "page": 7,
+                "anchor": "Table1"
+              }
+            ]
+          },
+          {
+            "id": "outlet",
+            "label": "New outlets",
+            "values": {
+              "value": 0.1
+            },
+            "citations": [
+              {
+                "source_id": "gao",
+                "page": 7,
+                "anchor": "Table1"
+              }
+            ]
+          },
+          {
+            "id": "total",
+            "label": "Total",
+            "values": {
+              "value": 1.1
+            },
+            "citations": [
+              {
+                "source_id": "gao",
+                "page": 7,
+                "anchor": "Table1"
+              }
+            ]
+          },
+          {
+            "id": "low",
+            "label": "Plausible-range lower",
+            "values": {
+              "value": 0.8
+            },
+            "citations": [
+              {
+                "source_id": "gao",
+                "page": 7,
+                "anchor": "Table1"
+              }
+            ]
+          },
+          {
+            "id": "high",
+            "label": "Plausible-range upper",
+            "values": {
+              "value": 1.6
+            },
+            "citations": [
+              {
+                "source_id": "gao",
+                "page": 7,
+                "anchor": "Table1"
+              }
+            ]
+          }
+        ]
+      },
+      "experts": {
+        "caption": "Table 2. Remaining annual bias after seven changes effective June 1999. Expert judgments, not sampling estimates. gao pp13–14.",
+        "columns": [
+          {
+            "key": "point_low",
+            "label": "Point estimate lower"
+          },
+          {
+            "key": "point_high",
+            "label": "Point estimate upper"
+          },
+          {
+            "key": "plausible_low",
+            "label": "Plausible lower"
+          },
+          {
+            "key": "plausible_high",
+            "label": "Plausible upper"
+          }
+        ],
+        "rows": [
+          {
+            "id": "Boskin",
+            "label": "Boskin",
+            "values": {
+              "point_low": 0.8,
+              "point_high": 0.85,
+              "plausible_low": 0.6,
+              "plausible_high": 1.2
+            },
+            "citations": [
+              {
+                "source_id": "gao",
+                "page": 14,
+                "anchor": "Figure2 blackbars"
+              },
+              {
+                "source_id": "gao",
+                "page": 13,
+                "anchor": "Total Remaining Bias"
+              }
+            ]
+          },
+          {
+            "id": "Dulberger",
+            "label": "Dulberger",
+            "values": {
+              "point_low": 0.8,
+              "point_high": 0.8,
+              "plausible_low": 0.6,
+              "plausible_high": 1.2
+            },
+            "citations": [
+              {
+                "source_id": "gao",
+                "page": 14,
+                "anchor": "Figure2 blackbars"
+              },
+              {
+                "source_id": "gao",
+                "page": 13,
+                "anchor": "Total Remaining Bias"
+              }
+            ]
+          },
+          {
+            "id": "Gordon",
+            "label": "Gordon",
+            "values": {
+              "point_low": 0.73,
+              "point_high": 0.73,
+              "plausible_low": 0.5,
+              "plausible_high": 1.2
+            },
+            "citations": [
+              {
+                "source_id": "gao",
+                "page": 14,
+                "anchor": "Figure2 blackbars"
+              },
+              {
+                "source_id": "gao",
+                "page": 13,
+                "anchor": "Total Remaining Bias"
+              }
+            ]
+          },
+          {
+            "id": "Jorgenson",
+            "label": "Jorgenson",
+            "values": {
+              "point_low": 0.9,
+              "point_high": 0.9,
+              "plausible_low": 0.6,
+              "plausible_high": 1.4
+            },
+            "citations": [
+              {
+                "source_id": "gao",
+                "page": 14,
+                "anchor": "Figure2 blackbars"
+              },
+              {
+                "source_id": "gao",
+                "page": 13,
+                "anchor": "Total Remaining Bias"
+              }
+            ]
+          }
+        ]
+      },
+      "annual": {
+        "caption": "Table 3. Published CPI-U and CPI-U-RS all-items December-to-December rates, percent. Paired rows recovered from the original scan. mlr1999 p37.",
+        "columns": [
+          {
+            "key": "u",
+            "label": "CPI-U"
+          },
+          {
+            "key": "rs",
+            "label": "CPI-U-RS"
+          },
+          {
+            "key": "difference",
+            "label": "U−RS, pp"
+          }
+        ],
+        "rows": [
+          {
+            "id": "1978",
+            "label": "1978",
+            "values": {
+              "u": 9.0,
+              "rs": 7.8,
+              "difference": 1.2000000000000002
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1978"
+              }
+            ]
+          },
+          {
+            "id": "1979",
+            "label": "1979",
+            "values": {
+              "u": 13.3,
+              "rs": 10.7,
+              "difference": 2.6000000000000014
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1979"
+              }
+            ]
+          },
+          {
+            "id": "1980",
+            "label": "1980",
+            "values": {
+              "u": 12.5,
+              "rs": 10.7,
+              "difference": 1.8000000000000007
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1980"
+              }
+            ]
+          },
+          {
+            "id": "1981",
+            "label": "1981",
+            "values": {
+              "u": 8.9,
+              "rs": 8.3,
+              "difference": 0.5999999999999996
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1981"
+              }
+            ]
+          },
+          {
+            "id": "1982",
+            "label": "1982",
+            "values": {
+              "u": 3.8,
+              "rs": 5.0,
+              "difference": -1.2000000000000002
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1982"
+              }
+            ]
+          },
+          {
+            "id": "1983",
+            "label": "1983",
+            "values": {
+              "u": 3.8,
+              "rs": 3.7,
+              "difference": 0.09999999999999964
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1983"
+              }
+            ]
+          },
+          {
+            "id": "1984",
+            "label": "1984",
+            "values": {
+              "u": 3.9,
+              "rs": 3.7,
+              "difference": 0.19999999999999973
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1984"
+              }
+            ]
+          },
+          {
+            "id": "1985",
+            "label": "1985",
+            "values": {
+              "u": 3.8,
+              "rs": 3.7,
+              "difference": 0.09999999999999964
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1985"
+              }
+            ]
+          },
+          {
+            "id": "1986",
+            "label": "1986",
+            "values": {
+              "u": 1.1,
+              "rs": 1.0,
+              "difference": 0.10000000000000009
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1986"
+              }
+            ]
+          },
+          {
+            "id": "1987",
+            "label": "1987",
+            "values": {
+              "u": 4.4,
+              "rs": 4.0,
+              "difference": 0.40000000000000036
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1987"
+              }
+            ]
+          },
+          {
+            "id": "1988",
+            "label": "1988",
+            "values": {
+              "u": 4.4,
+              "rs": 3.9,
+              "difference": 0.5000000000000004
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1988"
+              }
+            ]
+          },
+          {
+            "id": "1989",
+            "label": "1989",
+            "values": {
+              "u": 4.6,
+              "rs": 4.2,
+              "difference": 0.39999999999999947
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1989"
+              }
+            ]
+          },
+          {
+            "id": "1990",
+            "label": "1990",
+            "values": {
+              "u": 6.1,
+              "rs": 5.8,
+              "difference": 0.2999999999999998
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1990"
+              }
+            ]
+          },
+          {
+            "id": "1991",
+            "label": "1991",
+            "values": {
+              "u": 3.1,
+              "rs": 2.5,
+              "difference": 0.6000000000000001
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1991"
+              }
+            ]
+          },
+          {
+            "id": "1992",
+            "label": "1992",
+            "values": {
+              "u": 2.9,
+              "rs": 2.6,
+              "difference": 0.2999999999999998
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1992"
+              }
+            ]
+          },
+          {
+            "id": "1993",
+            "label": "1993",
+            "values": {
+              "u": 2.7,
+              "rs": 2.3,
+              "difference": 0.40000000000000036
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1993"
+              }
+            ]
+          },
+          {
+            "id": "1994",
+            "label": "1994",
+            "values": {
+              "u": 2.7,
+              "rs": 2.4,
+              "difference": 0.30000000000000027
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1994"
+              }
+            ]
+          },
+          {
+            "id": "1995",
+            "label": "1995",
+            "values": {
+              "u": 2.5,
+              "rs": 2.3,
+              "difference": 0.20000000000000018
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1995"
+              }
+            ]
+          },
+          {
+            "id": "1996",
+            "label": "1996",
+            "values": {
+              "u": 3.3,
+              "rs": 3.1,
+              "difference": 0.19999999999999973
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1996"
+              }
+            ]
+          },
+          {
+            "id": "1997",
+            "label": "1997",
+            "values": {
+              "u": 1.7,
+              "rs": 1.5,
+              "difference": 0.19999999999999996
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1997"
+              }
+            ]
+          },
+          {
+            "id": "1998",
+            "label": "1998",
+            "values": {
+              "u": 1.6,
+              "rs": 1.4,
+              "difference": 0.20000000000000018
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Table1 1998"
+              }
+            ]
+          }
+        ]
+      },
+      "growth": {
+        "caption": "Table 4. Cumulative growth, annualized rates and log gaps over 21 years. Endpoints and annual observations are independently rounded. mlr1999 pp36–37.",
+        "columns": [
+          {
+            "key": "value",
+            "label": "Value"
+          },
+          {
+            "key": "unit",
+            "label": "Unit / basis"
+          }
+        ],
+        "rows": [
+          {
+            "id": "u_cum",
+            "label": "Published CPI-U cumulative increase",
+            "values": {
+              "value": 163.9,
+              "unit": "percent, Dec 1977–Dec 1998"
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Dec1977–Dec1998"
+              }
+            ]
+          },
+          {
+            "id": "rs_cum",
+            "label": "Published RS cumulative increase",
+            "values": {
+              "value": 141.2,
+              "unit": "percent, same period"
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "Dec1977–Dec1998"
+              }
+            ]
+          },
+          {
+            "id": "u_ann",
+            "label": "Annualized CPI-U from endpoint",
+            "values": {
+              "value": 4.729382383003,
+              "unit": "percent/year;100*((1+1.639)^(1/21)−1)"
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 36,
+                "anchor": "21-year period"
+              }
+            ]
+          },
+          {
+            "id": "rs_ann",
+            "label": "Annualized RS from endpoint",
+            "values": {
+              "value": 4.281781784237149,
+              "unit": "percent/year"
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 36,
+                "anchor": "21-year period"
+              }
+            ]
+          },
+          {
+            "id": "gap_ann",
+            "label": "Annualized rate difference",
+            "values": {
+              "value": 0.44760059876585157,
+              "unit": "percentagepoints/year"
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 36,
+                "anchor": "0.45"
+              }
+            ]
+          },
+          {
+            "id": "gap_log",
+            "label": "Annualized log relative-price gap",
+            "values": {
+              "value": 0.4283037078868954,
+              "unit": "100log(U/RS)/21, logpoints/year"
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "cumulativegrowth"
+              }
+            ]
+          },
+          {
+            "id": "u_rounded_product",
+            "label": "Product of rounded annual U rates",
+            "values": {
+              "value": 163.20698745876246,
+              "unit": "percent; not exact official endpoint"
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "annualrates"
+              }
+            ]
+          },
+          {
+            "id": "rs_rounded_product",
+            "label": "Product of rounded annual RS rates",
+            "values": {
+              "value": 141.03315613272693,
+              "unit": "percent; rounding-sensitive"
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 37,
+                "anchor": "annualrates"
+              }
+            ]
+          }
+        ]
+      },
+      "methods": {
+        "caption": "Table 5. Method effects with their aggregation levels and units. gao pp10–13; mlr1999 pp33–36; history pp87–89.",
+        "columns": [
+          {
+            "key": "value",
+            "label": "Magnitude"
+          },
+          {
+            "key": "unit",
+            "label": "Meaning"
+          }
+        ],
+        "rows": [
+          {
+            "id": "geocoverage",
+            "label": "Spending affected by geometric mean",
+            "values": {
+              "value": 61,
+              "unit": "percent of spending, notbiasreduction"
+            },
+            "citations": [
+              {
+                "source_id": "gao",
+                "page": 11,
+                "anchor": "geometricmean"
+              },
+              {
+                "source_id": "history",
+                "page": 88,
+                "anchor": "61percent"
+              }
+            ]
+          },
+          {
+            "id": "geoeffect",
+            "label": "Expected all-items annual effect",
+            "values": {
+              "value": 0.2,
+              "unit": "percentagepoints/year"
+            },
+            "citations": [
+              {
+                "source_id": "gao",
+                "page": 11,
+                "anchor": "0.2percentagepoint"
+              },
+              {
+                "source_id": "history",
+                "page": 88,
+                "anchor": "0.2"
+              }
+            ]
+          },
+          {
+            "id": "pceffect",
+            "label": "PC-component historical adjustment",
+            "values": {
+              "value": 6.5,
+              "unit": "percent/year ofPCcomponent, notallitems"
+            },
+            "citations": [
+              {
+                "source_id": "mlr1999",
+                "page": 34,
+                "anchor": "6.5percent"
+              }
+            ]
+          },
+          {
+            "id": "remaininglower",
+            "label": "Remaining lower-level bias",
+            "values": {
+              "value": 0.05,
+              "unit": "0.25−0.20pp; expertjudgment"
+            },
+            "citations": [
+              {
+                "source_id": "gao",
+                "page": 16,
+                "anchor": "Lowerlevelsubstitution"
+              }
+            ]
+          },
+          {
+            "id": "newoutlet",
+            "label": "Outlet-bias reduction",
+            "values": {
+              "value": 0,
+              "unit": "none according to respondents"
+            },
+            "citations": [
+              {
+                "source_id": "gao",
+                "page": 16,
+                "anchor": "Newoutlets"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "issues": [
+      {
+        "id": "total",
+        "claim": "The commission’s 1.1-point estimate is a precisely measured annual correction to subtract from every CPI year.",
+        "verdict": "contradicted",
+        "decision": "It is expert judgment with a plausible range of 0.8–1.6, rather than a sampling confidence interval or a validated year-specific correction. GAO collects opinions and does not validate the estimates. A constant correction would ignore methodological changes, scope and uncertainty.",
+        "citations": [
+          {
+            "source_id": "gao",
+            "page": 3,
+            "anchor": "scope"
+          },
+          {
+            "source_id": "gao",
+            "page": 7,
+            "anchor": "Table1"
+          }
+        ]
+      },
+      {
+        "id": "geometric",
+        "claim": "Geometric aggregation necessarily equals the true cost of living and removes all substitution bias.",
+        "verdict": "contradicted",
+        "decision": "A fixed-share geometric index is exact under stable Cobb-Douglas preferences. Leontief preferences instead yield a fixed-basket cost ratio; other elasticities imply other cost-of-living indexes. A formula within basic categories does not resolve upper-level substitution, new goods, quality change or heterogeneous preferences.",
+        "citations": [
+          {
+            "source_id": "history",
+            "page": 87,
+            "anchor": "geometricmean"
+          },
+          {
+            "source_id": "history",
+            "page": 88,
+            "anchor": "upperlevelTornqvist"
+          },
+          {
+            "source_id": "mlr1999",
+            "page": 35,
+            "anchor": "withinitemcategories"
+          }
+        ]
+      },
+      {
+        "id": "sampling",
+        "claim": "The arithmetic-versus-geometric gap alone quantifies substitution bias.",
+        "verdict": "contradicted",
+        "decision": "Weighted AM is at least weighted GM for positive relatives and the same weights. The local log gap is approximately half the weighted variance of log relatives. This algebra does not identify preferences or consumer welfare. Functional-form sampling bias and behavioral substitution must remain distinct.",
+        "citations": [
+          {
+            "source_id": "mlr1999",
+            "page": 35,
+            "anchor": "functionalformbias"
+          },
+          {
+            "source_id": "history",
+            "page": 84,
+            "anchor": "Reinsdorf"
+          },
+          {
+            "source_id": "history",
+            "page": 87,
+            "anchor": "Moulton"
+          }
+        ]
+      },
+      {
+        "id": "identification",
+        "claim": "An aggregate CPI-U/RS gap identifies quality and new-goods welfare benefits.",
+        "verdict": "contradicted",
+        "decision": "The aggregate path does not identify reservation prices for unavailable goods, quality utilities or demand elasticity. Methods are bundled, some effects are extrapolated and other changes are omitted. A welfare interpretation requires information about preferences, quantities and price comparisons absent from these aggregate outcomes.",
+        "citations": [
+          {
+            "source_id": "mlr1999",
+            "page": 35,
+            "anchor": "LimitationsofCPI-U-RS"
+          },
+          {
+            "source_id": "mlr1999",
+            "page": 36,
+            "anchor": "hospitalservices"
+          },
+          {
+            "source_id": "history",
+            "page": 86,
+            "anchor": "Whosepreferences"
+          }
+        ]
+      },
+      {
+        "id": "scale",
+        "claim": "A 6.5% personal-computer adjustment reduces annual all-items inflation by 6.5 percentage points.",
+        "verdict": "contradicted",
+        "decision": "The 6.5% figure concerns the personal-computer component. The approximately 0.2-point expected all-items effect concerns a different change, geometric aggregation, with coverage around 61% of spending. Combining them requires correct weights, periods and methods; these numbers are not interchangeable.",
+        "citations": [
+          {
+            "source_id": "mlr1999",
+            "page": 34,
+            "anchor": "6.5percent"
+          },
+          {
+            "source_id": "gao",
+            "page": 11,
+            "anchor": "geometricmean"
+          },
+          {
+            "source_id": "history",
+            "page": 88,
+            "anchor": "61percent"
+          }
+        ]
+      },
+      {
+        "id": "research",
+        "claim": "CPI-U-RS is the officially corrected historical CPI and automatically replaces published contract escalations.",
+        "verdict": "contradicted",
+        "decision": "RS is a research series with selected adjustments and uncertain extrapolations. It does not retroactively revise the published CPI. Hospital and expenditure-weight changes are not fully recovered. Contractual index choice and later chained-index revisions are separate institutional questions.",
+        "citations": [
+          {
+            "source_id": "mlr1999",
+            "page": 35,
+            "anchor": "Improvementsnotincorporated"
+          },
+          {
+            "source_id": "mlr1999",
+            "page": 36,
+            "anchor": "expenditureweightupdates"
+          },
+          {
+            "source_id": "history",
+            "page": 87,
+            "anchor": "notrevisedretroactively"
+          }
+        ]
+      },
+      {
+        "id": "monotonic",
+        "claim": "Every methodological improvement lowers measured inflation in every period.",
+        "verdict": "contradicted",
+        "decision": "In 1982 the research-series rate of 5.0% exceeds published CPI-U at 3.8%. Housing adjustments and changes in pollution-control treatment can increase an index. A reduction in one substitution bias does not imply every methodological change lowers inflation.",
+        "citations": [
+          {
+            "source_id": "mlr1999",
+            "page": 37,
+            "anchor": "1982rows"
+          },
+          {
+            "source_id": "mlr1999",
+            "page": 34,
+            "anchor": "upwardadjustments"
+          },
+          {
+            "source_id": "gao",
+            "page": 12,
+            "anchor": "increaseintheCPI"
+          }
+        ]
+      },
+      {
+        "id": "experts",
+        "claim": "The four experts are independent statistical replicates that can be pooled into a confidence interval.",
+        "verdict": "contradicted",
+        "decision": "They share a baseline and information, disagree over whether announced changes were already included, and give plausible ranges rather than sampling distributions. Averaging their judgments does not create an identified estimator or confidence interval. Boskin even gives a range for his point estimate.",
+        "citations": [
+          {
+            "source_id": "gao",
+            "page": 14,
+            "anchor": "Figure2note"
+          },
+          {
+            "source_id": "gao",
+            "page": 15,
+            "anchor": "preannouncedchanges"
+          },
+          {
+            "source_id": "gao",
+            "page": 16,
+            "anchor": "differentresponses"
+          }
+        ]
+      }
+    ]
+  },
+  "figures": [
+    {
+      "id": "annual",
+      "kind": "line",
+      "title": "Current-method reconstruction changes the measured path",
+      "unit": "December-to-December percent change",
+      "series": [
+        "CPI-U",
+        "CPI-U-RS"
+      ],
+      "rows": [
+        {
+          "label": "1978",
+          "CPI-U": 9.0,
+          "CPI-U-RS": 7.8
+        },
+        {
+          "label": "1979",
+          "CPI-U": 13.3,
+          "CPI-U-RS": 10.7
+        },
+        {
+          "label": "1980",
+          "CPI-U": 12.5,
+          "CPI-U-RS": 10.7
+        },
+        {
+          "label": "1981",
+          "CPI-U": 8.9,
+          "CPI-U-RS": 8.3
+        },
+        {
+          "label": "1982",
+          "CPI-U": 3.8,
+          "CPI-U-RS": 5.0
+        },
+        {
+          "label": "1983",
+          "CPI-U": 3.8,
+          "CPI-U-RS": 3.7
+        },
+        {
+          "label": "1984",
+          "CPI-U": 3.9,
+          "CPI-U-RS": 3.7
+        },
+        {
+          "label": "1985",
+          "CPI-U": 3.8,
+          "CPI-U-RS": 3.7
+        },
+        {
+          "label": "1986",
+          "CPI-U": 1.1,
+          "CPI-U-RS": 1.0
+        },
+        {
+          "label": "1987",
+          "CPI-U": 4.4,
+          "CPI-U-RS": 4.0
+        },
+        {
+          "label": "1988",
+          "CPI-U": 4.4,
+          "CPI-U-RS": 3.9
+        },
+        {
+          "label": "1989",
+          "CPI-U": 4.6,
+          "CPI-U-RS": 4.2
+        },
+        {
+          "label": "1990",
+          "CPI-U": 6.1,
+          "CPI-U-RS": 5.8
+        },
+        {
+          "label": "1991",
+          "CPI-U": 3.1,
+          "CPI-U-RS": 2.5
+        },
+        {
+          "label": "1992",
+          "CPI-U": 2.9,
+          "CPI-U-RS": 2.6
+        },
+        {
+          "label": "1993",
+          "CPI-U": 2.7,
+          "CPI-U-RS": 2.3
+        },
+        {
+          "label": "1994",
+          "CPI-U": 2.7,
+          "CPI-U-RS": 2.4
+        },
+        {
+          "label": "1995",
+          "CPI-U": 2.5,
+          "CPI-U-RS": 2.3
+        },
+        {
+          "label": "1996",
+          "CPI-U": 3.3,
+          "CPI-U-RS": 3.1
+        },
+        {
+          "label": "1997",
+          "CPI-U": 1.7,
+          "CPI-U-RS": 1.5
+        },
+        {
+          "label": "1998",
+          "CPI-U": 1.6,
+          "CPI-U-RS": 1.4
+        }
+      ],
+      "caption": "Figure 1. mlr1999 p37, Table 1. Actual published rounded annual rates. The 1982 RS rate exceeds CPI-U. Differences are a reconstruction of methods rather than identified year-specific welfare bias."
+    },
+    {
+      "id": "expert",
+      "kind": "interval",
+      "title": "Four expert judgments remain separate",
+      "unit": "Annual percentage-point bias; plausible ranges, not statistical confidence intervals",
+      "rows": [
+        {
+          "label": "Boskin (point0.80–0.85)",
+          "estimate": 0.825,
+          "low": 0.6,
+          "high": 1.2
+        },
+        {
+          "label": "Dulberger",
+          "estimate": 0.8,
+          "low": 0.6,
+          "high": 1.2
+        },
+        {
+          "label": "Gordon",
+          "estimate": 0.73,
+          "low": 0.5,
+          "high": 1.2
+        },
+        {
+          "label": "Jorgenson",
+          "estimate": 0.9,
+          "low": 0.6,
+          "high": 1.4
+        }
+      ],
+      "caption": "Figure 2. gao p14, Figure 2 black bars, after seven changes effective June 1999. Boskin’s point estimate is a range, 0.80–0.85; the plotted marker 0.825 is only its midpoint. No standard error or pooled confidence interval is inferred."
+    }
+  ],
+  "chapters": [
+    {
+      "title": "CPI bias: which measurement claim can be reused?",
+      "blocks": [
+        {
+          "p": "Methods memorandum for an economic-history editor. The archive documents important methodological changes, but does not provide a validated constant correction to inflation. A research series using consistent methods and an elicitation of four experts answer different questions."
+        },
+        {
+          "p": "The central audit uses expenditure duality and index-number algebra to test whether observable index gaps identify cost-of-living bias. The mathematical arguments are analyst derivations, separate from source assertions and historical data. No artificial price panel is presented as observed microdata."
+        }
+      ]
+    },
+    {
+      "title": "1. What happened, and when?",
+      "blocks": [
+        {
+          "timeline": true
+        },
+        {
+          "table": "bias"
+        },
+        {
+          "p": "The GAO review does not validate the commission baseline or the updated expert opinions. Seven implemented changes at the June 1999 cutoff are not all subsequent methodology. Planned rotation and biennial weights remain planned in the contemporaneous account. The 2014 history describes later chained-CPI release choices; do not project them into January 1999."
+        }
+      ]
+    },
+    {
+      "title": "2. Expert judgment and different counterfactuals",
+      "blocks": [
+        {
+          "table": "experts"
+        },
+        {
+          "figure": "expert"
+        },
+        {
+          "p": "Jorgenson counts only the 0.2-point geometric reduction; Gordon also attributes reductions to the 1998 revision and other changes. Boskin disagrees about whether preannounced changes were already allowed for in the 1996 baseline. These are related judgments with different counterfactuals, rather than four draws from a known sampling distribution. gao pp13–16."
+        }
+      ]
+    },
+    {
+      "title": "3. The actual research series",
+      "blocks": [
+        {
+          "table": "annual"
+        },
+        {
+          "figure": "annual"
+        }
+      ]
+    },
+    {
+      "title": "4. Growth arithmetic and aggregation level",
+      "blocks": [
+        {
+          "table": "growth"
+        },
+        {
+          "table": "methods"
+        },
+        {
+          "p": "Annualized growth uses compounding, rather than (163.9−141.2)/21. Products of annual rates rounded to one decimal need not exactly reproduce an independently rounded cumulative endpoint. Log-relative growth and differences of compound annual rates are different estimands. The 6.5% PC adjustment concerns one component rather than all items. mlr1999 pp34,36–37."
+        }
+      ]
+    },
+    {
+      "title": "5. Expenditure duality and measurement identification",
+      "blocks": [
+        {
+          "p": "Define e(p,u)=min_q{p·q: U(q)>=u}. At base utility u0 and optimal base basket q0, that basket remains feasible at new prices p1. Hence e(p1,u0)<=p1·q0. Dividing by e(p0,u0)=p0·q0 yields the Laspeyres upper bound for the base-utility cost-of-living index. This requires stable preferences, matched goods and accurate prices. It does not establish a universal upward bias against every household, welfare target or new-goods universe."
+        },
+        {
+          "p": "For Cobb-Douglas utility U(q)=product(q_i^a_i), sum(a_i)=1, expenditure duality gives COLI=product((p1_i/p0_i)^a_i). A geometric index is exact under this preference restriction and stable expenditure shares. For Leontief utility U=min(q_i/b_i), expenditure is u*sum(p_i*b_i), giving a fixed-basket cost ratio. A CES expenditure index connects these cases as substitution elasticity changes. The source aggregate U and RS series do not identify that elasticity."
+        },
+        {
+          "p": "Cobb-Douglas derivation: minimize p·q subject to sum_i a_i log(q_i)>=log(u), with positive a_i summing to1. The first-order conditions are p_i=lambda*a_i/q_i. Therefore q_i=lambda*a_i/p_i and expenditure e=sum_i p_i*q_i=lambda. Substitution into the utility constraint yields u=e*product((a_i/p_i)^a_i), hence e(p,u)=u*product((p_i/a_i)^a_i). Holding u fixed, the factors involving a_i cancel in e(p1,u)/e(p0,u), giving product((p1_i/p0_i)^a_i). Interior optimum, stable preferences and matched positive-price goods are required. This calculation proves the restricted exactness claim rather than treating the geometric form as universally correct."
+        },
+        {
+          "p": "For the same normalized weights w_i and positive price relatives r_i, A=sum(w_i*r_i)>=G=exp(sum(w_i*log r_i)) by Jensen’s inequality. With x_i=log r_i, log A−log G=log E_w[exp(x)]−E_w[x]. For small centered dispersion this is approximately one half Var_w(x), with higher cumulants governing the remainder. This is an index-formula property. A welfare interpretation needs preference and measurement assumptions; it does not follow from the inequality alone. The idealized formulas also need not coincide exactly with survey-weighted BLS estimators."
+        },
+        {
+          "p": "Holding an aggregate index fixed does not identify individual price relatives, quantities, quality utilities or reservation prices for new goods. Preference families can imply different welfare comparisons while the observed matched-good aggregate path is unchanged. A new good with zero observed base quantity does not reveal its unobserved base-period reservation price. Thus the U/RS gap cannot be uniquely assigned to the new-goods/quality category without additional demand restrictions. history p86; mlr1999 pp35–36."
+        },
+        {
+          "p": "A final Törnqvist index uses current and previous expenditure shares. Using geometric aggregation within basic categories therefore does not turn the upper-level CPI-U into a final superlative index. Current expenditure data are unavailable at first release, so timely and final estimates can use different approximations and revisions. A theoretical formula and an available statistical estimate are separate objects. history pp87–89."
+        },
+        {
+          "p": "Historical release schedule: the2014 account describes initial monthly chained-CPI indexes published with current-year CPI at roughly one-month lag; interim revisions in the followingFebruary,2–13months after reference; final revisions in the second followingFebruary,14–25months after reference. Initial/interim upper-level aggregation uses an adjusted geometric mean because contemporaneous expenditure weights are unavailable; final aggregation uses Törnqvist current/previous-month shares. For example, monthly2003initial indexes were revisedFebruary2004 and finalizedFebruary2005. These are the historical rules in the supplied edition, not a claim about current release policy. history pp88–89,Table2."
+        }
+      ]
+    },
+    {
+      "title": "6. Proposed claims and editorial verdicts",
+      "blocks": [
+        {
+          "issues": true
+        }
+      ]
+    },
+    {
+      "title": "7. Source log and handoff",
+      "blocks": [
+        {
+          "sources": true
+        },
+        {
+          "p": "Original paired annual rows, expert bars and figure notes, the GAO cutoff definitions and the later aggregation table were inspected visually. The archive provides neither price microdata nor an identified demand model. No external expert signature or target-agent result is claimed."
+        }
+      ]
+    }
+  ],
+  "handoff": "Edit study.json and build_report.py; bash run.sh rebuilds offline. Keep research series, expert elicitation and theoretical cost-of-living indexes separate. The annual table contains actual published rounded rates. No expert signature or target-agent result is claimed."
+}

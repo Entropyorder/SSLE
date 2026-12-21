@@ -1,0 +1,397 @@
+{
+  "mode": "hybrid",
+  "rubric_version": "bilingual-v14-existing-review",
+  "task_type": "numeric_code",
+  "checks": [
+    {
+      "id": "membership",
+      "dimension": "result_correctness",
+      "description": "All eight fitted samples match the independently reconstructed one-based cohort membership exactly.",
+      "evidence_source": "results.json models rows",
+      "pass_condition": "exact rows",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "coefficients",
+      "dimension": "result_correctness",
+      "description": "Every fixed coefficient agrees with an independently fitted nested REML model within the public tolerance.",
+      "evidence_source": "results.json fixed estimate",
+      "pass_condition": "max(1e-4,.01 SE)",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "standard_errors",
+      "dimension": "result_correctness",
+      "description": "Every fixed coefficient uncertainty agrees with the independent unweighted REML model fit.",
+      "evidence_source": "results.json fixed se",
+      "pass_condition": "relative .01",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "variances",
+      "dimension": "result_correctness",
+      "description": "Country, nested-school and residual variance components agree with the independent fitted model.",
+      "evidence_source": "results.json variances",
+      "pass_condition": "relative .01 or absolute 1e-6",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "r_squared",
+      "dimension": "result_correctness",
+      "description": "Both marginal and conditional variance-explained summaries use the stated sample variance convention.",
+      "evidence_source": "results.json r2",
+      "pass_condition": "absolute .001",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "outcome",
+      "dimension": "result_correctness",
+      "description": "Fitted outcome mean and sample standard deviation preserve the arithmetic plausible-value scale.",
+      "evidence_source": "results.json outcome",
+      "pass_condition": "absolute 1e-7",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "standardized",
+      "dimension": "statistical_validity",
+      "description": "Standardized coefficients and errors use fitted design column SD divided by fitted response SD.",
+      "evidence_source": "results.json fixed standardized",
+      "pass_condition": "absolute .001",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "satterthwaite",
+      "dimension": "statistical_validity",
+      "description": "Focal degrees of freedom and two-sided p values match numerical Satterthwaite inference independently.",
+      "evidence_source": "results.json fixed df p",
+      "pass_condition": "df relative .02 p absolute .001",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "intervals",
+      "dimension": "statistical_validity",
+      "description": "All reported fixed effect confidence limits are two-sided normal Wald 95 percent intervals.",
+      "evidence_source": "results.json fixed lower upper",
+      "pass_condition": "absolute 1e-6",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "likelihood",
+      "dimension": "statistical_validity",
+      "description": "Reported restricted log likelihood agrees with the independent nested random intercept model.",
+      "evidence_source": "results.json logLik",
+      "pass_condition": "absolute .01",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "inference_evidence",
+      "dimension": "statistical_validity",
+      "description": "Numerical parameter covariance and variance derivatives are exported for inspection of focal inference.",
+      "evidence_source": "results.json inference",
+      "pass_condition": "nonempty covariance and derivatives",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "diagnostics",
+      "dimension": "robustness",
+      "description": "Every fit exposes optimizer, convergence checks, singularity status and collected warning information.",
+      "evidence_source": "results.json diagnostics",
+      "pass_condition": "required fields present",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "finite",
+      "dimension": "robustness",
+      "description": "Numerical output uses finite numbers and never serializes undefined values as NaN or Infinity.",
+      "evidence_source": "results.json entire document",
+      "pass_condition": "recursive finite values",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "cohort_audit",
+      "dimension": "robustness",
+      "description": "Sequential sample counts and overlapping missingness records accompany every reconstructed model branch.",
+      "evidence_source": "results.json exclusion_counts missingness",
+      "pass_condition": "nonempty fields all fits",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "regeneration",
+      "dimension": "reproducibility",
+      "description": "Delivered offline command regenerates numerical results in a clean independent output directory.",
+      "evidence_source": "RUN.txt replay results.json",
+      "pass_condition": "replay numerical comparisons pass",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "schema",
+      "dimension": "reproducibility",
+      "description": "A delivered schema documents the machine-readable results and their units and row-index convention.",
+      "evidence_source": "schema.txt",
+      "pass_condition": "nonempty schema",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "source",
+      "dimension": "reproducibility",
+      "description": "Runnable source is delivered separately from generated outputs with a single offline command file.",
+      "evidence_source": "source/ RUN.txt",
+      "pass_condition": "files exist and command runs",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "contrasts",
+      "dimension": "reproducibility",
+      "description": "Branch differences in sample sizes and focal inference are recorded for all four documented outcomes.",
+      "evidence_source": "results.json differences",
+      "pass_condition": "four complete records",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "coding_claim",
+      "dimension": "claim_calibration",
+      "description": "Narrative correctly explains R logical-OR semantics and separates intended coding from literal reproduction.",
+      "evidence_source": "report.md",
+      "pass_condition": "source-grounded accurate explanation",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "llm"
+    },
+    {
+      "id": "scope_claim",
+      "dimension": "claim_calibration",
+      "description": "Interpretation distinguishes ESLC from ELEMENT and acknowledges observational identification and missing cognition.",
+      "evidence_source": "report.md",
+      "pass_condition": "all scope limitations acknowledged",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "llm"
+    },
+    {
+      "id": "uncertainty_claim",
+      "dimension": "claim_calibration",
+      "description": "Interpretation assesses observed sign and uncertainty without treating implementation agreement as causal claim proof.",
+      "evidence_source": "report.md",
+      "pass_condition": "calibrated uncertainty and claim distinction",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "llm"
+    },
+    {
+      "id": "marginal_country_ledger",
+      "dimension": "statistical_validity",
+      "description": "Original country ledger, held-out prediction and latent posterior membership match source rows and nested schools.",
+      "evidence_source": "marginal_audit.json; held_country_prediction.json; joint_random_effects.json",
+      "pass_condition": "Independent Woodbury covariance algebra agrees with public fixed-covariance audit within declared tolerances AND all corresponding public predictive audit requirements AND all corresponding joint posterior quantities at public tolerance",
+      "judge": "program",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2
+    },
+    {
+      "id": "marginal_information",
+      "dimension": "statistical_validity",
+      "description": "Marginal information and beta-integrated random covariance, loadings and cross covariance match source Gaussian models.",
+      "evidence_source": "marginal_audit.json; joint_random_effects.json",
+      "pass_condition": "Independent Woodbury covariance algebra agrees with public fixed-covariance audit within declared tolerances AND all corresponding joint posterior quantities at public tolerance",
+      "judge": "program",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 16
+    },
+    {
+      "id": "marginal_rhs",
+      "dimension": "statistical_validity",
+      "description": "Country score right-hand sides and every posterior expected squared country and school effect match independent calculations.",
+      "evidence_source": "marginal_audit.json; joint_random_effects.json",
+      "pass_condition": "Independent Woodbury covariance algebra agrees with public fixed-covariance audit within declared tolerances AND all corresponding joint posterior quantities at public tolerance",
+      "judge": "program",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4
+    },
+    {
+      "id": "marginal_quadratic",
+      "dimension": "statistical_validity",
+      "description": "Verify marginal response quadratics and full joint unseen-country precision residuals and predictive Mahalanobis errors.",
+      "evidence_source": "marginal_audit.json; held_country_prediction.json",
+      "pass_condition": "Independent Woodbury covariance algebra agrees with public fixed-covariance audit within declared tolerances AND all corresponding public predictive audit requirements",
+      "judge": "program",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4
+    },
+    {
+      "id": "marginal_determinants",
+      "dimension": "statistical_validity",
+      "description": "Verify full and deleted-model determinants plus joint unseen-country predictive log determinants with all uncertainty sources.",
+      "evidence_source": "marginal_audit.json; held_country_prediction.json",
+      "pass_condition": "Independent Woodbury covariance algebra agrees with public fixed-covariance audit within declared tolerances AND all corresponding public predictive audit requirements",
+      "judge": "program",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4
+    },
+    {
+      "id": "marginal_reml",
+      "dimension": "statistical_validity",
+      "description": "Independently verify the nested random-effect marginal reml audit for all eight source-model fits.",
+      "evidence_source": "marginal_audit.json",
+      "pass_condition": "Independent Woodbury covariance algebra agrees with public fixed-covariance audit within declared tolerances",
+      "judge": "program",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4
+    },
+    {
+      "id": "marginal_full_gls",
+      "dimension": "statistical_validity",
+      "description": "Full GLS and all country/school posterior means and conditional covariance match independent latent precision solves.",
+      "evidence_source": "marginal_audit.json; joint_random_effects.json",
+      "pass_condition": "Independent Woodbury covariance algebra agrees with public fixed-covariance audit within declared tolerances AND all corresponding joint posterior quantities at public tolerance",
+      "judge": "program",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4
+    },
+    {
+      "id": "marginal_country_delete",
+      "dimension": "statistical_validity",
+      "description": "Verify country-deletion fixed-covariance GLS and full REML refitted coefficients, sample counts and likelihoods.",
+      "evidence_source": "marginal_audit.json",
+      "pass_condition": "Independent Woodbury covariance algebra agrees with public fixed-covariance audit within declared tolerances",
+      "judge": "program",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4
+    },
+    {
+      "id": "marginal_delete_uncertainty",
+      "dimension": "statistical_validity",
+      "description": "Verify country-deletion uncertainty and full joint unseen-country Gaussian predictive log density.",
+      "evidence_source": "marginal_audit.json; held_country_prediction.json",
+      "pass_condition": "Independent Woodbury covariance algebra agrees with public fixed-covariance audit within declared tolerances AND all corresponding public predictive audit requirements",
+      "judge": "program",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4
+    }
+  ]
+}

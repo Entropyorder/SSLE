@@ -1,0 +1,11 @@
+{
+  "id": "H11",
+  "scope": "两版实际Finance相关模块、经营场所资格和财务参考期；金融指标仅依题目可支持的定义。",
+  "research_context": "用ES2024/2025正式问卷核对融资模块并制作新增数字贷款题。研究目标是完整呈现融资需求链，而不只询问成功获贷企业。",
+  "authorship": "Research assignment composed for this benchmark; official observations and questionnaires are not synthetic. This is not a claim of an actual client commission.",
+  "data_generation_forbidden": true,
+  "analysis_data_available": false,
+  "extension": "新增3题区分数字贷款申请渠道、申请放弃原因、实际到账等待时间；按申请/获批/到账资格分支。",
+  "main_workbook": "finance_routing.xlsx",
+  "external_network_at_solve_time": false
+}

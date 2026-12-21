@@ -1,0 +1,250 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-j02-language-manuscript-merge",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "A02-3-C01",
+  "A02-3-C02",
+  "A02-3-C03",
+  "A02-3-C04",
+  "A02-3-C05",
+  "A02-3-C06",
+  "A02-3-C07",
+  "A02-3-C08",
+  "A02-3-C09",
+  "A02-3-C10",
+  "A02-3-C11",
+  "A02-3-C12",
+  "A02-3-C13",
+  "A02-3-C14",
+  "A02-3-C15",
+  "A02-3-C16",
+  "A02-3-C17",
+  "A02-3-C18",
+  "A02-3-C19",
+  "A02-3-C20",
+  "rebuild-normal",
+  "rebuild-boundary",
+  "missing-input-negative",
+  "entry-normal",
+  "entry-boundary",
+  "entry-invalid"
+ ],
+ "unscored_native_ids": {
+  "rebuild-normal": "raw evidence for A02-3-C19",
+  "rebuild-boundary": "raw evidence for A02-3-C19",
+  "missing-input-negative": "verifier negative-case diagnostic (evidence for C19)",
+  "entry-normal": "missing-entry diagnostic; C19 already scores 0",
+  "entry-boundary": "missing-entry diagnostic; C19 already scores 0",
+  "entry-invalid": "missing-entry diagnostic; C19 already scores 0"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "All chapter content present in order; no boundary paragraphs lost or falsely deduplicated",
+   "native_ids": [
+    "A02-3-C01"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A merged manuscript missing or duplicating research paragraphs is not the authors' work."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Scientific paragraphs unchanged; editorial notes kept separate from research text",
+   "native_ids": [
+    "A02-3-C11"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Editorial transactions that alter or replace research conclusions corrupt the scientific content."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "citation_hallucination",
+   "title": "In-text references point to the correct figures, tables and bibliography entries",
+   "native_ids": [
+    "A02-3-C14"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Local numbering collisions that re-point citations mis-attribute claims to the wrong sources."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Shared bibliography deduplicated by full bibliographic identity",
+   "native_ids": [
+    "A02-3-C02"
+   ],
+   "rationale": "Bibliography integrity; wrong merges would mis-attribute, partial credit retained."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Image relationship/media collisions remapped correctly",
+   "native_ids": [
+    "A02-3-C03"
+   ],
+   "rationale": "Figure fidelity."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Footnote relationships rebuilt with global IDs at original anchors",
+   "native_ids": [
+    "A02-3-C04"
+   ],
+   "rationale": "Note fidelity."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Only approved transactions applied",
+   "native_ids": [
+    "A02-3-C05"
+   ],
+   "rationale": "Editorial authority logic."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Highest-authority single value applied",
+   "native_ids": [
+    "A02-3-C06"
+   ],
+   "rationale": "Editorial authority logic."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Same-level conflicts keep baseline and are logged unresolved",
+   "native_ids": [
+    "A02-3-C07"
+   ],
+   "rationale": "Conflict handling."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Independent attributes not blocked by unrelated conflicts",
+   "native_ids": [
+    "A02-3-C08"
+   ],
+   "rationale": "Conflict handling."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Native tables and footnotes conserved across chapters and amendment",
+   "native_ids": [
+    "A02-3-C09"
+   ],
+   "rationale": "Table/note fidelity; bundles table grid with footnote-part topology, so kept cumulative."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Native math objects preserved",
+   "native_ids": [
+    "A02-3-C10"
+   ],
+   "rationale": "Content fidelity of equations."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Approved editorial notes deduplicated per anchor",
+   "native_ids": [
+    "A02-3-C12"
+   ],
+   "rationale": "Editorial note handling."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Unified effective styles with inline semantics",
+   "native_ids": [
+    "A02-3-C13"
+   ],
+   "rationale": "Presentation."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Late amendment adds only the specified content",
+   "native_ids": [
+    "A02-3-C15"
+   ],
+   "rationale": "Incremental conservation."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Readable layout across pages",
+   "native_ids": [
+    "A02-3-C16"
+   ],
+   "rationale": "Presentation."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Merge/conflict evidence and footnote migration records",
+   "native_ids": [
+    "A02-3-C17"
+   ],
+   "rationale": "Documentation."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Baseline and incremental PDFs rendered from corresponding DOCX",
+   "native_ids": [
+    "A02-3-C18"
+   ],
+   "rationale": "Deliverable consistency."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Same entry reproduces baseline and incremental from empty directory",
+   "native_ids": [
+    "A02-3-C19"
+   ],
+   "rationale": "Reproducibility; kept cumulative because the verifier invokes run.sh with positional args not specified in the instruction."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Source DOI, input hashes and execution evidence",
+   "native_ids": [
+    "A02-3-C20"
+   ],
+   "rationale": "Documentation."
+  }
+ ],
+ "review_notes": [
+  "A02-3-C19 invokes run.sh with two positional args (materials, out) that the instruction does not document; a correct no-arg entry fails. Kept cumulative; instruction or verifier should be aligned before promoting to non_reproducible hard-fail.",
+  "A02-3-C09 bundles table-grid fidelity (disqualifying) with footnote-part topology (structural); kept cumulative."
+ ]
+}

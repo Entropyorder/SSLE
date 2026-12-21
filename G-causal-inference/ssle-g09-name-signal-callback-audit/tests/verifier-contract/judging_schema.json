@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:frontier-soc:harbor15:final-judge-response:v1",
+  "title": "Harbor15 single final judge response",
+  "description": "Model response only. The trusted controller validates this schema and cross-record semantics, then computes validity and reward. Candidate omissions are assessed with rating 0 and an absence evidence record; insufficient_evidence is reserved for broken verifier evidence.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "evaluation_id", "task_id", "rubric_revision", "evidence_digest", "assessment_status", "criteria", "findings", "summary", "evidence_problem"],
+  "properties": {
+    "schema_version": {"const": "harbor15.final.v1"},
+    "evaluation_id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{7,127}$"},
+    "task_id": {"enum": ["causal_01", "causal_02", "causal_03", "causal_04", "causal_05", "causal_06", "causal_07", "causal_08", "causal_09", "causal_10", "causal_11", "causal_12", "causal_13", "causal_14", "causal_15"]},
+    "rubric_revision": {"const": "harbor15.science.v1"},
+    "evidence_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "assessment_status": {"enum": ["scored", "insufficient_evidence"]},
+    "criteria": {"type": "array", "minItems": 8, "maxItems": 8, "items": {"$ref": "#/$defs/criterion"}},
+    "findings": {"type": "array", "maxItems": 24, "items": {"$ref": "#/$defs/finding"}},
+    "summary": {"type": "string", "minLength": 1, "maxLength": 4000},
+    "evidence_problem": {"oneOf": [{"type": "null"}, {"type": "string", "minLength": 1, "maxLength": 2000}]}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"assessment_status": {"const": "scored"}}},
+      "then": {
+        "properties": {
+          "criteria": {"items": {"properties": {"status": {"const": "assessed"}, "rating": {"type": "integer", "minimum": 0, "maximum": 4}}}},
+          "evidence_problem": {"type": "null"}
+        }
+      },
+      "else": {
+        "properties": {
+          "evidence_problem": {"type": "string", "minLength": 1},
+          "criteria": {"contains": {"properties": {"status": {"const": "not_assessable"}}, "required": ["status"]}, "minContains": 1}
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "dimension": {"enum": ["research_coherence", "counterfactual_identification", "uncertainty", "report_completeness"]},
+    "evidence_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["record_id", "location", "quote"],
+      "properties": {
+        "record_id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"},
+        "location": {"type": "string", "minLength": 1, "maxLength": 300},
+        "quote": {"type": "string", "minLength": 1, "maxLength": 1500}
+      }
+    },
+    "criterion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["criterion_id", "dimension", "status", "rating", "rationale", "evidence_refs", "method_classification", "alternate_method_rationale"],
+      "properties": {
+        "criterion_id": {"type": "string", "pattern": "^causal_(0[1-9]|1[0-5])\\.(RC|CI|UN|CO)[12]$"},
+        "dimension": {"$ref": "#/$defs/dimension"},
+        "status": {"enum": ["assessed", "not_assessable"]},
+        "rating": {"oneOf": [{"type": "integer", "minimum": 0, "maximum": 4}, {"type": "null"}]},
+        "rationale": {"type": "string", "minLength": 1, "maxLength": 2500},
+        "evidence_refs": {"type": "array", "minItems": 1, "maxItems": 8, "items": {"$ref": "#/$defs/evidence_ref"}},
+        "method_classification": {"enum": ["task_aligned", "alternate_justified", "alternate_insufficient", "target_mismatch", "not_applicable"]},
+        "alternate_method_rationale": {"type": ["string", "null"], "maxLength": 2000}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"status": {"const": "not_assessable"}}},
+          "then": {"properties": {"rating": {"type": "null"}}},
+          "else": {"properties": {"rating": {"type": "integer", "minimum": 0, "maximum": 4}}}
+        },
+        {
+          "if": {"properties": {"method_classification": {"enum": ["alternate_justified", "alternate_insufficient"]}}},
+          "then": {"properties": {"alternate_method_rationale": {"type": "string", "minLength": 1}}}
+        }
+      ]
+    },
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["finding_id", "criterion_id", "severity", "description", "evidence_refs"],
+      "properties": {
+        "finding_id": {"type": "string", "pattern": "^F[0-9]{1,3}$"},
+        "criterion_id": {"type": "string", "pattern": "^causal_(0[1-9]|1[0-5])\\.(RC|CI|UN|CO)[12]$"},
+        "severity": {"enum": ["advisory", "material", "critical"]},
+        "description": {"type": "string", "minLength": 1, "maxLength": 2000},
+        "evidence_refs": {"type": "array", "minItems": 1, "maxItems": 8, "items": {"$ref": "#/$defs/evidence_ref"}}
+      }
+    }
+  }
+}

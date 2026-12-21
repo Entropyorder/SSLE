@@ -1,0 +1,60 @@
+{
+  "task": "H14",
+  "files": [
+    {
+      "id": "wb_covid",
+      "filename": "wb_covid.pdf",
+      "upstream_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/images/ES-Questionnaire-COVID-19.pdf",
+      "final_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/images/ES-Questionnaire-COVID-19.pdf",
+      "bytes": 362264,
+      "sha256": "de5f880024826838db36e09212a1d693faa75411dcac16b055640642c1e7ffcc",
+      "retrieved_at_utc": "2026-11-17T07:17:50.129382+00:00",
+      "format": "pdf",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "pages": 17,
+      "text_characters": 15905,
+      "document_title": ""
+    },
+    {
+      "id": "wb_es2024",
+      "filename": "wb_es2024.pdf",
+      "upstream_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/methodology/ES_B-READY%202024%20Questionnaire.pdf",
+      "final_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/methodology/ES_B-READY%202024%20Questionnaire.pdf",
+      "bytes": 1083638,
+      "sha256": "0aed90e1453c13d2a4cf9b7d3530ecea80c5479f9b461346f5b36e4ca719f8b2",
+      "retrieved_at_utc": "2026-11-17T07:17:48.986305+00:00",
+      "format": "pdf",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "pages": 67,
+      "text_characters": 76464,
+      "document_title": ""
+    },
+    {
+      "id": "wb_sampling",
+      "filename": "wb_sampling.pdf",
+      "upstream_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/methodology/Sampling_Note-Consolidated-2-16-22.pdf",
+      "final_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/methodology/Sampling_Note-Consolidated-2-16-22.pdf",
+      "bytes": 434649,
+      "sha256": "199b37eac44a700146e2f75ec84e2afc79eda52fb48fd2a2059e50ac9df8fa74",
+      "retrieved_at_utc": "2026-11-17T07:17:49.581903+00:00",
+      "format": "pdf",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "pages": 13,
+      "text_characters": 31997,
+      "document_title": ""
+    }
+  ],
+  "raw_bytes_unmodified": true,
+  "acquired": true,
+  "status": "format_and_content_profile_verified_not_full_task_oracle",
+  "derivative_files": [
+    "source_manifest.json",
+    "reading-index.json"
+  ]
+}

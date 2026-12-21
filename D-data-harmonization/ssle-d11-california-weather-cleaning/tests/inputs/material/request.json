@@ -1,0 +1,11 @@
+{
+  "id": "C13",
+  "scope": "站号USW00023157、USW00093193、USW00023232、USW00024215；2010—2023年，站点名称/坐标以真实清单为准。",
+  "research_context": "农业气候研究需要四站逐日降水和气温整理、季节覆盖及热日统计，原件为GHCN-Daily真实长期定长记录，不能用模型生成的天气补齐缺测。",
+  "authorship": "Research assignment composed for this benchmark; official observations and questionnaires are not synthetic. This is not a claim of an actual client commission.",
+  "data_generation_forbidden": true,
+  "analysis_data_available": true,
+  "extension": null,
+  "main_workbook": "california_station_weather.xlsx",
+  "external_network_at_solve_time": false
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "pone.0338740.t001",
+    "file": "tables/table_1.csv",
+    "columns": 2,
+    "header_rows": 1,
+    "group_columns": [],
+    "caption": "Table 1. Methodology summary.",
+    "notes": [],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0338740.t002",
+    "file": "tables/table_2.csv",
+    "columns": 3,
+    "header_rows": 1,
+    "group_columns": [],
+    "caption": "Table 2. Study objectives and statistical tests.",
+    "notes": [],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0338740.t003",
+    "file": "tables/table_3.csv",
+    "columns": 11,
+    "header_rows": 1,
+    "group_columns": [],
+    "caption": "Table 3. Sampling adequacy.",
+    "notes": [],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0338740.t004",
+    "file": "tables/table_4.csv",
+    "columns": 11,
+    "header_rows": 1,
+    "group_columns": [],
+    "caption": "Table 4. Exploratory Factor Analysis (EFA).",
+    "notes": [],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0338740.t005",
+    "file": "tables/table_5.csv",
+    "columns": 11,
+    "header_rows": 1,
+    "group_columns": [],
+    "caption": "Table 5. Cronbach’s Alpha test for questionnaire codes.",
+    "notes": [],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0338740.t006",
+    "file": "tables/table_6.csv",
+    "columns": 6,
+    "header_rows": 1,
+    "group_columns": [],
+    "caption": "Table 6. Frequency analysis for the questionnaire codes.",
+    "notes": [],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0338740.t007",
+    "file": "tables/table_7.csv",
+    "columns": 11,
+    "header_rows": 1,
+    "group_columns": [],
+    "caption": "Table 7. Levene’s test of equality of error variances.",
+    "notes": [],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0338740.t008",
+    "file": "tables/table_8.csv",
+    "columns": 7,
+    "header_rows": 1,
+    "group_columns": [
+      0
+    ],
+    "caption": "Table 8. ANOVA summary table for homeowner demographics.",
+    "notes": [],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0338740.t009",
+    "file": "tables/table_9.csv",
+    "columns": 12,
+    "header_rows": 1,
+    "group_columns": [
+      0
+    ],
+    "caption": "Table 9. B Coefficient for non-categorical variables.",
+    "notes": [],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0338740.t010",
+    "file": "tables/table_10.csv",
+    "columns": 4,
+    "header_rows": 1,
+    "group_columns": [],
+    "caption": "Table 10. Post hoc tests for income variable where the variances among the groups are unequal.",
+    "notes": [],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  }
+]

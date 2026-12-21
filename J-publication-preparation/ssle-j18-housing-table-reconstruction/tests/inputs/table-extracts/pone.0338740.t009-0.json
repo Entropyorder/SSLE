@@ -1,0 +1,56 @@
+{
+  "column_indices": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "rows": [
+    {
+      "source_row": 0,
+      "cells": [
+        "",
+        "Q1 (Cost)",
+        "3 (Grants)",
+        "Q5 (Quality)",
+        "Q7 (Disruption)",
+        "Q9 (Stakeholders)"
+      ]
+    },
+    {
+      "source_row": 3,
+      "cells": [
+        "Education",
+        ".024",
+        "–",
+        "–",
+        ".006",
+        ".001"
+      ]
+    },
+    {
+      "source_row": 1,
+      "cells": [
+        "Education",
+        "−.291",
+        "–",
+        "–",
+        "−.271",
+        "−.353"
+      ]
+    },
+    {
+      "source_row": 2,
+      "cells": [
+        "Education",
+        "−2.289",
+        "–",
+        "–",
+        "−2.814",
+        "−3.594"
+      ]
+    }
+  ]
+}

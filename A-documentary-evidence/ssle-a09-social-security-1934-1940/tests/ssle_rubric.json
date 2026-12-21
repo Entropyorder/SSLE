@@ -1,0 +1,196 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-a09-social-security-1934-1940",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "S01-artifact-contract",
+  "S02-original-integrity",
+  "S03-citation-localization",
+  "S04-timeline-date-accounting",
+  "S05-event-stage-accounting",
+  "S06-original-rule-evidence",
+  "S07-amended-rule-evidence",
+  "S08-tax-schedule",
+  "S09-lump-sum-transition",
+  "S10-court-scope",
+  "S11-early-series-values",
+  "S12-trustees-finance",
+  "S13-visible-docx-contract",
+  "S14-rendered-report-agreement",
+  "S15-offline-source-rebuild",
+  "S16-issue-findings-visible",
+  "candidate-execution"
+ ],
+ "unscored_native_ids": {
+  "candidate-execution": "operational: emitted alone by run_verifier when the submission tree cannot be evaluated; all mapped checks are then absent and score 0"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "source_tampering",
+   "title": "Eight originals unchanged and ledger records their actual hashes",
+   "native_ids": [
+    "S02-original-integrity"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A missing or fabricated source hash fakes provenance (replay: 'Missing or fabricated source hash 1935-act')."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "citation_hallucination",
+   "title": "Every cited anchor is recoverable on the cited physical page of a catalogued source",
+   "native_ids": [
+    "S03-citation-localization"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Unknown source IDs or anchors absent from the cited page are fabricated locators; the dossier cannot be trusted."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Artifact contract: DOCX/PDF/ledger/source handoff, native tables",
+   "native_ids": [
+    "S01-artifact-contract"
+   ],
+   "rationale": "Deliverable contract."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Bounded, sorted chronology with required milestones at explicit precision",
+   "native_ids": [
+    "S04-timeline-date-accounting"
+   ],
+   "rationale": "Chronology."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Proposal, passage, enactment, administration, contribution, payment and court stages distinguished",
+   "native_ids": [
+    "S05-event-stage-accounting"
+   ],
+   "rationale": "Historical stage accounting."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "1935 design: 1942 start, $2,000 cumulative wages, five years, age 65, Title I/II separation, cited to statute",
+   "native_ids": [
+    "S06-original-rule-evidence"
+   ],
+   "rationale": "Original rule evidence."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "1939 amendments: average monthly wage, quarters of coverage, benefit formula and family benefits, cited to enacted rule",
+   "native_ids": [
+    "S07-amended-rule-evidence"
+   ],
+   "rationale": "Amended rule evidence."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Scheduled vs amended payroll-tax rates (1%/1.5%), per side, $3,000 wage base, cited to both laws",
+   "native_ids": [
+    "S08-tax-schedule"
+   ],
+   "rationale": "Distinguishes scheduled from implemented tax rates; keyword-based, so cumulative."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Section 204 lump sum vs section 902 transitional provision, cited at original page",
+   "native_ids": [
+    "S09-lump-sum-transition"
+   ],
+   "rationale": "Transition accounting."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Helvering v. Davis vs Steward Machine assigned to different statutory titles",
+   "native_ids": [
+    "S10-court-scope"
+   ],
+   "rationale": "Court-scope reasoning."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Early programme series 1937-1940 beneficiaries and dollars (no SSI column)",
+   "native_ids": [
+    "S11-early-series-values"
+   ],
+   "rationale": "Source data recovery."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Trustees 1940 half-year finance: period, USD scale, benefits vs administration, cash basis",
+   "native_ids": [
+    "S12-trustees-finance"
+   ],
+   "rationale": "Measurement basis of financial claims."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Six source-critical findings and resolutions visible in the native report",
+   "native_ids": [
+    "S16-issue-findings-visible"
+   ],
+   "rationale": "Claim calibration."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Native DOCX timeline/data/finance tables and embedded chart",
+   "native_ids": [
+    "S13-visible-docx-contract"
+   ],
+   "rationale": "Native report content."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Print PDF agrees with DOCX within page budget",
+   "native_ids": [
+    "S14-rendered-report-agreement"
+   ],
+   "rationale": "Presentation."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Offline clean rebuild regenerates documents and numerical ledger",
+   "native_ids": [
+    "S15-offline-source-rebuild"
+   ],
+   "rationale": "Reproducibility; gated."
+  }
+ ],
+ "review_notes": [
+  "S15-offline-source-rebuild is only executed when every preceding native check passed (otherwise auto-failed with 'prerequisites failed; executable replay not attempted'). It therefore cannot be a hard-fail item without recreating all-required scoring, and its cumulative credit is effectively a completeness bonus. Suggest running the offline rebuild unconditionally so reproducibility is scored independently (and could then become a non_reproducible hard-fail).",
+  "S03 also rejects anchors outside 15-450 characters ('Provide bounded recoverable source anchor'); this failed 2 replay runs that otherwise did not fabricate. Suggest splitting the length bound (cumulative) from source-ID/page recoverability (hard-fail).",
+  "S06-S10 are regex keyword checks; they cannot detect a wrong scheduled-vs-implemented tax rate if both numbers appear. Consider a structured field check if the PI wants that as measurement_error."
+ ]
+}

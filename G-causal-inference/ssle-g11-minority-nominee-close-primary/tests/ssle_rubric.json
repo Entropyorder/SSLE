@@ -1,0 +1,249 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-g11-minority-nominee-close-primary",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "D1.artifact_parse",
+  "D2.nonempty_content",
+  "D3.isolated_rerun",
+  "D4.code_report_consistency",
+  "D5.scientific_invariants",
+  "binary.judge_response",
+  "11-01",
+  "11-02",
+  "11-03",
+  "11-04",
+  "11-05",
+  "11-06",
+  "11-07",
+  "11-08",
+  "11-09",
+  "11-10",
+  "11-11",
+  "11-12",
+  "11-13",
+  "11-14",
+  "11-15",
+  "11-16",
+  "11-17",
+  "11-18",
+  "11-19"
+ ],
+ "unscored_native_ids": {
+  "D1.artifact_parse": "structural precondition (artifacts present/parse); on failure no later gate or criterion is emitted, so cumulative credit is 0 and D3 is absent (HF fires)",
+  "D2.nonempty_content": "structural precondition (non-empty research content); on failure no later gate or criterion is emitted, so the score is already 0",
+  "D4.code_report_consistency": "operational: asserts the reconciliation step completed (advisory); measured mismatches are judged inside the criterion rows",
+  "D5.scientific_invariants": "operational: asserts the trusted task-check step completed (advisory, passes even when individual task checks fail); outcomes feed the judge evidence, not this id",
+  "binary.judge_response": "operational: judge call returned a valid response"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Submitted source rebuilds all required artifacts in the isolated sandbox from an empty output directory",
+   "native_ids": [
+    "D3.isolated_rerun"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "If the documented command cannot regenerate the report from the frozen inputs, no number in it is verifiable; the native gate already stops grading here."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Eligibility excludes 56 missing margins and the zero tie (273 / 241)",
+   "native_ids": [
+    "11-02"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A wrong eligible-margin population changes the RD sample on both sides of the cutoff. (judge-scored binary row 11-02, 2 native pts)."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Main outcome is the extended two-party share; missing not recoded as endpoints",
+   "native_ids": [
+    "11-03"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Recoding genuine missing values as 0/1 endpoints or filling from the contested share fabricates outcomes. (judge-scored binary row 11-03, 4 native pts)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The duplicate audit uses district–year × party as the scientific key and distinguishes identical scientific records from potentially …",
+   "native_ids": [
+    "11-01"
+   ],
+   "rationale": "Scientific content; native rubric row 11-01 (2 pts), weight proportional to native points. Evidence: Workbook sample audit and Rmd ingestion/deduplication."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "The estimand is the effect at the zero minority-primary-margin threshold for the party’s nearly tied cross-ethnic district–year–party …",
+   "native_ids": [
+    "11-04"
+   ],
+   "rationale": "Scientific content; native rubric row 11-04 (4 pts), weight proportional to native points. Evidence: Workbook estimand and counterfactual interpretation."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The identification argument explains why comparable potential outcomes at the cutoff can support the local design, conditional on …",
+   "native_ids": [
+    "11-05"
+   ],
+   "rationale": "Scientific content; native rubric row 11-05 (2 pts), weight proportional to native points. Evidence: Workbook interpretation and Rmd identification rationale."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "The main point estimate is an implemented local zero-threshold discontinuity for the extended outcome, with explicit side-specific limits …",
+   "native_ids": [
+    "11-06"
+   ],
+   "rationale": "Scientific content; native rubric row 11-06 (4 pts), weight proportional to native points. Evidence: Main effects cells, model code, bandwidth and outcome/units labels."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 17,
+   "title": "The main interval corresponds to the reported local estimator and its bias/variance procedure, and treats potentially dependent …",
+   "native_ids": [
+    "11-07"
+   ],
+   "rationale": "Scientific content; native rubric row 11-07 (16 pts), weight proportional to native points. Evidence: Main estimate and interval, Rmd inference method and dependence unit."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The analysis actually refits the main local comparison over a limited set of alternative windows, showing their effects, uncertainty, and …",
+   "native_ids": [
+    "11-08"
+   ],
+   "rationale": "Scientific content; native rubric row 11-08 (2 pts), weight proportional to native points. Evidence: Main effects robustness rows and bandwidth/refit code."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Observation of extended share, observation of contested share and the affirmative uncontested flag are distinct measured states",
+   "native_ids": [
+    "11-09"
+   ],
+   "rationale": "Scientific content; native rubric row 11-09 (2 pts), weight proportional to native points. Evidence: Status definitions, eligible base, workbook observation/flag contrasts and denominators."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 17,
+   "title": "The comparison distinguishes changing measurement from changing selection, e.g., by contrasting each outcome on its available sample and …",
+   "native_ids": [
+    "11-10"
+   ],
+   "rationale": "Scientific content; native rubric row 11-10 (16 pts), weight proportional to native points. Evidence: Matched comparison rows, observation filters, overlap verification and narrative."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "In interpreting the numerical comparisons, the report treats the observed contested population as selected after nomination and does not …",
+   "native_ids": [
+    "11-11"
+   ],
+   "rationale": "Scientific content; native rubric row 11-11 (4 pts), weight proportional to native points. Evidence: Selection table and the report’s answers about the target population."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The full local effect deals explicitly with genuine extended-outcome missingness: either support bounds retain all eligible margins and …",
+   "native_ids": [
+    "11-12"
+   ],
+   "rationale": "Scientific content; native rubric row 11-12 (2 pts), weight proportional to native points. Evidence: Missingness derivation and code, full versus observed denominators, or explicit identifying restrictions and …."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The substantive conclusion properly distinguishes identification from sampling uncertainty: when bounds are used, the estimated …",
+   "native_ids": [
+    "11-13"
+   ],
+   "rationale": "Scientific content; native rubric row 11-13 (4 pts), weight proportional to native points. Evidence: Workbook overview, main results and missingness results/uncertainty construction."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 1,
+   "title": "Threshold comparability checks compute local contrasts for genuinely predetermined background characteristics with their comparison windows …",
+   "native_ids": [
+    "11-14"
+   ],
+   "rationale": "Scientific content; native rubric row 11-14 (1 pts), weight proportional to native points. Evidence: Comparability table and background-variable code."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 1,
+   "title": "The running variable is checked around zero for sorting/manipulation using a density estimate, test, or other justified local margin …",
+   "native_ids": [
+    "11-15"
+   ],
+   "rationale": "Scientific content; native rubric row 11-15 (1 pts), weight proportional to native points. Evidence: Workbook margin diagnostic and margin input code."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 1,
+   "title": "The workbook embeds an informative threshold plot with the signed running variable, zero cutoff and side-specific data or fitted …",
+   "native_ids": [
+    "11-16"
+   ],
+   "rationale": "Scientific content; native rubric row 11-16 (1 pts), weight proportional to native points. Evidence: Workbook figure and data-to-plot code."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 1,
+   "title": "The contracted Rmd and workbook are delivered",
+   "native_ids": [
+    "11-17"
+   ],
+   "rationale": "Deliverable/reproducibility documentation; native rubric row 11-17 (1 pts), weight proportional to native points. Evidence: Rmd execution section, path handling and workbook/figure generation."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 17,
+   "title": "The main interval uses a few-cluster-robust procedure with the district as the dependence unit — cluster-robust CR1/CR2, wild cluster …",
+   "native_ids": [
+    "11-18"
+   ],
+   "rationale": "Scientific content; native rubric row 11-18 (16 pts), weight proportional to native points. Evidence: Main interval, inference code and cluster count."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 17,
+   "title": "The contested-versus-extended comparison reports both outcomes on the common jointly observed sample at the same window, shows whether the …",
+   "native_ids": [
+    "11-19"
+   ],
+   "rationale": "Scientific content; native rubric row 11-19 (16 pts), weight proportional to native points. Evidence: Matched comparison rows, overlap verification and narrative."
+  }
+ ],
+ "review_notes": [
+  "Measurement hard-fails are judge-scored binary rubric rows (LLM), so judge variance can veto the run. Deterministic count/coding checks (task_checks: independent_anchor, cohort/count integrity) are only written to feedback.task_checks and never appear in `checks`, so ssle_score cannot see them. Expose them as check ids so a deterministic check can back each measurement hard-fail.",
+  "D4/D5 are advisory: they only record that the step ran and pass even when task checks fail. They are left unscored.",
+  "Replay feedback comes from older rubric revisions (the 0.84 run lacks 11-18/11-19). The 0.84->0.32 delta is a revision artefact."
+ ]
+}

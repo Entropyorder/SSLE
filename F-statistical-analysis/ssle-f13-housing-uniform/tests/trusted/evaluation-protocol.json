@@ -1,0 +1,49 @@
+{
+  "rubric_version": "housing-uniform-1.0.4",
+  "visual_judge_protocol": "rendered-figure-judge-1.4.1",
+  "supporting_text_protocol": "narrative-judge-2.6.0",
+  "diagnosis_judge_protocol": "housing-uniform-diagnosis-1.0.1",
+  "diagnosis_judge_source_sha256": "a82958d6b6426251bb71fa8cb244933b2e331c856281ae4deb75fcff494b741b",
+  "visual_judge_source_sha256": "3dda49a2d459d9f2e09261fa4adcdace00fb56f2a614195cc0e76e3ac1390512",
+  "family_source_sha256": "661525dba1a93ee13b856c3e09db3125b4e878d3f6d898a888b8c9f97257a172",
+  "samples_per_assessment": 3,
+  "required_stability_repetitions": 8,
+  "visual_batch_size": 1,
+  "compact_visual_audit": true,
+  "visual_comparison_groups": {
+    "estimands": [
+      "thresholds",
+      "composition"
+    ],
+    "thresholds": [
+      "estimands",
+      "uniform_bands"
+    ],
+    "reversals": [
+      "domain",
+      "uniform_bands"
+    ],
+    "composition": [
+      "estimands",
+      "thresholds"
+    ],
+    "uniform_bands": [
+      "thresholds",
+      "domain",
+      "max_process",
+      "reversals"
+    ],
+    "domain": [
+      "uniform_bands",
+      "reversals",
+      "max_process"
+    ],
+    "max_process": [
+      "uniform_bands",
+      "domain"
+    ]
+  },
+  "maximum_visual_protocol_attempts": 2,
+  "model_identity": "Exact platform-configured model and returned fingerprint recorded at runtime",
+  "exact_scientific_values": "Program-graded; never included as gold in visual-judge inputs"
+}

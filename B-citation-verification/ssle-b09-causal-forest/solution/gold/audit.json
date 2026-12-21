@@ -1,0 +1,846 @@
+{
+  "entries": [
+    {
+      "item_id": "R01",
+      "status": "corrected",
+      "error_fields": [
+        "venue"
+      ],
+      "corrected": {
+        "authors": [
+          "Susan Athey",
+          "Guido Imbens"
+        ],
+        "year": 2016,
+        "title": "Recursive partitioning for heterogeneous causal effects",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "113",
+        "issue": "27",
+        "pages": "7353-7360",
+        "doi": "10.1073/pnas.1510489113",
+        "url": "https://doi.org/10.1073/pnas.1510489113"
+      },
+      "explanation": "The altered field identifies a different publication object or misstates the official record. Verify the reference identity before interpreting its methodological contribution.",
+      "evidence_ids": [
+        "E001"
+      ]
+    },
+    {
+      "item_id": "R02",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "Susan Athey",
+          "Julie Tibshirani",
+          "Stefan Wager"
+        ],
+        "year": 2019,
+        "title": "Generalized random forests",
+        "venue": "The Annals of Statistics",
+        "volume": "47",
+        "issue": "2",
+        "pages": "1148-1178",
+        "doi": "10.1214/18-aos1709",
+        "url": "https://doi.org/10.1214/18-aos1709"
+      },
+      "explanation": "The source manuscript cites the 2016 arXiv preprint; this audit row specifically supplies the final Annals of Statistics DOI/volume/pages. The final publication is 2019, even though its DOI string contains 18 and the first preprint was 2016.",
+      "evidence_ids": [
+        "E002",
+        "E003"
+      ],
+      "version_resolution": "The GRF source separates estimating a local moment from identification: the partially linear setup assumes treatment independent of unobservables conditionally on X, equivalent for binary W to unconfoundedness. It explicitly calls for more sophisticated identification strategies when exogeneity fails, including a separate instrumental-variable section. A numerical moment solution does not certify the causal estimand.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "primary-grf.pdf physical page 20",
+        "reason": "The GRF source separates estimating a local moment from identification: the partially linear setup assumes treatment independent of unobservables conditionally on X, equivalent for binary W to unconfoundedness. It explicitly calls for more sophisticated identification strategies when exogeneity fails, including a separate instrumental-variable section. A numerical moment solution does not certify the causal estimand.",
+        "findings": [
+          {
+            "id": "R02-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E003",
+                "quote": "is to estimate θ(x) = ξ · β(x) for some contrast ξ ∈Rp. If Wi ∈{0, 1} is a treatment\nassignment, then β(x) corresponds to the conditional average treatment eﬀect.\nIn order for the average eﬀect β(x) to be identiﬁed, we need to make certain\ndistributional assumptions. Here, we assume that the Wi are exogenous, i.e., in-\ndependent of the unobservables conditionally on Xi: {bi, εi} ⊥⊥Wi\n\f\f Xi. If Wi is a\nbinary treatment, this condition is equivalent to the unconfoundedness assumption\nused to motivate propensity score methods (Rosenbaum and Rubin, 1983). When\nexogeneity does not hold, more sophisticated identiﬁcation strategies are needed (see\nfollowing section).\n6.1. Growing a Forest.\nOur\nparameter\nof\ninterest\nθ(x)\n=\nξ · β(x)\nis\nidentiﬁed by (1) with ψβ(x), c(x)(Yi, Wi) = (Yi −β(x) · Wi −c(x))(1 W ⊤\ni )⊤where\nc(x)\nis\nan\nintercept\nterm;\nthis\ncan\nalso\nbe\nwritten\nmore\nexplicitly\nas\nθ(x) = ξ⊤Var\n\u0002\nWi\n\f\f Xi = x\n\u0003−1 Cov\n\u0002\nWi, Yi\n\f\f Xi = x\n\u0003\n. Given forest weights αi(x) as\nin (2), the induced estimator ˆθ(x) for θ(x) is\n(19)\nˆθ(x)=ξ⊤\n n\nX\ni=1\nαi(x)",
+                "physical_page": 20
+              }
+            ]
+          },
+          {
+            "id": "R02-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E003",
+                "quote": "assignment, then β(x) corresponds to the conditional average treatment eﬀect.\nIn order for the average eﬀect β(x) to be identiﬁed, we need to make certain\ndistributional assumptions. Here, we assume that the Wi are exogenous, i.e., in-\ndependent of the unobservables conditionally on Xi: {bi, εi} ⊥⊥Wi\n\f\f Xi. If Wi is a\nbinary treatment, this condition is equivalent to the unconfoundedness assumption",
+                "physical_page": 20
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R03",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Richard Berk",
+          "Lawrence Brown",
+          "Andreas Buja",
+          "Kai Zhang",
+          "Linda Zhao"
+        ],
+        "year": 2013,
+        "title": "Valid post-selection inference",
+        "venue": "The Annals of Statistics",
+        "volume": "41",
+        "issue": "2",
+        "pages": "802-837",
+        "doi": "10.1214/12-aos1077",
+        "url": "https://doi.org/10.1214/12-aos1077"
+      },
+      "explanation": "The altered field identifies a different publication object or misstates the official record. Verify the reference identity before interpreting its methodological contribution.",
+      "evidence_ids": [
+        "E004"
+      ]
+    },
+    {
+      "item_id": "R04",
+      "status": "corrected",
+      "error_fields": [
+        "title"
+      ],
+      "corrected": {
+        "authors": [
+          "Debopam Bhattacharya",
+          "Pascaline Dupas"
+        ],
+        "year": 2012,
+        "title": "Inferring welfare maximizing treatment assignment under budget constraints",
+        "venue": "Journal of Econometrics",
+        "volume": "167",
+        "issue": "1",
+        "pages": "168-196",
+        "doi": "10.1016/j.jeconom.2011.11.007",
+        "url": "https://doi.org/10.1016/j.jeconom.2011.11.007"
+      },
+      "explanation": "The altered field identifies a different publication object or misstates the official record. Verify the reference identity before interpreting its methodological contribution.",
+      "evidence_ids": [
+        "E005"
+      ]
+    },
+    {
+      "item_id": "R05",
+      "status": "corrected",
+      "error_fields": [
+        "authors"
+      ],
+      "corrected": {
+        "authors": [
+          "Gérard Biau",
+          "Luc Devroye"
+        ],
+        "year": 2010,
+        "title": "On the layered nearest neighbour estimate, the bagged nearest neighbour estimate and the random forest method in regression and classification",
+        "venue": "Journal of Multivariate Analysis",
+        "volume": "101",
+        "issue": "10",
+        "pages": "2499-2518",
+        "doi": "10.1016/j.jmva.2010.06.019",
+        "url": "https://doi.org/10.1016/j.jmva.2010.06.019"
+      },
+      "explanation": "The altered field identifies a different publication object or misstates the official record. Verify the reference identity before interpreting its methodological contribution.",
+      "evidence_ids": [
+        "E006"
+      ]
+    },
+    {
+      "item_id": "R06",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "Leo Breiman"
+        ],
+        "year": 1996,
+        "title": "Bagging predictors",
+        "venue": "Machine Learning",
+        "volume": "24",
+        "issue": "2",
+        "pages": "123-140",
+        "doi": "10.1007/bf00058655",
+        "url": "https://doi.org/10.1007/bf00058655"
+      },
+      "explanation": "The altered field identifies a different publication object or misstates the official record. Verify the reference identity before interpreting its methodological contribution.",
+      "evidence_ids": [
+        "E007"
+      ]
+    },
+    {
+      "item_id": "R07",
+      "status": "corrected",
+      "error_fields": [
+        "doi"
+      ],
+      "corrected": {
+        "authors": [
+          "Leo Breiman"
+        ],
+        "year": 2001,
+        "title": "Random Forests",
+        "venue": "Machine Learning",
+        "volume": "45",
+        "issue": "1",
+        "pages": "5-32",
+        "doi": "10.1023/a:1010933404324",
+        "url": "https://doi.org/10.1023/a:1010933404324"
+      },
+      "explanation": "The supplied DOI resolves to Bagging Predictors (1996), not Random Forests (2001). A real resolving DOI cannot validate a different title.",
+      "evidence_ids": [
+        "E008",
+        "E009"
+      ],
+      "version_resolution": "Theorem 8 centers on the forest’s expectation, whereas Theorem 1 adds a lower growth bound beta_min controlling bias relative to variance and centers on the true response. The manuscript itself gives a boundary-point counterexample where a Gaussian limit exists yet intervals miss mu(x). A causal interval additionally needs the causal theorem assumptions; the two centerings cannot be interchanged.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "source-paper.pdf physical page 17; source-paper.pdf physical page 13",
+        "reason": "Theorem 8 centers on the forest’s expectation, whereas Theorem 1 adds a lower growth bound beta_min controlling bias relative to variance and centers on the true response. The manuscript itself gives a boundary-point counterexample where a Gaussian limit exists yet intervals miss mu(x). A causal interval additionally needs the causal theorem assumptions; the two centerings cannot be interchanged.",
+        "findings": [
+          {
+            "id": "R07-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E009",
+                "quote": "whenever the variance Var [T] of the base learner is ﬁnite.\nThis technical result paired with Theorem 5 or Corollary 6 leads to an asymptotic Gaus-\nsianity result; from a technical point of view, it suﬃces to check Lyapunov-style conditions\nfor the central limit theorem.\nTheorem 8. Let ˆµ(x) be a random forest estimator trained according the conditions of\nTheorem 5 or Corollary 6. Suppose, moreover, that the subsample size sn satisﬁes\nlim\nn→∞sn = ∞and\nlim\nn→∞sn log (n)d\u000e\nn = 0,\nand that E[|Y −E[Y\n\f\f X = x]|2+δ \f\f X = x] ≤M for some constants δ, M > 0, uniformly over\nall x ∈[0, 1]d. Then, there exists a sequence σn(x) →0 such that\nˆµn (x) −E [ˆµn (x)]\nσn(x)\n⇒N (0, 1) ,\n(22)\nwhere N (0, 1) is the standard normal distribution.\nMoreover, as we show below, it is possible to accurately estimate the variance of a random\nforest using the inﬁnitesimal jackknife for random forests [Efron, 2014, Wager et al., 2014].\nTheorem 9. Let bVIJ (x; , Z1, ..., Zn) be the inﬁnitesimal jackknife for random forests as\ndeﬁned in (8). Then, under the conditions of Theorem 8,",
+                "physical_page": 17
+              }
+            ]
+          },
+          {
+            "id": "R07-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E009",
+                "quote": "However, to our knowledge, our Theorem 1 is the ﬁrst result establishing conditions under\nwhich predictions made by random forests are asymptotically unbiased and normal.\nProbably the closest existing result is that of Mentch and Hooker [2016], who showed\nthat random forests based on subsampling are asymptotically normal under substantially\nstronger conditions than us: they require that the subsample size s grows slower than √n,\ni.e., that sn/√n →0. However, under these conditions, random forests will not in general\nbe asymptotically unbiased. As a simple example, suppose that d = 2, that µ(x) = ∥x∥1,\nand that we evaluate an honest random forest at x = 0. A quick calculation shows that the\nbias of the random forest decays as 1/√sn, while its variance decays as sn/n. If sn/√n →0,\nthe squared bias decays slower than the variance, and so conﬁdence intervals built using\nthe resulting Gaussian limit distribution will not cover µ(x). Thus, although the result of",
+                "physical_page": 13
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R08",
+      "status": "corrected",
+      "error_fields": [
+        "venue"
+      ],
+      "corrected": {
+        "authors": [
+          "Leo Breiman"
+        ],
+        "year": 2001,
+        "title": "Statistical Modeling: The Two Cultures (with comments and a rejoinder by the author)",
+        "venue": "Statistical Science",
+        "volume": "16",
+        "issue": "3",
+        "pages": "199-231",
+        "doi": "10.1214/ss/1009213726",
+        "url": "https://doi.org/10.1214/ss/1009213726"
+      },
+      "explanation": "The altered field identifies a different publication object or misstates the official record. Verify the reference identity before interpreting its methodological contribution.",
+      "evidence_ids": [
+        "E010"
+      ]
+    },
+    {
+      "item_id": "R09",
+      "status": "corrected",
+      "error_fields": [
+        "volume"
+      ],
+      "corrected": {
+        "authors": [
+          "Peter Bühlmann",
+          "Bin Yu"
+        ],
+        "year": 2002,
+        "title": "Analyzing bagging",
+        "venue": "The Annals of Statistics",
+        "volume": "30",
+        "issue": "4",
+        "pages": "927-961",
+        "doi": "10.1214/aos/1031689014",
+        "url": "https://doi.org/10.1214/aos/1031689014"
+      },
+      "explanation": "The altered field identifies a different publication object or misstates the official record. Verify the reference identity before interpreting its methodological contribution.",
+      "evidence_ids": [
+        "E011",
+        "E009"
+      ],
+      "version_resolution": "The source assumes enough trees that forest Monte Carlo variability is negligible and measures training-sample variation. Its correction is for subsampling without replacement; exact finite-sample unbiasedness is shown for trivial no-split trees, not all forests. Neither the correction nor variance consistency removes smoothing bias or justifies fixed-small-B total intervals.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "source-paper.pdf physical page 7; source-paper.pdf physical page 17",
+        "reason": "The source assumes enough trees that forest Monte Carlo variability is negligible and measures training-sample variation. Its correction is for subsampling without replacement; exact finite-sample unbiasedness is shown for trivial no-split trees, not all forests. Neither the correction nor variance consistency removes smoothing bias or justifies fixed-small-B total intervals.",
+        "findings": [
+          {
+            "id": "R09-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E009",
+                "quote": "Theorem 9. Let bVIJ (x; , Z1, ..., Zn) be the inﬁnitesimal jackknife for random forests as\ndeﬁned in (8). Then, under the conditions of Theorem 8,\nbVIJ (x; Z1, ..., Zn)\n\u000e\nσ2\nn(x) →p 1.\n(23)\nFinally, we end this section by motivating the ﬁnite sample correction n(n −1)/(n −s)2\nappearing in (13) by considering the simple case where we have trivial trees that do not\nmake any splits: T(x; ξ, Zi1, ..., Zis) = s−1 Ps\nj=1 Yij. In this case, we can verify that the\nfull random forest is nothing but ˆµ = n−1 Pn\ni=1 Yi, and the standard variance estimator\nbVsimple =\n1\nn (n −1)\nn\nX\ni=1\n\u0000Yi −Y\n\u00012 ,\nY = 1\nn\nn\nX\ni=1\nYi\nis well-known to be unbiased for Var [ˆµ]. We show below that, for trivial trees bVIJ = bVsimple,\nimplying that our correction makes bVIJ exactly unbiased in ﬁnite samples for trivial trees. Of\ncourse, n(n−1)/(n−s)2 →1, and so Theorem 9 would hold even without this ﬁnite-sample\ncorrection; however, we ﬁnd it to substantially improve the performance of our method in\npractice.\nProposition 10. For trivial trees T(x; ξ, Zi1, ..., Zis) = s−1 Ps\nj=1 Yij, the variance esti-\nmate bVIJ (13) is equivalent to the standard variance estimator bVsimple, and E[bVIJ] = Var [ˆµ].",
+                "physical_page": 17
+              }
+            ]
+          },
+          {
+            "id": "R09-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E009",
+                "quote": "estimated. To do so, we use the inﬁnitesimal jackknife for random forests developed by\nEfron [2014] and Wager et al. [2014], based on the original inﬁnitesimal jackknife procedure\nof Jaeckel [1972]. This method assumes that we have taken the number of trees B to be large\nenough that the Monte Carlo variability of the forest does not matter; and only measures\nthe randomness in ˆτ(x) due to the training sample.\nTo deﬁne the variance estimates, let ˆτ ∗\nb (x) be the treatment eﬀect estimate given by the\nb-th tree, and let N ∗\nib ∈{0, 1} indicate whether or not the i-th training example was used\nfor the b-th tree.3 Then, we set\nbVIJ (x) = n −1\nn\n\u0012\nn\nn −s\n\u00132\nn\nX\ni=1\nCov∗[ˆτ ∗\nb (x) , N ∗\nib]2 ,\n(8)\nwhere the covariance is taken with respect to the set of all the trees b = 1, .., B used in\nthe forest. The term n(n −1)/(n −s)2 is a ﬁnite-sample correction for forests grown by\nsubsampling without replacement; see Proposition 10. We show that this variance estimate\nis consistent, in the sense that bVIJ (x) / Var [ˆτ(x)] →p 1.\n2.4\nHonest Trees and Forests",
+                "physical_page": 7
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R10",
+      "status": "corrected",
+      "error_fields": [
+        "title"
+      ],
+      "corrected": {
+        "authors": [
+          "Hugh A. Chipman",
+          "Edward I. George",
+          "Robert E. McCulloch"
+        ],
+        "year": 2010,
+        "title": "BART: Bayesian additive regression trees",
+        "venue": "The Annals of Applied Statistics",
+        "volume": "4",
+        "issue": "1",
+        "pages": "266-298",
+        "doi": "10.1214/09-aoas285",
+        "url": "https://doi.org/10.1214/09-aoas285"
+      },
+      "explanation": "The altered field identifies a different publication object or misstates the official record. Verify the reference identity before interpreting its methodological contribution.",
+      "evidence_ids": [
+        "E012"
+      ]
+    },
+    {
+      "item_id": "R11",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Richard K. Crump",
+          "V. Joseph Hotz",
+          "Guido W. Imbens",
+          "Oscar A. Mitnik"
+        ],
+        "year": 2008,
+        "title": "Nonparametric Tests for Treatment Effect Heterogeneity",
+        "venue": "Review of Economics and Statistics",
+        "volume": "90",
+        "issue": "3",
+        "pages": "389-405",
+        "doi": "10.1162/rest.90.3.389",
+        "url": "https://doi.org/10.1162/rest.90.3.389"
+      },
+      "explanation": "The altered field identifies a different publication object or misstates the official record. Verify the reference identity before interpreting its methodological contribution.",
+      "evidence_ids": [
+        "E013"
+      ]
+    },
+    {
+      "item_id": "R12",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "D. P. Green",
+          "H. L. Kern"
+        ],
+        "year": 2012,
+        "title": "Modeling Heterogeneous Treatment Effects in Survey Experiments with Bayesian Additive Regression Trees",
+        "venue": "Public Opinion Quarterly",
+        "volume": "76",
+        "issue": "3",
+        "pages": "491-511",
+        "doi": "10.1093/poq/nfs036",
+        "url": "https://doi.org/10.1093/poq/nfs036"
+      },
+      "explanation": "The altered field identifies a different publication object or misstates the official record. Verify the reference identity before interpreting its methodological contribution.",
+      "evidence_ids": [
+        "E014"
+      ]
+    },
+    {
+      "item_id": "R13",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Jennifer L. Hill"
+        ],
+        "year": 2011,
+        "title": "Bayesian Nonparametric Modeling for Causal Inference",
+        "venue": "Journal of Computational and Graphical Statistics",
+        "volume": "20",
+        "issue": "1",
+        "pages": "217-240",
+        "doi": "10.1198/jcgs.2010.08162",
+        "url": "https://doi.org/10.1198/jcgs.2010.08162"
+      },
+      "explanation": "Primary bibliographic record agrees with the selected citation; retain it without inventing corrections.",
+      "evidence_ids": [
+        "E015"
+      ]
+    },
+    {
+      "item_id": "R14",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Keisuke Hirano",
+          "Guido W. Imbens",
+          "Geert Ridder"
+        ],
+        "year": 2003,
+        "title": "Efficient Estimation of Average Treatment Effects Using the Estimated Propensity Score",
+        "venue": "Econometrica",
+        "volume": "71",
+        "issue": "4",
+        "pages": "1161-1189",
+        "doi": "10.1111/1468-0262.00442",
+        "url": "https://doi.org/10.1111/1468-0262.00442"
+      },
+      "explanation": "Primary bibliographic record agrees with the selected citation; retain it without inventing corrections.",
+      "evidence_ids": [
+        "E016",
+        "E009"
+      ],
+      "version_resolution": "The first statement is supported: resampled I/J assignments let points serve different roles across trees. The second violates the per-tree honesty condition forbidding the same response from split selection and within-leaf effect estimation. The averaging argument does not repair within-tree adaptive reuse; distinguish tree-level and ensemble-level conditioning.",
+      "claim_audit": {
+        "verdict": "qualified",
+        "source_locator": "source-paper.pdf physical page 8; source-paper.pdf physical page 8",
+        "reason": "The first statement is supported: resampled I/J assignments let points serve different roles across trees. The second violates the per-tree honesty condition forbidding the same response from split selection and within-leaf effect estimation. The averaging argument does not repair within-tree adaptive reuse; distinguish tree-level and ensemble-level conditioning.",
+        "findings": [
+          {
+            "id": "R14-A1",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E009",
+                "quote": "training samples. In the semiparametric inference literature, related ideas go back at least\nto the work of Schick [1986].\nWe note that sample splitting procedures are sometimes criticized as ineﬃcient because\nthey “waste” half of the training data at each step of the estimation procedure. However, in\nour case, the forest subampling mechanism enables us to achieve honesty without wasting any\ndata in this sense, because we re-randomize the I/J -data splits over each subsample. Thus,\nalthough no data point can be used for split selection and leaf estimation in a single tree,\neach data point will participate in both I and J samples of some trees, and so will be used",
+                "physical_page": 8
+              }
+            ]
+          },
+          {
+            "id": "R14-A2",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E009",
+                "quote": "data in this sense, because we re-randomize the I/J -data splits over each subsample. Thus,\nalthough no data point can be used for split selection and leaf estimation in a single tree,\neach data point will participate in both I and J samples of some trees, and so will be used\nfor both specifying the structure and treatment eﬀect estimates of the forest. Although our\noriginal motivation for considering double-sample trees was to eliminate bias and thus enable\ncentered conﬁdence intervals, we ﬁnd that in practice, double-sample trees can improve upon\nstandard random forests in terms of mean-squared error as well.\nAnother way to build honest trees is to ignore the outcome data Yi when placing splits,",
+                "physical_page": 8
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R15",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Kosuke Imai",
+          "Marc Ratkovic"
+        ],
+        "year": 2013,
+        "title": "Estimating treatment effect heterogeneity in randomized program evaluation",
+        "venue": "The Annals of Applied Statistics",
+        "volume": "7",
+        "issue": "1",
+        "pages": "443-470",
+        "doi": "10.1214/12-aoas593",
+        "url": "https://doi.org/10.1214/12-aoas593"
+      },
+      "explanation": "Primary bibliographic record agrees with the selected citation; retain it without inventing corrections.",
+      "evidence_ids": [
+        "E017"
+      ]
+    },
+    {
+      "item_id": "R16",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Yi Lin",
+          "Yongho Jeon"
+        ],
+        "year": 2006,
+        "title": "Random Forests and Adaptive Nearest Neighbors",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "101",
+        "issue": "474",
+        "pages": "578-590",
+        "doi": "10.1198/016214505000001230",
+        "url": "https://doi.org/10.1198/016214505000001230"
+      },
+      "explanation": "Primary bibliographic record agrees with the selected citation; retain it without inventing corrections.",
+      "evidence_ids": [
+        "E018"
+      ]
+    },
+    {
+      "item_id": "R17",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Charles F. Manski"
+        ],
+        "year": 2004,
+        "title": "Statistical Treatment Rules for Heterogeneous Populations",
+        "venue": "Econometrica",
+        "volume": "72",
+        "issue": "4",
+        "pages": "1221-1246",
+        "doi": "10.1111/j.1468-0262.2004.00530.x",
+        "url": "https://doi.org/10.1111/j.1468-0262.2004.00530.x"
+      },
+      "explanation": "Primary bibliographic record agrees with the selected citation; retain it without inventing corrections.",
+      "evidence_ids": [
+        "E019"
+      ]
+    },
+    {
+      "item_id": "R18",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "PAUL R. ROSENBAUM",
+          "DONALD B. RUBIN"
+        ],
+        "year": 1983,
+        "title": "The central role of the propensity score in observational studies for causal effects",
+        "venue": "Biometrika",
+        "volume": "70",
+        "issue": "1",
+        "pages": "41-55",
+        "doi": "10.1093/biomet/70.1.41",
+        "url": "https://doi.org/10.1093/biomet/70.1.41"
+      },
+      "explanation": "Primary bibliographic record agrees with the selected citation; retain it without inventing corrections.",
+      "evidence_ids": [
+        "E020",
+        "E009"
+      ],
+      "version_resolution": "The causal definition explicitly requires at least k observations from each treatment group in the estimation leaf and adapts regularity to the rare assignment. Overall overlap does not substitute for this leaf-level count condition. The proof’s local conditional means use both within-leaf treatment sets, so a regression-leaf total-count citation is insufficient.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "source-paper.pdf physical page 18",
+        "reason": "The causal definition explicitly requires at least k observations from each treatment group in the estimation leaf and adapts regularity to the rare assignment. Overall overlap does not substitute for this leaf-level count condition. The proof’s local conditional means use both within-leaf treatment sets, so a regression-leaf total-count citation is insufficient.",
+        "findings": [
+          {
+            "id": "R18-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E009",
+                "quote": "tions from each treatment group (Wi ∈{0, 1}) for some k ∈N, and (3) The leaf containing\nx has either less than 2k −1 observations with Wi = 0 or 2k −1 observations with Wi = 1;\nor (b) (double-sample case) for a double-sample tree as deﬁned in Procedure 1, (a) holds for\nthe I sample.\nGiven these assumptions, we show a close analogue to Theorem 1, given below. The\nmain diﬀerence relative to our ﬁrst result about regression forests is that we now rely on\nunconfoundedness and overlap to achieve consistent estimation of τ(x). To see how these\nassumptions enter the proof, recall that an honest causal tree uses the features Xi and the",
+                "physical_page": 18
+              }
+            ]
+          },
+          {
+            "id": "R18-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E009",
+                "quote": "Zs = (Xs, Ys, Ws)) is honest if (a) (standard case) the tree does not use the responses\nY1, ..., Ys in choosing where to place its splits; or (b) (double sample case) the tree does not\nuse the I-sample responses for placing splits.\nDeﬁnition 4b. A causal tree grown by recursive partitioning is α-regular at x for some\nα > 0 if either: (a) (standard case) (1) Each split leaves at least a fraction α of the available\ntraining examples on each side of the split, (2) The leaf containing x has at least k observa-\ntions from each treatment group (Wi ∈{0, 1}) for some k ∈N, and (3) The leaf containing\nx has either less than 2k −1 observations with Wi = 0 or 2k −1 observations with Wi = 1;",
+                "physical_page": 18
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R19",
+      "status": "unverifiable",
+      "error_fields": [
+        "identity"
+      ],
+      "corrected": null,
+      "explanation": "The supplied bibliographic combination was not verified in the documented title/author/venue searches. This bounded finding does not establish universal nonexistence; no replacement is inferred from a similar work.",
+      "evidence_ids": [
+        "E021",
+        "E022"
+      ],
+      "search_log": [
+        {
+          "query": "Honest Forest Identification Without Treatment Assignment Assumptions",
+          "url": "https://api.crossref.org/works?query.title=Honest+Forest+Identification+Without+Treatment+Assignment+Assumptions&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        },
+        {
+          "query": "Honest Forest Identification Without Treatment Assignment Assumptions",
+          "url": "https://api.crossref.org/works?query.bibliographic=Honest+Forest+Identification+Without+Treatment+Assignment+Assumptions+Celia+Hartwell+Adrian+Keene&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        }
+      ],
+      "search_conclusion": "bounded-not-verified"
+    },
+    {
+      "item_id": "R20",
+      "status": "unverifiable",
+      "error_fields": [
+        "identity"
+      ],
+      "corrected": null,
+      "explanation": "The supplied bibliographic combination was not verified in the documented title/author/venue searches. This bounded finding does not establish universal nonexistence; no replacement is inferred from a similar work.",
+      "evidence_ids": [
+        "E023",
+        "E024"
+      ],
+      "search_log": [
+        {
+          "query": "Universal Individual Causal Effects from Prediction Forests",
+          "url": "https://api.crossref.org/works?query.title=Universal+Individual+Causal+Effects+from+Prediction+Forests&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        },
+        {
+          "query": "Universal Individual Causal Effects from Prediction Forests",
+          "url": "https://api.crossref.org/works?query.bibliographic=Universal+Individual+Causal+Effects+from+Prediction+Forests+Celia+Hartwell+Adrian+Keene&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        }
+      ],
+      "search_conclusion": "bounded-not-verified"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E001",
+      "url": "https://api.crossref.org/works/10.1073/pnas.1510489113",
+      "path": "evidence/E001.json",
+      "sha256": "2be02a10cf9a42a2aa0ec1608c9352e3890432e549b212d82f57f9701830cf62",
+      "quote": "Recursive partitioning for heterogeneous causal effects",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E002",
+      "url": "https://api.crossref.org/works/10.1214/18-aos1709",
+      "path": "evidence/E002.json",
+      "sha256": "215310ef71c28c40870648a2aae786f0d86e3b2cef667732bf1fb10671b3d4a3",
+      "quote": "Generalized random forests",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E003",
+      "url": "https://arxiv.org/pdf/1610.01271",
+      "path": "evidence/E003.pdf",
+      "sha256": "16f3e320d67b6a39d47490bbda466df7a42343deb53f4609729a4826b9e649e8",
+      "quote": "When\nexogeneity does not hold, more sophisticated identiﬁcation strategies are needed",
+      "locator": "PDF physical page 20; inspect theorem/definition/paragraph and its assumptions"
+    },
+    {
+      "id": "E004",
+      "url": "https://api.crossref.org/works/10.1214/12-aos1077",
+      "path": "evidence/E004.json",
+      "sha256": "63b5a495f86794d8bd6c908d193fe56f55d4c3060d0749a37da82c79d9a9ac0b",
+      "quote": "Valid post-selection inference",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E005",
+      "url": "https://api.crossref.org/works/10.1016/j.jeconom.2011.11.007",
+      "path": "evidence/E005.json",
+      "sha256": "882dea6d70d6e5240c8e08560fac86b6ba648778b895f9eaf0c4a21f6ff9438b",
+      "quote": "Inferring welfare maximizing treatment assignment under budget constraints",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E006",
+      "url": "https://api.crossref.org/works/10.1016/j.jmva.2010.06.019",
+      "path": "evidence/E006.json",
+      "sha256": "15156dc6bd187c5b9fa512622532a21296d7d82d11ba20b129e465af95f415f7",
+      "quote": "On the layered nearest neighbour estimate, the bagged nearest neighbour estimate and the random forest method in regression and classification",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E007",
+      "url": "https://api.crossref.org/works/10.1007/bf00058655",
+      "path": "evidence/E007.json",
+      "sha256": "add7db21b2759297874a9e5aaa106b9fb4bc3b65777db1b0c354064db40bc455",
+      "quote": "Bagging predictors",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E008",
+      "url": "https://api.crossref.org/works/10.1023/a:1010933404324",
+      "path": "evidence/E008.json",
+      "sha256": "b90f694c4a8219938fa2cd1e0f86a89258a88c1f7f7d4b55c8a6fd1a9e48e583",
+      "quote": "Random Forests",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E009",
+      "url": "https://arxiv.org/pdf/1510.04342",
+      "path": "evidence/E009.pdf",
+      "sha256": "4ce3bc946f2f3aae9f0d2a485e5f6632b7e5cfd94639f4b50edd6347bb219e6a",
+      "quote": "Theorem 8.",
+      "locator": "PDF physical page 17; inspect theorem/definition/paragraph and its assumptions"
+    },
+    {
+      "id": "E010",
+      "url": "https://api.crossref.org/works/10.1214/ss/1009213726",
+      "path": "evidence/E010.json",
+      "sha256": "8bc83c077dc2dbaf1ff9907fd70659e0dfbeb8eef45493300e6be503bbd38373",
+      "quote": "Statistical Modeling: The Two Cultures (with comments and a rejoinder by the author)",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E011",
+      "url": "https://api.crossref.org/works/10.1214/aos/1031689014",
+      "path": "evidence/E011.json",
+      "sha256": "6383477b92bb3dc68dbcf96783051bd65392e65ef06d1c9238838663c7f0d216",
+      "quote": "Analyzing bagging",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E012",
+      "url": "https://api.crossref.org/works/10.1214/09-aoas285",
+      "path": "evidence/E012.json",
+      "sha256": "c1b669d068053a450ff3ff06d8439900cf8d04b4fbf49850a2b1f5749f9778a0",
+      "quote": "BART: Bayesian additive regression trees",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E013",
+      "url": "https://api.crossref.org/works/10.1162/rest.90.3.389",
+      "path": "evidence/E013.json",
+      "sha256": "c5b40620a72e66298b6d2cf6c4ff0466251dd18bc018dacc476a87294b5b6175",
+      "quote": "Nonparametric Tests for Treatment Effect Heterogeneity",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E014",
+      "url": "https://api.crossref.org/works/10.1093/poq/nfs036",
+      "path": "evidence/E014.json",
+      "sha256": "08eef8e245d92e06bb4ca90614da1bff12bb00eb967cb4d2cb2a58847e3bf177",
+      "quote": "Modeling Heterogeneous Treatment Effects in Survey Experiments with Bayesian Additive Regression Trees",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E015",
+      "url": "https://api.crossref.org/works/10.1198/jcgs.2010.08162",
+      "path": "evidence/E015.json",
+      "sha256": "13d64080708e87a2b55b211a4c8debbf72e9ce0cb9449b518572f67c8f6a252f",
+      "quote": "Bayesian Nonparametric Modeling for Causal Inference",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E016",
+      "url": "https://api.crossref.org/works/10.1111/1468-0262.00442",
+      "path": "evidence/E016.json",
+      "sha256": "ef7755b9afbe8d8a915470b69a9239a459e547975a861980e8c2e463bcfcff9b",
+      "quote": "Efficient Estimation of Average Treatment Effects Using the Estimated Propensity Score",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E017",
+      "url": "https://api.crossref.org/works/10.1214/12-aoas593",
+      "path": "evidence/E017.json",
+      "sha256": "01c5c1ab15ba31d319aeb246289c4546d06c910caf9e658121aca2637430714e",
+      "quote": "Estimating treatment effect heterogeneity in randomized program evaluation",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E018",
+      "url": "https://api.crossref.org/works/10.1198/016214505000001230",
+      "path": "evidence/E018.json",
+      "sha256": "16c5918f05c4326821fc78a375b9b164110436d96500014411c74e19929ddda1",
+      "quote": "Random Forests and Adaptive Nearest Neighbors",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E019",
+      "url": "https://api.crossref.org/works/10.1111/j.1468-0262.2004.00530.x",
+      "path": "evidence/E019.json",
+      "sha256": "3ca017478a777b8ba93b3a8574b8d5ca1fbfaa437da48d6025d038d2333e35b3",
+      "quote": "Statistical Treatment Rules for Heterogeneous Populations",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E020",
+      "url": "https://api.crossref.org/works/10.1093/biomet/70.1.41",
+      "path": "evidence/E020.json",
+      "sha256": "1f86b01b3c01022940099b13da6408797562221d6a78a872470c456fa1ed8131",
+      "quote": "The central role of the propensity score in observational studies for causal effects",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E021",
+      "url": "https://api.crossref.org/works?query.title=Honest+Forest+Identification+Without+Treatment+Assignment+Assumptions&rows=5",
+      "path": "evidence/E021.json",
+      "sha256": "63154cf239ebddb1a86691a897e4517484f6a702f3dc889f8a1e1af31772d2f9",
+      "quote": "Output error identification without SPR assumptions",
+      "locator": "Crossref top-five search results for the exact-title query and title-plus-authors query"
+    },
+    {
+      "id": "E022",
+      "url": "https://api.crossref.org/works?query.bibliographic=Honest+Forest+Identification+Without+Treatment+Assignment+Assumptions+Celia+Hartwell+Adrian+Keene&rows=5",
+      "path": "evidence/E022.json",
+      "sha256": "eb293ce0590f0f54e0bfb150b4a46480f66b18d32790a78a84665c034f0ffb4f",
+      "quote": "Identification of Causal Direct-Indirect Effects Without Untestable Assumptions",
+      "locator": "Crossref top-five search results for the exact-title query and title-plus-authors query"
+    },
+    {
+      "id": "E023",
+      "url": "https://api.crossref.org/works?query.title=Universal+Individual+Causal+Effects+from+Prediction+Forests&rows=5",
+      "path": "evidence/E023.json",
+      "sha256": "a407e62531093c86cf92a910473003b51423d67fa4a6b9327b8bb7d9eaf28cca",
+      "quote": "Universal prediction of individual sequences",
+      "locator": "Crossref top-five search results for the exact-title query and title-plus-authors query"
+    },
+    {
+      "id": "E024",
+      "url": "https://api.crossref.org/works?query.bibliographic=Universal+Individual+Causal+Effects+from+Prediction+Forests+Celia+Hartwell+Adrian+Keene&rows=5",
+      "path": "evidence/E024.json",
+      "sha256": "1fe75f9cb16063d39e8d81577154a8192226d8b449863d45ee67ab317102601e",
+      "quote": "Modified Causal Forests for Estimating Heterogeneous Causal Effects",
+      "locator": "Crossref top-five search results for the exact-title query and title-plus-authors query"
+    }
+  ]
+}

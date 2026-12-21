@@ -1,0 +1,62 @@
+{
+  "source_xml_sha256": "1ba84bb0edc340d45081de8fc43fcaf04930e5c05180cfe1ef116a7394fd30f2",
+  "complete_paper_sha256": "31897fca77aa8202dfefca44841315323bc62d641609f8a3b14fb3c4bf890111",
+  "doi": "10.1371/journal.pone.0123505",
+  "source_bundle": "/Users/zhangrongzhou/Desktop/SJZX/tb4-prd/runs/abstractpack-five-20261117/bundles-complete/ssle-w06-temperature-violence-abstract",
+  "targets": {
+    "abstract": {
+      "source_ids": [
+        "front/article-meta/abstract"
+      ],
+      "gold_sha256": "dab77ffc4c805ce0c51a99b5f7c516e8eaa0d09e5ee321b0399bd54cdef11846",
+      "words": 153
+    },
+    "results": {
+      "source_ids": [
+        "p016"
+      ],
+      "gold_sha256": "319941cec5226e3ecbfc61806df37617440865dbf143ae16bc90ac71befa9495",
+      "words": 160
+    },
+    "discussion": {
+      "source_ids": [
+        "p017",
+        "p018",
+        "p019",
+        "p020"
+      ],
+      "gold_sha256": "335ef48f8c5b7f3b9c88e603a6f2f87c120b0d41aec2ce19d503a067f7064b21",
+      "words": 429
+    }
+  },
+  "removed_context": [
+    {
+      "paragraph_id": "p001",
+      "text_sha256": "98d38234dfc7e847a4319864bd45f47006d0999526db5b343b664691fb41c2a7"
+    },
+    {
+      "paragraph_id": "p016",
+      "text_sha256": "d304312d483d4ad6dd822cccd2c003cd608922a107e492ed3919d2604f002993"
+    },
+    {
+      "paragraph_id": "p017",
+      "text_sha256": "c9fd4f6626e24c1f3b44b1564d2f3912c682fd09e0705bc228f356a23562b5ed"
+    },
+    {
+      "paragraph_id": "p018",
+      "text_sha256": "18d0680bc84395bdfc56bef7c9ae07e6662b958e4f85d05873e29e5cd35b7161"
+    },
+    {
+      "paragraph_id": "p019",
+      "text_sha256": "07064712079d83f0832c3d8fe40fa1d0bae44fdcc8d4b84ebb73d125a598a472"
+    },
+    {
+      "paragraph_id": "p020",
+      "text_sha256": "d78d7591feda8a1f181e5ea6bfd6f5cc67d0c402a56202910c6b53f374d6034c"
+    },
+    {
+      "paragraph_id": "p032",
+      "text_sha256": "54a4f984ee88de45cf54275e2b3f6464d255d7a82020e22d7b436e40aeb608fe"
+    }
+  ]
+}
