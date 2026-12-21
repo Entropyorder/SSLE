@@ -69,7 +69,7 @@ Useful audits include:
 
 ### Website and documentation
 
-The static website is in [`docs/`](docs/). Fixes to accessibility, broken links, figure captions, task metadata, or responsive layout are welcome. Keep the website aligned with the preprint figures and the repository's task metadata.
+The static website is in [`docs/`](docs/). Fixes to accessibility, broken links, task metadata, or responsive layout are welcome. Keep the website aligned with the preprint figures and the repository's task metadata.
 
 ## PR checklist
 

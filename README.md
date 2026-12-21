@@ -42,8 +42,6 @@ Experts define **2,181 rubric items**: **254 hard-fail items** that act as one-v
 | **Communication & Production** | I · Scholarly writing · J · Publication preparation | 28 | 480 |
 | **Total** | | **118** | **2,181** |
 
-<p align="center"><em>Table: Benchmark composition by research stage. Every task includes at least one hard-fail item; tasks contain 5–32 rubric items.</em></p>
-
 ## Verification
 
 A research deliverable is correct only if all of its heterogeneous dimensions are right. SSLE therefore separates **veto conditions** from **cumulative credit**.
