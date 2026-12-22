@@ -1,0 +1,12 @@
+name: "Social Scientists' Last Exam"
+description: >
+  Social Scientists' Last Exam (SSLE) is a benchmark of 118 expert-written
+  social-science research commissions across ten social-science domains and
+  four research stages, graded by 2,181 rubric items including 254 hard-fail
+  vetoes.
+evaluation_framework: harbor
+
+tasks:
+  - id: ssle
+    config: default
+    split: test
