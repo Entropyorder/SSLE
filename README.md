@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://entropyorder.github.io/SSLE/"><img alt="Website" src="https://img.shields.io/badge/Website-entropyorder.github.io%2FSSLE-8C2D2D"></a>
-  <a href="https://huggingface.co/datasets/Entrix-Lab/SSLE_Data"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-SSLE_Data-FFB020"></a>
+  <a href="https://huggingface.co/datasets/Entrix-Lab/SSLE"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-SSLE-FFB020"></a>
   <a href="tasks/"><img alt="Tasks" src="https://img.shields.io/badge/Tasks-118%20commissions-333333"></a>
   <a href="CONTRIBUTING.md"><img alt="Contributing" src="https://img.shields.io/badge/Contributing-welcome-333333"></a>
 </p>
@@ -204,7 +204,7 @@ SSLE is a research data repository. Contributions that improve task quality, ver
 ## Links
 
 - **Website:** https://entropyorder.github.io/SSLE/
-- **Hugging Face:** https://huggingface.co/datasets/Entrix-Lab/SSLE_Data
+- **Hugging Face:** https://huggingface.co/datasets/Entrix-Lab/SSLE
 - **Repository:** https://github.com/Entropyorder/SSLE
 - **Issues:** https://github.com/Entropyorder/SSLE/issues
 - **Task directory:** [`tasks/`](tasks/)
