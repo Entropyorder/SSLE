@@ -1,321 +1,399 @@
 (() => {
   "use strict";
 
-  document.documentElement.classList.add("js");
+  const { leaderboard, stats, domains } = window.SSLE_DATA;
+  const tasks = window.SSLE_TASKS;
+  const models = leaderboard.map((row, index) => ({ ...row, rank: index + 1 }));
+  const select = (selector, root = document) => root.querySelector(selector);
+  const format = new Intl.NumberFormat("en-US");
+  const interval = (values) => `[${values.map(value => value.toFixed(1)).join(", ")}]`;
+  const clamp = (value, lower, upper) => Math.min(upper, Math.max(lower, value));
 
-  const DATA = window.SSLE_DATA || {};
-  const TASKS = window.SSLE_TASKS || [];
-  const $ = (selector, root = document) => root.querySelector(selector);
-  const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
-  const clamp = (value, min = 0, max = 1) => Math.max(min, Math.min(max, value));
-  const fmt = new Intl.NumberFormat("en-US");
+  const menuButton = select("#menu-toggle");
+  const resources = select("#resources");
+  const toggle = button => button.setAttribute("aria-expanded", button.getAttribute("aria-expanded") !== "true");
+  const closeMenu = () => menuButton.setAttribute("aria-expanded", "false");
 
-  const stageColors = {};
-  (DATA.stages || []).forEach((stage) => {
-    stage.letters.forEach((letter) => { stageColors[letter] = stage.color; });
+  menuButton.addEventListener("click", () => toggle(menuButton));
+  document.addEventListener("click", event => {
+    if (!menuButton.contains(event.target)) closeMenu();
+  });
+  document.addEventListener("focusin", event => {
+    if (event.target !== menuButton && !resources.contains(event.target)) closeMenu();
   });
 
-  /* ---------- Leaderboard bars ---------- */
+  const sections = [...document.querySelectorAll(".nav a[href^='#']")].map(link => ({
+    link, section: select(link.hash),
+  }));
+  function updateNavigation() {
+    const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 1;
+    for (const { link, section } of sections) {
+      const bounds = section.getBoundingClientRect();
+      const current = atEnd ? section.id === "citation" : bounds.top <= 100 && bounds.bottom > 100;
+      if (current) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    }
+  }
+  window.addEventListener("scroll", updateNavigation, { passive: true });
+  window.addEventListener("resize", updateNavigation);
+  updateNavigation();
 
-  const leaderboardBars = $("#leaderboard-bars");
-  if (leaderboardBars && DATA.leaderboard) {
-    DATA.leaderboard.forEach((model) => {
-      const row = document.createElement("div");
-      row.className = "bar-row";
+  const bars = select("#leaderboard-bars");
+  const scatter = select("#resource-plot");
+  const tip = document.createElement("div");
+  tip.className = "plot-tip";
+  tip.setAttribute("aria-hidden", "true");
 
-      const label = document.createElement("div");
-      label.className = "bar-label";
-      label.textContent = model.model;
+  function clearHighlight() {
+    document.querySelectorAll(".highlight").forEach(node => node.classList.remove("highlight"));
+    tip.remove();
+  }
 
-      const pair = document.createElement("div");
-      pair.className = "bar-pair";
-      const rvTrack = document.createElement("div");
-      rvTrack.className = "bar-track";
-      const rvFill = document.createElement("div");
-      rvFill.className = "bar-fill";
-      rvTrack.appendChild(rvFill);
-      const ccTrack = document.createElement("div");
-      ccTrack.className = "bar-track";
-      const ccFill = document.createElement("div");
-      ccFill.className = "bar-fill normal";
-      ccTrack.appendChild(ccFill);
-      pair.append(rvTrack, ccTrack);
+  function highlight(rank) {
+    clearHighlight();
+    document.querySelectorAll(`[data-rank="${rank}"]`).forEach(node => node.classList.add("highlight"));
+  }
 
-      const rvValue = document.createElement("div");
-      rvValue.className = "bar-value";
-      rvValue.textContent = model.rv.toFixed(1);
-      const ccValue = document.createElement("div");
-      ccValue.className = "bar-value";
-      ccValue.textContent = model.cc.toFixed(1);
+  document.addEventListener("keydown", event => {
+    if (event.key !== "Escape") return;
+    clearHighlight();
+    if (menuButton.getAttribute("aria-expanded") === "true") {
+      closeMenu();
+      menuButton.focus();
+    }
+  });
 
-      row.append(label, pair, rvValue, ccValue);
-      leaderboardBars.appendChild(row);
+  function svgElement(tag, attributes, text) {
+    const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    for (const [key, value] of Object.entries(attributes)) node.setAttribute(key, value);
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
 
-      requestAnimationFrame(() => {
-        rvFill.style.width = `${model.rv}%`;
-        ccFill.style.width = `${model.cc}%`;
-      });
+  function chart(width, height, description) {
+    return svgElement("svg", {
+      viewBox: `0 0 ${width} ${height}`, role: "group", "aria-label": description,
     });
   }
 
-  /* ---------- Resource vs. validity scatter ---------- */
+  function label(text, left, top, className, anchor = "middle") {
+    return svgElement("text", {
+      x: left, y: top, class: className, "text-anchor": anchor, "aria-hidden": true,
+    }, text);
+  }
 
-  const resourcePlot = $("#resource-plot");
-  if (resourcePlot && DATA.leaderboard) {
-    const NS = "http://www.w3.org/2000/svg";
-    const W = 640;
-    const H = 370;
-    const margin = { top: 24, right: 26, bottom: 58, left: 58 };
-    const plotW = W - margin.left - margin.right;
-    const plotH = H - margin.top - margin.bottom;
-    const rows = DATA.leaderboard;
-    const xMax = 160;
-    const yMax = 55;
-    const x = (v) => margin.left + (v / xMax) * plotW;
-    const y = (v) => margin.top + plotH - (v / yMax) * plotH;
-    const maxTokens = Math.max(...rows.map((d) => d.promptTokens || 1));
+  function gridLine(x1, y1, x2, y2, axis = false) {
+    return svgElement("line", { x1, y1, x2, y2, class: axis ? "axis" : "grid-line" });
+  }
 
-    const el = (tag, attrs = {}, text = "") => {
-      const node = document.createElementNS(NS, tag);
-      Object.entries(attrs).forEach(([k, v]) => node.setAttribute(k, String(v)));
-      if (text) node.textContent = text;
-      return node;
-    };
-
-    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "presentation", "aria-hidden": "true" });
-
-    // Grid and y ticks
-    [0, 10, 20, 30, 40, 50].forEach((tick) => {
-      svg.appendChild(el("line", { x1: margin.left, y1: y(tick), x2: W - margin.right, y2: y(tick), class: tick === 0 ? "plot-axis" : "plot-grid" }));
-      svg.appendChild(el("text", { x: margin.left - 10, y: y(tick) + 4, class: "plot-tick plot-tick-y" }, tick));
+  function chartMark(container, row, left, top, details) {
+    const group = svgElement("g", {
+      tabindex: 0, role: "img", "aria-label": `${row.model}: ${details}`, "data-rank": row.rank,
     });
-    // X ticks
-    [0, 25, 50, 75, 100, 125, 150].forEach((tick) => {
-      svg.appendChild(el("line", { x1: x(tick), y1: margin.top, x2: x(tick), y2: margin.top + plotH, class: tick === 0 ? "plot-axis" : "plot-grid" }));
-      svg.appendChild(el("text", { x: x(tick), y: margin.top + plotH + 22, class: "plot-tick plot-tick-x" }, tick));
-    });
+    function showDetails() {
+      highlight(row.rank);
+      tip.textContent = `${row.model}\n${details}`;
+      container.append(tip);
+      tip.style.left = `${clamp(left - tip.offsetWidth / 2, 0, container.clientWidth - tip.offsetWidth)}px`;
+      tip.style.top = `${top > tip.offsetHeight + 24 ? top - tip.offsetHeight - 24 : top + 24}px`;
+    }
+    group.addEventListener("pointerenter", showDetails);
+    group.addEventListener("pointerleave", clearHighlight);
+    group.addEventListener("focus", showDetails);
+    group.addEventListener("blur", clearHighlight);
+    return group;
+  }
 
-    svg.appendChild(el("text", { x: margin.left + plotW / 2, y: H - 12, class: "plot-label", "text-anchor": "middle" }, "Median agent turns per task"));
-    svg.appendChild(el("text", { x: 18, y: margin.top + plotH / 2, class: "plot-label", "text-anchor": "middle", transform: `rotate(-90 18 ${margin.top + plotH / 2})` }, "Mean Research Validity"));
+  function drawBars(width) {
+    const compact = width < 450;
+    const left = compact ? 1 : 182;
+    const right = width - (compact ? 7 : 85);
+    const position = value => left + (right - left) * value / 100;
+    const rowHeight = compact ? 56 : 40;
+    const top = compact ? 4 : 22;
+    const bottom = top + models.length * rowHeight;
+    const svg = chart(width, bottom + 32, "Research Validity and Capability Coverage by model with 95% confidence intervals");
+    const scores = [
+      { key: "rv", heading: "RV", column: width - 43, offset: -11 },
+      { key: "cc", heading: "CC", column: width - 1, offset: 2 },
+    ];
+    if (!compact) {
+      for (const { key, heading, column } of scores) svg.append(label(heading, column, 12, `score ${key}`, "end"));
+    }
+    for (let tick = 0; tick <= 100; tick += 20) {
+      const anchor = compact && !tick ? "start" : compact && tick === 100 ? "end" : "middle";
+      const verticalLine = gridLine(position(tick), top, position(tick), bottom, !tick);
+      if (compact) verticalLine.setAttribute("class", "bar-guides");
+      svg.append(verticalLine, label(tick, position(tick), bottom + 21, "tick", anchor));
+    }
+    svg.append(gridLine(left, bottom, right, bottom, true));
+    for (const row of models) {
+      const center = top + (row.rank - .5) * rowHeight;
+      const baseline = center + (compact ? -12 : 4);
+      const details = `RV ${row.rv.toFixed(1)} ${interval(row.rvCi)}\nCC ${row.cc.toFixed(1)} ${interval(row.ccCi)}`;
+      const group = chartMark(bars, row, position(50), center, details);
+      group.append(svgElement("rect", { class: "row-hit", x: 0, y: center - rowHeight / 2, width, height: rowHeight }),
+        label(row.model, 0, baseline, "model", "start"));
+      for (const { key, column, offset } of scores) {
+        const barTop = center + offset + (compact ? 7 : 0);
+        const [low, high] = row[`${key}Ci`].map(position);
+        group.append(
+          svgElement("rect", { class: key, x: left, y: barTop, width: position(row[key]) - left, height: 9, rx: 1 }),
+          svgElement("path", { class: "interval", d: `M${low},${barTop + 4.5}H${high}m0,-3.5v7M${low},${barTop + 1}v7` }),
+          label(row[key].toFixed(1), column, baseline, `score ${key}`, "end"),
+        );
+      }
+      svg.append(group);
+    }
+    bars.replaceChildren(svg);
+  }
 
-    const points = rows.map((d) => {
-      const cx = x(d.turns);
-      const cy = y(d.rv);
-      const r = 5 + 10 * Math.sqrt((d.promptTokens || 1) / maxTokens);
-      return { d, cx, cy, r };
-    });
+  function drawScatter(width) {
+    const compact = width < 390;
+    const height = 454;
+    const left = compact ? 39 : 48;
+    const right = width - (compact ? 10 : 16);
+    const top = 11;
+    const bottom = height - 53;
+    const turnsPosition = turns => left + (right - left) * turns / 160;
+    const scorePosition = score => bottom - (bottom - top) * (score - 15) / 40;
+    const svg = chart(width, height, "Median agent turns versus mean Research Validity. Bubble area represents median input tokens.");
+    for (let tick = 15; tick <= 55; tick += 5) {
+      const vertical = scorePosition(tick);
+      svg.append(gridLine(left, vertical, right, vertical, tick === 15), label(tick, left - 9, vertical + 4, "tick", "end"));
+    }
+    for (let tick = 0; tick <= 160; tick += compact ? 40 : 20) {
+      const horizontal = turnsPosition(tick);
+      svg.append(gridLine(horizontal, top, horizontal, bottom, !tick), label(tick, horizontal, bottom + 19, "tick"));
+    }
+    const verticalTitle = label("Mean Research Validity", 0, 0, "axis-label");
+    verticalTitle.setAttribute("transform", `translate(10 ${(top + bottom) / 2}) rotate(-90)`);
+    svg.append(verticalTitle, label("Median agent turns per task", (left + right) / 2, height - 5, "axis-label"));
+    const maxTokens = Math.max(...models.map(row => row.promptTokens));
     const offsets = {
-      "Claude Fable 5.2": [0, -18, "middle"],
-      "GPT-6.2 Astra": [0, -14, "middle"],
-      "GPT-6 Astra": [10, 4, "start"],
-      "Qwen4-Max": [10, 4, "start"],
-      "Gemini 4 Neon": [10, -5, "start"],
-      "deepseek-v4.1-flash-1017": [-10, 4, "end"],
-      "Claude Opus 5.5": [10, 0, "start"],
-      "Gemini 4 Hydrogen": [10, 17, "start"],
-      "HY-4": [10, 12, "start"],
-      "GLM-5.3": [10, 8, "start"],
+      "Claude Fable 5.2": [0, -18],
+      "GPT-6.2 Astra": [12, 4, "start"],
+      "GPT-6 Astra": [0, -15],
+      "Qwen4-Max": [20, -12, "start"],
+      "Gemini 4 Neon": [0, -16],
+      "deepseek-v4.1-flash-1017": [0, width < 415 ? 88 : -77],
+      "Claude Opus 5.5": [16, 5, "start"],
+      "Gemini 4 Hydrogen": [0, 23],
+      "HY-4": [22, 5, "start"],
+      "GLM-5.3": [0, 38],
     };
-    const shortNames = { "deepseek-v4.1-flash-1017": "DeepSeek v4.1" };
-    points.forEach((p) => {
-      svg.appendChild(el("circle", { cx: p.cx, cy: p.cy, r: p.r, class: "plot-dot" }));
-    });
-    points.forEach((p) => {
-      const [dx, dy, anchor] = offsets[p.d.model] || [10, 4, "start"];
-      const label = shortNames[p.d.model] || p.d.model;
-      svg.appendChild(el("text", { x: p.cx + dx, y: p.cy + dy, class: "plot-model", "text-anchor": anchor }, label));
-    });
-    resourcePlot.appendChild(svg);
+    for (const row of models) {
+      const horizontal = turnsPosition(row.turns);
+      const vertical = scorePosition(row.rv);
+      const radius = (compact ? 17 : 22) * Math.sqrt(row.promptTokens / maxTokens);
+      const details = `RV ${row.rv.toFixed(1)} · ${row.turns} median turns\n${format.format(row.promptTokens)} median input tokens`;
+      const group = chartMark(scatter, row, horizontal, vertical, details);
+      const [offsetX, offsetY, anchor] = offsets[row.model] || [0, -radius - 6];
+      if (Math.abs(offsetY) > 40) {
+        group.append(svgElement("line", {
+          x1: horizontal, x2: horizontal, class: "leader",
+          y1: vertical + Math.sign(offsetY) * (radius + 3),
+          y2: vertical + offsetY + (offsetY < 0 ? 6 : -15),
+        }));
+      }
+      group.append(
+        svgElement("circle", { class: "point", cx: horizontal, cy: vertical, r: radius }),
+        label(row.model, horizontal + offsetX, vertical + offsetY, "point-label", anchor),
+      );
+      svg.append(group);
+    }
+    scatter.replaceChildren(svg);
+    for (const text of svg.querySelectorAll(".point-label")) {
+      const bounds = text.getBBox();
+      const shift = clamp(bounds.x, left + 3, width - bounds.width - 4) - bounds.x;
+      if (shift) text.setAttribute("transform", `translate(${shift} 0)`);
+    }
   }
 
-  /* ---------- Leaderboard table ---------- */
+  const chartObserver = new ResizeObserver(entries => {
+    for (const { target, contentRect } of entries) {
+      const width = Math.floor(contentRect.width);
+      if (!width || target.dataset.width === String(width)) continue;
+      target.dataset.width = width;
+      if (target === bars) drawBars(width);
+      else drawScatter(width);
+    }
+  });
+  chartObserver.observe(bars);
+  chartObserver.observe(scatter);
 
-  const resultsBody = $("#results-tbody");
-  if (resultsBody && DATA.leaderboard) {
-    DATA.leaderboard.forEach((row, index) => {
-      const tr = document.createElement("tr");
-      const attrs = {
-        model: row.model,
-        rv: row.rv.toFixed(1),
-        rvCi: row.rvCi.map((v) => v.toFixed(1)).join(", "),
-        cc: row.cc.toFixed(1),
-        ccCi: row.ccCi.map((v) => v.toFixed(1)).join(", "),
-        fp: row.fp.toFixed(1),
-        positive: `${row.positive}/${DATA.stats.tasks}`,
-        turns: row.turns.toFixed(1),
-        tokens: fmt.format(row.promptTokens),
-      };
-      tr.innerHTML = `
-        <td>${index + 1}</td>
-        <td><span class="model-name">${attrs.model}</span></td>
-        <td><strong>${attrs.rv}</strong><span class="ci">[${attrs.rvCi}]</span></td>
-        <td>${attrs.cc}<span class="ci">[${attrs.ccCi}]</span></td>
-        <td>${attrs.fp}%</td>
-        <td>${attrs.positive}</td>
-        <td>${attrs.turns}</td>
-        <td>${attrs.tokens}</td>
-      `;
-      resultsBody.appendChild(tr);
+  const tableBody = select("#results-tbody");
+  const modelSearch = select("#model-search");
+  let sortKey = "rv";
+  let ascending = false;
+
+  function renderTable() {
+    const query = modelSearch.value.trim().toLowerCase();
+    const rows = models.filter(row => row.model.toLowerCase().includes(query));
+    rows.sort((first, second) => {
+      const difference = sortKey === "model" ? first.model.localeCompare(second.model, "en") : first[sortKey] - second[sortKey];
+      return ascending ? difference : -difference;
     });
+    tableBody.replaceChildren();
+    for (const row of rows) {
+      const line = tableBody.insertRow();
+      line.dataset.rank = row.rank;
+      line.insertCell().textContent = row.rank;
+      const name = document.createElement("th");
+      name.scope = "row";
+      name.textContent = row.model;
+      line.append(name);
+      for (const key of ["rv", "cc"]) {
+        const value = document.createElement("strong");
+        value.className = key;
+        value.textContent = row[key].toFixed(1);
+        const range = document.createElement("span");
+        range.className = "ci";
+        range.textContent = interval(row[`${key}Ci`]);
+        line.insertCell().append(value, range);
+      }
+      line.insertCell().textContent = `${row.fp.toFixed(1)}%`;
+      line.insertCell().textContent = `${row.positive}/${stats.tasks}`;
+      line.insertCell().textContent = row.turns.toFixed(1);
+      line.insertCell().textContent = format.format(row.promptTokens);
+      line.addEventListener("pointerenter", () => highlight(row.rank));
+      line.addEventListener("pointerleave", clearHighlight);
+    }
+    if (!rows.length) {
+      const empty = tableBody.insertRow().insertCell();
+      empty.colSpan = 8;
+      empty.textContent = "No models match this search.";
+    }
+    select("#model-count").textContent = `${rows.length} of ${models.length} models`;
+    select(".table-scroll").scrollTop = 0;
   }
 
-  /* ---------- Task briefs ---------- */
-
-  const grid = $("#task-grid");
-  const filters = $("#task-filters");
-  const search = $("#task-search");
-  const count = $("#task-count");
-  const moreWrap = $("#task-more");
-  const moreBtn = $("#task-more-btn");
-
-  if (grid && filters && TASKS.length) {
-    let activeDomain = "all";
-    let query = "";
-    let limit = 18;
-
-    const allButton = document.createElement("button");
-    allButton.type = "button";
-    allButton.className = "filter-chip active";
-    allButton.dataset.domain = "all";
-    allButton.innerHTML = `All <span class="count">${TASKS.length}</span>`;
-    filters.appendChild(allButton);
-
-    (DATA.domains || []).forEach((domain) => {
-      const n = TASKS.filter((task) => task.domain === domain.letter).length;
-      const button = document.createElement("button");
-      button.type = "button";
-      button.className = "filter-chip";
-      button.dataset.domain = domain.letter;
-      button.innerHTML = `${domain.letter} · ${domain.name} <span class="count">${n}</span>`;
-      filters.appendChild(button);
+  for (const button of document.querySelectorAll("thead button")) {
+    button.addEventListener("click", () => {
+      const key = button.dataset.key;
+      ascending = key === sortKey ? !ascending : key === "model" || key === "rank";
+      sortKey = key;
+      select("th[aria-sort]").removeAttribute("aria-sort");
+      button.parentElement.setAttribute("aria-sort", ascending ? "ascending" : "descending");
+      renderTable();
     });
+  }
+  modelSearch.addEventListener("input", renderTable);
+  renderTable();
 
-    const renderTasks = () => {
-      grid.innerHTML = "";
-      const q = query.trim().toLowerCase();
-      const filtered = TASKS.filter((task) => {
-        const domainOk = activeDomain === "all" || task.domain === activeDomain;
-        if (!domainOk) return false;
-        if (!q) return true;
-        return [task.title, task.topic, task.brief, task.id, task.name, task.domain_label, task.stage]
-          .filter(Boolean)
-          .some((value) => value.toLowerCase().includes(q));
-      });
+  const taskGrid = select("#task-grid");
+  const taskTemplate = select("#task-template");
+  const taskSearch = select("#task-search");
+  const taskSort = select("#task-sort");
+  const filters = select("#task-filters");
+  const filterButton = select("#filter-toggle");
+  const reset = select("#reset-tasks");
+  const previous = select("#prev-page");
+  const next = select("#next-page");
+  const perPage = 12;
+  let activeDomain = "all";
 
-      if (count) count.textContent = `${filtered.length} of ${TASKS.length} commissions`;
-      const visible = filtered.slice(0, limit);
+  function taskCard(task) {
+    const card = taskTemplate.content.firstElementChild.cloneNode(true);
+    card.dataset.domain = task.domain;
+    card.href = `https://github.com/Entropyorder/SSLE/tree/main/${task.path}`;
+    select("b", card).textContent = task.slug.split("-")[0].toUpperCase();
+    select("span", card).textContent = task.domain_label;
+    select("h3", card).textContent = task.title;
+    select("p", card).textContent = task.brief;
+    select("code", card).textContent = task.id;
+    return card;
+  }
 
-      visible.forEach((task) => {
-        const card = document.createElement("a");
-        card.className = "task-card";
-        card.href = `https://github.com/Entropyorder/SSLE/tree/main/${task.path}`;
-        card.target = "_blank";
-        card.rel = "noreferrer";
-        card.style.setProperty("--tab", stageColors[task.domain] || "#8c2d2d");
-
-        const top = document.createElement("div");
-        top.className = "task-top";
-        const domain = document.createElement("span");
-        domain.className = "task-domain";
-        const badge = document.createElement("b");
-        badge.style.background = stageColors[task.domain] || "#8c2d2d";
-        badge.textContent = task.domain;
-        domain.append(badge, `${task.domain_label} · ${task.stage}`);
-        const arrow = document.createElement("span");
-        arrow.className = "task-arrow";
-        arrow.textContent = "↗";
-        top.append(domain, arrow);
-
-        const title = document.createElement("h3");
-        title.textContent = task.title || task.slug;
-
-        const brief = document.createElement("p");
-        brief.className = "task-brief";
-        brief.textContent = task.brief || "Open the task to read the full brief.";
-
-        const slug = document.createElement("div");
-        slug.className = "task-slug";
-        const name = document.createElement("span");
-        name.textContent = task.name;
-        slug.append(name, task.id);
-
-        card.append(top, title, brief, slug);
-        grid.appendChild(card);
-      });
-
-      if (!filtered.length) {
-        const empty = document.createElement("div");
-        empty.className = "task-empty";
-        empty.textContent = "No commissions match this filter.";
-        grid.appendChild(empty);
-      }
-
-      if (moreWrap && moreBtn) {
-        moreWrap.hidden = filtered.length <= limit;
-        moreBtn.textContent = `Open more cards (${Math.max(0, filtered.length - limit)} remaining)`;
-      }
-    };
-
-    filters.addEventListener("click", (event) => {
-      const button = event.target.closest(".filter-chip");
-      if (!button) return;
-      activeDomain = button.dataset.domain;
-      limit = 18;
-      $$(".filter-chip", filters).forEach((chip) => chip.classList.toggle("active", chip === button));
-      renderTasks();
+  function renderTasks(page = 1) {
+    const query = taskSearch.value.toLowerCase().trim();
+    const results = tasks.filter(task => {
+      if (activeDomain !== "all" && task.domain !== activeDomain) return false;
+      return !query || [task.title, task.topic, task.brief, task.id, task.name, task.domain_label, task.stage]
+        .some(value => value?.toLowerCase().includes(query));
     });
+    const order = taskSort.value;
+    if (order === "mixed") results.sort((first, second) => first.slug.slice(1, 3).localeCompare(second.slug.slice(1, 3)));
+    else results.sort((first, second) => first[order].localeCompare(second[order], "en"));
 
-    if (search) {
-      search.addEventListener("input", () => {
-        query = search.value;
-        limit = 18;
-        renderTasks();
-      });
+    const start = (page - 1) * perPage;
+    const visible = results.slice(start, start + perPage);
+    taskGrid.replaceChildren(...visible.map(taskCard));
+    if (!results.length) {
+      const message = document.createElement("p");
+      message.className = "empty";
+      message.textContent = "No tasks match your filters. Try another topic or domain.";
+      taskGrid.append(message);
     }
+    const pages = Math.ceil(results.length / perPage);
+    const range = pages > 1 ? `${start + 1}–${start + visible.length} of ` : "";
+    select("#task-count").textContent = `${range}${results.length} ${results.length === 1 ? "task" : "tasks"}`;
+    reset.hidden = !query && activeDomain === "all";
+    select(".pagination").hidden = pages <= 1;
+    select("#page-count").textContent = `Page ${page} of ${pages}`;
+    previous.disabled = page === 1;
+    next.disabled = page === pages;
+    previous.onclick = () => changePage(page - 1);
+    next.onclick = () => changePage(page + 1);
+  }
 
-    if (moreBtn) {
-      moreBtn.addEventListener("click", () => {
-        limit += 18;
-        renderTasks();
-      });
+  function changePage(page) {
+    renderTasks(page);
+    const top = select("#catalog-tools");
+    top.focus({ preventScroll: true });
+    top.scrollIntoView();
+  }
+
+  function filterByDomain(domain) {
+    activeDomain = domain.letter;
+    for (const chip of filters.children) chip.setAttribute("aria-pressed", chip.dataset.domain === activeDomain);
+    select("span", filterButton).textContent = domain.name;
+    if (filterButton.getAttribute("aria-expanded") === "true") {
+      toggle(filterButton);
+      filterButton.focus({ preventScroll: true });
     }
-
     renderTasks();
   }
 
-  /* ---------- Reveal + scroll progress ---------- */
-
-  const revealItems = $$(".reveal");
-  if ("IntersectionObserver" in window && revealItems.length) {
-    const revealObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          entry.target.classList.add("in");
-          revealObserver.unobserve(entry.target);
-        });
-      },
-      { rootMargin: "0px 0px -10% 0px", threshold: 0.08 }
-    );
-    revealItems.forEach((item) => revealObserver.observe(item));
-  } else {
-    revealItems.forEach((item) => item.classList.add("in"));
+  const all = { letter: "all", name: "All domains", tasks: tasks.length };
+  for (const domain of [all, ...domains]) {
+    const chip = document.createElement("button");
+    chip.type = "button";
+    chip.className = "chip";
+    chip.dataset.domain = domain.letter;
+    chip.setAttribute("aria-pressed", domain === all);
+    const count = document.createElement("span");
+    count.textContent = domain.tasks;
+    chip.append(domain === all ? "All" : domain.name, count);
+    chip.addEventListener("click", () => filterByDomain(domain));
+    filters.append(chip);
   }
+  filterButton.addEventListener("click", () => toggle(filterButton));
+  taskSearch.addEventListener("input", () => renderTasks());
+  taskSort.addEventListener("change", () => renderTasks());
+  reset.addEventListener("click", () => {
+    taskSearch.value = "";
+    filterByDomain(all);
+    taskSearch.focus({ preventScroll: true });
+  });
+  renderTasks();
 
-  const progress = $("#progress-line");
-  let rafPending = false;
-  const updateScroll = () => {
-    rafPending = false;
-    if (!progress) return;
-    const scrollY = window.scrollY || window.pageYOffset;
-    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-    progress.style.width = `${clamp(scrollY / Math.max(docHeight, 1)) * 100}%`;
-  };
-  window.addEventListener("scroll", () => {
-    if (rafPending) return;
-    rafPending = true;
-    requestAnimationFrame(updateScroll);
-  }, { passive: true });
-  window.addEventListener("resize", updateScroll);
-  updateScroll();
+  const citation = select("#bibtex");
+  const copyButton = select("#copy-citation");
+  const copyLabel = select("span", copyButton);
+  let copyTimer;
+  copyButton.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(citation.textContent);
+      copyLabel.textContent = "Copied";
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(citation);
+      window.getSelection().removeAllRanges();
+      window.getSelection().addRange(range);
+      copyLabel.textContent = "Selected — copy manually";
+    }
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(() => { copyLabel.textContent = "Copy"; }, 3000);
+  });
 })();
