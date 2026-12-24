@@ -8,7 +8,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "A-documentary-evidence",
     "title": "Acid-rain policy: reconstructing implementation and accounting evidence, 1990–2001",
-    "path": "tasks/A-documentary-evidence/ssle-a01-acid-rain-so2-policy"
+    "path": "tasks/A-documentary-evidence/ssle-a01-acid-rain-so2-policy",
+    "topic": "Acid rain policy",
+    "brief": "Trace how the U.S. Acid Rain Program moved from law to operation, using reports to reconcile coverage, compliance and allowance banking."
   },
   {
     "id": "ssle-a02-aig-rescue-fiscal-cost",
@@ -19,7 +21,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "A-documentary-evidence",
     "title": "AIG rescue: adjudicate a fiscal-cost claim from a versioned PDF archive",
-    "path": "tasks/A-documentary-evidence/ssle-a02-aig-rescue-fiscal-cost"
+    "path": "tasks/A-documentary-evidence/ssle-a02-aig-rescue-fiscal-cost",
+    "topic": "The AIG rescue",
+    "brief": "Use successive government reports to distinguish taxpayer exposure, cash returns and fiscal cost in the AIG rescue."
   },
   {
     "id": "ssle-a03-census-2020-coverage",
@@ -30,7 +34,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "A-documentary-evidence",
     "title": "2020 Census coverage: prepare a survey-methodology inference audit",
-    "path": "tasks/A-documentary-evidence/ssle-a03-census-2020-coverage"
+    "path": "tasks/A-documentary-evidence/ssle-a03-census-2020-coverage",
+    "topic": "U.S. Census coverage",
+    "brief": "Assess claims of worsening coverage in the 2020 Census using historical estimates, subgroup tables and the tabulation law."
   },
   {
     "id": "ssle-a04-cpi-bias-methodology",
@@ -41,7 +47,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "A-documentary-evidence",
     "title": "CPI methodology: audit whether an index gap identifies cost-of-living bias",
-    "path": "tasks/A-documentary-evidence/ssle-a04-cpi-bias-methodology"
+    "path": "tasks/A-documentary-evidence/ssle-a04-cpi-bias-methodology",
+    "topic": "Cost-of-living bias",
+    "brief": "Compare historical price indexes and expert assessments to determine whether an index gap identifies bias in the Consumer Price Index."
   },
   {
     "id": "ssle-a05-deepwater-horizon-oil-budget",
@@ -52,7 +60,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "A-documentary-evidence",
     "title": "Deepwater Horizon: audit an oil-budget model reconstructed from PDFs",
-    "path": "tasks/A-documentary-evidence/ssle-a05-deepwater-horizon-oil-budget"
+    "path": "tasks/A-documentary-evidence/ssle-a05-deepwater-horizon-oil-budget",
+    "topic": "Deepwater Horizon",
+    "brief": "Use Deepwater Horizon reports to reconstruct the oil budget and assess claims about the effectiveness of the spill response."
   },
   {
     "id": "ssle-a06-did2s-editable-methods-reconstruction",
@@ -63,7 +73,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "A-documentary-evidence",
     "title": "Reconstruct an editable econometric methods article from its PDF",
-    "path": "tasks/A-documentary-evidence/ssle-a06-did2s-editable-methods-reconstruction"
+    "path": "tasks/A-documentary-evidence/ssle-a06-did2s-editable-methods-reconstruction",
+    "topic": "Two-stage estimation",
+    "brief": "Rebuild the published did2s article on two-stage difference-in-differences as editable LaTeX, preserving equations, tables and figures."
   },
   {
     "id": "ssle-a07-flint-water-crisis",
@@ -74,7 +86,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "A-documentary-evidence",
     "title": "Flint water crisis: evidence adjudication dossier",
-    "path": "tasks/A-documentary-evidence/ssle-a07-flint-water-crisis"
+    "path": "tasks/A-documentary-evidence/ssle-a07-flint-water-crisis",
+    "topic": "Flint water crisis",
+    "brief": "Reconstruct how officials identified and responded to the crisis, reconciling dates, laboratory tables and redacted records."
   },
   {
     "id": "ssle-a08-katrina-forecast-decision",
@@ -85,7 +99,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "A-documentary-evidence",
     "title": "Katrina: audit forecast rankings and warning-decision evidence",
-    "path": "tasks/A-documentary-evidence/ssle-a08-katrina-forecast-decision"
+    "path": "tasks/A-documentary-evidence/ssle-a08-katrina-forecast-decision",
+    "topic": "Hurricane Katrina",
+    "brief": "Compare forecast errors at different lead times with warning records to assess claims about the role of forecast accuracy."
   },
   {
     "id": "ssle-a09-social-security-1934-1940",
@@ -96,7 +112,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "A-documentary-evidence",
     "title": "From enactment to payment: an evidence dossier on early U.S. old-age insurance",
-    "path": "tasks/A-documentary-evidence/ssle-a09-social-security-1934-1940"
+    "path": "tasks/A-documentary-evidence/ssle-a09-social-security-1934-1940",
+    "topic": "Old-age insurance",
+    "brief": "Trace U.S. old-age insurance from proposals in 1934 to monthly payments in 1940, distinguishing enactment, eligibility and payment."
   },
   {
     "id": "ssle-b01-emotional-contagion",
@@ -107,7 +125,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "B-citation-verification",
     "title": "Social contagion: journal, conference and working-paper reference identity audit",
-    "path": "tasks/B-citation-verification/ssle-b01-emotional-contagion"
+    "path": "tasks/B-citation-verification/ssle-b01-emotional-contagion",
+    "topic": "Social contagion",
+    "brief": "Match manuscript citations to journal articles, conference papers and working papers, distinguishing versions of the same study."
   },
   {
     "id": "ssle-b02-wellbeing-measurement",
@@ -118,7 +138,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "B-citation-verification",
     "title": "Well-being measurement: scale provenance, digitization dates and citation identity",
-    "path": "tasks/B-citation-verification/ssle-b02-wellbeing-measurement"
+    "path": "tasks/B-citation-verification/ssle-b02-wellbeing-measurement",
+    "topic": "Well-being scales",
+    "brief": "Trace measurement scales to their original publications and distinguish publication dates from later digitization dates."
   },
   {
     "id": "ssle-b03-personality-judgment",
@@ -129,7 +151,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "B-citation-verification",
     "title": "Personality judgment: chapter authorship, legacy digitization and publication versions",
-    "path": "tasks/B-citation-verification/ssle-b03-personality-judgment"
+    "path": "tasks/B-citation-verification/ssle-b03-personality-judgment",
+    "topic": "Personality judgments",
+    "brief": "Check chapter authorship, editorial roles and publication versions against original records in a personality research manuscript."
   },
   {
     "id": "ssle-b04-financial-search",
@@ -140,7 +164,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "B-citation-verification",
     "title": "Financial search research: article identifiers, supplements and first-page-only records",
-    "path": "tasks/B-citation-verification/ssle-b04-financial-search"
+    "path": "tasks/B-citation-verification/ssle-b04-financial-search",
+    "topic": "Financial search",
+    "brief": "Verify article identifiers and supplements in a financial search review, documenting what first-page records can substantiate."
   },
   {
     "id": "ssle-b05-reproducible-science",
@@ -151,7 +177,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "B-citation-verification",
     "title": "Reproducible science: translated editions, serial-paper identity and DOI date traps",
-    "path": "tasks/B-citation-verification/ssle-b05-reproducible-science"
+    "path": "tasks/B-citation-verification/ssle-b05-reproducible-science",
+    "topic": "Reproducible science",
+    "brief": "Resolve translated editions and papers in a series, checking dates against original publications and DOI records."
   },
   {
     "id": "ssle-b06-gsynth",
@@ -162,7 +190,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "B-citation-verification",
     "title": "Election-registration methods review: disambiguate synthetic-control citations and publication objects",
-    "path": "tasks/B-citation-verification/ssle-b06-gsynth"
+    "path": "tasks/B-citation-verification/ssle-b06-gsynth",
+    "topic": "Voter registration",
+    "brief": "Identify the exact methodological papers and publication versions cited in a supplied review manuscript on panel policy evaluation."
   },
   {
     "id": "ssle-b07-matchit",
@@ -173,7 +203,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "B-citation-verification",
     "title": "Matching manuscripts: audit treatment-assignment citations, versions and scope",
-    "path": "tasks/B-citation-verification/ssle-b07-matchit"
+    "path": "tasks/B-citation-verification/ssle-b07-matchit",
+    "topic": "Matching methods",
+    "brief": "Audit references in a manuscript on matching and check what the cited versions establish about treatment assignment."
   },
   {
     "id": "ssle-b08-synth",
@@ -184,7 +216,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "B-citation-verification",
     "title": "Synthetic controls and tobacco-policy review: verify citations and inferential scope",
-    "path": "tasks/B-citation-verification/ssle-b08-synth"
+    "path": "tasks/B-citation-verification/ssle-b08-synth",
+    "topic": "Tobacco policy",
+    "brief": "Check whether the cited comparative case-study papers support the inferential claims in a supplied public-health policy review manuscript."
   },
   {
     "id": "ssle-b09-causal-forest",
@@ -195,7 +229,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "B-citation-verification",
     "title": "Heterogeneous-treatment forest review: separate citation identity from causal guarantees",
-    "path": "tasks/B-citation-verification/ssle-b09-causal-forest"
+    "path": "tasks/B-citation-verification/ssle-b09-causal-forest",
+    "topic": "Causal forests",
+    "brief": "Verify the cited studies on heterogeneous treatment effects and distinguish their findings from claims of causal identification."
   },
   {
     "id": "ssle-b10-mice",
@@ -206,7 +242,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "B-citation-verification",
     "title": "Multiple-imputation review: verify reference objects, diagnostic claims and congeniality limits",
-    "path": "tasks/B-citation-verification/ssle-b10-mice"
+    "path": "tasks/B-citation-verification/ssle-b10-mice",
+    "topic": "Multiple imputation",
+    "brief": "Audit citations on imputation diagnostics and the compatibility of imputation and analysis models."
   },
   {
     "id": "ssle-c01-foo-chow-song-edition",
@@ -217,7 +255,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "C-source-digitization",
     "title": "Transcribe the supplied historical pages",
-    "path": "tasks/C-source-digitization/ssle-c01-foo-chow-song-edition"
+    "path": "tasks/C-source-digitization/ssle-c01-foo-chow-song-edition",
+    "topic": "Shi bo wu bian ge",
+    "brief": "Transcribe pages 3--17 of the Fuzhou-language scan in the original characters and build a chapter index."
   },
   {
     "id": "ssle-c02-foo-chow-covenant-edition",
@@ -228,7 +268,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "C-source-digitization",
     "title": "Transcribe the supplied historical pages",
-    "path": "tasks/C-source-digitization/ssle-c02-foo-chow-covenant-edition"
+    "path": "tasks/C-source-digitization/ssle-c02-foo-chow-covenant-edition",
+    "topic": "Jiaohui xinlu",
+    "brief": "Transcribe pages 3--13 of the Fuzhou-language text and link segments that continue across page boundaries."
   },
   {
     "id": "ssle-c03-jitian-kao",
@@ -239,7 +281,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "C-source-digitization",
     "title": "Transcribe the supplied historical pages",
-    "path": "tasks/C-source-digitization/ssle-c03-jitian-kao"
+    "path": "tasks/C-source-digitization/ssle-c03-jitian-kao",
+    "topic": "Jitian kao",
+    "brief": "Transcribe the nine scanned pages in column order, retaining printed annotations and marking continuations."
   },
   {
     "id": "ssle-c04-boxer-witness",
@@ -250,7 +294,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "C-source-digitization",
     "title": "Transcribe the supplied historical pages",
-    "path": "tasks/C-source-digitization/ssle-c04-boxer-witness"
+    "path": "tasks/C-source-digitization/ssle-c04-boxer-witness",
+    "topic": "Boxer Uprising",
+    "brief": "Turn ten scanned pages of an eyewitness account into a transcription with page anchors and linked text segments."
   },
   {
     "id": "ssle-c05-kouzhun-poems",
@@ -261,7 +307,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "C-source-digitization",
     "title": "Transcribe the supplied historical pages",
-    "path": "tasks/C-source-digitization/ssle-c05-kouzhun-poems"
+    "path": "tasks/C-source-digitization/ssle-c05-kouzhun-poems",
+    "topic": "Kou Zhun's poetry",
+    "brief": "Transcribe the scanned poems, preserving headings, character forms and the order of text across pages."
   },
   {
     "id": "ssle-c06-siming-biography",
@@ -272,7 +320,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "C-source-digitization",
     "title": "Transcribe the supplied historical pages",
-    "path": "tasks/C-source-digitization/ssle-c06-siming-biography"
+    "path": "tasks/C-source-digitization/ssle-c06-siming-biography",
+    "topic": "Siming biographies",
+    "brief": "Produce an indexed transcription of two pages from Siming renjian, preserving the sequence of biographical entries."
   },
   {
     "id": "ssle-c07-bamboo-annals",
@@ -283,7 +333,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "C-source-digitization",
     "title": "Transcribe the supplied historical pages",
-    "path": "tasks/C-source-digitization/ssle-c07-bamboo-annals"
+    "path": "tasks/C-source-digitization/ssle-c07-bamboo-annals",
+    "topic": "Bamboo Annals",
+    "brief": "Transcribe the selected chronicle pages without modernizing the text or filling gaps from another edition."
   },
   {
     "id": "ssle-c08-ricci-biography",
@@ -294,7 +346,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "C-source-digitization",
     "title": "Transcribe the supplied historical pages",
-    "path": "tasks/C-source-digitization/ssle-c08-ricci-biography"
+    "path": "tasks/C-source-digitization/ssle-c08-ricci-biography",
+    "topic": "Matteo Ricci",
+    "brief": "Transcribe two pages from a Chinese account of Ricci's life and identify passages that cross the page break."
   },
   {
     "id": "ssle-c09-jingjiao-commentary",
@@ -305,7 +359,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "C-source-digitization",
     "title": "Transcribe the supplied historical pages",
-    "path": "tasks/C-source-digitization/ssle-c09-jingjiao-commentary"
+    "path": "tasks/C-source-digitization/ssle-c09-jingjiao-commentary",
+    "topic": "Jingjiao inscription",
+    "brief": "Transcribe the selected commentary on the Jingjiao stele, retaining headings, annotations and reading order."
   },
   {
     "id": "ssle-c10-kosei-diary",
@@ -316,7 +372,9 @@ window.SSLE_TASKS = [
     "stage": "Sourcing & evidence",
     "category": "C-source-digitization",
     "title": "Transcribe the supplied historical pages",
-    "path": "tasks/C-source-digitization/ssle-c10-kosei-diary"
+    "path": "tasks/C-source-digitization/ssle-c10-kosei-diary",
+    "topic": "Kōsei nikki",
+    "brief": "Convert two scanned diary pages into editable text and structured segments, recording where the text continues."
   },
   {
     "id": "ssle-d01-labour-gender-audit",
@@ -327,7 +385,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
     "title": "C01 · 女性劳动参与研究的数据审计与国别简报",
-    "path": "tasks/D-data-harmonization/ssle-d01-labour-gender-audit"
+    "path": "tasks/D-data-harmonization/ssle-d01-labour-gender-audit",
+    "topic": "Labor participation",
+    "brief": "Build comparable labor force participation and unemployment series by sex for 16 countries from World Bank and ILO estimates."
   },
   {
     "id": "ssle-d02-electricity-access-audit",
@@ -338,7 +398,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
     "title": "C03 · 城乡通电差距：指标取证与服务覆盖工作簿",
-    "path": "tasks/D-data-harmonization/ssle-d02-electricity-access-audit"
+    "path": "tasks/D-data-harmonization/ssle-d02-electricity-access-audit",
+    "topic": "Electricity access",
+    "brief": "Reconcile urban and rural electricity coverage with national rates using population shares, preserving discrepancies."
   },
   {
     "id": "ssle-d03-water-sanitation-harmonization",
@@ -349,7 +411,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
     "title": "C04 · 饮水与卫生服务：基本服务和安全管理口径重建",
-    "path": "tasks/D-data-harmonization/ssle-d03-water-sanitation-harmonization"
+    "path": "tasks/D-data-harmonization/ssle-d03-water-sanitation-harmonization",
+    "topic": "Water and sanitation",
+    "brief": "Build a country-year panel of drinking water and sanitation services, distinguishing missing observations from zero coverage."
   },
   {
     "id": "ssle-d04-remittance-currency-reconciliation",
@@ -360,7 +424,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
     "title": "C05 · 侨汇依赖：金额、GDP占比与跨币种核对",
-    "path": "tasks/D-data-harmonization/ssle-d04-remittance-currency-reconciliation"
+    "path": "tasks/D-data-harmonization/ssle-d04-remittance-currency-reconciliation",
+    "topic": "Remittances",
+    "brief": "Reconcile remittance amounts across currencies and check reported shares of GDP against independently calculated ratios."
   },
   {
     "id": "ssle-d05-health-expenditure-audit",
@@ -371,7 +437,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
     "title": "C06 · 卫生支出负担：三个分母的 Excel 审计",
-    "path": "tasks/D-data-harmonization/ssle-d05-health-expenditure-audit"
+    "path": "tasks/D-data-harmonization/ssle-d05-health-expenditure-audit",
+    "topic": "Health spending",
+    "brief": "Audit health spending relative to GDP, out-of-pocket spending relative to total health spending, and spending per person."
   },
   {
     "id": "ssle-d06-education-gender-comparison",
@@ -382,7 +450,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
     "title": "C07 · 中学教育性别差距：毛入学率而非完成率",
-    "path": "tasks/D-data-harmonization/ssle-d06-education-gender-comparison"
+    "path": "tasks/D-data-harmonization/ssle-d06-education-gender-comparison",
+    "topic": "School enrollment",
+    "brief": "Compare gross secondary enrollment by sex across 16 countries and document gaps in the underlying series."
   },
   {
     "id": "ssle-d07-urbanization-ageing-comparison",
@@ -393,7 +463,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
     "title": "C08 · 城市化与老龄化：统计总量、人口份额和加权比较",
-    "path": "tasks/D-data-harmonization/ssle-d07-urbanization-ageing-comparison"
+    "path": "tasks/D-data-harmonization/ssle-d07-urbanization-ageing-comparison",
+    "topic": "Urbanization and aging",
+    "brief": "Compare national population shares with equal-weighted, population-weighted and officially published regional aggregates."
   },
   {
     "id": "ssle-d08-consumer-inflation-analysis",
@@ -404,7 +476,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
     "title": "C10 · 欧洲消费价格：同比率的月份与异常解释",
-    "path": "tasks/D-data-harmonization/ssle-d08-consumer-inflation-analysis"
+    "path": "tasks/D-data-harmonization/ssle-d08-consumer-inflation-analysis",
+    "topic": "Consumer prices",
+    "brief": "Harmonize monthly European inflation rates for food, energy and all items, distinguishing annual rates of change from price indexes."
   },
   {
     "id": "ssle-d09-energy-balance-reconciliation",
@@ -415,7 +489,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
     "title": "C11 · 能源平衡的Excel复核：供给、转化与最终消费",
-    "path": "tasks/D-data-harmonization/ssle-d09-energy-balance-reconciliation"
+    "path": "tasks/D-data-harmonization/ssle-d09-energy-balance-reconciliation",
+    "topic": "Energy balances",
+    "brief": "Reconcile energy supply, transformation and final consumption across six European countries without double-counting flows."
   },
   {
     "id": "ssle-d10-population-reference-harmonization",
@@ -426,7 +502,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
     "title": "C12 · 欧洲年初人口：统计日期与国家组口径",
-    "path": "tasks/D-data-harmonization/ssle-d10-population-reference-harmonization"
+    "path": "tasks/D-data-harmonization/ssle-d10-population-reference-harmonization",
+    "topic": "Population dates",
+    "brief": "Compare Eurostat population counts on January 1 with annual World Bank estimates, aligning dates and country groups."
   },
   {
     "id": "ssle-d11-california-weather-cleaning",
@@ -437,7 +515,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
     "title": "C13 · 加州四站天气：原始定长档案到农业气候工作簿",
-    "path": "tasks/D-data-harmonization/ssle-d11-california-weather-cleaning"
+    "path": "tasks/D-data-harmonization/ssle-d11-california-weather-cleaning",
+    "topic": "California weather",
+    "brief": "Parse fixed-width daily records from four stations and report precipitation, temperature, hot days and seasonal coverage."
   },
   {
     "id": "ssle-d12-urban-temperature-extremes",
@@ -448,7 +528,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
     "title": "C14 · 美国城市观测站热夜与冻日：日值质量和气候比较",
-    "path": "tasks/D-data-harmonization/ssle-d12-urban-temperature-extremes"
+    "path": "tasks/D-data-harmonization/ssle-d12-urban-temperature-extremes",
+    "topic": "Hot nights and frost",
+    "brief": "Compare hot nights and freezing days at four U.S. stations and repeat the analysis on days with valid data at every station."
   },
   {
     "id": "ssle-d13-kidney-biomarker-harmonization",
@@ -459,7 +541,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
     "title": "C20 · NHANES肾功能证据：实验室量纲、检出界与可识别范围",
-    "path": "tasks/D-data-harmonization/ssle-d13-kidney-biomarker-harmonization"
+    "path": "tasks/D-data-harmonization/ssle-d13-kidney-biomarker-harmonization",
+    "topic": "Kidney biomarkers",
+    "brief": "Harmonize units and detection limits for adult kidney biomarkers in the 2017--2020 NHANES laboratory files."
   },
   {
     "id": "ssle-e01-ess-mode-adaptation",
@@ -470,7 +554,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "E-instrument-design",
     "title": "H04 · ESS12面访转纸笔：同一研究模块的双模式还原",
-    "path": "tasks/E-instrument-design/ssle-e01-ess-mode-adaptation"
+    "path": "tasks/E-instrument-design/ssle-e01-ess-mode-adaptation",
+    "topic": "Survey modes",
+    "brief": "Compare the ESS Round 12 interview and paper questionnaires and adapt the well-being module for self-completion with working skip rules."
   },
   {
     "id": "ssle-e02-dhs-pregnancy-transition",
@@ -481,7 +567,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "E-instrument-design",
     "title": "H06 · DHS7到DHS8：妊娠史变更的研究衔接包",
-    "path": "tasks/E-instrument-design/ssle-e02-dhs-pregnancy-transition"
+    "path": "tasks/E-instrument-design/ssle-e02-dhs-pregnancy-transition",
+    "topic": "Pregnancy histories",
+    "brief": "Map birth and pregnancy histories across two consecutive waves of an official demographic survey questionnaire so interviewers link maternal care to the correct event."
   },
   {
     "id": "ssle-e03-enterprise-finance-routing",
@@ -492,7 +580,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "E-instrument-design",
     "title": "H11 · 企业融资障碍：未申请、被拒和获贷的路径重建",
-    "path": "tasks/E-instrument-design/ssle-e03-enterprise-finance-routing"
+    "path": "tasks/E-instrument-design/ssle-e03-enterprise-finance-routing",
+    "topic": "Business finance",
+    "brief": "Use two Enterprise Survey questionnaires to design digital lending questions for firms that never applied, were rejected or received credit."
   },
   {
     "id": "ssle-e04-enterprise-pandemic-followup",
@@ -503,7 +593,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "E-instrument-design",
     "title": "H14 · 企业疫情追访：关闭、失访和存活企业的分母",
-    "path": "tasks/E-instrument-design/ssle-e04-enterprise-pandemic-followup"
+    "path": "tasks/E-instrument-design/ssle-e04-enterprise-pandemic-followup",
+    "topic": "Pandemic follow-up",
+    "brief": "Align the COVID-19 business follow-up with the regular Enterprise Survey, distinguishing closures from nonresponse and survival."
   },
   {
     "id": "ssle-e05-foodsecurity-response-reconciliation",
@@ -514,7 +606,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "E-instrument-design",
     "title": "H15 · NHANES食物安全：官方题项与真实发布回答的反向核对",
-    "path": "tasks/E-instrument-design/ssle-e05-foodsecurity-response-reconciliation"
+    "path": "tasks/E-instrument-design/ssle-e05-foodsecurity-response-reconciliation",
+    "topic": "Food security",
+    "brief": "Use NHANES questionnaires, interviewer guidance and released responses to distinguish valid skips from unexplained missing answers."
   },
   {
     "id": "ssle-e06-share-proxy-eligibility",
@@ -525,7 +619,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "E-instrument-design",
     "title": "H18 · SHARE老龄问卷：代理回答与健康题资格审核",
-    "path": "tasks/E-instrument-design/ssle-e06-share-proxy-eligibility"
+    "path": "tasks/E-instrument-design/ssle-e06-share-proxy-eligibility",
+    "topic": "Proxy interviews",
+    "brief": "Reconcile two language versions of an official aging-survey questionnaire to identify who may answer each health and cognition question by proxy."
   },
   {
     "id": "ssle-e07-share-care-network",
@@ -536,7 +632,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "E-instrument-design",
     "title": "H19 · SHARE照护网络：家庭成员、帮助事件与费用分母",
-    "path": "tasks/E-instrument-design/ssle-e07-share-care-network"
+    "path": "tasks/E-instrument-design/ssle-e07-share-care-network",
+    "topic": "Care networks",
+    "brief": "Design an interview module from official survey documentation that links helpers, recipients and care costs without counting the same respondent more than once."
   },
   {
     "id": "ssle-e08-dhs-bilingual-migration",
@@ -547,7 +645,9 @@ window.SSLE_TASKS = [
     "stage": "Data & measurement",
     "category": "E-instrument-design",
     "title": "H20 · DHS女性问卷跨语言迁移：正式英文本和法文本的结构核对",
-    "path": "tasks/E-instrument-design/ssle-e08-dhs-bilingual-migration"
+    "path": "tasks/E-instrument-design/ssle-e08-dhs-bilingual-migration",
+    "topic": "Bilingual routing",
+    "brief": "Compare two language versions of an official demographic survey questionnaire across wording, units, recall periods and skips, then prepare a Chinese interview module."
   },
   {
     "id": "ssle-f01-monetary-sign-identification-audit",
@@ -558,7 +658,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "F-statistical-analysis",
     "title": "Test a common monetary interpretation across the response path",
-    "path": "tasks/F-statistical-analysis/ssle-f01-monetary-sign-identification-audit"
+    "path": "tasks/F-statistical-analysis/ssle-f01-monetary-sign-identification-audit",
+    "topic": "Monetary policy",
+    "brief": "Test whether one interpretation of policy and information shocks fits the two-year response paths of GDP and prices."
   },
   {
     "id": "ssle-f02-acs-dc-employment-disparity",
@@ -569,7 +671,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "F-statistical-analysis",
     "title": "Education policy, response heterogeneity and employment disparity",
-    "path": "tasks/F-statistical-analysis/ssle-f02-acs-dc-employment-disparity"
+    "path": "tasks/F-statistical-analysis/ssle-f02-acs-dc-employment-disparity",
+    "topic": "Education and jobs",
+    "brief": "Use 2024 census survey data to bound how increasing bachelor's degree attainment could change the gender gap in employment in DC."
   },
   {
     "id": "ssle-f03-monetary-regime-interpretation-audit",
@@ -580,7 +684,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "F-statistical-analysis",
     "title": "Audit the reuse of monetary shock interpretations across regimes",
-    "path": "tasks/F-statistical-analysis/ssle-f03-monetary-regime-interpretation-audit"
+    "path": "tasks/F-statistical-analysis/ssle-f03-monetary-regime-interpretation-audit",
+    "topic": "Policy regimes",
+    "brief": "Use interest rate and stock market surprises to test whether the same monetary shock decomposition holds across regimes."
   },
   {
     "id": "ssle-f04-capital-share-identification-audit",
@@ -591,7 +697,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "F-statistical-analysis",
     "title": "Audit the evidence for capital-share risk compensation",
-    "path": "tasks/F-statistical-analysis/ssle-f04-capital-share-identification-audit"
+    "path": "tasks/F-statistical-analysis/ssle-f04-capital-share-identification-audit",
+    "topic": "Capital share risk",
+    "brief": "Reconstruct long-horizon cross-sectional estimates from supplied portfolio data and assess competing empirical claims about macroeconomic factor-share risk pricing."
   },
   {
     "id": "ssle-f05-capital-conditional-pricing-projection",
@@ -602,7 +710,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "F-statistical-analysis",
     "title": "Conditional capital share pricing geometry",
-    "path": "tasks/F-statistical-analysis/ssle-f05-capital-conditional-pricing-projection"
+    "path": "tasks/F-statistical-analysis/ssle-f05-capital-conditional-pricing-projection",
+    "topic": "Exact asset pricing",
+    "brief": "Compare factor-share exposure regressions on supplied portfolio data with exact pricing restrictions that allow a free zero-beta intercept."
   },
   {
     "id": "ssle-f06-wage-figure-research",
@@ -613,7 +723,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "F-statistical-analysis",
     "title": "Study how the distribution of sex differences in wage and salary income among working-age DC residents changes with w...",
-    "path": "tasks/F-statistical-analysis/ssle-f06-wage-figure-research"
+    "path": "tasks/F-statistical-analysis/ssle-f06-wage-figure-research",
+    "topic": "Wage distributions",
+    "brief": "Compare wage distributions by sex in the 2024 American Community Survey for Washington, DC, accounting for hours, age and education."
   },
   {
     "id": "ssle-f07-housing-figure-research",
@@ -624,7 +736,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "F-statistical-analysis",
     "title": "Study whether ratio-based rental burden and a parameterized residual budget give consistent policy-population ranking...",
-    "path": "tasks/F-statistical-analysis/ssle-f07-housing-figure-research"
+    "path": "tasks/F-statistical-analysis/ssle-f07-housing-figure-research",
+    "topic": "Rental burden",
+    "brief": "Use DC housing and person records to compare renter rankings under rent-to-income and residual budget measures."
   },
   {
     "id": "ssle-f08-housing-continuum-research",
@@ -635,7 +749,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "F-statistical-analysis",
     "title": "Study the observed numerical residual-shortfall rankings of the three DC 2024 cash-renter groups throughout alpha in...",
-    "path": "tasks/F-statistical-analysis/ssle-f08-housing-continuum-research"
+    "path": "tasks/F-statistical-analysis/ssle-f08-housing-continuum-research",
+    "topic": "Rental shortfalls",
+    "brief": "Map how three groups of DC renters change rank as annual budgets and household size adjustments vary continuously."
   },
   {
     "id": "ssle-f09-did-projection-research",
@@ -646,7 +762,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "F-statistical-analysis",
     "title": "Prepare a scientific briefing on whether the minimum-wage employment evidence is robust to alternative restrictions o...",
-    "path": "tasks/F-statistical-analysis/ssle-f09-did-projection-research"
+    "path": "tasks/F-statistical-analysis/ssle-f09-did-projection-research",
+    "topic": "Minimum wages",
+    "brief": "Use county panel data to test how employment estimates depend on cohort composition and assumptions about untreated trends."
   },
   {
     "id": "ssle-f10-fuzzy-rd-research",
@@ -657,7 +775,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "F-statistical-analysis",
     "title": "Audit whether the empirical retirement-consumption conclusions and curvature calibration in the supplied original stu...",
-    "path": "tasks/F-statistical-analysis/ssle-f10-fuzzy-rd-research"
+    "path": "tasks/F-statistical-analysis/ssle-f10-fuzzy-rd-research",
+    "topic": "Retirement spending",
+    "brief": "Audit estimates of the effect of retirement on consumption, testing sensitivity to data support and curvature assumptions."
   },
   {
     "id": "ssle-f11-fuzzy-affine-research",
@@ -668,7 +788,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "F-statistical-analysis",
     "title": "Assess multivariate affine bias-aware inference for the original retirement and spending data, using /app/input/fuzzy...",
-    "path": "tasks/F-statistical-analysis/ssle-f11-fuzzy-affine-research"
+    "path": "tasks/F-statistical-analysis/ssle-f11-fuzzy-affine-research",
+    "topic": "Bias in estimation",
+    "brief": "Compare restricted and unrestricted affine estimators for retirement spending, accounting for joint bias across outcomes."
   },
   {
     "id": "ssle-f12-capital-horizon-joint",
@@ -679,7 +801,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "F-statistical-analysis",
     "title": "Study joint capital share prices across horizons 4 and 8 using the original workbook and supplied papers. Read capita...",
-    "path": "tasks/F-statistical-analysis/ssle-f12-capital-horizon-joint"
+    "path": "tasks/F-statistical-analysis/ssle-f12-capital-horizon-joint",
+    "topic": "Two pricing horizons",
+    "brief": "Use supplied portfolio returns to compare joint and separate confidence regions for factor-share risk prices across two forecast horizons."
   },
   {
     "id": "ssle-f13-housing-uniform",
@@ -690,7 +814,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "F-statistical-analysis",
     "title": "Study simultaneous uncertainty and data-selected rental-shortfall rankings in the original DC 2024 housing/person dat...",
-    "path": "tasks/F-statistical-analysis/ssle-f13-housing-uniform"
+    "path": "tasks/F-statistical-analysis/ssle-f13-housing-uniform",
+    "topic": "Ranking uncertainty",
+    "brief": "Use 80 replicate weights to quantify uncertainty in DC renter rankings when comparisons are chosen after inspecting the data."
   },
   {
     "id": "ssle-f14-capital-ratio-plane",
@@ -701,7 +827,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "F-statistical-analysis",
     "title": "Research the complete two-horizon price plane for the fixed REV10 minus REV1 capital-share spread using the original...",
-    "path": "tasks/F-statistical-analysis/ssle-f14-capital-ratio-plane"
+    "path": "tasks/F-statistical-analysis/ssle-f14-capital-ratio-plane",
+    "topic": "Reversal portfolios",
+    "brief": "Map the full set of two-horizon risk prices compatible with the return spread between the two extreme reversal portfolios."
   },
   {
     "id": "ssle-f15-capital-two-spread",
@@ -712,7 +840,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "F-statistical-analysis",
     "title": "Research the complete common two-horizon price surface for the fixed equal-weight SMB and HML spreads from the origin...",
-    "path": "tasks/F-statistical-analysis/ssle-f15-capital-two-spread"
+    "path": "tasks/F-statistical-analysis/ssle-f15-capital-two-spread",
+    "topic": "Portfolio spreads",
+    "brief": "Use size and book-to-market portfolios to find two-horizon risk prices consistent with both the size and value spreads."
   },
   {
     "id": "ssle-g01-cash-transfer-consumption",
@@ -723,7 +853,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "G-causal-inference",
     "title": "1. Task (Scenario / Agentic)",
-    "path": "tasks/G-causal-inference/ssle-g01-cash-transfer-consumption"
+    "path": "tasks/G-causal-inference/ssle-g01-cash-transfer-consumption",
+    "topic": "Cash transfers",
+    "brief": "Link household rosters and consumption surveys to estimate how expanding transfer coverage changes household consumption."
   },
   {
     "id": "ssle-g02-graduation-incentive-rd",
@@ -734,7 +866,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "G-causal-inference",
     "title": "1. Task (Scenario / Agentic)",
-    "path": "tasks/G-causal-inference/ssle-g02-graduation-incentive-rd"
+    "path": "tasks/G-causal-inference/ssle-g02-graduation-incentive-rd",
+    "topic": "Graduation incentives",
+    "brief": "Use student records to estimate how randomly inviting schools into an incentive program affected graduation eligibility."
   },
   {
     "id": "ssle-g03-voucher-lottery-bounds",
@@ -745,7 +879,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "G-causal-inference",
     "title": "1. Task (Scenario / Agentic)",
-    "path": "tasks/G-causal-inference/ssle-g03-voucher-lottery-bounds"
+    "path": "tasks/G-causal-inference/ssle-g03-voucher-lottery-bounds",
+    "topic": "Voucher lottery",
+    "brief": "Estimate how winning a school voucher affected exam registration and bound the score effect for applicants who would sit the exam either way."
   },
   {
     "id": "ssle-g04-student-support-complementarity",
@@ -756,7 +892,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "G-causal-inference",
     "title": "1. Task (Scenario / Agentic)",
-    "path": "tasks/G-causal-inference/ssle-g04-student-support-complementarity"
+    "path": "tasks/G-causal-inference/ssle-g04-student-support-complementarity",
+    "topic": "Student support",
+    "brief": "Test whether learning support and performance awards complement each other and whether effects persist into the second year."
   },
   {
     "id": "ssle-g05-terror-distance-voting-iv",
@@ -767,7 +905,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "G-causal-inference",
     "title": "Distance, voting, and identification with a historical instrument",
-    "path": "tasks/G-causal-inference/ssle-g05-terror-distance-voting-iv"
+    "path": "tasks/G-causal-inference/ssle-g05-terror-distance-voting-iv",
+    "topic": "Distance and voting",
+    "brief": "Relate the Brexit Remain vote to distance from recent terrorist attacks and assess distance from past attacks as an instrument."
   },
   {
     "id": "ssle-g06-401k-net-assets",
@@ -778,7 +918,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "G-causal-inference",
     "title": "401(k) eligibility and household net financial assets",
-    "path": "tasks/G-causal-inference/ssle-g06-401k-net-assets"
+    "path": "tasks/G-causal-inference/ssle-g06-401k-net-assets",
+    "topic": "Retirement savings",
+    "brief": "Use 1991 household survey data to estimate the effect of employer-provided 401(k) eligibility on net financial assets."
   },
   {
     "id": "ssle-g07-maternal-nonwork-iv",
@@ -789,7 +931,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "G-causal-inference",
     "title": "1. Task (Scenario / Agentic)",
-    "path": "tasks/G-causal-inference/ssle-g07-maternal-nonwork-iv"
+    "path": "tasks/G-causal-inference/ssle-g07-maternal-nonwork-iv",
+    "topic": "Fertility and work",
+    "brief": "Use the sex composition of the first two children in 1980 Census records to estimate how additional births affect maternal nonemployment."
   },
   {
     "id": "ssle-g08-repression-protest-intentions",
@@ -800,7 +944,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "G-causal-inference",
     "title": "Local repression exposure and next-week protest intentions",
-    "path": "tasks/G-causal-inference/ssle-g08-repression-protest-intentions"
+    "path": "tasks/G-causal-inference/ssle-g08-repression-protest-intentions",
+    "topic": "Political repression",
+    "brief": "Compare successive telephone interviews to estimate how newly reported exposure to repression affects plans to protest."
   },
   {
     "id": "ssle-g09-name-signal-callback-audit",
@@ -811,7 +957,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "G-causal-inference",
     "title": "1. Task (Scenario / Agentic)",
-    "path": "tasks/G-causal-inference/ssle-g09-name-signal-callback-audit"
+    "path": "tasks/G-causal-inference/ssle-g09-name-signal-callback-audit",
+    "topic": "Hiring callbacks",
+    "brief": "Use randomized names on job applications to estimate callback differences by perceived race, resume quality and city."
   },
   {
     "id": "ssle-g10-online-offline-context-frame",
@@ -822,7 +970,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "G-causal-inference",
     "title": "Context-frame experiment",
-    "path": "tasks/G-causal-inference/ssle-g10-online-offline-context-frame"
+    "path": "tasks/G-causal-inference/ssle-g10-online-offline-context-frame",
+    "topic": "Online hostility",
+    "brief": "Compare ratings of the same political messages in online and offline settings and test whether publicity changes the effect."
   },
   {
     "id": "ssle-g11-minority-nominee-close-primary",
@@ -833,7 +983,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "G-causal-inference",
     "title": "1. Task (Scenario / Agentic)",
-    "path": "tasks/G-causal-inference/ssle-g11-minority-nominee-close-primary"
+    "path": "tasks/G-causal-inference/ssle-g11-minority-nominee-close-primary",
+    "topic": "Close primaries",
+    "brief": "Use narrowly decided primaries to estimate how nominating a minority rather than a white candidate affects party performance."
   },
   {
     "id": "ssle-g12-bromley-voter-id-counterfactual",
@@ -844,7 +996,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "G-causal-inference",
     "title": "1. Task (Scenario / Agentic)",
-    "path": "tasks/G-causal-inference/ssle-g12-bromley-voter-id-counterfactual"
+    "path": "tasks/G-causal-inference/ssle-g12-bromley-voter-id-counterfactual",
+    "topic": "Voter identification",
+    "brief": "Estimate turnout in Bromley without its 2018 voter ID pilot and test how the result depends on the comparison boroughs."
   },
   {
     "id": "ssle-g13-class-size-rule-achievement",
@@ -855,7 +1009,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "G-causal-inference",
     "title": "Class-size rules and local achievement effects",
-    "path": "tasks/G-causal-inference/ssle-g13-class-size-rule-achievement"
+    "path": "tasks/G-causal-inference/ssle-g13-class-size-rule-achievement",
+    "topic": "Class size",
+    "brief": "Estimate effects on fifth-grade reading and mathematics near enrollment thresholds that change class size."
   },
   {
     "id": "ssle-g14-logistics-pilot-emissions",
@@ -866,7 +1022,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "G-causal-inference",
     "title": "Logistics pilots, carbon emissions, and urban air quality",
-    "path": "tasks/G-causal-inference/ssle-g14-logistics-pilot-emissions"
+    "path": "tasks/G-causal-inference/ssle-g14-logistics-pilot-emissions",
+    "topic": "Logistics pilots",
+    "brief": "Use city panels to estimate how logistics standardization pilots affected carbon emissions per person and fine particle pollution."
   },
   {
     "id": "ssle-g15-early-reopening-recovery",
@@ -877,7 +1035,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "G-causal-inference",
     "title": "Earlier reopening and short-run economic recovery",
-    "path": "tasks/G-causal-inference/ssle-g15-early-reopening-recovery"
+    "path": "tasks/G-causal-inference/ssle-g15-early-reopening-recovery",
+    "topic": "Business reopening",
+    "brief": "Compare state spending and employment after early partial reopening in spring 2020 with outcomes under continued restrictions."
   },
   {
     "id": "ssle-h01-alertness-goal-audit",
@@ -888,7 +1048,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "H-replication-audit",
     "title": "Reconstruct the Petersen auditory-alertness experiment from the released event logs, reproduce the source-defined res...",
-    "path": "tasks/H-replication-audit/ssle-h01-alertness-goal-audit"
+    "path": "tasks/H-replication-audit/ssle-h01-alertness-goal-audit",
+    "topic": "Auditory alertness",
+    "brief": "Rebuild response curves from event logs and audit a Python implementation against the original experimental protocol."
   },
   {
     "id": "ssle-h02-bilingual-joint-posterior",
@@ -899,7 +1061,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "H-replication-audit",
     "title": "Reproduce and audit the bilingualism–English achievement claim of Maluch et al. (2015), using the supplied ESLC repli...",
-    "path": "tasks/H-replication-audit/ssle-h02-bilingual-joint-posterior"
+    "path": "tasks/H-replication-audit/ssle-h02-bilingual-joint-posterior",
+    "topic": "Bilingualism",
+    "brief": "Reproduce English achievement models in a separate student cohort, distinguishing composite results from individual skills."
   },
   {
     "id": "ssle-h03-business-historical-calibration",
@@ -910,7 +1074,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "H-replication-audit",
     "title": "Reproduce McDevitt’s firm-name/complaint findings and two supplied independent analysts’ robustness analyses. Identif...",
-    "path": "tasks/H-replication-audit/ssle-h03-business-historical-calibration"
+    "path": "tasks/H-replication-audit/ssle-h03-business-historical-calibration",
+    "topic": "Firm names",
+    "brief": "Use supplied regional firm records to test how business naming relates to consumer complaints and replicate two robustness checks from a supplied empirical study."
   },
   {
     "id": "ssle-h04-culture-sparse-reporting",
@@ -921,7 +1087,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "H-replication-audit",
     "title": "Reproduce and audit the Gelfand COVID-19 country-growth interaction analysis using the supplied daily replication rec...",
-    "path": "tasks/H-replication-audit/ssle-h04-culture-sparse-reporting"
+    "path": "tasks/H-replication-audit/ssle-h04-culture-sparse-reporting",
+    "topic": "Cultural tightness",
+    "brief": "Audit how cultural tightness and government efficiency interact in models of COVID-19 growth using daily country records."
   },
   {
     "id": "ssle-h05-hypertension-detection-audit",
@@ -932,7 +1100,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "H-replication-audit",
     "title": "Reproduce and audit Kim and Radoias's hypertension detection claim: education predicts less under-diagnosis among hyp...",
-    "path": "tasks/H-replication-audit/ssle-h05-hypertension-detection-audit"
+    "path": "tasks/H-replication-audit/ssle-h05-hypertension-detection-audit",
+    "topic": "Hypertension",
+    "brief": "Test whether education predicts less underdiagnosis among hypertensive respondents in poor health and audit the replication code."
   },
   {
     "id": "ssle-h06-identity-profile-likelihood",
@@ -943,7 +1113,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "H-replication-audit",
     "title": "Reproduce the ethnic-identity salience experiment’s interest-rate results and audit discrepancies between its documen...",
-    "path": "tasks/H-replication-audit/ssle-h06-identity-profile-likelihood"
+    "path": "tasks/H-replication-audit/ssle-h06-identity-profile-likelihood",
+    "topic": "Ethnic identity",
+    "brief": "Reproduce interest rate choices by experimental round and reconcile the published method with the replication records."
   },
   {
     "id": "ssle-h07-immigration-joint-mi",
@@ -954,7 +1126,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "H-replication-audit",
     "title": "Audit the reproduction of McLaren’s immigration-concern/political-distrust claim using the supplied analysis-ready Eu...",
-    "path": "tasks/H-replication-audit/ssle-h07-immigration-joint-mi"
+    "path": "tasks/H-replication-audit/ssle-h07-immigration-joint-mi",
+    "topic": "Political distrust",
+    "brief": "Reproduce the immigration concern analysis in European survey data, separating effects of sample selection, weighting and imputation."
   },
   {
     "id": "ssle-h08-malaria-subsidy-repro-audit",
@@ -965,7 +1139,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "H-replication-audit",
     "title": "Reproduce and audit the ACT-subsidy take-up claim from Cohen, Dupas and Schaner (2015) using the supplied secondary r...",
-    "path": "tasks/H-replication-audit/ssle-h08-malaria-subsidy-repro-audit"
+    "path": "tasks/H-replication-audit/ssle-h08-malaria-subsidy-repro-audit",
+    "topic": "Malaria treatment",
+    "brief": "Audit how subsidies affect treatment uptake, distinguishing the original trial from a replication with diagnosis-dependent subsidies."
   },
   {
     "id": "ssle-h09-reward-task-switching",
@@ -976,7 +1152,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "H-replication-audit",
     "title": "Reproduce the Sandra–Otto reward/task-switching replication using the prepared trial table in `/app/environment/data/...",
-    "path": "tasks/H-replication-audit/ssle-h09-reward-task-switching"
+    "path": "tasks/H-replication-audit/ssle-h09-reward-task-switching",
+    "topic": "Task switching",
+    "brief": "Reproduce the reward experiment from trial records and check whether switch costs and accuracy vary with individual traits."
   },
   {
     "id": "ssle-h10-science-religion-latent-information",
@@ -987,7 +1165,9 @@ window.SSLE_TASKS = [
     "stage": "Analysis & inference",
     "category": "H-replication-audit",
     "title": "Reproduce and audit the GSS science–religion latent-class analysis and its claim that post-secular respondents accept...",
-    "path": "tasks/H-replication-audit/ssle-h10-science-religion-latent-information"
+    "path": "tasks/H-replication-audit/ssle-h10-science-religion-latent-information",
+    "topic": "Science and religion",
+    "brief": "Refit latent classes of science and religion attitudes in General Social Survey data and compare acceptance of evolution across distinct respondent profiles from a supplied published article."
   },
   {
     "id": "ssle-i01-petition-abstract",
@@ -998,7 +1178,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "I-scholarly-writing",
     "title": "Restore the missing passages",
-    "path": "tasks/I-scholarly-writing/ssle-i01-petition-abstract"
+    "path": "tasks/I-scholarly-writing/ssle-i01-petition-abstract",
+    "topic": "Online petitions",
+    "brief": "Reconstruct the abstract, results and conclusion of a natural experiment on how social information shapes petition signing."
   },
   {
     "id": "ssle-i02-wechat-politics-abstract",
@@ -1009,7 +1191,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "I-scholarly-writing",
     "title": "Restore the missing passages",
-    "path": "tasks/I-scholarly-writing/ssle-i02-wechat-politics-abstract"
+    "path": "tasks/I-scholarly-writing/ssle-i02-wechat-politics-abstract",
+    "topic": "WeChat and politics",
+    "brief": "Restore the abstract, results and discussion of a study of WeChat use, political discussion and efficacy among college students."
   },
   {
     "id": "ssle-i03-immigrant-trust-abstract",
@@ -1020,7 +1204,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "I-scholarly-writing",
     "title": "Restore the missing passages",
-    "path": "tasks/I-scholarly-writing/ssle-i03-immigrant-trust-abstract"
+    "path": "tasks/I-scholarly-writing/ssle-i03-immigrant-trust-abstract",
+    "topic": "Trust in immigrants",
+    "brief": "Restore the abstract, results and discussion on cross-group friendship and trust in immigrants across 21 European societies."
   },
   {
     "id": "ssle-i04-cognitive-load-abstract",
@@ -1031,7 +1217,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "I-scholarly-writing",
     "title": "Restore the missing passages",
-    "path": "tasks/I-scholarly-writing/ssle-i04-cognitive-load-abstract"
+    "path": "tasks/I-scholarly-writing/ssle-i04-cognitive-load-abstract",
+    "topic": "Cognitive load",
+    "brief": "Write the missing abstract, results interpretation and conclusions for a trust game experiment on cognitive load."
   },
   {
     "id": "ssle-i05-system-justification-abstract",
@@ -1042,7 +1230,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "I-scholarly-writing",
     "title": "Restore the missing passages",
-    "path": "tasks/I-scholarly-writing/ssle-i05-system-justification-abstract"
+    "path": "tasks/I-scholarly-writing/ssle-i05-system-justification-abstract",
+    "topic": "System justification",
+    "brief": "Reconstruct the missing passages of a paper on how trust helps explain support for existing social arrangements."
   },
   {
     "id": "ssle-i06-temperature-violence-abstract",
@@ -1053,7 +1243,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "I-scholarly-writing",
     "title": "Restore the missing passages",
-    "path": "tasks/I-scholarly-writing/ssle-i06-temperature-violence-abstract"
+    "path": "tasks/I-scholarly-writing/ssle-i06-temperature-violence-abstract",
+    "topic": "Political violence",
+    "brief": "Restore the abstract, results and discussion on local temperature and political violence using the remaining text and figures."
   },
   {
     "id": "ssle-j01-climate-journal-transfer",
@@ -1064,7 +1256,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A01-1 · 冲突模板与出版双版本",
-    "path": "tasks/J-publication-preparation/ssle-j01-climate-journal-transfer"
+    "path": "tasks/J-publication-preparation/ssle-j01-climate-journal-transfer",
+    "topic": "Climate and plastics",
+    "brief": "Resolve conflicting journal templates and produce manuscript and proof versions of a study on support for plastics policy."
   },
   {
     "id": "ssle-j02-language-manuscript-merge",
@@ -1075,7 +1269,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A02-3 · 无共享ID的独立分稿合并 · 第三版3（V4）",
-    "path": "tasks/J-publication-preparation/ssle-j02-language-manuscript-merge"
+    "path": "tasks/J-publication-preparation/ssle-j02-language-manuscript-merge",
+    "topic": "Language and status",
+    "brief": "Merge independently edited drafts of a study on language proficiency and social status without shared identifiers."
   },
   {
     "id": "ssle-j03-election-pdf-reconstruction",
@@ -1086,7 +1282,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A03-1 · 只依据PDF的原生结构恢复 · V4",
-    "path": "tasks/J-publication-preparation/ssle-j03-election-pdf-reconstruction"
+    "path": "tasks/J-publication-preparation/ssle-j03-election-pdf-reconstruction",
+    "topic": "Election confidence",
+    "brief": "Rebuild an editable Word article from the PDF of a study of U.S. local officials' confidence in elections."
   },
   {
     "id": "ssle-j04-exclusion-pdf-reconstruction",
@@ -1097,7 +1295,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A03-2 · 只依据 PDF 的原生结构恢复 · V4",
-    "path": "tasks/J-publication-preparation/ssle-j04-exclusion-pdf-reconstruction"
+    "path": "tasks/J-publication-preparation/ssle-j04-exclusion-pdf-reconstruction",
+    "topic": "Social exclusion",
+    "brief": "Rebuild a longitudinal study of exclusion and self-esteem as an editable Word document from its PDF."
   },
   {
     "id": "ssle-j05-participation-pdf-reconstruction",
@@ -1108,7 +1308,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A03-3 · 只依据 PDF 的原生结构恢复 · V4",
-    "path": "tasks/J-publication-preparation/ssle-j05-participation-pdf-reconstruction"
+    "path": "tasks/J-publication-preparation/ssle-j05-participation-pdf-reconstruction",
+    "topic": "Civic participation",
+    "brief": "Reconstruct a Word article on perceived social contribution and political participation from the typeset PDF."
   },
   {
     "id": "ssle-j06-migration-latex-submission",
@@ -1119,7 +1321,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A04-1 · 可增量更新的 LaTeX 投稿工程（V4）",
-    "path": "tasks/J-publication-preparation/ssle-j06-migration-latex-submission"
+    "path": "tasks/J-publication-preparation/ssle-j06-migration-latex-submission",
+    "topic": "Migration models",
+    "brief": "Convert a Word paper on international migration and its supplements into a LaTeX project that supports incremental updates."
   },
   {
     "id": "ssle-j07-literacy-latex-submission",
@@ -1130,7 +1334,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A04-3 · 可增量更新的 LaTeX 投稿工程（V4）",
-    "path": "tasks/J-publication-preparation/ssle-j07-literacy-latex-submission"
+    "path": "tasks/J-publication-preparation/ssle-j07-literacy-latex-submission",
+    "topic": "Cancer screening",
+    "brief": "Build an updatable LaTeX submission from a Word study of financial literacy, education and cancer screening in Japan."
   },
   {
     "id": "ssle-j08-police-tex-conversion",
@@ -1141,7 +1347,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A05-1 · 带词法作用域的 TeX 到 Word 迁移 · V4",
-    "path": "tasks/J-publication-preparation/ssle-j08-police-tex-conversion"
+    "path": "tasks/J-publication-preparation/ssle-j08-police-tex-conversion",
+    "topic": "Police employment",
+    "brief": "Convert a TeX project on turnover intentions among Malaysian police officers to Word while preserving local macro meanings."
   },
   {
     "id": "ssle-j09-education-tex-conversion",
@@ -1152,7 +1360,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A05-2 · 带词法作用域的 TeX 到 Word 迁移 · V4",
-    "path": "tasks/J-publication-preparation/ssle-j09-education-tex-conversion"
+    "path": "tasks/J-publication-preparation/ssle-j09-education-tex-conversion",
+    "topic": "Education inequality",
+    "brief": "Transfer a TeX study of educational inequality in China to editable Word, preserving equations, figures and references."
   },
   {
     "id": "ssle-j10-socialmedia-tex-conversion",
@@ -1163,7 +1373,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A05-3 · 带词法作用域的 TeX 到 Word 迁移（V4）",
-    "path": "tasks/J-publication-preparation/ssle-j10-socialmedia-tex-conversion"
+    "path": "tasks/J-publication-preparation/ssle-j10-socialmedia-tex-conversion",
+    "topic": "Social media",
+    "brief": "Convert a TeX study of LGBT conversations on Twitter in Singapore to editable Word and verify the rendered document."
   },
   {
     "id": "ssle-j11-tuberculosis-revision-resolution",
@@ -1174,7 +1386,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A06-1 · 按授权边界处理混合位置修订 · V4",
-    "path": "tasks/J-publication-preparation/ssle-j11-tuberculosis-revision-resolution"
+    "path": "tasks/J-publication-preparation/ssle-j11-tuberculosis-revision-resolution",
+    "topic": "Tuberculosis",
+    "brief": "Resolve authorized edits in a study of tuberculosis and social mobility, retaining unresolved changes for review."
   },
   {
     "id": "ssle-j12-burnout-revision-resolution",
@@ -1185,7 +1399,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A06-2 · 按授权边界处理混合位置修订 · 第三版2",
-    "path": "tasks/J-publication-preparation/ssle-j12-burnout-revision-resolution"
+    "path": "tasks/J-publication-preparation/ssle-j12-burnout-revision-resolution",
+    "topic": "Health worker burnout",
+    "brief": "Separate approved from pending revisions in a manuscript on occupational stress and burnout among health workers."
   },
   {
     "id": "ssle-j13-exercise-revision-resolution",
@@ -1196,7 +1412,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A06-3 · 按授权边界处理混合位置修订 · V4",
-    "path": "tasks/J-publication-preparation/ssle-j13-exercise-revision-resolution"
+    "path": "tasks/J-publication-preparation/ssle-j13-exercise-revision-resolution",
+    "topic": "Exercise and well-being",
+    "brief": "Apply editorial decisions to text and tables in an exercise study and produce clean and tracked versions."
   },
   {
     "id": "ssle-j14-bioeconomy-bibliography-repair",
@@ -1207,7 +1425,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A07-1 · 无编号映射的冲突书目消歧 · V4",
-    "path": "tasks/J-publication-preparation/ssle-j14-bioeconomy-bibliography-repair"
+    "path": "tasks/J-publication-preparation/ssle-j14-bioeconomy-bibliography-repair",
+    "topic": "Bioeconomy research",
+    "brief": "Disambiguate conflicting references and repair citations in a study of gender and bioeconomy research."
   },
   {
     "id": "ssle-j15-career-bibliography-repair",
@@ -1218,7 +1438,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A07-2 · 无编号映射的冲突书目消歧 · V4",
-    "path": "tasks/J-publication-preparation/ssle-j15-career-bibliography-repair"
+    "path": "tasks/J-publication-preparation/ssle-j15-career-bibliography-repair",
+    "topic": "Career decisions",
+    "brief": "Repair the bibliography of a school-to-work study by matching conflicting entries without a numbering key."
   },
   {
     "id": "ssle-j16-investment-crossreference-stability",
@@ -1229,7 +1451,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A08-1 · 脚注与引用的插入后稳定性 · V4",
-    "path": "tasks/J-publication-preparation/ssle-j16-investment-crossreference-stability"
+    "path": "tasks/J-publication-preparation/ssle-j16-investment-crossreference-stability",
+    "topic": "Stock returns",
+    "brief": "Convert manual notes to linked Word footnotes in a household investment paper and test renumbering after insertions."
   },
   {
     "id": "ssle-j17-panic-crossreference-stability",
@@ -1240,7 +1464,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A08-2 · 脚注与引用的插入后稳定性 · 第三版2",
-    "path": "tasks/J-publication-preparation/ssle-j17-panic-crossreference-stability"
+    "path": "tasks/J-publication-preparation/ssle-j17-panic-crossreference-stability",
+    "topic": "Panic selling",
+    "brief": "Repair footnotes and cross-references in a study of Japanese investors so links survive later edits."
   },
   {
     "id": "ssle-j18-housing-table-reconstruction",
@@ -1251,7 +1477,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A09-1 · 从语义分组恢复长表 · V4",
-    "path": "tasks/J-publication-preparation/ssle-j18-housing-table-reconstruction"
+    "path": "tasks/J-publication-preparation/ssle-j18-housing-table-reconstruction",
+    "topic": "Housing retrofits",
+    "brief": "Reconstruct a statistical appendix from fragmented tables in a study of barriers to home retrofits."
   },
   {
     "id": "ssle-j19-urbanization-table-reconstruction",
@@ -1262,7 +1490,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A09-3 · 从语义分组恢复长表 · 第三版3",
-    "path": "tasks/J-publication-preparation/ssle-j19-urbanization-table-reconstruction"
+    "path": "tasks/J-publication-preparation/ssle-j19-urbanization-table-reconstruction",
+    "topic": "Urbanization",
+    "brief": "Reassemble long tables on China's rural digital economy and urbanization, preserving row groups, units and notes."
   },
   {
     "id": "ssle-j20-governance-bilingual-layout",
@@ -1273,7 +1503,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A10-3 · 双语多版本与前置页隔离 · 第三版3",
-    "path": "tasks/J-publication-preparation/ssle-j20-governance-bilingual-layout"
+    "path": "tasks/J-publication-preparation/ssle-j20-governance-bilingual-layout",
+    "topic": "Local governance",
+    "brief": "Add approved Chinese front matter to an English study of grassroots governance while keeping the editorial guide distinct."
   },
   {
     "id": "ssle-j21-olympics-portable-build",
@@ -1284,7 +1516,9 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A12-2 · 版本冲突资源与可迁移构建 · V4",
-    "path": "tasks/J-publication-preparation/ssle-j21-olympics-portable-build"
+    "path": "tasks/J-publication-preparation/ssle-j21-olympics-portable-build",
+    "topic": "Paris Olympics",
+    "brief": "Resolve competing asset versions and restore an offline LaTeX build for a study of public attention to the Paris Olympics."
   },
   {
     "id": "ssle-j22-climate-portable-build",
@@ -1295,6 +1529,8 @@ window.SSLE_TASKS = [
     "stage": "Communication & production",
     "category": "J-publication-preparation",
     "title": "A12-3 · 版本冲突资源与可迁移构建 · V4",
-    "path": "tasks/J-publication-preparation/ssle-j22-climate-portable-build"
+    "path": "tasks/J-publication-preparation/ssle-j22-climate-portable-build",
+    "topic": "Climate change denial",
+    "brief": "Repair a climate denial paper's TeX dependencies and package the manuscript for an offline rebuild on another machine."
   }
 ];

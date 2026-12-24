@@ -8,33 +8,14 @@
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
   const clamp = (value, min = 0, max = 1) => Math.max(min, Math.min(max, value));
+  const fmt = new Intl.NumberFormat("en-US");
 
   const stageColors = {};
   (DATA.stages || []).forEach((stage) => {
     stage.letters.forEach((letter) => { stageColors[letter] = stage.color; });
   });
 
-  /* ---------- Menu overlay ---------- */
-
-  const menuBtn = $("#menu-toggle");
-  const overlay = $("#menu-overlay");
-  const setMenu = (open) => {
-    if (!menuBtn || !overlay) return;
-    overlay.classList.toggle("open", open);
-    overlay.setAttribute("aria-hidden", String(!open));
-    menuBtn.setAttribute("aria-expanded", String(open));
-    menuBtn.innerHTML = open ? `Close <span class="menu-plus">+</span>` : `Index <span class="menu-plus">+</span>`;
-    document.body.classList.toggle("menu-open", open);
-  };
-  if (menuBtn && overlay) {
-    menuBtn.addEventListener("click", () => setMenu(!overlay.classList.contains("open")));
-    $$("a", overlay).forEach((link) => link.addEventListener("click", () => setMenu(false)));
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") setMenu(false);
-    });
-  }
-
-  /* ---------- Leaderboard ledger + results table ---------- */
+  /* ---------- Leaderboard bars ---------- */
 
   const leaderboardBars = $("#leaderboard-bars");
   if (leaderboardBars && DATA.leaderboard) {
@@ -48,17 +29,17 @@
 
       const pair = document.createElement("div");
       pair.className = "bar-pair";
-      const hardTrack = document.createElement("div");
-      hardTrack.className = "bar-track";
-      const hardFill = document.createElement("div");
-      hardFill.className = "bar-fill";
-      hardTrack.appendChild(hardFill);
-      const normalTrack = document.createElement("div");
-      normalTrack.className = "bar-track";
-      const normalFill = document.createElement("div");
-      normalFill.className = "bar-fill normal";
-      normalTrack.appendChild(normalFill);
-      pair.append(hardTrack, normalTrack);
+      const rvTrack = document.createElement("div");
+      rvTrack.className = "bar-track";
+      const rvFill = document.createElement("div");
+      rvFill.className = "bar-fill";
+      rvTrack.appendChild(rvFill);
+      const ccTrack = document.createElement("div");
+      ccTrack.className = "bar-track";
+      const ccFill = document.createElement("div");
+      ccFill.className = "bar-fill normal";
+      ccTrack.appendChild(ccFill);
+      pair.append(rvTrack, ccTrack);
 
       const rvValue = document.createElement("div");
       rvValue.className = "bar-value";
@@ -71,28 +52,114 @@
       leaderboardBars.appendChild(row);
 
       requestAnimationFrame(() => {
-        hardFill.style.width = `${model.rv}%`;
-        normalFill.style.width = `${model.cc}%`;
+        rvFill.style.width = `${model.rv}%`;
+        ccFill.style.width = `${model.cc}%`;
       });
     });
   }
 
+  /* ---------- Resource vs. validity scatter ---------- */
+
+  const resourcePlot = $("#resource-plot");
+  if (resourcePlot && DATA.leaderboard) {
+    const NS = "http://www.w3.org/2000/svg";
+    const W = 640;
+    const H = 370;
+    const margin = { top: 24, right: 26, bottom: 58, left: 58 };
+    const plotW = W - margin.left - margin.right;
+    const plotH = H - margin.top - margin.bottom;
+    const rows = DATA.leaderboard;
+    const xMax = 160;
+    const yMax = 55;
+    const x = (v) => margin.left + (v / xMax) * plotW;
+    const y = (v) => margin.top + plotH - (v / yMax) * plotH;
+    const maxTokens = Math.max(...rows.map((d) => d.promptTokens || 1));
+
+    const el = (tag, attrs = {}, text = "") => {
+      const node = document.createElementNS(NS, tag);
+      Object.entries(attrs).forEach(([k, v]) => node.setAttribute(k, String(v)));
+      if (text) node.textContent = text;
+      return node;
+    };
+
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "presentation", "aria-hidden": "true" });
+
+    // Grid and y ticks
+    [0, 10, 20, 30, 40, 50].forEach((tick) => {
+      svg.appendChild(el("line", { x1: margin.left, y1: y(tick), x2: W - margin.right, y2: y(tick), class: tick === 0 ? "plot-axis" : "plot-grid" }));
+      svg.appendChild(el("text", { x: margin.left - 10, y: y(tick) + 4, class: "plot-tick plot-tick-y" }, tick));
+    });
+    // X ticks
+    [0, 25, 50, 75, 100, 125, 150].forEach((tick) => {
+      svg.appendChild(el("line", { x1: x(tick), y1: margin.top, x2: x(tick), y2: margin.top + plotH, class: tick === 0 ? "plot-axis" : "plot-grid" }));
+      svg.appendChild(el("text", { x: x(tick), y: margin.top + plotH + 22, class: "plot-tick plot-tick-x" }, tick));
+    });
+
+    svg.appendChild(el("text", { x: margin.left + plotW / 2, y: H - 12, class: "plot-label", "text-anchor": "middle" }, "Median agent turns per task"));
+    svg.appendChild(el("text", { x: 18, y: margin.top + plotH / 2, class: "plot-label", "text-anchor": "middle", transform: `rotate(-90 18 ${margin.top + plotH / 2})` }, "Mean Research Validity"));
+
+    const points = rows.map((d) => {
+      const cx = x(d.turns);
+      const cy = y(d.rv);
+      const r = 5 + 10 * Math.sqrt((d.promptTokens || 1) / maxTokens);
+      return { d, cx, cy, r };
+    });
+    const offsets = {
+      "Claude Fable 5.2": [0, -18, "middle"],
+      "GPT-6.2 Astra": [0, -14, "middle"],
+      "GPT-6 Astra": [10, 4, "start"],
+      "Qwen4-Max": [10, 4, "start"],
+      "Gemini 4 Neon": [10, -5, "start"],
+      "deepseek-v4.1-flash-1017": [-10, 4, "end"],
+      "Claude Opus 5.5": [10, 0, "start"],
+      "Gemini 4 Hydrogen": [10, 17, "start"],
+      "HY-4": [10, 12, "start"],
+      "GLM-5.3": [10, 8, "start"],
+    };
+    const shortNames = { "deepseek-v4.1-flash-1017": "DeepSeek v4.1" };
+    points.forEach((p) => {
+      svg.appendChild(el("circle", { cx: p.cx, cy: p.cy, r: p.r, class: "plot-dot" }));
+    });
+    points.forEach((p) => {
+      const [dx, dy, anchor] = offsets[p.d.model] || [10, 4, "start"];
+      const label = shortNames[p.d.model] || p.d.model;
+      svg.appendChild(el("text", { x: p.cx + dx, y: p.cy + dy, class: "plot-model", "text-anchor": anchor }, label));
+    });
+    resourcePlot.appendChild(svg);
+  }
+
+  /* ---------- Leaderboard table ---------- */
+
   const resultsBody = $("#results-tbody");
   if (resultsBody && DATA.leaderboard) {
-    DATA.leaderboard.forEach((row) => {
+    DATA.leaderboard.forEach((row, index) => {
       const tr = document.createElement("tr");
+      const attrs = {
+        model: row.model,
+        rv: row.rv.toFixed(1),
+        rvCi: row.rvCi.map((v) => v.toFixed(1)).join(", "),
+        cc: row.cc.toFixed(1),
+        ccCi: row.ccCi.map((v) => v.toFixed(1)).join(", "),
+        fp: row.fp.toFixed(1),
+        positive: `${row.positive}/${DATA.stats.tasks}`,
+        turns: row.turns.toFixed(1),
+        tokens: fmt.format(row.promptTokens),
+      };
       tr.innerHTML = `
-        <td><span class="model-name">${row.model}</span></td>
-        <td><strong>${row.rv.toFixed(1)}</strong><span class="ci">[${row.rvCi[0].toFixed(1)}, ${row.rvCi[1].toFixed(1)}]</span></td>
-        <td>${row.cc.toFixed(1)}<span class="ci">[${row.ccCi[0].toFixed(1)}, ${row.ccCi[1].toFixed(1)}]</span></td>
-        <td>${row.fp.toFixed(1)}%</td>
-        <td>${row.positive}/${DATA.stats.tasks}</td>
+        <td>${index + 1}</td>
+        <td><span class="model-name">${attrs.model}</span></td>
+        <td><strong>${attrs.rv}</strong><span class="ci">[${attrs.rvCi}]</span></td>
+        <td>${attrs.cc}<span class="ci">[${attrs.ccCi}]</span></td>
+        <td>${attrs.fp}%</td>
+        <td>${attrs.positive}</td>
+        <td>${attrs.turns}</td>
+        <td>${attrs.tokens}</td>
       `;
       resultsBody.appendChild(tr);
     });
   }
 
-  /* ---------- Task archive ---------- */
+  /* ---------- Task briefs ---------- */
 
   const grid = $("#task-grid");
   const filters = $("#task-filters");
@@ -130,7 +197,7 @@
         const domainOk = activeDomain === "all" || task.domain === activeDomain;
         if (!domainOk) return false;
         if (!q) return true;
-        return [task.title, task.id, task.name, task.domain_label, task.stage]
+        return [task.title, task.topic, task.brief, task.id, task.name, task.domain_label, task.stage]
           .filter(Boolean)
           .some((value) => value.toLowerCase().includes(q));
       });
@@ -162,13 +229,17 @@
         const title = document.createElement("h3");
         title.textContent = task.title || task.slug;
 
+        const brief = document.createElement("p");
+        brief.className = "task-brief";
+        brief.textContent = task.brief || "Open the task to read the full brief.";
+
         const slug = document.createElement("div");
         slug.className = "task-slug";
         const name = document.createElement("span");
         name.textContent = task.name;
         slug.append(name, task.id);
 
-        card.append(top, title, slug);
+        card.append(top, title, brief, slug);
         grid.appendChild(card);
       });
 
@@ -212,7 +283,7 @@
     renderTasks();
   }
 
-  /* ---------- Reveal on scroll ---------- */
+  /* ---------- Reveal + scroll progress ---------- */
 
   const revealItems = $$(".reveal");
   if ("IntersectionObserver" in window && revealItems.length) {
@@ -231,88 +302,20 @@
     revealItems.forEach((item) => item.classList.add("in"));
   }
 
-  /* ---------- Scroll-driven layers ---------- */
-
   const progress = $("#progress-line");
-  const hero = $("#overview");
-  const heroArt = $(".hero-art");
-  const horizontalScene = $("#benchmark");
-  const horizontalTrack = $("#horizontal-track");
-  const horizontalBg = $(".horizontal-bg");
-  const horizontalCount = $("#horizontal-count");
-  const vetoWrap = $(".veto-sticky-wrap");
-  const vetoPin = $(".veto-pin");
-  const vetoArt = $(".veto-art");
-  const vetoCopy = $(".veto-copy");
-  const vetoTags = $(".veto-tags");
-  const diagHero = $(".diag-hero");
-  const diagBg = $(".diag-bg");
-  const desktopQuery = window.matchMedia("(min-width: 801px)");
-  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-
   let rafPending = false;
   const updateScroll = () => {
     rafPending = false;
+    if (!progress) return;
     const scrollY = window.scrollY || window.pageYOffset;
-    const vh = window.innerHeight;
-    const docHeight = document.documentElement.scrollHeight - vh;
-
-    if (progress) {
-      progress.style.width = `${clamp(scrollY / Math.max(docHeight, 1)) * 100}%`;
-    }
-
-    if (hero && heroArt && !reduceMotion.matches) {
-      const heroProgress = clamp(scrollY / Math.max(hero.offsetHeight, 1));
-      heroArt.style.setProperty("--hero-y", `${heroProgress * 130}px`);
-    }
-
-    const isDesktop = desktopQuery.matches;
-    if (horizontalScene && horizontalTrack) {
-      if (isDesktop) {
-        const top = horizontalScene.offsetTop;
-        const range = Math.max(horizontalScene.offsetHeight - vh, 1);
-        const p = clamp((scrollY - top) / range);
-        const max = Math.max(horizontalTrack.scrollWidth - window.innerWidth, 0);
-        horizontalTrack.style.transform = `translate3d(${-p * max}px, 0, 0)`;
-        if (horizontalBg) horizontalBg.style.setProperty("--h-bg-y", `${(p - 0.5) * -42}px`);
-        if (horizontalCount) {
-          const index = Math.min(4, Math.floor(p * 4.999));
-          horizontalCount.textContent = `0${index + 1} — 05`;
-        }
-      } else {
-        horizontalTrack.style.transform = "";
-        if (horizontalBg) horizontalBg.style.setProperty("--h-bg-y", "0px");
-        if (horizontalCount) horizontalCount.textContent = "01 — 05";
-      }
-    }
-
-    if (vetoWrap && vetoPin && isDesktop && !reduceMotion.matches) {
-      const top = vetoWrap.offsetTop;
-      const range = Math.max(vetoWrap.offsetHeight - vh, 1);
-      const p = clamp((scrollY - top) / range);
-      if (vetoArt) {
-        vetoArt.style.setProperty("--veto-x", `${(p - 0.5) * -48}px`);
-        vetoArt.style.setProperty("--veto-y", `${(p - 0.5) * -26}px`);
-      }
-      if (vetoCopy) vetoCopy.style.setProperty("--veto-copy-y", `${(p - 0.5) * -18}px`);
-      if (vetoTags) vetoTags.style.setProperty("--tag-y", `${(p - 0.5) * 24}px`);
-    }
-
-    if (diagHero && diagBg && !reduceMotion.matches) {
-      const rect = diagHero.getBoundingClientRect();
-      const p = clamp((vh - rect.top) / (vh + rect.height));
-      diagBg.style.setProperty("--diag-y", `${(p - 0.5) * -38}px`);
-    }
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = `${clamp(scrollY / Math.max(docHeight, 1)) * 100}%`;
   };
-
-  const onScroll = () => {
+  window.addEventListener("scroll", () => {
     if (rafPending) return;
     rafPending = true;
     requestAnimationFrame(updateScroll);
-  };
-
-  window.addEventListener("scroll", onScroll, { passive: true });
-  window.addEventListener("resize", onScroll);
-  if (desktopQuery.addEventListener) desktopQuery.addEventListener("change", onScroll);
+  }, { passive: true });
+  window.addEventListener("resize", updateScroll);
   updateScroll();
 })();

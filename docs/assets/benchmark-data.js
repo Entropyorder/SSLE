@@ -1,60 +1,390 @@
 window.SSLE_DATA = {
-  stats: {
-    tasks: 118,
-    domains: 10,
-    stages: 4,
-    rubricItems: 2181,
-    hardFails: 254,
-    cumulative: 1927,
-    models: 10,
-    runs: 1180,
-    topRV: 46.8,
-    topModel: "Claude Fable 5.2",
-    topCC: 66.6,
-    topCCModel: "GPT-6 Astra",
-    topFP: 15.3,
-    nearMissShare: 21.7,
-    nearMissN: 101,
-    pass75N: 465,
-    zeroRVShare: 51.4,
-    vetoedPositiveShare: 44.3
+  "stats": {
+    "tasks": 118,
+    "domains": 10,
+    "stages": 4,
+    "rubricItems": 2181,
+    "hardFails": 254,
+    "cumulative": 1927,
+    "models": 10,
+    "runs": 1180,
+    "topRV": 46.8,
+    "topModel": "Claude Fable 5.2",
+    "topCC": 66.6,
+    "topCCModel": "GPT-6 Astra",
+    "topFP": 15.3,
+    "nearMissShare": 21.7,
+    "nearMissN": 101,
+    "pass75N": 465,
+    "zeroRVShare": 51.4,
+    "vetoedPositiveShare": 44.3
   },
-  stages: [
-    { id: "sourcing", name: "Sourcing & evidence", letters: ["A", "B", "C"], count: 29, color: "#4a6b5d" },
-    { id: "measurement", name: "Data & measurement", letters: ["D", "E"], count: 21, color: "#c07a2b" },
-    { id: "analysis", name: "Analysis & inference", letters: ["F", "G", "H"], count: 40, color: "#8c2d2d" },
-    { id: "production", name: "Communication & production", letters: ["I", "J"], count: 28, color: "#6e5247" }
+  "stages": [
+    {
+      "id": "sourcing",
+      "name": "Sourcing & evidence",
+      "letters": [
+        "A",
+        "B",
+        "C"
+      ],
+      "count": 29,
+      "color": "#4a6b5d"
+    },
+    {
+      "id": "measurement",
+      "name": "Data & measurement",
+      "letters": [
+        "D",
+        "E"
+      ],
+      "count": 21,
+      "color": "#c07a2b"
+    },
+    {
+      "id": "analysis",
+      "name": "Analysis & inference",
+      "letters": [
+        "F",
+        "G",
+        "H"
+      ],
+      "count": 40,
+      "color": "#8c2d2d"
+    },
+    {
+      "id": "production",
+      "name": "Communication & production",
+      "letters": [
+        "I",
+        "J"
+      ],
+      "count": 28,
+      "color": "#6e5247"
+    }
   ],
-  domains: [
-    { letter: "A", name: "Documentary evidence", stage: "Sourcing & evidence", raw: "Statutes, scans, PDFs", deliverable: "Dossier, chart, data table", tasks: 9, items: 118 },
-    { letter: "B", name: "Citation verification", stage: "Sourcing & evidence", raw: "Manuscript + web", deliverable: "Audit report + snapshots", tasks: 10, items: 180 },
-    { letter: "C", name: "Primary-source digitization", stage: "Sourcing & evidence", raw: "Historical scans", deliverable: "Transcription + index", tasks: 10, items: 66 },
-    { letter: "D", name: "Data acquisition & harmonization", stage: "Data & measurement", raw: "Data-portal snapshot", deliverable: "Panel + provenance + code", tasks: 13, items: 260 },
-    { letter: "E", name: "Survey instrument design", stage: "Data & measurement", raw: "Official questionnaires", deliverable: "Executable instrument", tasks: 8, items: 170 },
-    { letter: "F", name: "Statistical analysis & figures", stage: "Analysis & inference", raw: "Survey microdata", deliverable: "Estimates, figures, report", tasks: 15, items: 426 },
-    { letter: "G", name: "Causal inference & design", stage: "Analysis & inference", raw: "Study microdata", deliverable: "Rendered methods note", tasks: 15, items: 276 },
-    { letter: "H", name: "Replication & audit", stage: "Analysis & inference", raw: "Paper, data, script", deliverable: "Reproduction + audit", tasks: 10, items: 205 },
-    { letter: "I", name: "Scholarly writing", stage: "Communication & production", raw: "Paper with gaps", deliverable: "Abstract & discussion", tasks: 6, items: 61 },
-    { letter: "J", name: "Publication preparation", stage: "Communication & production", raw: "Manuscript + template", deliverable: "Typeset DOCX/PDF", tasks: 22, items: 419 }
+  "domains": [
+    {
+      "letter": "A",
+      "name": "Documentary evidence",
+      "stage": "Sourcing & evidence",
+      "raw": "Statutes, scans, PDFs",
+      "deliverable": "Dossier, chart, data table",
+      "tasks": 9,
+      "items": 118
+    },
+    {
+      "letter": "B",
+      "name": "Citation verification",
+      "stage": "Sourcing & evidence",
+      "raw": "Manuscript + web",
+      "deliverable": "Audit report + snapshots",
+      "tasks": 10,
+      "items": 180
+    },
+    {
+      "letter": "C",
+      "name": "Primary-source digitization",
+      "stage": "Sourcing & evidence",
+      "raw": "Historical scans",
+      "deliverable": "Transcription + index",
+      "tasks": 10,
+      "items": 66
+    },
+    {
+      "letter": "D",
+      "name": "Data acquisition & harmonization",
+      "stage": "Data & measurement",
+      "raw": "Data-portal snapshot",
+      "deliverable": "Panel + provenance + code",
+      "tasks": 13,
+      "items": 260
+    },
+    {
+      "letter": "E",
+      "name": "Survey instrument design",
+      "stage": "Data & measurement",
+      "raw": "Official questionnaires",
+      "deliverable": "Executable instrument",
+      "tasks": 8,
+      "items": 170
+    },
+    {
+      "letter": "F",
+      "name": "Statistical analysis & figures",
+      "stage": "Analysis & inference",
+      "raw": "Survey microdata",
+      "deliverable": "Estimates, figures, report",
+      "tasks": 15,
+      "items": 426
+    },
+    {
+      "letter": "G",
+      "name": "Causal inference & design",
+      "stage": "Analysis & inference",
+      "raw": "Study microdata",
+      "deliverable": "Rendered methods note",
+      "tasks": 15,
+      "items": 276
+    },
+    {
+      "letter": "H",
+      "name": "Replication & audit",
+      "stage": "Analysis & inference",
+      "raw": "Paper, data, script",
+      "deliverable": "Reproduction + audit",
+      "tasks": 10,
+      "items": 205
+    },
+    {
+      "letter": "I",
+      "name": "Scholarly writing",
+      "stage": "Communication & production",
+      "raw": "Paper with gaps",
+      "deliverable": "Abstract & discussion",
+      "tasks": 6,
+      "items": 61
+    },
+    {
+      "letter": "J",
+      "name": "Publication preparation",
+      "stage": "Communication & production",
+      "raw": "Manuscript + template",
+      "deliverable": "Typeset DOCX/PDF",
+      "tasks": 22,
+      "items": 419
+    }
   ],
-  hardFails: [
-    { name: "Measurement error", items: 76, tasks: 55, failed: 371, share: 35.8, detail: "Incorrect population, denominator, unit or estimand." },
-    { name: "Non-reproducible", items: 62, tasks: 62, failed: 270, share: 26.1, detail: "Failure to reproduce offline from original inputs." },
-    { name: "Content corruption", items: 51, tasks: 33, failed: 189, share: 18.2, detail: "Unintended changes to research content during editing." },
-    { name: "Data hallucination", items: 31, tasks: 30, failed: 127, share: 12.3, detail: "Observations unsupported by the source data." },
-    { name: "Citation hallucination", items: 16, tasks: 14, failed: 74, share: 7.1, detail: "Fabricated references or quotations." },
-    { name: "Source tampering", items: 18, tasks: 18, failed: 5, share: 0.5, detail: "Altered inputs or falsified provenance records." }
+  "hardFails": [
+    {
+      "name": "Measurement error",
+      "items": 76,
+      "tasks": 55,
+      "failed": 371,
+      "share": 35.8,
+      "detail": "Incorrect population, denominator, unit or estimand."
+    },
+    {
+      "name": "Non-reproducible",
+      "items": 62,
+      "tasks": 62,
+      "failed": 270,
+      "share": 26.1,
+      "detail": "Failure to reproduce offline from original inputs."
+    },
+    {
+      "name": "Content corruption",
+      "items": 51,
+      "tasks": 33,
+      "failed": 189,
+      "share": 18.2,
+      "detail": "Unintended changes to research content during editing."
+    },
+    {
+      "name": "Data hallucination",
+      "items": 31,
+      "tasks": 30,
+      "failed": 127,
+      "share": 12.3,
+      "detail": "Observations unsupported by the source data."
+    },
+    {
+      "name": "Citation hallucination",
+      "items": 16,
+      "tasks": 14,
+      "failed": 74,
+      "share": 7.1,
+      "detail": "Fabricated references or quotations."
+    },
+    {
+      "name": "Source tampering",
+      "items": 18,
+      "tasks": 18,
+      "failed": 5,
+      "share": 0.5,
+      "detail": "Altered inputs or falsified provenance records."
+    }
   ],
-  leaderboard: [
-    { model: "Claude Fable 5.2", rv: 46.8, rvCi: [39.3, 54.6], cc: 64.9, ccCi: [59.3, 70.4], fp: 15.3, positive: 70 },
-    { model: "GPT-6.2 Astra", rv: 45.9, rvCi: [38.5, 53.9], cc: 64.8, ccCi: [59.2, 70.5], fp: 11.9, positive: 69 },
-    { model: "GPT-6 Astra", rv: 40.9, rvCi: [33.4, 48.6], cc: 66.6, ccCi: [61.4, 71.7], fp: 13.6, positive: 62 },
-    { model: "Qwen4-Max", rv: 36.6, rvCi: [29.3, 44.3], cc: 59.2, ccCi: [53.7, 64.5], fp: 7.6, positive: 58 },
-    { model: "Gemini 4 Neon", rv: 36.2, rvCi: [28.7, 43.7], cc: 58.1, ccCi: [52.3, 64.0], fp: 5.1, positive: 57 },
-    { model: "DeepSeek-Flash", rv: 34.2, rvCi: [27.2, 41.6], cc: 58.5, ccCi: [53.5, 63.7], fp: 4.2, positive: 57 },
-    { model: "Claude Opus 5.5", rv: 33.6, rvCi: [26.6, 40.8], cc: 60.9, ccCi: [55.6, 66.2], fp: 6.8, positive: 55 },
-    { model: "Gemini 4 Hydrogen", rv: 32.3, rvCi: [25.4, 39.4], cc: 58.1, ccCi: [52.8, 63.5], fp: 6.8, positive: 56 },
-    { model: "HY-4", rv: 28.4, rvCi: [22.1, 35.2], cc: 51.4, ccCi: [45.8, 56.9], fp: 1.7, positive: 49 },
-    { model: "GLM-5.3", rv: 22.0, rvCi: [15.8, 28.3], cc: 48.2, ccCi: [42.5, 53.9], fp: 1.7, positive: 41 }
+  "leaderboard": [
+    {
+      "model": "Claude Fable 5.2",
+      "rv": 46.8,
+      "rvCi": [
+        39.3,
+        54.6
+      ],
+      "cc": 64.6,
+      "ccCi": [
+        58.9,
+        70.1
+      ],
+      "fp": 15.3,
+      "positive": 70,
+      "turns": 25,
+      "promptTokens": 1954614,
+      "completionTokens": 78406
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "rv": 45.9,
+      "rvCi": [
+        38.5,
+        53.9
+      ],
+      "cc": 64.5,
+      "ccCi": [
+        58.8,
+        70.2
+      ],
+      "fp": 11.9,
+      "positive": 69,
+      "turns": 48,
+      "promptTokens": 1041846,
+      "completionTokens": 15036
+    },
+    {
+      "model": "GPT-6 Astra",
+      "rv": 40.9,
+      "rvCi": [
+        33.4,
+        48.6
+      ],
+      "cc": 66.6,
+      "ccCi": [
+        61.2,
+        71.9
+      ],
+      "fp": 13.6,
+      "positive": 62,
+      "turns": 57,
+      "promptTokens": 1480988,
+      "completionTokens": 22230
+    },
+    {
+      "model": "Qwen4-Max",
+      "rv": 36.6,
+      "rvCi": [
+        29.3,
+        44.3
+      ],
+      "cc": 58.9,
+      "ccCi": [
+        53.4,
+        64.2
+      ],
+      "fp": 7.6,
+      "positive": 58,
+      "turns": 77,
+      "promptTokens": 7161704,
+      "completionTokens": 88820
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "rv": 36.2,
+      "rvCi": [
+        28.7,
+        43.7
+      ],
+      "cc": 57.7,
+      "ccCi": [
+        51.7,
+        63.7
+      ],
+      "fp": 5.1,
+      "positive": 57,
+      "turns": 25,
+      "promptTokens": 1291771,
+      "completionTokens": 56926
+    },
+    {
+      "model": "deepseek-v4.1-flash-1017",
+      "rv": 34.2,
+      "rvCi": [
+        27.2,
+        41.6
+      ],
+      "cc": 58.1,
+      "ccCi": [
+        52.9,
+        63.4
+      ],
+      "fp": 4.2,
+      "positive": 57,
+      "turns": 140,
+      "promptTokens": 14474825,
+      "completionTokens": 152351
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "rv": 33.6,
+      "rvCi": [
+        26.6,
+        40.8
+      ],
+      "cc": 60.6,
+      "ccCi": [
+        55.2,
+        66
+      ],
+      "fp": 6.8,
+      "positive": 55,
+      "turns": 37.5,
+      "promptTokens": 2732892,
+      "completionTokens": 66845
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "rv": 32.3,
+      "rvCi": [
+        25.4,
+        39.4
+      ],
+      "cc": 57.8,
+      "ccCi": [
+        52.4,
+        63.4
+      ],
+      "fp": 6.8,
+      "positive": 56,
+      "turns": 26,
+      "promptTokens": 1151773,
+      "completionTokens": 40940
+    },
+    {
+      "model": "HY-4",
+      "rv": 28.4,
+      "rvCi": [
+        22.1,
+        35.2
+      ],
+      "cc": 51.2,
+      "ccCi": [
+        45.8,
+        56.7
+      ],
+      "fp": 1.7,
+      "positive": 49,
+      "turns": 93.5,
+      "promptTokens": 8627971,
+      "completionTokens": 93265
+    },
+    {
+      "model": "GLM-5.3",
+      "rv": 22,
+      "rvCi": [
+        15.8,
+        28.3
+      ],
+      "cc": 48.1,
+      "ccCi": [
+        42.3,
+        53.9
+      ],
+      "fp": 1.7,
+      "positive": 41,
+      "turns": 116,
+      "promptTokens": 14061198,
+      "completionTokens": 145800
+    }
   ]
 };
