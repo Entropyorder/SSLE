@@ -7,7 +7,6 @@ window.SSLE_DATA = {
     "hardFails": 254,
     "cumulative": 1927,
     "models": 10,
-    "runs": 1180,
     "topRV": 46.8,
     "topModel": "Claude Fable 5.2",
     "topCC": 66.6,

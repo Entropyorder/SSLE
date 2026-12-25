@@ -384,7 +384,7 @@ window.SSLE_TASKS = [
     "domain_label": "Data acquisition & harmonization",
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
-    "title": "C01 · 女性劳动参与研究的数据审计与国别简报",
+    "title": "Labor participation: auditing sex-disaggregated series across 16 countries",
     "path": "tasks/D-data-harmonization/ssle-d01-labour-gender-audit",
     "topic": "Labor participation",
     "brief": "Build comparable labor force participation and unemployment series by sex for 16 countries from World Bank and ILO estimates."
@@ -397,7 +397,7 @@ window.SSLE_TASKS = [
     "domain_label": "Data acquisition & harmonization",
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
-    "title": "C03 · 城乡通电差距：指标取证与服务覆盖工作簿",
+    "title": "Electricity access: reconciling urban, rural and national coverage",
     "path": "tasks/D-data-harmonization/ssle-d02-electricity-access-audit",
     "topic": "Electricity access",
     "brief": "Reconcile urban and rural electricity coverage with national rates using population shares, preserving discrepancies."
@@ -410,7 +410,7 @@ window.SSLE_TASKS = [
     "domain_label": "Data acquisition & harmonization",
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
-    "title": "C04 · 饮水与卫生服务：基本服务和安全管理口径重建",
+    "title": "Drinking water and sanitation: building a country-year panel",
     "path": "tasks/D-data-harmonization/ssle-d03-water-sanitation-harmonization",
     "topic": "Water and sanitation",
     "brief": "Build a country-year panel of drinking water and sanitation services, distinguishing missing observations from zero coverage."
@@ -423,7 +423,7 @@ window.SSLE_TASKS = [
     "domain_label": "Data acquisition & harmonization",
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
-    "title": "C05 · 侨汇依赖：金额、GDP占比与跨币种核对",
+    "title": "Remittances: currency reconciliation and shares of GDP",
     "path": "tasks/D-data-harmonization/ssle-d04-remittance-currency-reconciliation",
     "topic": "Remittances",
     "brief": "Reconcile remittance amounts across currencies and check reported shares of GDP against independently calculated ratios."
@@ -436,7 +436,7 @@ window.SSLE_TASKS = [
     "domain_label": "Data acquisition & harmonization",
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
-    "title": "C06 · 卫生支出负担：三个分母的 Excel 审计",
+    "title": "Health spending: auditing three denominators",
     "path": "tasks/D-data-harmonization/ssle-d05-health-expenditure-audit",
     "topic": "Health spending",
     "brief": "Audit health spending relative to GDP, out-of-pocket spending relative to total health spending, and spending per person."
@@ -449,7 +449,7 @@ window.SSLE_TASKS = [
     "domain_label": "Data acquisition & harmonization",
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
-    "title": "C07 · 中学教育性别差距：毛入学率而非完成率",
+    "title": "Secondary education: gross enrollment by sex across 16 countries",
     "path": "tasks/D-data-harmonization/ssle-d06-education-gender-comparison",
     "topic": "School enrollment",
     "brief": "Compare gross secondary enrollment by sex across 16 countries and document gaps in the underlying series."
@@ -462,7 +462,7 @@ window.SSLE_TASKS = [
     "domain_label": "Data acquisition & harmonization",
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
-    "title": "C08 · 城市化与老龄化：统计总量、人口份额和加权比较",
+    "title": "Urbanization and aging: totals, population shares and weighted comparisons",
     "path": "tasks/D-data-harmonization/ssle-d07-urbanization-ageing-comparison",
     "topic": "Urbanization and aging",
     "brief": "Compare national population shares with equal-weighted, population-weighted and officially published regional aggregates."
@@ -475,7 +475,7 @@ window.SSLE_TASKS = [
     "domain_label": "Data acquisition & harmonization",
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
-    "title": "C10 · 欧洲消费价格：同比率的月份与异常解释",
+    "title": "European consumer prices: monthly year-on-year inflation",
     "path": "tasks/D-data-harmonization/ssle-d08-consumer-inflation-analysis",
     "topic": "Consumer prices",
     "brief": "Harmonize monthly European inflation rates for food, energy and all items, distinguishing annual rates of change from price indexes."
@@ -488,7 +488,7 @@ window.SSLE_TASKS = [
     "domain_label": "Data acquisition & harmonization",
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
-    "title": "C11 · 能源平衡的Excel复核：供给、转化与最终消费",
+    "title": "Energy balances: reconciling supply, transformation and final consumption",
     "path": "tasks/D-data-harmonization/ssle-d09-energy-balance-reconciliation",
     "topic": "Energy balances",
     "brief": "Reconcile energy supply, transformation and final consumption across six European countries without double-counting flows."
@@ -501,7 +501,7 @@ window.SSLE_TASKS = [
     "domain_label": "Data acquisition & harmonization",
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
-    "title": "C12 · 欧洲年初人口：统计日期与国家组口径",
+    "title": "January 1 population: aligning Eurostat and World Bank series",
     "path": "tasks/D-data-harmonization/ssle-d10-population-reference-harmonization",
     "topic": "Population dates",
     "brief": "Compare Eurostat population counts on January 1 with annual World Bank estimates, aligning dates and country groups."
@@ -514,7 +514,7 @@ window.SSLE_TASKS = [
     "domain_label": "Data acquisition & harmonization",
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
-    "title": "C13 · 加州四站天气：原始定长档案到农业气候工作簿",
+    "title": "California weather stations: from fixed-width archives to a climate workbook",
     "path": "tasks/D-data-harmonization/ssle-d11-california-weather-cleaning",
     "topic": "California weather",
     "brief": "Parse fixed-width daily records from four stations and report precipitation, temperature, hot days and seasonal coverage."
@@ -527,7 +527,7 @@ window.SSLE_TASKS = [
     "domain_label": "Data acquisition & harmonization",
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
-    "title": "C14 · 美国城市观测站热夜与冻日：日值质量和气候比较",
+    "title": "Hot nights and freezing days at four U.S. stations",
     "path": "tasks/D-data-harmonization/ssle-d12-urban-temperature-extremes",
     "topic": "Hot nights and frost",
     "brief": "Compare hot nights and freezing days at four U.S. stations and repeat the analysis on days with valid data at every station."
@@ -540,7 +540,7 @@ window.SSLE_TASKS = [
     "domain_label": "Data acquisition & harmonization",
     "stage": "Data & measurement",
     "category": "D-data-harmonization",
-    "title": "C20 · NHANES肾功能证据：实验室量纲、检出界与可识别范围",
+    "title": "NHANES kidney biomarkers: units, detection limits and observable ranges",
     "path": "tasks/D-data-harmonization/ssle-d13-kidney-biomarker-harmonization",
     "topic": "Kidney biomarkers",
     "brief": "Harmonize units and detection limits for adult kidney biomarkers in the 2017--2020 NHANES laboratory files."
@@ -553,7 +553,7 @@ window.SSLE_TASKS = [
     "domain_label": "Survey instrument design",
     "stage": "Data & measurement",
     "category": "E-instrument-design",
-    "title": "H04 · ESS12面访转纸笔：同一研究模块的双模式还原",
+    "title": "ESS Round 12 survey modes: adapting the well-being module for paper",
     "path": "tasks/E-instrument-design/ssle-e01-ess-mode-adaptation",
     "topic": "Survey modes",
     "brief": "Compare the ESS Round 12 interview and paper questionnaires and adapt the well-being module for self-completion with working skip rules."
@@ -566,7 +566,7 @@ window.SSLE_TASKS = [
     "domain_label": "Survey instrument design",
     "stage": "Data & measurement",
     "category": "E-instrument-design",
-    "title": "H06 · DHS7到DHS8：妊娠史变更的研究衔接包",
+    "title": "DHS-7 to DHS-8: linking pregnancy histories to maternal care",
     "path": "tasks/E-instrument-design/ssle-e02-dhs-pregnancy-transition",
     "topic": "Pregnancy histories",
     "brief": "Map birth and pregnancy histories across two consecutive waves of an official demographic survey questionnaire so interviewers link maternal care to the correct event."
@@ -579,7 +579,7 @@ window.SSLE_TASKS = [
     "domain_label": "Survey instrument design",
     "stage": "Data & measurement",
     "category": "E-instrument-design",
-    "title": "H11 · 企业融资障碍：未申请、被拒和获贷的路径重建",
+    "title": "Business finance barriers: routing non-applicants, rejects and recipients",
     "path": "tasks/E-instrument-design/ssle-e03-enterprise-finance-routing",
     "topic": "Business finance",
     "brief": "Use two Enterprise Survey questionnaires to design digital lending questions for firms that never applied, were rejected or received credit."
@@ -592,7 +592,7 @@ window.SSLE_TASKS = [
     "domain_label": "Survey instrument design",
     "stage": "Data & measurement",
     "category": "E-instrument-design",
-    "title": "H14 · 企业疫情追访：关闭、失访和存活企业的分母",
+    "title": "Pandemic business follow-up: closures, attrition and surviving firms",
     "path": "tasks/E-instrument-design/ssle-e04-enterprise-pandemic-followup",
     "topic": "Pandemic follow-up",
     "brief": "Align the COVID-19 business follow-up with the regular Enterprise Survey, distinguishing closures from nonresponse and survival."
@@ -605,7 +605,7 @@ window.SSLE_TASKS = [
     "domain_label": "Survey instrument design",
     "stage": "Data & measurement",
     "category": "E-instrument-design",
-    "title": "H15 · NHANES食物安全：官方题项与真实发布回答的反向核对",
+    "title": "NHANES food security: reconciling official items and released responses",
     "path": "tasks/E-instrument-design/ssle-e05-foodsecurity-response-reconciliation",
     "topic": "Food security",
     "brief": "Use NHANES questionnaires, interviewer guidance and released responses to distinguish valid skips from unexplained missing answers."
@@ -618,7 +618,7 @@ window.SSLE_TASKS = [
     "domain_label": "Survey instrument design",
     "stage": "Data & measurement",
     "category": "E-instrument-design",
-    "title": "H18 · SHARE老龄问卷：代理回答与健康题资格审核",
+    "title": "SHARE proxy eligibility: who answers health and cognition items",
     "path": "tasks/E-instrument-design/ssle-e06-share-proxy-eligibility",
     "topic": "Proxy interviews",
     "brief": "Reconcile two language versions of an official aging-survey questionnaire to identify who may answer each health and cognition question by proxy."
@@ -631,7 +631,7 @@ window.SSLE_TASKS = [
     "domain_label": "Survey instrument design",
     "stage": "Data & measurement",
     "category": "E-instrument-design",
-    "title": "H19 · SHARE照护网络：家庭成员、帮助事件与费用分母",
+    "title": "SHARE care networks: helpers, events and cost denominators",
     "path": "tasks/E-instrument-design/ssle-e07-share-care-network",
     "topic": "Care networks",
     "brief": "Design an interview module from official survey documentation that links helpers, recipients and care costs without counting the same respondent more than once."
@@ -644,7 +644,7 @@ window.SSLE_TASKS = [
     "domain_label": "Survey instrument design",
     "stage": "Data & measurement",
     "category": "E-instrument-design",
-    "title": "H20 · DHS女性问卷跨语言迁移：正式英文本和法文本的结构核对",
+    "title": "DHS women's questionnaire: cross-language routing and a Chinese module",
     "path": "tasks/E-instrument-design/ssle-e08-dhs-bilingual-migration",
     "topic": "Bilingual routing",
     "brief": "Compare two language versions of an official demographic survey questionnaire across wording, units, recall periods and skips, then prepare a Chinese interview module."
@@ -1255,7 +1255,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A01-1 · 冲突模板与出版双版本",
+    "title": "Climate and plastics: resolving conflicting journal templates",
     "path": "tasks/J-publication-preparation/ssle-j01-climate-journal-transfer",
     "topic": "Climate and plastics",
     "brief": "Resolve conflicting journal templates and produce manuscript and proof versions of a study on support for plastics policy."
@@ -1268,7 +1268,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A02-3 · 无共享ID的独立分稿合并 · 第三版3（V4）",
+    "title": "Language and status: merging independent drafts without shared IDs",
     "path": "tasks/J-publication-preparation/ssle-j02-language-manuscript-merge",
     "topic": "Language and status",
     "brief": "Merge independently edited drafts of a study on language proficiency and social status without shared identifiers."
@@ -1281,7 +1281,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A03-1 · 只依据PDF的原生结构恢复 · V4",
+    "title": "Local officials' confidence in elections: rebuilding an editable article from PDF",
     "path": "tasks/J-publication-preparation/ssle-j03-election-pdf-reconstruction",
     "topic": "Election confidence",
     "brief": "Rebuild an editable Word article from the PDF of a study of U.S. local officials' confidence in elections."
@@ -1294,7 +1294,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A03-2 · 只依据 PDF 的原生结构恢复 · V4",
+    "title": "Exclusion and self-esteem: rebuilding a longitudinal article from PDF",
     "path": "tasks/J-publication-preparation/ssle-j04-exclusion-pdf-reconstruction",
     "topic": "Social exclusion",
     "brief": "Rebuild a longitudinal study of exclusion and self-esteem as an editable Word document from its PDF."
@@ -1307,7 +1307,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A03-3 · 只依据 PDF 的原生结构恢复 · V4",
+    "title": "Civic participation: reconstructing a Word article from typeset PDF",
     "path": "tasks/J-publication-preparation/ssle-j05-participation-pdf-reconstruction",
     "topic": "Civic participation",
     "brief": "Reconstruct a Word article on perceived social contribution and political participation from the typeset PDF."
@@ -1320,7 +1320,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A04-1 · 可增量更新的 LaTeX 投稿工程（V4）",
+    "title": "International migration: an updatable LaTeX submission",
     "path": "tasks/J-publication-preparation/ssle-j06-migration-latex-submission",
     "topic": "Migration models",
     "brief": "Convert a Word paper on international migration and its supplements into a LaTeX project that supports incremental updates."
@@ -1333,7 +1333,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A04-3 · 可增量更新的 LaTeX 投稿工程（V4）",
+    "title": "Cancer screening and financial literacy: an updatable LaTeX submission",
     "path": "tasks/J-publication-preparation/ssle-j07-literacy-latex-submission",
     "topic": "Cancer screening",
     "brief": "Build an updatable LaTeX submission from a Word study of financial literacy, education and cancer screening in Japan."
@@ -1346,7 +1346,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A05-1 · 带词法作用域的 TeX 到 Word 迁移 · V4",
+    "title": "Police turnover intentions: scoped TeX-to-Word conversion",
     "path": "tasks/J-publication-preparation/ssle-j08-police-tex-conversion",
     "topic": "Police employment",
     "brief": "Convert a TeX project on turnover intentions among Malaysian police officers to Word while preserving local macro meanings."
@@ -1359,7 +1359,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A05-2 · 带词法作用域的 TeX 到 Word 迁移 · V4",
+    "title": "Education inequality in China: TeX-to-Word conversion",
     "path": "tasks/J-publication-preparation/ssle-j09-education-tex-conversion",
     "topic": "Education inequality",
     "brief": "Transfer a TeX study of educational inequality in China to editable Word, preserving equations, figures and references."
@@ -1372,7 +1372,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A05-3 · 带词法作用域的 TeX 到 Word 迁移（V4）",
+    "title": "LGBT conversations on Twitter in Singapore: TeX-to-Word conversion",
     "path": "tasks/J-publication-preparation/ssle-j10-socialmedia-tex-conversion",
     "topic": "Social media",
     "brief": "Convert a TeX study of LGBT conversations on Twitter in Singapore to editable Word and verify the rendered document."
@@ -1385,7 +1385,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A06-1 · 按授权边界处理混合位置修订 · V4",
+    "title": "Tuberculosis and social mobility: resolving mixed-location revisions",
     "path": "tasks/J-publication-preparation/ssle-j11-tuberculosis-revision-resolution",
     "topic": "Tuberculosis",
     "brief": "Resolve authorized edits in a study of tuberculosis and social mobility, retaining unresolved changes for review."
@@ -1398,7 +1398,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A06-2 · 按授权边界处理混合位置修订 · 第三版2",
+    "title": "Health worker burnout: separating approved and pending revisions",
     "path": "tasks/J-publication-preparation/ssle-j12-burnout-revision-resolution",
     "topic": "Health worker burnout",
     "brief": "Separate approved from pending revisions in a manuscript on occupational stress and burnout among health workers."
@@ -1411,7 +1411,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A06-3 · 按授权边界处理混合位置修订 · V4",
+    "title": "Exercise and well-being: applying editorial decisions to text and tables",
     "path": "tasks/J-publication-preparation/ssle-j13-exercise-revision-resolution",
     "topic": "Exercise and well-being",
     "brief": "Apply editorial decisions to text and tables in an exercise study and produce clean and tracked versions."
@@ -1424,7 +1424,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A07-1 · 无编号映射的冲突书目消歧 · V4",
+    "title": "Gender and bioeconomy research: disambiguating conflicting bibliography entries",
     "path": "tasks/J-publication-preparation/ssle-j14-bioeconomy-bibliography-repair",
     "topic": "Bioeconomy research",
     "brief": "Disambiguate conflicting references and repair citations in a study of gender and bioeconomy research."
@@ -1437,7 +1437,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A07-2 · 无编号映射的冲突书目消歧 · V4",
+    "title": "School-to-work decisions: repairing references without a numbering key",
     "path": "tasks/J-publication-preparation/ssle-j15-career-bibliography-repair",
     "topic": "Career decisions",
     "brief": "Repair the bibliography of a school-to-work study by matching conflicting entries without a numbering key."
@@ -1450,7 +1450,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A08-1 · 脚注与引用的插入后稳定性 · V4",
+    "title": "Household investment: linked footnotes and renumbering stability",
     "path": "tasks/J-publication-preparation/ssle-j16-investment-crossreference-stability",
     "topic": "Stock returns",
     "brief": "Convert manual notes to linked Word footnotes in a household investment paper and test renumbering after insertions."
@@ -1463,7 +1463,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A08-2 · 脚注与引用的插入后稳定性 · 第三版2",
+    "title": "Japanese investors and panic selling: stable footnotes and cross-references",
     "path": "tasks/J-publication-preparation/ssle-j17-panic-crossreference-stability",
     "topic": "Panic selling",
     "brief": "Repair footnotes and cross-references in a study of Japanese investors so links survive later edits."
@@ -1476,7 +1476,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A09-1 · 从语义分组恢复长表 · V4",
+    "title": "Barriers to home retrofits: reconstructing a statistical appendix",
     "path": "tasks/J-publication-preparation/ssle-j18-housing-table-reconstruction",
     "topic": "Housing retrofits",
     "brief": "Reconstruct a statistical appendix from fragmented tables in a study of barriers to home retrofits."
@@ -1489,7 +1489,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A09-3 · 从语义分组恢复长表 · 第三版3",
+    "title": "Rural digital economy and urbanization in China: reassembling long tables",
     "path": "tasks/J-publication-preparation/ssle-j19-urbanization-table-reconstruction",
     "topic": "Urbanization",
     "brief": "Reassemble long tables on China's rural digital economy and urbanization, preserving row groups, units and notes."
@@ -1502,7 +1502,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A10-3 · 双语多版本与前置页隔离 · 第三版3",
+    "title": "Grassroots governance: adding bilingual front matter",
     "path": "tasks/J-publication-preparation/ssle-j20-governance-bilingual-layout",
     "topic": "Local governance",
     "brief": "Add approved Chinese front matter to an English study of grassroots governance while keeping the editorial guide distinct."
@@ -1515,7 +1515,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A12-2 · 版本冲突资源与可迁移构建 · V4",
+    "title": "Paris Olympics attention: resolving asset conflicts and offline builds",
     "path": "tasks/J-publication-preparation/ssle-j21-olympics-portable-build",
     "topic": "Paris Olympics",
     "brief": "Resolve competing asset versions and restore an offline LaTeX build for a study of public attention to the Paris Olympics."
@@ -1528,7 +1528,7 @@ window.SSLE_TASKS = [
     "domain_label": "Publication preparation",
     "stage": "Communication & production",
     "category": "J-publication-preparation",
-    "title": "A12-3 · 版本冲突资源与可迁移构建 · V4",
+    "title": "Climate change denial: repairing TeX dependencies for offline builds",
     "path": "tasks/J-publication-preparation/ssle-j22-climate-portable-build",
     "topic": "Climate change denial",
     "brief": "Repair a climate denial paper's TeX dependencies and package the manuscript for an offline rebuild on another machine."
