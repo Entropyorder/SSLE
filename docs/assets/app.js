@@ -225,7 +225,6 @@
       class: "dominated-wash",
       d: `${frontierPath} V${bottom.toFixed(1)} H${stepX(frontier[0])} Z`,
     }));
-    svg.append(svgElement("path", { class: "pareto-line", d: frontierPath }));
 
     const shortNames = {
       "Claude Fable 5.2": "Fable 5.2",
@@ -256,10 +255,19 @@
         class: isFrontier ? "point frontier-point" : "point", cx: horizontal, cy: vertical, r: radius,
       }));
       const text = label(compact ? (shortNames[row.model] || row.model) : row.model, horizontal, vertical, "point-label");
-      group.append(bubble, text);
+      group.append(bubble);
       svg.append(group);
       points.push({ text, group, horizontal, vertical, radius });
     }
+    const frontierLayer = svgElement("g", { class: "pareto-overlay" });
+    frontierLayer.append(
+      svgElement("path", { class: "pareto-casing", d: frontierPath }),
+      svgElement("path", { class: "pareto-line", d: frontierPath }),
+    );
+    svg.append(frontierLayer);
+    const labelLayer = svgElement("g", { class: "labels" });
+    svg.append(labelLayer);
+    for (const point of points) labelLayer.append(point.text);
     scatter.replaceChildren(svg);
 
     const boxes = [];
@@ -321,7 +329,7 @@
             y2: ty - vy / length * 3,
             class: "leader",
           });
-          p.group.insertBefore(leader, p.text);
+          labelLayer.insertBefore(leader, p.text);
         }
       } else {
         p.text.setAttribute("x", p.horizontal);
