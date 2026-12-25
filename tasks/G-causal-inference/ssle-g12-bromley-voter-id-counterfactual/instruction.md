@@ -1,4 +1,4 @@
-# 1. Task (Scenario / Agentic)
+# Voter identification and counterfactual turnout in Bromley
 
 Write a self-contained, single-borough counterfactual assessment for local-election policy analysts: what would turnout have been in Bromley without its 2018 mixed voter ID pilot? Does the conclusion depend on any particular donor borough?
 

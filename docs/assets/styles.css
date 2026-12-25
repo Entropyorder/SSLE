@@ -211,8 +211,11 @@ figure h3 { display: flex; justify-content: space-between; align-items: center; 
 .bubble-key::before { width: 6px; height: 6px; }
 .bubble-key::after { width: 11px; height: 11px; }
 .pareto-key { display: inline-block; width: 18px; border-top: 2px dashed var(--cc); }
-.pareto-line { fill: none; stroke: var(--cc); stroke-width: 1.6; stroke-dasharray: 6 4; opacity: .85; }
-.point.frontier-point { stroke-width: 2; }
+.pareto-line { fill: none; stroke: var(--cc); stroke-width: 1.8; stroke-dasharray: 6 4; opacity: .88; }
+.plot rect.scatter-field { fill: #fbf9f0; stroke: #e8e3d4; stroke-width: 1; }
+.dominated-wash { fill: url(#frontier-wash); }
+.frontier-ring { fill: none; stroke: var(--rv); stroke-width: 1; opacity: .4; }
+.point.frontier-point { fill: var(--rv); stroke: var(--sheet); stroke-width: 2; }
 .plot { position: relative; margin-block: auto; min-height: 454px; }
 .plot svg { width: 100%; height: auto; overflow: visible; font-variant-numeric: tabular-nums; }
 .plot text { font-size: 12.5px; fill: var(--ink); }
@@ -228,9 +231,11 @@ figure h3 { display: flex; justify-content: space-between; align-items: center; 
 .bar-pair { transform-box: fill-box; transform-origin: left; }
 .plot .highlight .row-hit { fill: #f1eee5; }
 .interval { stroke: #23251f; stroke-width: 1.15; }
-.point { fill: #c55740a8; stroke: #a83322; stroke-width: 1.2; transform-box: fill-box; transform-origin: center; transition: fill .15s, stroke-width .15s; }
+.bubble { filter: drop-shadow(0 2px 1.8px #38280924); }
+.point { fill: #c5574085; stroke: #a83322; stroke-width: 1.1; transform-box: fill-box; transform-origin: center; transition: fill .15s, stroke-width .15s; }
 .point-label { paint-order: stroke; stroke: var(--sheet); stroke-width: 4px; stroke-linejoin: round; }
 .highlight .point { stroke: var(--ink); stroke-width: 2; fill: var(--rv); }
+.highlight .frontier-ring { opacity: .9; stroke: var(--ink); }
 .highlight .point-label, .highlight .model { font-weight: 650; }
 .leader { stroke: #838478; stroke-width: 1; }
 .plot-tip {

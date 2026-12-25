@@ -1,4 +1,4 @@
-# 1. Task (Scenario / Agentic)
+# Cash transfers, consumption, and household resources
 
 You are commissioned to evaluate how cash-transfer coverage expansion changes households' basic consumption resources. Eligible households in program villages receive cash transfers.
 

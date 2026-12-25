@@ -1,4 +1,4 @@
-# 1. Task (Scenario / Agentic)
+# Graduation incentives and eligibility for graduation
 
 An education department wants to determine whether a program targeting low-performing schools and directly rewarding students for attaining graduation eligibility can increase the June eligibility rate for the 2001 cohort and produce changes consistent with examination responses. As an independent researcher, write a complete empirical paper in English addressing the causal effect of schools being randomly invited to implement the program, providing evidence for school-level policy decisions.
 

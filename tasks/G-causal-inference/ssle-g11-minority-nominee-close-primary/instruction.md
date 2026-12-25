@@ -1,4 +1,4 @@
-# 1. Task (Scenario / Agentic)
+# Minority nominees in narrowly decided primaries
 
 Complete a focused analysis for a team studying electoral representation: in nearly tied cross-ethnic state-legislative primaries, what is the local causal effect of nominating a minority rather than a white candidate on the party’s subsequent general-election performance? How does selecting contested general elections change the comparison population and interpretation?
 

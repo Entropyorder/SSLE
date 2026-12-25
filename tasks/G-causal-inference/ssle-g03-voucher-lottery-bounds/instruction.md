@@ -1,4 +1,4 @@
-# 1. Task (Scenario / Agentic)
+# School voucher lottery, exam taking, and achievement bounds
 
 An education-policy evaluation team commissions you to analyze a randomized voucher lottery for low-income secondary-school applicants. Using the released application records, determine what winning the lottery does to subsequent exam registration, and what can be learned about the mathematics achievement effect for applicants whose scores would be observed under either assignment. The team needs a defensible causal analysis, not a descriptive summary.
 
