@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 150">
+  <defs>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="4" height="4">
+      <path d="M-1 1 1-1M0 4 4 0M3 5 5 3" stroke="#383b30" stroke-width=".65"/>
+    </pattern>
+    <pattern id="type" patternUnits="userSpaceOnUse" width="30" height="4">
+      <path d="M0 2h5m1 0h9m1 0h3m1 0h8m1 0h1" stroke="#565645"/>
+    </pattern>
+    <pattern id="cells" patternUnits="userSpaceOnUse" width="19" height="10">
+      <path d="M19 0H0v10" stroke="#898571" fill="none"/>
+      <path d="M5 5h3m1 0h5" stroke="#696659"/>
+    </pattern>
+    <g id="page" stroke="#38382f" stroke-width="1.2">
+      <path d="M4 4h86v114H4z" fill="url(#hatch)" stroke="none"/>
+      <path d="M0 0h86v114H0z" fill="#fffcf0"/>
+      <path d="M3 0v114" opacity=".4"/>
+    </g>
+    <g id="manuscript">
+      <use href="#page"/>
+      <path d="M12 12h48v6H12zM12 22h31v2H12z" fill="currentColor"/>
+      <path d="M12 32h63v23H12zM12 60h63v23H12zM12 88h63v8H12zM12 96h46v5H12z" fill="url(#type)"/>
+    </g>
+    <g id="sheet">
+      <use href="#page"/>
+      <path d="M9 12h68v90H9z" fill="url(#cells)" stroke="#4e4d42"/>
+      <path d="M9 12h68v9H9z" fill="currentColor"/>
+      <path d="M9 31h68v10H9zM9 61h68v10H9zM9 81h68v10H9z" fill="currentColor" opacity=".2"/>
+    </g>
+    <g id="clip" stroke-linecap="round" stroke-width="2" stroke="#494943" fill="none">
+      <path d="M9 8v19a4 4 0 0 1-8 0V1a6 6 0 0 1 12 0v13"/>
+    </g>
+    <g id="seal">
+      <circle r="16" fill="#af3927" stroke="#6f3024"/>
+      <g stroke="#fff5d7" fill="none"><circle r="13" stroke-dasharray="1 2"/><circle r="10"/><path d="m-6-1 4 5 8-9" stroke-width="2"/></g>
+    </g>
+    <g id="graph">
+      <path d="M0 0h94v64H0z" fill="url(#hatch)" transform="translate(3 3)"/>
+      <path d="M0 0h94v64H0z" fill="#fffdf5" stroke="#343329" stroke-width="1.3"/>
+      <path d="M10 16h74M10 28h74M10 40h74" stroke="#bdb9a6" stroke-dasharray="2 2"/>
+      <path d="M16 38h9v15h-9zm16-10h9v25h-9zm16 4h9v21h-9zm16-14h9v35h-9z" fill="currentColor"/>
+      <path d="M10 9v44h74" fill="none" stroke="#33332b"/>
+      <path d="m15 31 21-13 17 6L78 8" stroke="#bd4229" stroke-width="2" fill="none"/>
+    </g>
+    <g id="window">
+      <path d="M4 4h126v84H4z" fill="url(#hatch)"/>
+      <rect width="126" height="84" rx="3" fill="#fffdf5" stroke="#343329" stroke-width="1.4"/>
+      <path d="M0 14h126" stroke="#343329"/>
+      <path d="M9 7h14" stroke="#ac3923" stroke-width="4" stroke-dasharray="4 2"/>
+      <path d="M31 7h85" stroke="#ddd9ca" stroke-width="5"/>
+    </g>
+    <g id="checklist">
+      <use href="#page"/>
+      <path d="M12 13h62v6H12z" fill="currentColor"/>
+      <path d="M30 32h43v10H30zM30 57h43v10H30zM30 82h43v10H30z" fill="url(#type)"/>
+      <path d="M12 31h11v11H12zM12 56h11v11H12zM12 81h11v11H12z" fill="none" stroke="#36352e"/>
+    </g>
+    <g id="checks" fill="none" stroke="#b33726" stroke-width="2.7">
+      <path d="m14 35 5 5 9-13M14 60l5 5 9-13M14 85l5 5 9-13"/>
+    </g>
+    <g id="code">
+      <rect width="82" height="62" rx="3" fill="#263832" stroke="#222721"/>
+      <path d="M9 12h26M16 22h15m3 0h24M16 32h8m5 0h40M23 42h32M9 52h22" stroke="#f1e8ce" stroke-width="2.5"/>
+      <path d="M9 12h9m6 20h12m-13 10h10" stroke="#ff8761" stroke-width="3"/>
+    </g>
+  </defs>
+
+  <g id="records">
+    <use href="#sheet" transform="translate(39 28) rotate(-12)"/>
+    <use href="#manuscript" transform="translate(83 10) rotate(9)"/>
+    <use href="#manuscript" transform="translate(60 19) rotate(-2)"/>
+    <use href="#clip" transform="translate(126 15) rotate(8)"/>
+    <use href="#seal" transform="translate(134 109)"/>
+  </g>
+  <g id="dossier">
+    <path d="M26 37h51l9 9h96l-8 84H33z" stroke="#3d382b" fill="#cab184"/>
+    <use href="#sheet" transform="translate(81 9) rotate(8)"/>
+    <use href="#manuscript" transform="translate(38 27) rotate(-8) scale(.86)"/>
+    <path d="M20 60h67l8-7h94l-15 77H33z" fill="currentColor" stroke="#30362d" stroke-width="1.4"/>
+    <path d="M22 64h160M36 125h130" stroke="#f2e7c7" opacity=".6"/>
+    <path d="M35 75h43v19H38z" fill="#f6f0db"/><path d="M42 81h30m-29 6h21" stroke="#665d47"/>
+    <use href="#graph" transform="translate(85 64) rotate(5)"/>
+  </g>
+  <g id="web">
+    <use href="#manuscript" transform="translate(28 23) rotate(-9)"/>
+    <g transform="translate(63 48)">
+      <use href="#window"/>
+      <circle cx="41" cy="49" r="25" fill="currentColor"/>
+      <g fill="none" stroke="#fffdf5"><ellipse cx="41" cy="49" rx="11" ry="25"/><path d="M16 49h50M41 24v50M19 36q22 8 44 0M19 62q22-8 44 0"/></g>
+      <path d="M76 30h39v39H76z" fill="url(#type)"/>
+    </g>
+  </g>
+  <g id="audit">
+    <use href="#manuscript" transform="translate(36 32) rotate(-12) scale(.91)"/>
+    <g transform="translate(81 12) rotate(6)"><use href="#checklist"/><use href="#checks"/></g>
+    <use href="#seal" transform="translate(150 115)"/>
+  </g>
+  <g id="scans">
+    <g transform="translate(33 26) rotate(-5)">
+      <path d="M-4 2h150v104H-4z" fill="currentColor" stroke="#38372e"/>
+      <path d="M1 0Q44-9 71 4Q95-9 141 0v99Q102 92 71 105Q35 93 1 99z" fill="#f0ddb5" stroke="#423929"/>
+      <path d="M71 4v101" stroke="#997e55" stroke-width="3"/>
+      <path d="M10 14h52v72H10zM81 14h51v29H81zM81 49h51v37H81z" fill="url(#type)"/>
+      <path d="M10 14h16v16H10z" fill="#ad4930"/>
+    </g>
+    <circle cx="142" cy="87" r="26" fill="#fffbea" fill-opacity=".6" stroke="#353931" stroke-width="5"/>
+    <path d="m161 105 26 28" stroke="#353931" stroke-width="9"/>
+  </g>
+  <g id="index">
+    <use href="#manuscript" transform="translate(43 23) rotate(-7)"/>
+    <g transform="translate(83 43) rotate(5) scale(.8)">
+      <use href="#page"/>
+      <path d="M5 12h90v17H5zM5 39h90v17H5zM5 66h90v17H5z" fill="currentColor"/>
+      <path d="M12 20h60M12 47h60M12 74h60" stroke="#fffdf5" stroke-width="3" stroke-dasharray="12 3 6 1"/>
+    </g>
+  </g>
+  <g id="portal" transform="translate(24 21) scale(1.25)">
+    <use href="#window"/>
+    <path d="M8 21h110v54H8z" fill="url(#cells)" stroke="#878376"/>
+    <path d="M8 21h110v9H8z" fill="currentColor"/>
+    <circle cx="101" cy="64" r="17" fill="#303c35"/>
+    <path d="M101 54v16m-6-6 6 6 6-6m-14 10h16" fill="none" stroke="#fffdf5" stroke-width="2"/>
+  </g>
+  <g id="panel">
+    <use href="#manuscript" transform="translate(88 11) rotate(9)"/>
+    <use href="#sheet" transform="translate(36 23) rotate(-8)"/>
+    <use href="#code" transform="translate(101 71)"/>
+  </g>
+  <g id="survey">
+    <use href="#checklist" transform="translate(73 11) rotate(9)"/>
+    <use href="#checklist" transform="translate(46 24) rotate(-7)"/>
+    <use href="#clip" transform="translate(73 20) rotate(-7)"/>
+  </g>
+  <g id="form" transform="translate(23 19) scale(1.28)">
+    <use href="#window"/>
+    <path d="M10 24h80v6H10zM10 64h36v11H10z" fill="currentColor"/>
+    <path d="M24 37h78v6H24zM24 49h78v6H24z" fill="url(#type)"/>
+    <circle cx="14" cy="40" r="4" fill="currentColor"/><circle cx="14" cy="52" r="4" fill="none" stroke="#3d3e37"/>
+    <path d="m84 60 20 9-9 2-4 10z" fill="#232822" stroke="white"/>
+  </g>
+  <g id="data">
+    <use href="#sheet" transform="translate(34 33) rotate(-13) scale(.92)"/>
+    <use href="#sheet" transform="translate(87 10) rotate(9)"/>
+    <use href="#sheet" transform="translate(62 20) rotate(-3)"/>
+    <use href="#clip" transform="translate(122 16)"/>
+  </g>
+  <g id="estimates">
+    <use href="#sheet" transform="translate(87 9) rotate(8)"/>
+    <use href="#manuscript" transform="translate(34 28) rotate(-10)"/>
+    <use href="#graph" transform="translate(91 69)"/>
+  </g>
+  <g id="note">
+    <use href="#sheet" transform="translate(75 11) rotate(10)"/>
+    <use href="#manuscript" transform="translate(46 23) rotate(-7)"/>
+    <use href="#clip" transform="translate(109 16) rotate(-7)"/>
+  </g>
+  <g id="scripts">
+    <use href="#estimates"/>
+    <use href="#code" transform="translate(91 66) scale(1.14)"/>
+  </g>
+  <g id="draft" transform="translate(61 22) rotate(-6)">
+    <use href="#manuscript"/>
+    <path d="M10 29h67v17H10zM10 71h67v19H10z" stroke="#a33423" fill="#fffcf0" stroke-dasharray="3 2"/>
+    <use href="#clip" transform="translate(65)"/>
+  </g>
+  <g id="writing" transform="translate(61 22) rotate(-6)">
+    <use href="#manuscript"/>
+    <path d="M10 29h67v17H10zM10 71h67v19H10z" fill="#d4952f" opacity=".35"/>
+    <path d="M82 29h6v17h-6M82 71h6v19h-6" fill="none" stroke="#a33423" stroke-width="2"/>
+    <use href="#seal" transform="translate(80 103)"/>
+  </g>
+  <g id="template">
+    <use href="#manuscript" transform="translate(37 25) rotate(-9)"/>
+    <g transform="translate(94 12) rotate(8)">
+      <use href="#page"/>
+      <path d="M10 12h66v16H10zM10 35h30v68H10zm36 0h30v68H46z" fill="none" stroke="currentColor" stroke-dasharray="4 2"/>
+    </g>
+  </g>
+  <g id="journal" transform="translate(48 18) rotate(-3) scale(1.1)">
+    <path d="M-4 4h98v113H-4z" fill="currentColor" stroke="#332c22"/>
+    <use href="#page"/>
+    <path d="M9 10h68v3H9zM17 18h52v7H17zM27 29h32v2H27z" fill="currentColor"/>
+    <path d="M10 38h30v65H10zm36 0h30v24H46zm0 29h30v36H46z" fill="url(#type)"/>
+    <path d="M46 38h30v25H46z" fill="currentColor"/>
+    <path d="m49 56 6-5 6 2 12-11" stroke="#fffdf5" fill="none"/>
+    <path d="M81 0h9v26l-4-4-5 4z" fill="#ab3422"/>
+  </g>
+</svg>
