@@ -28,6 +28,7 @@
       <a class="brand" href="#overview"><strong>SSLE</strong><span>Social Scientists' Last Exam</span></a>
       <nav class="nav" aria-label="Primary">
         <a href="#results">Results</a>
+        <a href="#inside" hidden>Inside a task</a>
         <a href="#tasks">Tasks</a>
         <button type="button" id="menu-toggle" aria-expanded="false" aria-controls="resources" aria-label="Project links">
           <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg>
@@ -36,10 +37,10 @@
           <a href="https://arxiv.org/" target="_blank" rel="noreferrer">Paper <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
           <a href="https://github.com/Entropyorder/SSLE" target="_blank" rel="noreferrer">GitHub <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
           <a href="https://huggingface.co/datasets/Entrix-Lab/SSLE" target="_blank" rel="noreferrer">Hugging Face <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
-          <a class="cite-link" href="#citation"><span aria-hidden="true">“</span> Cite</a>
         </div>
       </nav>
     </div>
+    <div class="reading-progress" aria-hidden="true"></div>
   </header>
 
   <main id="main">
@@ -64,6 +65,12 @@
       </div>
       <div class="hero-art" aria-hidden="true">
         <img src="assets/art/inquiry.webp" srcset="assets/art/inquiry-small.webp 816w, assets/art/inquiry.webp 1536w" sizes="(max-width: 760px) 95vw, (min-width: 1440px) 684px, 48vw" width="1536" height="1024" fetchpriority="high" alt="">
+        <svg class="marginalia" viewBox="0 0 690 460" fill="none" stroke="currentColor">
+          <path d="M75 184A224 224 0 0 1 421 21" stroke-dasharray="2 5"/>
+          <circle cx="135" cy="55" r="4" fill="currentColor"/>
+          <path d="M128 55h14m-7-7v14"/>
+          <circle class="signal" cx="664" cy="88" r="9"/>
+        </svg>
       </div>
     </header>
 
@@ -77,6 +84,10 @@
           <div>
             <dt><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="14"/><ellipse cx="18" cy="18" rx="6.5" ry="14"/><path d="M4 18h28M7 10q11 4 22 0M7 26q11-4 22 0"/></svg>Domains</dt>
             <dd>10</dd>
+          </div>
+          <div>
+            <dt><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M4 4h10v10H4zM22 4h10v10H22zM22 22h10v10H22zM4 22h10v10H4zM14 9h8m5 5v8m-5 5h-8"/></svg>Research stages</dt>
+            <dd>4</dd>
           </div>
           <div>
             <dt><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M12 6H6v26h24V6h-6M13 3h10v6H13zM11 15l2 2 4-5m-6 12 2 2 4-5m3-6h5m-5 9h5"/></svg>Rubric items</dt>
@@ -97,7 +108,6 @@
           <h2 id="results-title"><span class="section-no">01</span>Results</h2>
           <a class="jump" href="#leaderboard">View leaderboard <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
-        <p class="finding">In <strong>44.3%</strong> of runs, agents earned credit on cumulative items but scored zero on Research Validity because of a hard-fail veto.</p>
         <noscript>JavaScript is required for the interactive charts, leaderboard and task catalog. <a href="https://github.com/Entropyorder/SSLE">View SSLE on GitHub</a>.</noscript>
         <div class="charts">
           <figure>
@@ -157,12 +167,52 @@
       </div>
     </section>
 
+    <section id="inside" aria-labelledby="inside-title" hidden>
+      <div class="wrap">
+        <div class="section-row">
+          <h2 id="inside-title"><span class="section-no">02</span>Inside a task</h2>
+          <button type="button" id="tour" class="jump" aria-controls="explorer">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z"/></svg>
+            <span>Play tour</span>
+          </button>
+        </div>
+        <div id="explorer">
+          <div id="stage-options" role="group" aria-label="Research stage"></div>
+          <div class="plate">
+            <div id="domain-options" role="group" aria-label="Domain"></div>
+            <div class="transformation">
+              <div class="artifact">
+                <span>Raw input</span>
+                <svg viewBox="0 0 210 150" aria-hidden="true"><use id="input-art"/></svg>
+                <strong id="raw"></strong>
+              </div>
+              <svg class="transfer" aria-hidden="true" viewBox="0 0 160 60" fill="none" stroke="currentColor">
+                <path d="M1 11C60 11 40 30 80 30S108 49 155 49M1 49C60 49 40 30 80 30S108 11 155 11" opacity=".45" stroke-dasharray="3 4"/>
+                <path d="M1 30h155m-8-7 8 7-8 7" stroke-width="1.8"/>
+                <path class="pulse" d="M1 11C60 11 40 30 80 30S108 49 155 49M1 49C60 49 40 30 80 30S108 11 155 11" pathLength="200" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 99"/>
+                <path d="m80 19 11 11-11 11-11-11z" fill="var(--sheet)"/><path d="m80 25 5 5-5 5-5-5z" fill="currentColor"/>
+              </svg>
+              <div class="artifact">
+                <span>Deliverable</span>
+                <svg viewBox="0 0 210 150" aria-hidden="true"><use id="output-art"/></svg>
+                <strong id="deliverable"></strong>
+              </div>
+            </div>
+            <div class="plate-caption">
+              <div><h3 id="domain-name"></h3><span id="rubric-count"></span></div>
+              <a id="domain-tasks" class="button" href="#tasks"><span></span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+          </div>
+          <div class="sr-only" role="status" id="artifact-status"></div>
+        </div>
+      </div>
+    </section>
+
     <section id="tasks" aria-labelledby="tasks-title">
       <div class="wrap">
         <div class="catalog-intro">
           <div>
-            <h2 id="tasks-title"><span class="section-no">02</span>Tasks</h2>
-            <p class="description">Explore 118 research commissions across four stages, from sourcing evidence to preparing a manuscript. Each task links to its brief, frozen inputs, rubric and reference solution on GitHub.</p>
+            <h2 id="tasks-title"><span class="section-no">03</span>Tasks</h2>
             <label class="search-field">
               <svg class="icon" aria-hidden="true"><use href="#search"/></svg>
               <input type="search" id="task-search" placeholder="Search by title, topic or task ID" aria-label="Search tasks" aria-controls="task-grid">
@@ -202,29 +252,6 @@
       </div>
     </section>
 
-    <section id="citation" aria-labelledby="citation-title">
-      <div class="wrap citation-layout">
-        <div>
-          <h2 id="citation-title"><span class="section-no">03</span>Cite SSLE</h2>
-          <p class="authors">Yuxuan Su*, Xinhua Li*, Lei Yang*, Rongzhou Zhang, Kun Wang, Jiangbo Hu, Linhao Wu, Baoqi Chen, Yimeng Zhang, Shan Jiang, Mengyu Zhang, Dapeng Jiang†, Yi Jing† &amp; Tianguang Meng†</p>
-          <p class="affiliations">* Equal contribution. † Corresponding authors.<br>Tsinghua University · Beihang University · Southern University of Science and Technology · Beijing University of Posts and Telecommunications · Peking University · Columbia University</p>
-        </div>
-        <div class="bibtex">
-          <div class="bibtex-head">BibTeX
-            <button id="copy-citation" type="button">
-              <svg viewBox="0 0 24 24" aria-hidden="true" class="icon"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg>
-              <span role="status">Copy</span>
-            </button>
-          </div>
-          <pre><code id="bibtex">@misc{su2026ssle,
-  title = {Social Scientists' Last Exam: Can {AI} Agents Deliver Research Without a Fatal Flaw?},
-  author = {Su, Yuxuan and Li, Xinhua and Yang, Lei and Zhang, Rongzhou and Wang, Kun and Hu, Jiangbo and Wu, Linhao and Chen, Baoqi and Zhang, Yimeng and Jiang, Shan and Zhang, Mengyu and Jiang, Dapeng and Jing, Yi and Meng, Tianguang},
-  year = {2026},
-  url = {https://entropyorder.github.io/SSLE/}
-}</code></pre>
-        </div>
-      </div>
-    </section>
   </main>
   <footer>
     <div class="wrap footer-inner">

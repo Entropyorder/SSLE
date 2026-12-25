@@ -1,13 +1,15 @@
 (() => {
   "use strict";
 
-  const { leaderboard, stats, domains } = window.SSLE_DATA;
+  const { leaderboard, stats, domains, stages } = window.SSLE_DATA;
   const tasks = window.SSLE_TASKS;
   const models = leaderboard.map((row, index) => ({ ...row, rank: index + 1 }));
   const select = (selector, root = document) => root.querySelector(selector);
   const format = new Intl.NumberFormat("en-US");
   const interval = (values) => `[${values.map(value => value.toFixed(1)).join(", ")}]`;
   const clamp = (value, lower, upper) => Math.min(upper, Math.max(lower, value));
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const progress = select(".reading-progress");
 
   const menuButton = select("#menu-toggle");
   const resources = select("#resources");
@@ -26,17 +28,19 @@
     link, section: select(link.hash),
   }));
   function updateNavigation() {
-    const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 1;
+    const distance = document.documentElement.scrollHeight - window.innerHeight;
+    const atEnd = window.scrollY >= distance - 1;
+    progress.style.transform = `scaleX(${clamp(window.scrollY / Math.max(1, distance), 0, 1)})`;
     for (const { link, section } of sections) {
       const bounds = section.getBoundingClientRect();
-      const current = atEnd ? section.id === "citation" : bounds.top <= 100 && bounds.bottom > 100;
+      const current = atEnd ? section === sections.at(-1).section : bounds.top <= 100 && bounds.bottom > 100;
       if (current) link.setAttribute("aria-current", "location");
       else link.removeAttribute("aria-current");
     }
   }
   window.addEventListener("scroll", updateNavigation, { passive: true });
   window.addEventListener("resize", updateNavigation);
-  updateNavigation();
+  if ("ResizeObserver" in window) new ResizeObserver(updateNavigation).observe(select("main"));
 
   const bars = select("#leaderboard-bars");
   const scatter = select("#resource-plot");
@@ -90,6 +94,7 @@
     const group = svgElement("g", {
       tabindex: 0, role: "img", "aria-label": `${row.model}: ${details}`, "data-rank": row.rank,
     });
+    group.style.setProperty("--delay", `${(row.rank - 1) * 34}ms`);
     function showDetails() {
       highlight(row.rank);
       tip.textContent = `${row.model}\n${details}`;
@@ -134,14 +139,16 @@
       const group = chartMark(bars, row, position(50), center, details);
       group.append(svgElement("rect", { class: "row-hit", x: 0, y: center - rowHeight / 2, width, height: rowHeight }),
         label(row.model, 0, baseline, "model", "start"));
+      const pair = svgElement("g", { class: "bar-pair" });
+      group.append(pair);
       for (const { key, column, offset } of scores) {
         const barTop = center + offset + (compact ? 7 : 0);
         const [low, high] = row[`${key}Ci`].map(position);
-        group.append(
+        pair.append(
           svgElement("rect", { class: key, x: left, y: barTop, width: position(row[key]) - left, height: 9, rx: 1 }),
           svgElement("path", { class: "interval", d: `M${low},${barTop + 4.5}H${high}m0,-3.5v7M${low},${barTop + 1}v7` }),
-          label(row[key].toFixed(1), column, baseline, `score ${key}`, "end"),
         );
+        group.append(label(row[key].toFixed(1), column, baseline, `score ${key}`, "end"));
       }
       svg.append(group);
     }
@@ -210,17 +217,21 @@
     }
   }
 
-  const chartObserver = new ResizeObserver(entries => {
-    for (const { target, contentRect } of entries) {
-      const width = Math.floor(contentRect.width);
-      if (!width || target.dataset.width === String(width)) continue;
-      target.dataset.width = width;
-      if (target === bars) drawBars(width);
+  function resizePlots() {
+    for (const plot of [bars, scatter]) {
+      const width = plot.clientWidth;
+      if (!width || plot.dataset.width === String(width)) continue;
+      plot.dataset.width = width;
+      if (plot === bars) drawBars(width);
       else drawScatter(width);
     }
-  });
-  chartObserver.observe(bars);
-  chartObserver.observe(scatter);
+  }
+  resizePlots();
+  if ("ResizeObserver" in window) {
+    const chartObserver = new ResizeObserver(resizePlots);
+    chartObserver.observe(bars);
+    chartObserver.observe(scatter);
+  } else window.addEventListener("resize", resizePlots);
 
   const tableBody = select("#results-tbody");
   const modelSearch = select("#model-search");
@@ -293,9 +304,10 @@
   const perPage = 12;
   let activeDomain = "all";
 
-  function taskCard(task) {
+  function taskCard(task, index) {
     const card = taskTemplate.content.firstElementChild.cloneNode(true);
     card.dataset.domain = task.domain;
+    card.style.setProperty("--delay", `${index % 3 * 55}ms`);
     card.href = `https://github.com/Entropyorder/SSLE/tree/main/${task.path}`;
     select("b", card).textContent = task.slug.split("-")[0].toUpperCase();
     select("span", card).textContent = task.domain_label;
@@ -318,7 +330,9 @@
 
     const start = (page - 1) * perPage;
     const visible = results.slice(start, start + perPage);
+    for (const card of taskGrid.children) revealObserver?.unobserve(card);
     taskGrid.replaceChildren(...visible.map(taskCard));
+    for (const card of taskGrid.children) revealObserver?.observe(card);
     if (!results.length) {
       const message = document.createElement("p");
       message.className = "empty";
@@ -376,24 +390,145 @@
     filterByDomain(all);
     taskSearch.focus({ preventScroll: true });
   });
-  renderTasks();
 
-  const citation = select("#bibtex");
-  const copyButton = select("#copy-citation");
-  const copyLabel = select("span", copyButton);
-  let copyTimer;
-  copyButton.addEventListener("click", async () => {
-    try {
-      await navigator.clipboard.writeText(citation.textContent);
-      copyLabel.textContent = "Copied";
-    } catch {
-      const range = document.createRange();
-      range.selectNodeContents(citation);
-      window.getSelection().removeAllRanges();
-      window.getSelection().addRange(range);
-      copyLabel.textContent = "Selected — copy manually";
+  const artwork = {
+    A: ["records", "dossier"], B: ["web", "audit"], C: ["scans", "index"],
+    D: ["portal", "panel"], E: ["survey", "form"], F: ["data", "estimates"],
+    G: ["data", "note"], H: ["scripts", "audit"], I: ["draft", "writing"], J: ["template", "journal"],
+  };
+  const explorer = select("#explorer");
+  const stageOptions = select("#stage-options");
+  const domainOptions = select("#domain-options");
+  const domainTasks = select("#domain-tasks");
+  const tour = select("#tour");
+  const diagram = select(".transformation");
+  let selectedDomain;
+  let tourTimer;
+
+  function announceDomain() {
+    const { name, raw, deliverable, items } = selectedDomain;
+    select("#artifact-status").textContent = `${name}. Input: ${raw}. Deliverable: ${deliverable}. ${items} rubric items.`;
+  }
+
+  function setTour(playing) {
+    if (playing === Boolean(tourTimer)) return;
+    clearInterval(tourTimer);
+    tourTimer = null;
+    if (playing) {
+      const start = selectedDomain;
+      tourTimer = setInterval(() => {
+        const nextIndex = (domains.indexOf(selectedDomain) + 1) % domains.length;
+        showDomain(domains[nextIndex]);
+        if (selectedDomain === start) setTour(false);
+      }, 4500);
+    } else announceDomain();
+    select("span", tour).textContent = playing ? "Pause tour" : "Play tour";
+    select("path", tour).setAttribute("d", playing ? "M10 8v8m4-8v8" : "M10 8l6 4-6 4z");
+  }
+
+  function showDomain(domain) {
+    const stage = stages.find(item => item.name === domain.stage);
+    selectedDomain = domain;
+    explorer.style.setProperty("--stage", stage.color);
+    for (const button of stageOptions.children) {
+      button.setAttribute("aria-pressed", button.dataset.stage === stage.id);
     }
-    clearTimeout(copyTimer);
-    copyTimer = setTimeout(() => { copyLabel.textContent = "Copy"; }, 3000);
+    for (const button of domainOptions.children) {
+      button.hidden = !stage.letters.includes(button.dataset.domain);
+      button.setAttribute("aria-pressed", button.dataset.domain === domain.letter);
+    }
+    const [input, output] = artwork[domain.letter];
+    select("#input-art").setAttribute("href", `assets/art/artifacts.svg#${input}`);
+    select("#output-art").setAttribute("href", `assets/art/artifacts.svg#${output}`);
+    select("#raw").textContent = domain.raw;
+    select("#deliverable").textContent = domain.deliverable;
+    select("#domain-name").textContent = domain.name;
+    select("#rubric-count").textContent = `${format.format(domain.items)} rubric items`;
+    select("span", domainTasks).textContent = `View ${domain.tasks} tasks`;
+    domainTasks.setAttribute("aria-label", `View ${domain.tasks} tasks in ${domain.name}`);
+    if (!tourTimer) announceDomain();
+    diagram.getAnimations?.({ subtree: true }).forEach(animation => {
+      animation.currentTime = 0;
+      animation.play();
+    });
+  }
+
+  function option(parent, code, name, total, domain) {
+    const button = document.createElement("button");
+    button.type = "button";
+    const marker = document.createElement("b");
+    marker.textContent = code;
+    const title = document.createElement("span");
+    title.textContent = name;
+    const count = document.createElement("small");
+    count.textContent = `${total} tasks`;
+    button.append(marker, title, count);
+    button.addEventListener("click", () => {
+      setTour(false);
+      showDomain(domain);
+    });
+    parent.append(button);
+    return button;
+  }
+
+  stages.forEach((stage, index) => {
+    const first = domains.find(domain => domain.letter === stage.letters[0]);
+    const button = option(stageOptions, ["I", "II", "III", "IV"][index], stage.name, stage.count, first);
+    button.dataset.stage = stage.id;
+    button.style.setProperty("--stage", stage.color);
   });
+  for (const domain of domains) {
+    option(domainOptions, domain.letter, domain.name, domain.tasks, domain).dataset.domain = domain.letter;
+  }
+  tour.addEventListener("click", () => setTour(!tourTimer));
+  explorer.addEventListener("focusin", () => setTour(false));
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) setTour(false);
+  });
+  domainTasks.addEventListener("click", event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    setTour(false);
+    taskSearch.value = "";
+    filterByDomain(selectedDomain);
+  });
+  showDomain(domains[0]);
+  select("#inside").hidden = false;
+  select('.nav a[href="#inside"]').hidden = false;
+
+  function countStats() {
+    const counters = [...document.querySelectorAll(".stats dd")].map(node => {
+      const total = Number(node.textContent.replaceAll(",", ""));
+      node.setAttribute("aria-label", node.textContent);
+      return { node, total };
+    });
+    const start = performance.now();
+    function tick() {
+      const fraction = reducedMotion.matches ? 1 : Math.min((performance.now() - start) / 750, 1);
+      for (const { node, total } of counters) {
+        node.textContent = format.format(Math.round(total * (1 - (1 - fraction) ** 3)));
+      }
+      if (fraction < 1) setTimeout(tick, 25);
+    }
+    tick();
+  }
+
+  let revealObserver;
+  if ("IntersectionObserver" in window) {
+    revealObserver = new IntersectionObserver(entries => {
+      for (const { target, isIntersecting } of entries) {
+        if (!isIntersecting) continue;
+        revealObserver.unobserve(target);
+        if (reducedMotion.matches) continue;
+        target.classList.add("entered");
+        if (target.matches(".stats")) countStats();
+      }
+    }, { rootMargin: "0px 0px -4%" });
+    document.querySelectorAll(".stats, h2, figure, .plot, .metrics, .plate, .catalog-intro img")
+      .forEach(node => revealObserver.observe(node));
+    new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) setTour(false);
+    }).observe(explorer);
+  }
+  renderTasks();
+  updateNavigation();
 })();
