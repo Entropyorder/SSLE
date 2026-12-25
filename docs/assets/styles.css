@@ -211,7 +211,10 @@ figure h3 { display: flex; justify-content: space-between; align-items: center; 
 .bubble-key::before { width: 6px; height: 6px; }
 .bubble-key::after { width: 11px; height: 11px; }
 .pareto-key { display: inline-block; width: 18px; border-top: 2px dashed var(--cc); }
-.pareto-line { fill: none; stroke: var(--cc); stroke-width: 1.8; stroke-dasharray: 6 4; opacity: .88; }
+.pareto-overlay { pointer-events: none; }
+.pareto-casing { fill: none; stroke: var(--sheet); stroke-width: 4.2; stroke-linejoin: round; opacity: .85; }
+.pareto-line { fill: none; stroke: var(--cc); stroke-width: 2; stroke-dasharray: 6 4; stroke-linejoin: round; opacity: .95; }
+.plot .labels { pointer-events: none; }
 .plot rect.scatter-field { fill: #fbf9f0; stroke: #e8e3d4; stroke-width: 1; }
 .dominated-wash { fill: url(#frontier-wash); }
 .frontier-ring { fill: none; stroke: var(--rv); stroke-width: 1; opacity: .4; }
