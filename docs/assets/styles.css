@@ -210,6 +210,9 @@ figure h3 { display: flex; justify-content: space-between; align-items: center; 
 .bubble-key::before, .bubble-key::after { content: ""; background: #bd503d70; border: 1px solid var(--rv); border-radius: 50%; }
 .bubble-key::before { width: 6px; height: 6px; }
 .bubble-key::after { width: 11px; height: 11px; }
+.pareto-key { display: inline-block; width: 18px; border-top: 2px dashed var(--cc); }
+.pareto-line { fill: none; stroke: var(--cc); stroke-width: 1.6; stroke-dasharray: 6 4; opacity: .85; }
+.point.frontier-point { stroke-width: 2; }
 .plot { position: relative; margin-block: auto; min-height: 454px; }
 .plot svg { width: 100%; height: auto; overflow: visible; font-variant-numeric: tabular-nums; }
 .plot text { font-size: 12.5px; fill: var(--ink); }
@@ -454,6 +457,44 @@ tbody td strong { color: var(--color); font-weight: 650; }
 .task-link { margin-top: auto; padding-top: 16px; border-top: 1px solid #e4e2d9; color: var(--muted); }
 .task-link code { font: .74rem/1.45 var(--mono); overflow-wrap: anywhere; }
 .task-link img { opacity: .8; }
+.task-rubric { margin-left: auto; font-size: .72rem; color: var(--muted); white-space: nowrap; }
+
+#domains { margin-top: 42px; padding-top: 35px; border-top: 1px solid var(--rule); }
+.heat-legend { display: flex; align-items: center; gap: 7px; font-size: .75rem; color: var(--muted); }
+.heat-legend i { width: 92px; height: 10px; border: 1px solid var(--rule); border-radius: 2px; background: linear-gradient(90deg, #faf8f1, #a33423); }
+.heatmap-scroll { overflow-x: auto; border: 1px solid var(--rule); border-radius: 9px; background: var(--sheet); box-shadow: 0 2px 4px #38280905; }
+.heatmap { width: 100%; min-width: 1040px; table-layout: fixed; border-collapse: collapse; font-size: .84rem; }
+.heatmap thead th:first-child, .heatmap tbody th { width: 196px; }
+.heatmap th, .heatmap td { padding: 8px 6px; text-align: center; border-bottom: 1px solid #ece9df; }
+.heatmap tbody tr:last-child th, .heatmap tbody tr:last-child td { border-bottom: 0; }
+.heatmap thead th { position: static; vertical-align: bottom; font-weight: 500; font-size: .7rem; color: var(--body); background: transparent; border-bottom: 1px solid var(--rule); }
+.heatmap thead th:first-child { text-align: left; padding-left: 14px; font-size: .8rem; color: var(--ink); }
+.heatmap thead button { display: flex; align-items: center; justify-content: flex-end; gap: 3px; min-height: 0; text-align: center; }
+.heatmap thead button::after { content: none; }
+.heatmap tbody th { text-align: left; padding-left: 14px; font-weight: 550; white-space: normal; overflow-wrap: anywhere; line-height: 1.25; }
+.heatmap td { min-width: 58px; font-variant-numeric: tabular-nums; transition: filter .15s; }
+.heatmap tbody tr:hover th { color: var(--red); }
+.heatmap tbody tr:hover td { filter: brightness(.96); }
+.heat-domain { display: flex; flex-direction: column; align-items: center; gap: 3px; width: 100%; padding: 2px 4px; line-height: 1.15; color: inherit; }
+.heat-domain b { font-family: var(--mono); font-size: .68rem; letter-spacing: .06em; color: var(--red); }
+.heat-domain span { font-size: .65rem; text-wrap: balance; overflow-wrap: anywhere; }
+.heat-domain:hover span { color: var(--red); text-decoration: underline; text-underline-offset: 2px; }
+
+.task-dialog { width: min(92vw, 620px); padding: 0; border: 1px solid var(--rule); border-radius: 10px; background: var(--sheet); color: var(--ink); box-shadow: 0 24px 60px #1c1a1233; }
+.task-dialog::backdrop { background: #1d1c1666; backdrop-filter: blur(2px); }
+.dialog-inner { padding: 25px 28px 24px; }
+.dialog-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: .78rem; }
+.dialog-id { font-family: var(--mono); letter-spacing: .06em; color: var(--red); }
+.dialog-domain { margin-left: 10px; color: var(--muted); }
+.dialog-close { padding: 5px 9px; border: 1px solid var(--rule); border-radius: 5px; font-size: .75rem; color: var(--body); background: #fffefa; }
+.dialog-close:hover { border-color: #8b8a7e; color: var(--ink); }
+.task-dialog h3 { margin-block: 15px 9px; font-size: 1.72rem; letter-spacing: -.028em; line-height: 1.14; }
+.dialog-topic { font-size: .84rem; font-weight: 620; color: var(--red); }
+.dialog-brief { margin-top: 12px; color: var(--body); line-height: 1.62; font-size: .95rem; }
+.dialog-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--rule); }
+.dialog-facts dt { font-size: .65rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.dialog-facts dd { margin-top: 4px; font-weight: 620; font-size: .9rem; }
+.dialog-actions { display: flex; justify-content: flex-end; margin-top: 22px; }
 .empty { grid-column: 1/-1; padding: 42px 0; text-align: center; color: var(--muted); }
 .pagination { margin: 32px auto 0; max-width: 405px; font-size: .9rem; }
 .pagination button, .back-top { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 42px; }
@@ -635,6 +676,15 @@ footer nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
 @media (max-width: 620px) {
   #task-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 620px) {
+  .task-rubric { display: none; }
+  .dialog-inner { padding: 20px 18px 18px; }
+  .task-dialog h3 { font-size: 1.4rem; }
+  .dialog-facts { grid-template-columns: repeat(2, 1fr); }
+  .heatmap { min-width: 1040px; }
+  .heatmap thead th:first-child, .heatmap tbody th { width: 150px; }
 }
 
 @media (max-width: 420px) {

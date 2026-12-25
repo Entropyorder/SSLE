@@ -123,9 +123,10 @@
             <h3>Cost vs. validity <span class="figure-no">Fig. 2</span></h3>
             <div class="legend">
               <span><i class="bubble-key" aria-hidden="true"></i>Bubble area represents median agent turns</span>
+              <span><i class="pareto-key" aria-hidden="true"></i>Pareto frontier</span>
             </div>
             <div class="plot" id="resource-plot"></div>
-            <figcaption>Each point represents one model. Cost is the median estimated spend per task at published list prices; bubble area shows median agent turns.</figcaption>
+            <figcaption>Each point represents one model. Cost is the median estimated spend per task at published list prices; bubble area shows median agent turns. The dashed frontier marks models not matched by another model that is both cheaper and higher on Research Validity.</figcaption>
           </figure>
         </div>
         <dl class="metrics">
@@ -163,6 +164,21 @@
           </section>
           <p class="sr-only" role="status" id="model-count"></p>
           <p class="note" id="table-note">Rank reflects Research Validity. Brackets show 95% percentile bootstrap intervals from 4,000 task resamples. Positive tasks have Research Validity above zero. Cost is estimated from token counts at published list prices (cached reads at cache-read rates); turn medians cover completed panel runs.</p>
+        </section>
+
+        <section id="domains" aria-labelledby="domains-title">
+          <div class="table-tools">
+            <h3 id="domains-title">Domain profile</h3>
+            <div class="heat-legend" aria-hidden="true"><span>0</span><i></i><span>100</span></div>
+          </div>
+          <div class="heatmap-scroll" tabindex="0" aria-label="Mean Research Validity by model and domain">
+            <table class="heatmap" aria-describedby="heatmap-note">
+              <caption class="sr-only">Mean Research Validity by model and domain</caption>
+              <thead><tr id="heatmap-head"></tr></thead>
+              <tbody id="heatmap-body"></tbody>
+            </table>
+          </div>
+          <p class="note" id="heatmap-note">Cell values are mean Research Validity on a 0–100 scale for the tasks in each domain. Select a domain heading to filter the task catalog.</p>
         </section>
       </div>
     </section>
@@ -241,7 +257,7 @@
             <div class="task-head"><b></b><span></span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></div>
             <h3>Research task</h3>
             <p></p>
-            <div class="task-link"><img src="assets/logos/github.svg" alt="GitHub" width="16" height="16"><code></code></div>
+            <div class="task-link"><img src="assets/logos/github.svg" alt="GitHub" width="16" height="16"><code></code><span class="task-rubric"></span></div>
           </a>
         </template>
         <nav class="pagination" aria-label="Task pages" hidden>
@@ -265,5 +281,26 @@
       <a class="back-top" href="#overview" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
   </footer>
+
+  <dialog id="task-dialog" class="task-dialog" aria-labelledby="task-dialog-title">
+    <div class="dialog-inner">
+      <header class="dialog-head">
+        <div><span class="dialog-id" id="task-dialog-id"></span><span class="dialog-domain" id="task-dialog-domain"></span></div>
+        <button type="button" class="dialog-close" id="task-dialog-close" aria-label="Close task details">Close</button>
+      </header>
+      <h3 id="task-dialog-title"></h3>
+      <p class="dialog-topic" id="task-dialog-topic"></p>
+      <p class="dialog-brief" id="task-dialog-brief"></p>
+      <dl class="dialog-facts">
+        <div><dt>Stage</dt><dd id="task-dialog-stage"></dd></div>
+        <div><dt>Rubric items</dt><dd id="task-dialog-items"></dd></div>
+        <div><dt>Hard-fail checks</dt><dd id="task-dialog-hard"></dd></div>
+        <div><dt>Tasks in domain</dt><dd id="task-dialog-count"></dd></div>
+      </dl>
+      <div class="dialog-actions">
+        <a class="button primary" id="task-dialog-link" target="_blank" rel="noreferrer">Open task package <svg class="icon external" aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+    </div>
+  </dialog>
 </body>
 </html>

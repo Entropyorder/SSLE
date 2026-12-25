@@ -166,7 +166,7 @@
     const costMax = 8;
     const costPosition = cost => left + (right - left) * (Math.log10(cost) - Math.log10(costMin)) / (Math.log10(costMax) - Math.log10(costMin));
     const scorePosition = score => bottom - (bottom - top) * (score - 15) / 40;
-    const svg = chart(width, height, "Estimated cost per task versus mean Research Validity. Bubble area represents median agent turns.");
+    const svg = chart(width, height, "Estimated cost per task versus mean Research Validity, with Pareto frontier. Bubble area represents median agent turns.");
     for (let tick = 15; tick <= 55; tick += 5) {
       const vertical = scorePosition(tick);
       svg.append(gridLine(left, vertical, right, vertical, tick === 15), label(tick, left - 9, vertical + 4, "tick", "end"));
@@ -178,6 +178,18 @@
     const verticalTitle = label("Mean Research Validity", 0, 0, "axis-label");
     verticalTitle.setAttribute("transform", `translate(10 ${(top + bottom) / 2}) rotate(-90)`);
     svg.append(verticalTitle, label("Estimated cost per task (USD, log scale)", (left + right) / 2, height - 5, "axis-label"));
+    const frontier = [];
+    let bestValidity = -Infinity;
+    for (const row of [...models].sort((a, b) => a.cost - b.cost)) {
+      if (row.rv > bestValidity) { frontier.push(row); bestValidity = row.rv; }
+    }
+    const frontierNames = new Set(frontier.map(row => row.model));
+    let frontierPath = `M${costPosition(frontier[0].cost).toFixed(1)},${scorePosition(frontier[0].rv).toFixed(1)}`;
+    for (const row of frontier.slice(1)) {
+      frontierPath += ` H${costPosition(row.cost).toFixed(1)} V${scorePosition(row.rv).toFixed(1)}`;
+    }
+    frontierPath += ` H${right}`;
+    svg.append(svgElement("path", { class: "pareto-line", d: frontierPath }));
     const maxTurns = Math.max(...models.map(row => row.turns));
     const offsets = {
       "Claude Fable 5.2": [0, -24],
@@ -205,7 +217,8 @@
       const horizontal = costPosition(row.cost);
       const vertical = scorePosition(row.rv);
       const radius = (compact ? 12 : 16) * Math.sqrt(row.turns / maxTurns) + 4;
-      const details = `RV ${row.rv.toFixed(1)} · $${row.cost.toFixed(2)} median cost per task ($${row.totalCost.toFixed(0)} total over ${stats.tasks} tasks)\n${row.turns.toFixed(1)} median agent turns`;
+      const isFrontier = frontierNames.has(row.model);
+      const details = `RV ${row.rv.toFixed(1)} · $${row.cost.toFixed(2)} median cost per task ($${row.totalCost.toFixed(0)} total over ${stats.tasks} tasks)\n${row.turns.toFixed(1)} median agent turns${isFrontier ? " · Pareto-optimal" : ""}`;
       const group = chartMark(scatter, row, horizontal, vertical, details);
       const [offsetX, offsetY, anchor] = offsets[row.model] || [0, -radius - 6];
       if (Math.abs(offsetY) > 40) {
@@ -216,7 +229,7 @@
         }));
       }
       const text = label(compact ? (shortNames[row.model] || row.model) : row.model, horizontal + offsetX, vertical + offsetY, "point-label", anchor);
-      group.append(svgElement("circle", { class: "point", cx: horizontal, cy: vertical, r: radius }), text);
+      group.append(svgElement("circle", { class: isFrontier ? "point frontier-point" : "point", cx: horizontal, cy: vertical, r: radius }), text);
       svg.append(group);
       points.push({ text, group, horizontal, vertical, radius });
     }
@@ -358,6 +371,85 @@
   modelSearch.addEventListener("input", renderTable);
   renderTable();
 
+  const heatHead = select("#heatmap-head");
+  const heatBody = select("#heatmap-body");
+  function heatColor(value) {
+    const weight = clamp(value / 100, 0, 1);
+    const low = [250, 248, 241];
+    const high = [163, 52, 35];
+    return `rgb(${low.map((channel, index) => Math.round(channel + (high[index] - channel) * weight)).join(",")})`;
+  }
+  function renderHeatmap() {
+    const matrix = window.SSLE_DATA.domainMatrix || {};
+    heatHead.replaceChildren();
+    const corner = document.createElement("th");
+    corner.scope = "col";
+    corner.textContent = "Model";
+    heatHead.append(corner);
+    for (const domain of domains) {
+      const cell = document.createElement("th");
+      cell.scope = "col";
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "heat-domain";
+      button.title = `Filter tasks in ${domain.name}`;
+      button.innerHTML = `<b>${domain.letter}</b><span>${domain.name}</span>`;
+      button.addEventListener("click", () => {
+        taskSearch.value = "";
+        filterByDomain(domain);
+        select("#tasks").scrollIntoView({ behavior: reducedMotion.matches ? "auto" : "smooth", block: "start" });
+      });
+      cell.append(button);
+      heatHead.append(cell);
+    }
+    heatBody.replaceChildren();
+    for (const row of models) {
+      const tr = document.createElement("tr");
+      tr.dataset.rank = row.rank;
+      const name = document.createElement("th");
+      name.scope = "row";
+      name.textContent = row.model;
+      tr.append(name);
+      const values = matrix[row.model] || {};
+      for (const domain of domains) {
+        const value = values[domain.letter];
+        const cell = document.createElement("td");
+        cell.textContent = value == null ? "–" : value.toFixed(1);
+        if (value != null) {
+          cell.style.backgroundColor = heatColor(value);
+          cell.style.color = value >= 55 ? "#fff" : "var(--ink)";
+        }
+        cell.title = `${row.model} · ${domain.name}: ${value == null ? "no data" : `${value.toFixed(1)} mean RV`}`;
+        tr.append(cell);
+      }
+      tr.addEventListener("pointerenter", () => highlight(row.rank));
+      tr.addEventListener("pointerleave", clearHighlight);
+      heatBody.append(tr);
+    }
+  }
+  renderHeatmap();
+
+  const taskDialog = select("#task-dialog");
+  function openTask(task) {
+    const domain = domains.find(item => item.letter === task.domain);
+    select("#task-dialog-id").textContent = task.slug.split("-")[0].toUpperCase();
+    select("#task-dialog-domain").textContent = `${task.domain_label} · ${task.stage}`;
+    select("#task-dialog-title").textContent = task.title;
+    select("#task-dialog-topic").textContent = task.topic || "";
+    select("#task-dialog-brief").textContent = task.brief;
+    select("#task-dialog-stage").textContent = task.stage;
+    select("#task-dialog-items").textContent = task.items ?? "–";
+    select("#task-dialog-hard").textContent = task.hardFails ?? "–";
+    select("#task-dialog-count").textContent = domain ? `${domain.tasks} tasks` : "–";
+    select("#task-dialog-link").href = `https://github.com/Entropyorder/SSLE/tree/main/${task.path}`;
+    if (typeof taskDialog.showModal === "function") taskDialog.showModal();
+    else taskDialog.setAttribute("open", "");
+  }
+  select("#task-dialog-close").addEventListener("click", () => taskDialog.close());
+  taskDialog.addEventListener("click", event => {
+    if (event.target === taskDialog) taskDialog.close();
+  });
+
   const taskGrid = select("#task-grid");
   const taskTemplate = select("#task-template");
   const taskSearch = select("#task-search");
@@ -380,6 +472,13 @@
     select("h3", card).textContent = task.title;
     select("p", card).textContent = task.brief;
     select("code", card).textContent = task.id;
+    const rubric = select(".task-rubric", card);
+    if (rubric && task.items != null) rubric.textContent = `${task.items} items · ${task.hardFails} hard-fail`;
+    card.addEventListener("click", event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      openTask(task);
+    });
     return card;
   }
 
@@ -589,7 +688,7 @@
         if (target.matches(".stats")) countStats();
       }
     }, { rootMargin: "0px 0px -4%" });
-    document.querySelectorAll(".stats, h2, figure, .plot, .metrics, .plate, .catalog-intro img")
+    document.querySelectorAll(".stats, h2, figure, .plot, .metrics, .plate, .catalog-intro img, .heatmap-scroll")
       .forEach(node => revealObserver.observe(node));
     new IntersectionObserver(([entry]) => {
       if (!entry.isIntersecting) setTour(false);
