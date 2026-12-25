@@ -166,7 +166,7 @@ h1 em { font-weight: 400; font-size: 1.1em; color: var(--red); letter-spacing: -
 }
 
 .stat-strip { background: #eae6d96b; border-block: 1px solid #c8c5b8; }
-.stats { display: grid; grid-template-columns: repeat(6, 1fr); padding-block: 25px; }
+.stats { display: grid; grid-template-columns: repeat(5, 1fr); padding-block: 25px; }
 .stats div { display: grid; justify-content: center; position: relative; padding: 1px 0 2px 41px; }
 .stats div + div { border-left: 1px solid #cecbbf; }
 .stats dt { position: relative; color: var(--body); font-weight: 500; font-size: .875rem; line-height: 1.35; margin-top: 4px; }
