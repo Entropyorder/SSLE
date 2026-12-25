@@ -157,52 +157,76 @@
 
   function drawScatter(width) {
     const compact = width < 390;
-    const height = 454;
-    const left = compact ? 44 : 56;
-    const right = width - (compact ? 10 : 16);
-    const top = 11;
-    const bottom = height - 53;
+    const height = compact ? 468 : 486;
+    const left = compact ? 46 : 58;
+    const right = width - (compact ? 10 : 18);
+    const top = 18;
+    const bottom = height - 56;
     const costMin = 0.15;
     const costMax = 8;
     const costPosition = cost => left + (right - left) * (Math.log10(cost) - Math.log10(costMin)) / (Math.log10(costMax) - Math.log10(costMin));
     const scorePosition = score => bottom - (bottom - top) * (score - 15) / 40;
+    const maxTurns = Math.max(...models.map(row => row.turns));
+    const bubbleRadius = turns => (compact ? 10.5 : 13) * Math.sqrt(turns / maxTurns) + 3.5;
     const svg = chart(width, height, "Estimated cost per task versus mean Research Validity, with Pareto frontier. Bubble area represents median agent turns.");
+
+    const defs = svgElement("defs", {});
+    const wash = svgElement("linearGradient", { id: "frontier-wash", x1: "0", y1: "0", x2: "1", y2: "1" });
+    wash.append(
+      svgElement("stop", { offset: "0%", "stop-color": "#b4402d", "stop-opacity": ".11" }),
+      svgElement("stop", { offset: "100%", "stop-color": "#b4402d", "stop-opacity": ".02" }),
+    );
+    defs.append(wash);
+    svg.append(defs);
+    svg.append(svgElement("rect", { class: "scatter-field", x: left, y: top, width: right - left, height: bottom - top, rx: 4 }));
+
     for (let tick = 15; tick <= 55; tick += 5) {
       const vertical = scorePosition(tick);
       svg.append(gridLine(left, vertical, right, vertical, tick === 15), label(tick, left - 9, vertical + 4, "tick", "end"));
     }
     for (const tick of [0.2, 0.5, 1, 2, 5]) {
       const horizontal = costPosition(tick);
-      svg.append(gridLine(horizontal, top, horizontal, bottom, false), label(tick < 1 ? `$${tick.toFixed(2)}` : `$${tick}`, horizontal, bottom + 19, "tick"));
+      svg.append(gridLine(horizontal, top, horizontal, bottom, false), label(tick < 1 ? `$${tick.toFixed(2)}` : `$${tick}`, horizontal, bottom + 20, "tick"));
     }
     const verticalTitle = label("Mean Research Validity", 0, 0, "axis-label");
-    verticalTitle.setAttribute("transform", `translate(10 ${(top + bottom) / 2}) rotate(-90)`);
-    svg.append(verticalTitle, label("Estimated cost per task (USD, log scale)", (left + right) / 2, height - 5, "axis-label"));
+    verticalTitle.setAttribute("transform", `translate(11 ${(top + bottom) / 2}) rotate(-90)`);
+    svg.append(verticalTitle, label("Estimated cost per task (USD, log scale)", (left + right) / 2, height - 8, "axis-label"));
+
     const frontier = [];
     let bestValidity = -Infinity;
     for (const row of [...models].sort((a, b) => a.cost - b.cost)) {
       if (row.rv > bestValidity) { frontier.push(row); bestValidity = row.rv; }
     }
     const frontierNames = new Set(frontier.map(row => row.model));
-    let frontierPath = `M${costPosition(frontier[0].cost).toFixed(1)},${scorePosition(frontier[0].rv).toFixed(1)}`;
-    for (const row of frontier.slice(1)) {
-      frontierPath += ` H${costPosition(row.cost).toFixed(1)} V${scorePosition(row.rv).toFixed(1)}`;
+    const segmentBoxes = [];
+    for (let index = 0; index < frontier.length - 1; index += 1) {
+      const here = frontier[index];
+      const next = frontier[index + 1];
+      segmentBoxes.push({
+        x1: costPosition(here.cost) - 2, x2: costPosition(next.cost) + 2,
+        y1: scorePosition(here.rv) - 2.5, y2: scorePosition(here.rv) + 2.5,
+      });
+      segmentBoxes.push({
+        x1: costPosition(next.cost) - 2.5, x2: costPosition(next.cost) + 2.5,
+        y1: scorePosition(next.rv) - 2, y2: scorePosition(here.rv) + 2,
+      });
     }
-    frontierPath += ` H${right}`;
+    const lastFrontier = frontier[frontier.length - 1];
+    segmentBoxes.push({
+      x1: costPosition(lastFrontier.cost) - 2, x2: right + 2,
+      y1: scorePosition(lastFrontier.rv) - 2.5, y2: scorePosition(lastFrontier.rv) + 2.5,
+    });
+    const stepX = row => costPosition(row.cost).toFixed(1);
+    const stepY = row => scorePosition(row.rv).toFixed(1);
+    let frontierPath = `M${stepX(frontier[0])},${stepY(frontier[0])}`;
+    for (const row of frontier.slice(1)) frontierPath += ` H${stepX(row)} V${stepY(row)}`;
+    frontierPath += ` H${right.toFixed(1)}`;
+    svg.append(svgElement("path", {
+      class: "dominated-wash",
+      d: `${frontierPath} V${bottom.toFixed(1)} H${stepX(frontier[0])} Z`,
+    }));
     svg.append(svgElement("path", { class: "pareto-line", d: frontierPath }));
-    const maxTurns = Math.max(...models.map(row => row.turns));
-    const offsets = {
-      "Claude Fable 5.2": [0, -24],
-      "GPT-6.2 Astra": [12, -12, "start"],
-      "GPT-6 Astra": [0, -24],
-      "Qwen4-Max": [-6, -20, "end"],
-      "Gemini 4 Neon": [0, -22],
-      "deepseek-v4.1-flash-1017": [2, -24, "start"],
-      "Claude Opus 5.5": [16, 6, "start"],
-      "Gemini 4 Hydrogen": [-14, 18, "end"],
-      "HY-4": [14, 20, "start"],
-      "GLM-5.3": [0, 30],
-    };
+
     const shortNames = {
       "Claude Fable 5.2": "Fable 5.2",
       "Claude Opus 5.5": "Opus 5.5",
@@ -212,86 +236,98 @@
       "Gemini 4 Hydrogen": "Gemini Hydrogen",
       "deepseek-v4.1-flash-1017": "deepseek-v4.1",
     };
+    const ordered = [...models].sort((a, b) => {
+      const fa = frontierNames.has(a.model) ? 1 : 0;
+      const fb = frontierNames.has(b.model) ? 1 : 0;
+      if (fa !== fb) return fa - fb;
+      return a.rv - b.rv;
+    });
     const points = [];
-    for (const row of models) {
+    for (const row of ordered) {
       const horizontal = costPosition(row.cost);
       const vertical = scorePosition(row.rv);
-      const radius = (compact ? 12 : 16) * Math.sqrt(row.turns / maxTurns) + 4;
+      const radius = bubbleRadius(row.turns);
       const isFrontier = frontierNames.has(row.model);
       const details = `RV ${row.rv.toFixed(1)} · $${row.cost.toFixed(2)} median cost per task ($${row.totalCost.toFixed(0)} total over ${stats.tasks} tasks)\n${row.turns.toFixed(1)} median agent turns${isFrontier ? " · Pareto-optimal" : ""}`;
       const group = chartMark(scatter, row, horizontal, vertical, details);
-      const [offsetX, offsetY, anchor] = offsets[row.model] || [0, -radius - 6];
-      if (Math.abs(offsetY) > 40) {
-        group.append(svgElement("line", {
-          x1: horizontal, x2: horizontal, class: "leader",
-          y1: vertical + Math.sign(offsetY) * (radius + 3),
-          y2: vertical + offsetY + (offsetY < 0 ? 6 : -15),
-        }));
-      }
-      const text = label(compact ? (shortNames[row.model] || row.model) : row.model, horizontal + offsetX, vertical + offsetY, "point-label", anchor);
-      group.append(svgElement("circle", { class: isFrontier ? "point frontier-point" : "point", cx: horizontal, cy: vertical, r: radius }), text);
+      const bubble = svgElement("g", { class: "bubble" });
+      if (isFrontier) bubble.append(svgElement("circle", { class: "frontier-ring", cx: horizontal, cy: vertical, r: radius + 4.5 }));
+      bubble.append(svgElement("circle", {
+        class: isFrontier ? "point frontier-point" : "point", cx: horizontal, cy: vertical, r: radius,
+      }));
+      const text = label(compact ? (shortNames[row.model] || row.model) : row.model, horizontal, vertical, "point-label");
+      group.append(bubble, text);
       svg.append(group);
       points.push({ text, group, horizontal, vertical, radius });
     }
     scatter.replaceChildren(svg);
-    if (compact) {
-      const boxes = [];
-      const circles = points.map(p => ({
-        x1: p.horizontal - p.radius - 3, y1: p.vertical - p.radius - 3,
-        x2: p.horizontal + p.radius + 3, y2: p.vertical + p.radius + 3,
-      }));
-      const area = (a, b) => Math.max(0, Math.min(a.x2, b.x2) - Math.max(a.x1, b.x1))
-        * Math.max(0, Math.min(a.y2, b.y2) - Math.max(a.y1, b.y1));
-      const directions = [[0, -1], [0, 1], [1, 0], [-1, 0], [1, -1], [-1, -1], [1, 1], [-1, 1]];
-      const distances = [6, 16, 28, 42, 58, 76];
-      for (const p of points) {
-        let best = null;
-        outer: for (const extra of distances) {
-          const distance = p.radius + extra;
-          for (const [ux, uy] of directions) {
-            const dx = ux * distance;
-            const dy = uy * distance + (uy === 0 ? 4 : 0);
-            const anchor = ux > 0 ? "start" : ux < 0 ? "end" : "middle";
-            p.text.setAttribute("x", p.horizontal + dx);
-            p.text.setAttribute("y", p.vertical + dy);
-            p.text.setAttribute("text-anchor", anchor);
-            const bounds = p.text.getBBox();
-            const box = { x1: bounds.x - 2, y1: bounds.y - 2, x2: bounds.x + bounds.width + 2, y2: bounds.y + bounds.height + 2 };
-            if (box.x1 < 1 || box.x2 > width - 1 || box.y1 < 1 || box.y2 > bottom - 1) continue;
-            let score = 0;
-            for (const circle of circles) score += area(box, circle);
-            for (const placed of boxes) score += 2 * area(box, placed);
-            if (!best || score < best.score) best = { score, dx, dy, anchor, box };
-            if (score === 0) break outer;
+
+    const boxes = [];
+    const circles = points.map(p => ({
+      x1: p.horizontal - p.radius - 3, y1: p.vertical - p.radius - 3,
+      x2: p.horizontal + p.radius + 3, y2: p.vertical + p.radius + 3,
+    }));
+    const area = (a, b) => Math.max(0, Math.min(a.x2, b.x2) - Math.max(a.x1, b.x1))
+      * Math.max(0, Math.min(a.y2, b.y2) - Math.max(a.y1, b.y1));
+    const directions = [[0, -1], [0, 1], [1, 0], [-1, 0], [1, -1], [-1, -1], [1, 1], [-1, 1]];
+    const distances = [6, 14, 24, 36, 50, 66, 84];
+    for (const p of points) {
+      let best = null;
+      for (const extra of distances) {
+        const distance = p.radius + extra;
+        for (const [ux, uy] of directions) {
+          const dx = ux * distance;
+          const dy = uy * distance + (uy === 0 ? 4 : 0);
+          const anchor = ux > 0 ? "start" : ux < 0 ? "end" : "middle";
+          let textX = p.horizontal + dx;
+          p.text.setAttribute("x", textX);
+          p.text.setAttribute("y", p.vertical + dy);
+          p.text.setAttribute("text-anchor", anchor);
+          let bounds = p.text.getBBox();
+          if (bounds.x < left + 1 || bounds.x + bounds.width > right - 1) {
+            const shift = clamp(bounds.x, left + 1, Math.max(left + 1, right - 1 - bounds.width)) - bounds.x;
+            textX += shift;
+            p.text.setAttribute("x", textX);
+            bounds = p.text.getBBox();
           }
+          const box = { x1: bounds.x - 3, y1: bounds.y - 2, x2: bounds.x + bounds.width + 3, y2: bounds.y + bounds.height + 2 };
+          if (box.x1 < left + 1 || box.x2 > right - 1 || box.y1 < top - 8 || box.y2 > bottom - 1) continue;
+          let score = extra * .8;
+          for (const circle of circles) score += 4 * area(box, circle);
+          for (const placed of boxes) score += 7 * area(box, placed);
+          let crossing = 0;
+          for (const segment of segmentBoxes) crossing += area(box, segment);
+          score += crossing * 50;
+          if (!best || score < best.score) best = { score, x: textX, y: p.vertical + dy, anchor, box, distance };
         }
-        if (best) {
-          p.text.setAttribute("x", p.horizontal + best.dx);
-          p.text.setAttribute("y", p.vertical + best.dy);
-          p.text.setAttribute("text-anchor", best.anchor);
-          boxes.push(best.box);
-          if (Math.hypot(best.dx, best.dy) > p.radius + 24) {
-            const cx = p.horizontal;
-            const cy = p.vertical;
-            const tx = clamp(cx, best.box.x1 + 2, best.box.x2 - 2);
-            const ty = clamp(cy, best.box.y1 + 2, best.box.y2 - 2);
-            const vx = tx - cx;
-            const vy = ty - cy;
-            const length = Math.hypot(vx, vy) || 1;
-            const startX = cx + vx / length * (p.radius + 2);
-            const startY = cy + vy / length * (p.radius + 2);
-            const endX = tx - vx / length * 2;
-            const endY = ty - vy / length * 2;
-            const leader = svgElement("line", { x1: startX, y1: startY, x2: endX, y2: endY, class: "leader" });
-            p.group.insertBefore(leader, p.text);
-          }
-        } else boxes.push(p.text.getBBox());
       }
-    } else {
-      for (const { text } of points) {
-        const bounds = text.getBBox();
-        const shift = clamp(bounds.x, left + 3, width - bounds.width - 4) - bounds.x;
-        if (shift) text.setAttribute("transform", `translate(${shift} 0)`);
+      if (best) {
+        p.text.setAttribute("x", best.x);
+        p.text.setAttribute("y", best.y);
+        p.text.setAttribute("text-anchor", best.anchor);
+        boxes.push(best.box);
+        if (best.distance > p.radius + 14) {
+          const cx = p.horizontal;
+          const cy = p.vertical;
+          const tx = clamp(cx, best.box.x1 + 4, best.box.x2 - 4);
+          const ty = clamp(cy, best.box.y1 + 4, best.box.y2 - 4);
+          const vx = tx - cx;
+          const vy = ty - cy;
+          const length = Math.hypot(vx, vy) || 1;
+          const leader = svgElement("line", {
+            x1: cx + vx / length * (p.radius + 4),
+            y1: cy + vy / length * (p.radius + 4),
+            x2: tx - vx / length * 3,
+            y2: ty - vy / length * 3,
+            class: "leader",
+          });
+          p.group.insertBefore(leader, p.text);
+        }
+      } else {
+        p.text.setAttribute("x", p.horizontal);
+        p.text.setAttribute("y", p.vertical - p.radius - 7);
+        p.text.setAttribute("text-anchor", "middle");
+        boxes.push(p.text.getBBox());
       }
     }
   }

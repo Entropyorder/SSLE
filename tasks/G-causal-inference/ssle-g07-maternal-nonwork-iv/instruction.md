@@ -1,4 +1,4 @@
-# 1. Task (Scenario / Agentic)
+# Childbearing and maternal non-employment
 
 A labor economics research team needs a set of key IV analyses suitable for inclusion in a paper. Among mothers who already have at least two children, assess the local effect on maternal nonwork of additional fertility induced by the sex composition of the first two children. Determine whether a small number of predetermined subgroups based on age at first birth differ reliably. The research focus is the population identified, the information supplied by the instrument, and inferential precision.
 

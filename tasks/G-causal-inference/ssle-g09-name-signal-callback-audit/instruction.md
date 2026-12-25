@@ -1,4 +1,4 @@
-# 1. Task (Scenario / Agentic)
+# Name signals and callback rates in job applications
 
 Conduct a study of name signals and interview opportunities in initial recruitment screening. Use randomized name assignments within the existing advertisement audit portfolio to complete a full English-language social-science study, from design diagnostics, identification, and estimation to substantive interpretation. The primary question is the effect of White-sounding rather than Black-sounding names on interview callbacks, and whether this name effect varies with predetermined resume quality and recruiting city.
 

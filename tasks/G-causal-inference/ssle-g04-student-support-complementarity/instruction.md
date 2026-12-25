@@ -1,4 +1,4 @@
-# 1. Task (Scenario / Agentic)
+# Student support complementarity and second-year persistence
 
 A university student-support department wants to determine whether offers of learning support and performance awards to first-year students are complementary, how the academic effects of first-year offers evolve in year 2, and which pretreatment characteristics are associated with stronger responses. The study population is the entire initially randomized student cohort.
 
