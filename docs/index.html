@@ -120,12 +120,12 @@
             <figcaption>RV (upper bar) and CC (lower bar) are mean scores on a 0–100 scale, with equal weight for each task. Whiskers show 95% confidence intervals.</figcaption>
           </figure>
           <figure>
-            <h3>Resource use vs. validity <span class="figure-no">Fig. 2</span></h3>
+            <h3>Cost vs. validity <span class="figure-no">Fig. 2</span></h3>
             <div class="legend">
-              <span><i class="bubble-key" aria-hidden="true"></i>Bubble area represents median input tokens</span>
+              <span><i class="bubble-key" aria-hidden="true"></i>Bubble area represents median agent turns</span>
             </div>
             <div class="plot" id="resource-plot"></div>
-            <figcaption>Each point represents one model. More agent turns did not consistently correspond to higher Research Validity.</figcaption>
+            <figcaption>Each point represents one model. Cost is the median estimated spend per task at published list prices; bubble area shows median agent turns.</figcaption>
           </figure>
         </div>
         <dl class="metrics">
@@ -154,15 +154,15 @@
                   <th scope="col"><button type="button" data-key="cc">Capability<br>Coverage</button></th>
                   <th scope="col"><button type="button" data-key="fp">Full-Pass<br>Rate</button></th>
                   <th scope="col"><button type="button" data-key="positive">Positive<br>tasks</button></th>
+                  <th scope="col"><button type="button" data-key="cost">Median<br>cost (USD)</button></th>
                   <th scope="col"><button type="button" data-key="turns">Median<br>agent turns</button></th>
-                  <th scope="col"><button type="button" data-key="promptTokens">Median<br>input tokens</button></th>
                 </tr>
               </thead>
               <tbody id="results-tbody"></tbody>
             </table>
           </section>
           <p class="sr-only" role="status" id="model-count"></p>
-          <p class="note" id="table-note">Rank reflects Research Validity. Brackets show 95% percentile bootstrap intervals from 4,000 task resamples. Positive tasks have Research Validity above zero. Turn and token medians cover completed panel runs.</p>
+          <p class="note" id="table-note">Rank reflects Research Validity. Brackets show 95% percentile bootstrap intervals from 4,000 task resamples. Positive tasks have Research Validity above zero. Cost is estimated from token counts at published list prices (cached reads at cache-read rates); turn medians cover completed panel runs.</p>
         </section>
       </div>
     </section>

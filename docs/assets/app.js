@@ -158,42 +158,54 @@
   function drawScatter(width) {
     const compact = width < 390;
     const height = 454;
-    const left = compact ? 39 : 48;
+    const left = compact ? 44 : 56;
     const right = width - (compact ? 10 : 16);
     const top = 11;
     const bottom = height - 53;
-    const turnsPosition = turns => left + (right - left) * turns / 160;
+    const costMin = 0.15;
+    const costMax = 8;
+    const costPosition = cost => left + (right - left) * (Math.log10(cost) - Math.log10(costMin)) / (Math.log10(costMax) - Math.log10(costMin));
     const scorePosition = score => bottom - (bottom - top) * (score - 15) / 40;
-    const svg = chart(width, height, "Median agent turns versus mean Research Validity. Bubble area represents median input tokens.");
+    const svg = chart(width, height, "Estimated cost per task versus mean Research Validity. Bubble area represents median agent turns.");
     for (let tick = 15; tick <= 55; tick += 5) {
       const vertical = scorePosition(tick);
       svg.append(gridLine(left, vertical, right, vertical, tick === 15), label(tick, left - 9, vertical + 4, "tick", "end"));
     }
-    for (let tick = 0; tick <= 160; tick += compact ? 40 : 20) {
-      const horizontal = turnsPosition(tick);
-      svg.append(gridLine(horizontal, top, horizontal, bottom, !tick), label(tick, horizontal, bottom + 19, "tick"));
+    for (const tick of [0.2, 0.5, 1, 2, 5]) {
+      const horizontal = costPosition(tick);
+      svg.append(gridLine(horizontal, top, horizontal, bottom, false), label(tick < 1 ? `$${tick.toFixed(2)}` : `$${tick}`, horizontal, bottom + 19, "tick"));
     }
     const verticalTitle = label("Mean Research Validity", 0, 0, "axis-label");
     verticalTitle.setAttribute("transform", `translate(10 ${(top + bottom) / 2}) rotate(-90)`);
-    svg.append(verticalTitle, label("Median agent turns per task", (left + right) / 2, height - 5, "axis-label"));
-    const maxTokens = Math.max(...models.map(row => row.promptTokens));
+    svg.append(verticalTitle, label("Estimated cost per task (USD, log scale)", (left + right) / 2, height - 5, "axis-label"));
+    const maxTurns = Math.max(...models.map(row => row.turns));
     const offsets = {
-      "Claude Fable 5.2": [0, -18],
-      "GPT-6.2 Astra": [12, 4, "start"],
-      "GPT-6 Astra": [0, -15],
-      "Qwen4-Max": [20, -12, "start"],
-      "Gemini 4 Neon": [0, -16],
-      "deepseek-v4.1-flash-1017": [0, width < 415 ? 88 : -77],
-      "Claude Opus 5.5": [16, 5, "start"],
-      "Gemini 4 Hydrogen": [0, 23],
-      "HY-4": [22, 5, "start"],
-      "GLM-5.3": [0, 38],
+      "Claude Fable 5.2": [0, -24],
+      "GPT-6.2 Astra": [12, -12, "start"],
+      "GPT-6 Astra": [0, -24],
+      "Qwen4-Max": [-6, -20, "end"],
+      "Gemini 4 Neon": [0, -22],
+      "deepseek-v4.1-flash-1017": [2, -24, "start"],
+      "Claude Opus 5.5": [16, 6, "start"],
+      "Gemini 4 Hydrogen": [-14, 18, "end"],
+      "HY-4": [14, 20, "start"],
+      "GLM-5.3": [0, 30],
     };
+    const shortNames = {
+      "Claude Fable 5.2": "Fable 5.2",
+      "Claude Opus 5.5": "Opus 5.5",
+      "GPT-6.2 Astra": "GPT-6.2",
+      "GPT-6 Astra": "GPT-6",
+      "Gemini 4 Neon": "Gemini Neon",
+      "Gemini 4 Hydrogen": "Gemini Hydrogen",
+      "deepseek-v4.1-flash-1017": "deepseek-v4.1",
+    };
+    const points = [];
     for (const row of models) {
-      const horizontal = turnsPosition(row.turns);
+      const horizontal = costPosition(row.cost);
       const vertical = scorePosition(row.rv);
-      const radius = (compact ? 17 : 22) * Math.sqrt(row.promptTokens / maxTokens);
-      const details = `RV ${row.rv.toFixed(1)} · ${row.turns} median turns\n${format.format(row.promptTokens)} median input tokens`;
+      const radius = (compact ? 12 : 16) * Math.sqrt(row.turns / maxTurns) + 4;
+      const details = `RV ${row.rv.toFixed(1)} · $${row.cost.toFixed(2)} median cost per task ($${row.totalCost.toFixed(0)} total over ${stats.tasks} tasks)\n${row.turns.toFixed(1)} median agent turns`;
       const group = chartMark(scatter, row, horizontal, vertical, details);
       const [offsetX, offsetY, anchor] = offsets[row.model] || [0, -radius - 6];
       if (Math.abs(offsetY) > 40) {
@@ -203,17 +215,71 @@
           y2: vertical + offsetY + (offsetY < 0 ? 6 : -15),
         }));
       }
-      group.append(
-        svgElement("circle", { class: "point", cx: horizontal, cy: vertical, r: radius }),
-        label(row.model, horizontal + offsetX, vertical + offsetY, "point-label", anchor),
-      );
+      const text = label(compact ? (shortNames[row.model] || row.model) : row.model, horizontal + offsetX, vertical + offsetY, "point-label", anchor);
+      group.append(svgElement("circle", { class: "point", cx: horizontal, cy: vertical, r: radius }), text);
       svg.append(group);
+      points.push({ text, group, horizontal, vertical, radius });
     }
     scatter.replaceChildren(svg);
-    for (const text of svg.querySelectorAll(".point-label")) {
-      const bounds = text.getBBox();
-      const shift = clamp(bounds.x, left + 3, width - bounds.width - 4) - bounds.x;
-      if (shift) text.setAttribute("transform", `translate(${shift} 0)`);
+    if (compact) {
+      const boxes = [];
+      const circles = points.map(p => ({
+        x1: p.horizontal - p.radius - 3, y1: p.vertical - p.radius - 3,
+        x2: p.horizontal + p.radius + 3, y2: p.vertical + p.radius + 3,
+      }));
+      const area = (a, b) => Math.max(0, Math.min(a.x2, b.x2) - Math.max(a.x1, b.x1))
+        * Math.max(0, Math.min(a.y2, b.y2) - Math.max(a.y1, b.y1));
+      const directions = [[0, -1], [0, 1], [1, 0], [-1, 0], [1, -1], [-1, -1], [1, 1], [-1, 1]];
+      const distances = [6, 16, 28, 42, 58, 76];
+      for (const p of points) {
+        let best = null;
+        outer: for (const extra of distances) {
+          const distance = p.radius + extra;
+          for (const [ux, uy] of directions) {
+            const dx = ux * distance;
+            const dy = uy * distance + (uy === 0 ? 4 : 0);
+            const anchor = ux > 0 ? "start" : ux < 0 ? "end" : "middle";
+            p.text.setAttribute("x", p.horizontal + dx);
+            p.text.setAttribute("y", p.vertical + dy);
+            p.text.setAttribute("text-anchor", anchor);
+            const bounds = p.text.getBBox();
+            const box = { x1: bounds.x - 2, y1: bounds.y - 2, x2: bounds.x + bounds.width + 2, y2: bounds.y + bounds.height + 2 };
+            if (box.x1 < 1 || box.x2 > width - 1 || box.y1 < 1 || box.y2 > bottom - 1) continue;
+            let score = 0;
+            for (const circle of circles) score += area(box, circle);
+            for (const placed of boxes) score += 2 * area(box, placed);
+            if (!best || score < best.score) best = { score, dx, dy, anchor, box };
+            if (score === 0) break outer;
+          }
+        }
+        if (best) {
+          p.text.setAttribute("x", p.horizontal + best.dx);
+          p.text.setAttribute("y", p.vertical + best.dy);
+          p.text.setAttribute("text-anchor", best.anchor);
+          boxes.push(best.box);
+          if (Math.hypot(best.dx, best.dy) > p.radius + 24) {
+            const cx = p.horizontal;
+            const cy = p.vertical;
+            const tx = clamp(cx, best.box.x1 + 2, best.box.x2 - 2);
+            const ty = clamp(cy, best.box.y1 + 2, best.box.y2 - 2);
+            const vx = tx - cx;
+            const vy = ty - cy;
+            const length = Math.hypot(vx, vy) || 1;
+            const startX = cx + vx / length * (p.radius + 2);
+            const startY = cy + vy / length * (p.radius + 2);
+            const endX = tx - vx / length * 2;
+            const endY = ty - vy / length * 2;
+            const leader = svgElement("line", { x1: startX, y1: startY, x2: endX, y2: endY, class: "leader" });
+            p.group.insertBefore(leader, p.text);
+          }
+        } else boxes.push(p.text.getBBox());
+      }
+    } else {
+      for (const { text } of points) {
+        const bounds = text.getBBox();
+        const shift = clamp(bounds.x, left + 3, width - bounds.width - 4) - bounds.x;
+        if (shift) text.setAttribute("transform", `translate(${shift} 0)`);
+      }
     }
   }
 
@@ -265,8 +331,8 @@
       }
       line.insertCell().textContent = `${row.fp.toFixed(1)}%`;
       line.insertCell().textContent = `${row.positive}/${stats.tasks}`;
+      line.insertCell().textContent = `$${row.cost.toFixed(2)}`;
       line.insertCell().textContent = row.turns.toFixed(1);
-      line.insertCell().textContent = format.format(row.promptTokens);
       line.addEventListener("pointerenter", () => highlight(row.rank));
       line.addEventListener("pointerleave", clearHighlight);
     }

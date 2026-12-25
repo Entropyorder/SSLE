@@ -221,7 +221,10 @@ window.SSLE_DATA = {
       "positive": 70,
       "turns": 25,
       "promptTokens": 1954614,
-      "completionTokens": 78406
+      "completionTokens": 78406,
+      "cost": 5.15,
+      "meanCost": 6.88,
+      "totalCost": 811.8
     },
     {
       "model": "GPT-6.2 Astra",
@@ -239,7 +242,10 @@ window.SSLE_DATA = {
       "positive": 69,
       "turns": 48,
       "promptTokens": 1041846,
-      "completionTokens": 15036
+      "completionTokens": 15036,
+      "cost": 1.37,
+      "meanCost": 1.89,
+      "totalCost": 223.53
     },
     {
       "model": "GPT-6 Astra",
@@ -257,7 +263,10 @@ window.SSLE_DATA = {
       "positive": 62,
       "turns": 57,
       "promptTokens": 1480988,
-      "completionTokens": 22230
+      "completionTokens": 22230,
+      "cost": 3.07,
+      "meanCost": 3.92,
+      "totalCost": 462.84
     },
     {
       "model": "Qwen4-Max",
@@ -275,7 +284,10 @@ window.SSLE_DATA = {
       "positive": 58,
       "turns": 77,
       "promptTokens": 7161704,
-      "completionTokens": 88820
+      "completionTokens": 88820,
+      "cost": 1.14,
+      "meanCost": 1.25,
+      "totalCost": 147.73
     },
     {
       "model": "Gemini 4 Neon",
@@ -293,7 +305,10 @@ window.SSLE_DATA = {
       "positive": 57,
       "turns": 25,
       "promptTokens": 1291771,
-      "completionTokens": 56926
+      "completionTokens": 56926,
+      "cost": 1.71,
+      "meanCost": 1.94,
+      "totalCost": 228.8
     },
     {
       "model": "deepseek-v4.1-flash-1017",
@@ -311,7 +326,10 @@ window.SSLE_DATA = {
       "positive": 57,
       "turns": 140,
       "promptTokens": 14474825,
-      "completionTokens": 152351
+      "completionTokens": 152351,
+      "cost": 0.2,
+      "meanCost": 0.23,
+      "totalCost": 26.7
     },
     {
       "model": "Claude Opus 5.5",
@@ -329,7 +347,10 @@ window.SSLE_DATA = {
       "positive": 55,
       "turns": 37.5,
       "promptTokens": 2732892,
-      "completionTokens": 66845
+      "completionTokens": 66845,
+      "cost": 2.51,
+      "meanCost": 3.97,
+      "totalCost": 468.2
     },
     {
       "model": "Gemini 4 Hydrogen",
@@ -347,7 +368,10 @@ window.SSLE_DATA = {
       "positive": 56,
       "turns": 26,
       "promptTokens": 1151773,
-      "completionTokens": 40940
+      "completionTokens": 40940,
+      "cost": 0.64,
+      "meanCost": 0.81,
+      "totalCost": 95.37
     },
     {
       "model": "HY-4",
@@ -365,7 +389,10 @@ window.SSLE_DATA = {
       "positive": 49,
       "turns": 93.5,
       "promptTokens": 8627971,
-      "completionTokens": 93265
+      "completionTokens": 93265,
+      "cost": 0.79,
+      "meanCost": 0.84,
+      "totalCost": 98.6
     },
     {
       "model": "GLM-5.3",
@@ -383,7 +410,10 @@ window.SSLE_DATA = {
       "positive": 41,
       "turns": 116,
       "promptTokens": 14061198,
-      "completionTokens": 145800
+      "completionTokens": 145800,
+      "cost": 4.69,
+      "meanCost": 4.92,
+      "totalCost": 580.87
     }
   ]
 };
