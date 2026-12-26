@@ -226,6 +226,13 @@
       d: `${frontierPath} V${bottom.toFixed(1)} H${stepX(frontier[0])} Z`,
     }));
 
+    const frontierLayer = svgElement("g", { class: "pareto-overlay" });
+    frontierLayer.append(
+      svgElement("path", { class: "pareto-casing", d: frontierPath }),
+      svgElement("path", { class: "pareto-line", d: frontierPath }),
+    );
+    svg.append(frontierLayer);
+
     const modelLogos = [
       ["Claude", "claude-color.svg"],
       ["GPT", "openai.svg"],
@@ -280,12 +287,6 @@
       svg.append(group);
       points.push({ text, group, horizontal, vertical, radius });
     }
-    const frontierLayer = svgElement("g", { class: "pareto-overlay" });
-    frontierLayer.append(
-      svgElement("path", { class: "pareto-casing", d: frontierPath }),
-      svgElement("path", { class: "pareto-line", d: frontierPath }),
-    );
-    svg.append(frontierLayer);
     const labelLayer = svgElement("g", { class: "labels" });
     svg.append(labelLayer);
     for (const point of points) labelLayer.append(point.text);
