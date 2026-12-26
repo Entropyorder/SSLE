@@ -399,7 +399,7 @@ tbody td strong { color: var(--color); font-weight: 650; }
 .artifact strong { display: block; font: 1.35rem/1.14 var(--serif); letter-spacing: -.02em; min-height: 2.28em; text-wrap: balance; }
 .transfer { align-self: center; width: 100%; color: var(--accent); margin-top: -32px; }
 .transfer path { vector-effect: non-scaling-stroke; }
-.pulse { stroke: var(--red); stroke-width: 3; }
+.flow { stroke: var(--red); stroke-width: 2.4; opacity: 0; }
 .plate-caption { grid-column: 1/-1; padding: 17px 30px; border-top: 1px solid var(--rule); }
 .plate-caption, .plate-caption > div { display: flex; align-items: center; gap: 18px; justify-content: space-between; }
 .plate-caption h3 { font-size: 1.56rem; }
@@ -732,18 +732,13 @@ footer nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
   .plot.entered .point { animation: expand .45s ease-out var(--delay) backwards; }
   .plate.entered .artifact svg { animation: assemble .55s ease-out both; }
   .plate.entered .artifact:last-child svg { animation-delay: .42s; }
-  .plate.entered .pulse { animation: transfer 2.4s linear infinite both; }
+  .plate.entered .flow { opacity: 1; animation: flow 1.3s linear infinite; }
   @keyframes settle { from { opacity: .6; translate: 0 12px; } }
   @keyframes assemble { from { opacity: .35; translate: -10% 0; rotate: -5deg; } }
   @keyframes signal { from { scale: .4; } to { scale: 1.9; opacity: 0; } }
   @keyframes expand { from { transform: scale(.18); } }
   @keyframes extend { from { transform: scaleX(0); } }
-  @keyframes transfer {
-    0% { stroke-dashoffset: 0; opacity: 0; }
-    14% { opacity: 1; }
-    80% { opacity: 1; }
-    100% { stroke-dashoffset: -100; opacity: 0; }
-  }
+  @keyframes flow { to { stroke-dashoffset: -20; } }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
