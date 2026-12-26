@@ -28,7 +28,7 @@ window.SSLE_DATA = {
         "C"
       ],
       "count": 29,
-      "color": "#4a6b5d"
+      "color": "#3f6b5f"
     },
     {
       "id": "measurement",
@@ -38,7 +38,7 @@ window.SSLE_DATA = {
         "E"
       ],
       "count": 21,
-      "color": "#c07a2b"
+      "color": "#b0763d"
     },
     {
       "id": "analysis",
@@ -49,7 +49,7 @@ window.SSLE_DATA = {
         "H"
       ],
       "count": 40,
-      "color": "#8c2d2d"
+      "color": "#3f5f82"
     },
     {
       "id": "production",

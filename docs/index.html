@@ -46,7 +46,6 @@
   <main id="main">
     <header class="hero wrap">
       <div class="hero-copy">
-        <p class="eyebrow">A benchmark for AI agents</p>
         <h1>Social Scientists’<br><em>Last Exam</em></h1>
         <p class="question">Can AI agents deliver research without a fatal flaw?</p>
         <p class="description">SSLE tests AI agents on 118 expert-written research tasks across 10 social science domains. A single critical error can invalidate an entire submission.</p>
@@ -179,6 +178,30 @@
             </table>
           </div>
           <p class="note" id="heatmap-note">Cell values are mean Research Validity on a 0–100 scale for the tasks in each domain. Select a domain heading to filter the task catalog.</p>
+        </section>
+
+        <section id="evidence" aria-labelledby="evidence-title">
+          <div class="table-tools">
+            <h3 id="evidence-title">Failure diagnostics</h3>
+          </div>
+          <div class="paper-figures">
+            <figure class="paper-figure">
+              <img src="assets/figures/paper-veto.svg" alt="Zero Research Validity outcomes by domain and hard-fail failure rates by class" loading="lazy">
+              <figcaption><b>Zero scores and vetoes.</b> Of the 606 runs with zero Research Validity, 523 earned cumulative credit but triggered a hard-fail veto and 83 earned no credit. Panel (b) shows the failure rate of each hard-fail class.</figcaption>
+            </figure>
+            <figure class="paper-figure">
+              <img src="assets/figures/paper-near-miss.svg" alt="Rubric-item pass rates against Research Validity, and the share of runs reaching each threshold" loading="lazy">
+              <figcaption><b>Near misses.</b> Each dot is a run. Of the 465 runs passing at least 75% of rubric items, 101 (21.7%) still scored zero. The curves show the share of runs reaching each score threshold.</figcaption>
+            </figure>
+            <figure class="paper-figure">
+              <img src="assets/figures/paper-hardfail.svg" alt="Hard-fail failure rates by model and error class" loading="lazy">
+              <figcaption><b>Hard-fail signatures.</b> Filled circles show each model's failure rate by error class; dashed circles show class means across the ten models. Area encodes the rate, and models are ranked by mean Research Validity.</figcaption>
+            </figure>
+            <figure class="paper-figure">
+              <img src="assets/figures/paper-domain-gap.svg" alt="Capability Coverage minus Research Validity by domain, and veto rates by domain" loading="lazy">
+              <figcaption><b>Domain gaps.</b> Each point is a domain; its distance below the diagonal is mean Capability Coverage minus mean Research Validity. Panel (b) orders domains by Research Validity and shows the share of runs in each domain that earned credit but failed a hard-fail gate.</figcaption>
+            </figure>
+          </div>
         </section>
       </div>
     </section>
