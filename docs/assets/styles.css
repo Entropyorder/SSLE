@@ -218,7 +218,9 @@ figure h3 { display: flex; justify-content: space-between; align-items: center; 
 .plot rect.scatter-field { fill: #fbf9f0; stroke: #e8e3d4; stroke-width: 1; }
 .dominated-wash { fill: url(#frontier-wash); }
 .frontier-ring { fill: none; stroke: var(--rv); stroke-width: 1; opacity: .4; }
-.point.frontier-point { fill: var(--rv); stroke: var(--sheet); stroke-width: 2; }
+.point.frontier-point { fill: #fffdf7; stroke: var(--rv); stroke-width: 1.6; }
+.point { fill: #fffdf7; stroke: #c9c2b2; stroke-width: 1; }
+.point-logo { pointer-events: none; }
 .plot { position: relative; margin-block: auto; min-height: 454px; }
 .plot svg { width: 100%; height: auto; overflow: visible; font-variant-numeric: tabular-nums; }
 .plot text { font-size: 12.5px; fill: var(--ink); }
@@ -235,9 +237,9 @@ figure h3 { display: flex; justify-content: space-between; align-items: center; 
 .plot .highlight .row-hit { fill: #f1eee5; }
 .interval { stroke: #23251f; stroke-width: 1.15; }
 .bubble { filter: drop-shadow(0 2px 1.8px #38280924); }
-.point { fill: #c5574085; stroke: #a83322; stroke-width: 1.1; transform-box: fill-box; transform-origin: center; transition: fill .15s, stroke-width .15s; }
+.point { fill: #fffdf7; stroke: #c9c2b2; stroke-width: 1; transform-box: fill-box; transform-origin: center; transition: fill .15s, stroke .15s, stroke-width .15s; }
 .point-label { paint-order: stroke; stroke: var(--sheet); stroke-width: 4px; stroke-linejoin: round; }
-.highlight .point { stroke: var(--ink); stroke-width: 2; fill: var(--rv); }
+.highlight .point { stroke: var(--ink); stroke-width: 2; fill: #fffdf7; }
 .highlight .frontier-ring { opacity: .9; stroke: var(--ink); }
 .highlight .point-label, .highlight .model { font-weight: 650; }
 .leader { stroke: #838478; stroke-width: 1; }

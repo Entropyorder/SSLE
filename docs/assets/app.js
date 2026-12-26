@@ -226,6 +226,19 @@
       d: `${frontierPath} V${bottom.toFixed(1)} H${stepX(frontier[0])} Z`,
     }));
 
+    const modelLogos = [
+      ["Claude", "claude-color.svg"],
+      ["GPT", "openai.svg"],
+      ["Gemini", "gemini-color.svg"],
+      ["deepseek", "deepseek-color.svg"],
+      ["Qwen", "qwen-color.svg"],
+      ["HY-", "hunyuan-color.svg"],
+      ["GLM", "zai.svg"],
+    ];
+    const logoFor = model => {
+      const hit = modelLogos.find(([prefix]) => model.startsWith(prefix));
+      return hit ? `assets/logos/models/${hit[1]}` : null;
+    };
     const shortNames = {
       "Claude Fable 5.2": "Fable 5.2",
       "Claude Opus 5.5": "Opus 5.5",
@@ -254,6 +267,14 @@
       bubble.append(svgElement("circle", {
         class: isFrontier ? "point frontier-point" : "point", cx: horizontal, cy: vertical, r: radius,
       }));
+      const logo = logoFor(row.model);
+      if (logo) {
+        const size = radius * 1.5;
+        bubble.append(svgElement("image", {
+          class: "point-logo", href: logo, x: horizontal - size / 2, y: vertical - size / 2, width: size, height: size,
+          preserveAspectRatio: "xMidYMid meet",
+        }));
+      }
       const text = label(compact ? (shortNames[row.model] || row.model) : row.model, horizontal, vertical, "point-label");
       group.append(bubble);
       svg.append(group);
