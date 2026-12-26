@@ -30,7 +30,7 @@
       <path d="M9 8v19a4 4 0 0 1-8 0V1a6 6 0 0 1 12 0v13"/>
     </g>
     <g id="seal">
-      <circle r="16" fill="#2c6b74" stroke="#1d4a50"/>
+      <circle r="16" fill="#af3927" stroke="#6f3024"/>
       <g stroke="#fff5d7" fill="none"><circle r="13" stroke-dasharray="1 2"/><circle r="10"/><path d="m-6-1 4 5 8-9" stroke-width="2"/></g>
     </g>
     <g id="graph">
@@ -39,13 +39,13 @@
       <path d="M10 16h74M10 28h74M10 40h74" stroke="#bdb9a6" stroke-dasharray="2 2"/>
       <path d="M16 38h9v15h-9zm16-10h9v25h-9zm16 4h9v21h-9zm16-14h9v35h-9z" fill="currentColor"/>
       <path d="M10 9v44h74" fill="none" stroke="#33332b"/>
-      <path d="m15 31 21-13 17 6L78 8" stroke="#2c6b74" stroke-width="2" fill="none"/>
+      <path d="m15 31 21-13 17 6L78 8" stroke="#bd4229" stroke-width="2" fill="none"/>
     </g>
     <g id="window">
       <path d="M4 4h126v84H4z" fill="url(#hatch)"/>
       <rect width="126" height="84" rx="3" fill="#fffdf5" stroke="#343329" stroke-width="1.4"/>
       <path d="M0 14h126" stroke="#343329"/>
-      <path d="M9 7h14" stroke="#2f6f78" stroke-width="4" stroke-dasharray="4 2"/>
+      <path d="M9 7h14" stroke="#ac3923" stroke-width="4" stroke-dasharray="4 2"/>
       <path d="M31 7h85" stroke="#ddd9ca" stroke-width="5"/>
     </g>
     <g id="checklist">
@@ -54,13 +54,13 @@
       <path d="M30 32h43v10H30zM30 57h43v10H30zM30 82h43v10H30z" fill="url(#type)"/>
       <path d="M12 31h11v11H12zM12 56h11v11H12zM12 81h11v11H12z" fill="none" stroke="#36352e"/>
     </g>
-    <g id="checks" fill="none" stroke="#2c6b74" stroke-width="2.7">
+    <g id="checks" fill="none" stroke="#b33726" stroke-width="2.7">
       <path d="m14 35 5 5 9-13M14 60l5 5 9-13M14 85l5 5 9-13"/>
     </g>
     <g id="code">
       <rect width="82" height="62" rx="3" fill="#263832" stroke="#222721"/>
       <path d="M9 12h26M16 22h15m3 0h24M16 32h8m5 0h40M23 42h32M9 52h22" stroke="#f1e8ce" stroke-width="2.5"/>
-      <path d="M9 12h9m6 20h12m-13 10h10" stroke="#8ac0c4" stroke-width="3"/>
+      <path d="M9 12h9m6 20h12m-13 10h10" stroke="#ff8761" stroke-width="3"/>
     </g>
   </defs>
 
@@ -100,7 +100,7 @@
       <path d="M1 0Q44-9 71 4Q95-9 141 0v99Q102 92 71 105Q35 93 1 99z" fill="#f0ddb5" stroke="#423929"/>
       <path d="M71 4v101" stroke="#997e55" stroke-width="3"/>
       <path d="M10 14h52v72H10zM81 14h51v29H81zM81 49h51v37H81z" fill="url(#type)"/>
-      <path d="M10 14h16v16H10z" fill="#3b7d86"/>
+      <path d="M10 14h16v16H10z" fill="#ad4930"/>
     </g>
     <circle cx="142" cy="87" r="26" fill="#fffbea" fill-opacity=".6" stroke="#353931" stroke-width="5"/>
     <path d="m161 105 26 28" stroke="#353931" stroke-width="9"/>
@@ -159,13 +159,13 @@
   </g>
   <g id="draft" transform="translate(61 22) rotate(-6)">
     <use href="#manuscript"/>
-    <path d="M10 29h67v17H10zM10 71h67v19H10z" stroke="#2c6b74" fill="#fffcf0" stroke-dasharray="3 2"/>
+    <path d="M10 29h67v17H10zM10 71h67v19H10z" stroke="#a33423" fill="#fffcf0" stroke-dasharray="3 2"/>
     <use href="#clip" transform="translate(65)"/>
   </g>
   <g id="writing" transform="translate(61 22) rotate(-6)">
     <use href="#manuscript"/>
     <path d="M10 29h67v17H10zM10 71h67v19H10z" fill="#d4952f" opacity=".35"/>
-    <path d="M82 29h6v17h-6M82 71h6v19h-6" fill="none" stroke="#2c6b74" stroke-width="2"/>
+    <path d="M82 29h6v17h-6M82 71h6v19h-6" fill="none" stroke="#a33423" stroke-width="2"/>
     <use href="#seal" transform="translate(80 103)"/>
   </g>
   <g id="template">
@@ -182,6 +182,6 @@
     <path d="M10 38h30v65H10zm36 0h30v24H46zm0 29h30v36H46z" fill="url(#type)"/>
     <path d="M46 38h30v25H46z" fill="currentColor"/>
     <path d="m49 56 6-5 6 2 12-11" stroke="#fffdf5" fill="none"/>
-    <path d="M81 0h9v26l-4-4-5 4z" fill="#2c6b74"/>
+    <path d="M81 0h9v26l-4-4-5 4z" fill="#ab3422"/>
   </g>
 </svg>

@@ -173,8 +173,8 @@
     const defs = svgElement("defs", {});
     const wash = svgElement("linearGradient", { id: "frontier-wash", x1: "0", y1: "0", x2: "1", y2: "1" });
     wash.append(
-      svgElement("stop", { offset: "0%", "stop-color": "#2c6b74", "stop-opacity": ".11" }),
-      svgElement("stop", { offset: "100%", "stop-color": "#2c6b74", "stop-opacity": ".02" }),
+      svgElement("stop", { offset: "0%", "stop-color": "#8c2d2d", "stop-opacity": ".11" }),
+      svgElement("stop", { offset: "100%", "stop-color": "#8c2d2d", "stop-opacity": ".02" }),
     );
     defs.append(wash);
     svg.append(defs);
@@ -441,8 +441,8 @@
   const heatBody = select("#heatmap-body");
   function heatColor(value) {
     const weight = clamp(value / 100, 0, 1);
-    const low = [247, 244, 236];
-    const high = [34, 93, 102];
+    const low = [250, 248, 241];
+    const high = [140, 45, 45];
     return `rgb(${low.map((channel, index) => Math.round(channel + (high[index] - channel) * weight)).join(",")})`;
   }
   function renderHeatmap() {
@@ -483,7 +483,7 @@
         cell.textContent = value == null ? "–" : value.toFixed(1);
         if (value != null) {
           cell.style.backgroundColor = heatColor(value);
-          cell.style.color = value >= 58 ? "#fff" : "var(--ink)";
+          cell.style.color = value >= 55 ? "#fff" : "var(--ink)";
         }
         cell.title = `${row.model} · ${domain.name}: ${value == null ? "no data" : `${value.toFixed(1)} mean RV`}`;
         tr.append(cell);
