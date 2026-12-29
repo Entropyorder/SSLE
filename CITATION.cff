@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use SSLE, please cite this benchmark."
 title: "Social Scientists' Last Exam: Can AI Agents Deliver Research Without a Fatal Flaw?"
 year: 2026
-license: CC-BY-NC-4.0
+license: Apache-2.0
 url: "https://entropyorder.github.io/SSLE/"
 repository-code: "https://github.com/Entropyorder/SSLE"
 authors:

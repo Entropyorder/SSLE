@@ -6,14 +6,14 @@
 
 <p align="center">
   <a href="https://entropyorder.github.io/SSLE/"><img alt="Website" src="https://img.shields.io/badge/Website-entropyorder.github.io%2FSSLE-8C2D2D"></a>
-  <a href="https://huggingface.co/datasets/Entrix-Lab/SSLE"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-SSLE-FFB020"></a>
+  <a href="https://huggingface.co/datasets/EntroAI/SSLE"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-SSLE-FFB020"></a>
   <a href="tasks/"><img alt="Tasks" src="https://img.shields.io/badge/Tasks-118%20commissions-333333"></a>
   <a href="CONTRIBUTING.md"><img alt="Contributing" src="https://img.shields.io/badge/Contributing-welcome-333333"></a>
 </p>
 
 ## Overview
 
-**Social Scientists' Last Exam (SSLE)** is a benchmark of **118 expert-written research commissions** spanning **ten social-science domains** and **four research stages**. Each commission starts from frozen primary materials, leaves the analytical method open, and asks for a research deliverable rather than a short answer.
+**Social Scientists' Last Exam (SSLE)** is a benchmark of **118 expert-written research commissions** spanning **ten social-science domains** and **four workflow areas**. Each commission starts from frozen primary materials, leaves the analytical method open, and asks for a research deliverable rather than a short answer.
 
 SSLE evaluates whether an agent can produce work that a scholar would sign: documentary dossiers, harmonized data panels, executable survey instruments, statistical analyses, causal notes, replication audits, scholarly prose, and publication-ready manuscripts. Its scoring separates **Research Validity** — zeroed by any disqualifying error — from a continuous measure of partial competence.
 
@@ -21,7 +21,7 @@ SSLE evaluates whether an agent can produce work that a scholar would sign: docu
 |---|---:|
 | Research commissions | 118 |
 | Domains | 10 |
-| Research stages | 4 |
+| Workflow areas | 4 |
 | Rubric items | 2,181 |
 | Hard-fail / cumulative items | 254 / 1,927 |
 | Public evaluation panel | 10 models · 1,180 runs |
@@ -29,10 +29,10 @@ SSLE evaluates whether an agent can produce work that a scholar would sign: docu
 ## Benchmark
 
 <p align="center">
-  <img src="docs/assets/figures/fig3_overview.svg" alt="SSLE benchmark overview across ten domains and four research stages." width="100%">
+  <img src="docs/assets/figures/fig3_overview.svg" alt="SSLE benchmark overview across ten domains and four workflow areas." width="100%">
 </p>
 
-| Stage | Domains | Tasks | Rubric items |
+| Workflow area | Domains | Tasks | Rubric items |
 |---|---|---:|---:|
 | **Sourcing & Evidence** | A · Documentary evidence · B · Citation verification · C · Primary-source digitization | 29 | 364 |
 | **Data & Measurement** | D · Data acquisition & harmonization · E · Survey instrument design | 21 | 430 |
@@ -180,16 +180,11 @@ All 118 official task directories follow this convention and use `entro-ai/<slug
 python3 -m http.server --directory docs 8000
 ```
 
-## License and Data Use
+## License
 
-The SSLE benchmark data, task instructions, rubrics, documentation, and website are released under the **Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)**. See [`LICENSE`](LICENSE) for the full notice.
+The SSLE benchmark data, task instructions, rubrics, documentation, and website are released under the **Apache License 2.0**. See [`LICENSE`](LICENSE) for the full license text.
 
-Additional terms apply:
-
-- **No commercial use.** Commercial use requires prior written permission from Entropyorder.
-- **No training.** No permission is granted to use SSLE tasks, materials, rubrics, verifier code, reference solutions, or evaluation outputs for training, fine-tuning, distillation, alignment, or synthetic-data generation for AI models.
-- **Evaluation only.** Benchmarking and evaluation are permitted for non-commercial academic research, subject to the license and attribution requirements.
-- **Third-party materials.** Primary sources and external datasets included in task environments retain their original terms; this repository does not relicense third-party material.
+**Third-party materials.** Primary sources and external datasets included in task environments retain their original copyright and license terms; this repository does not relicense third-party material.
 
 ## Contributing
 
@@ -204,7 +199,7 @@ SSLE is a research data repository. Contributions that improve task quality, ver
 ## Links
 
 - **Website:** https://entropyorder.github.io/SSLE/
-- **Hugging Face:** https://huggingface.co/datasets/Entrix-Lab/SSLE
+- **Hugging Face:** https://huggingface.co/datasets/EntroAI/SSLE
 - **Repository:** https://github.com/Entropyorder/SSLE
 - **Issues:** https://github.com/Entropyorder/SSLE/issues
 - **Task directory:** [`tasks/`](tasks/)
