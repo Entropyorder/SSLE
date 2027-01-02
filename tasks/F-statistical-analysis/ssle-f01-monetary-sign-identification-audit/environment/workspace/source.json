@@ -1,0 +1,17 @@
+{
+  "schema": "ssle-monetary-source-v1",
+  "files": {
+    "codebook.csv": "128c7933c70e2fe800f9cabd3330e702a02ba59749c683a489a92d17afc5d89f",
+    "fomc_events_original.csv": "e6f3a9259a08ec8c87c3c2e4dc40ef6e497280cdd0d9436b7824d45e3afc6518",
+    "LICENSE.txt": "55290268ca38a42f8132b94bc8ceba0c0408361cabd4f950590b2fa2399b2d0f",
+    "monthly_surprises_original.csv": "ef0fc9a3fc6312657361ff8943308ef1fab53f26c0e131f53ea35bc71091fd64",
+    "SOURCE_NOTES.md": "6b946d80f95461124d9d199d8d10f15cce1549e21036ecd66d206e987f711305",
+    "us_macro_original.csv": "2b1c76aaeaa7f433a62e81afe08a44ebeae98368a1b20168bb84f54be7ee977f"
+  },
+  "acquisition": "User-supplied mentor seed, licensed subset of the original project; byte hashes independently checked",
+  "paper": "https://www.aeaweb.org/articles?id=10.1257/mac.20180090",
+  "replication_record": "https://doi.org/10.3886/e231538v1",
+  "license": "See original LICENSE.txt; data CC BY 4.0, code Modified BSD",
+  "original_archive_sha256_status": "Reported in original notes, not independently verified against a downloaded original archive",
+  "design": "New local-projection identification audit; not reproduction of the paper SVAR"
+}

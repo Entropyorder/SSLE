@@ -1,0 +1,11 @@
+{
+  "requires_accepted": {
+    "110": [
+      "111"
+    ],
+    "113": [
+      "112"
+    ]
+  },
+  "policy": "Apply protected-context veto and role decisions first. A proposal can be accepted only when all prerequisites are accepted. Any rejected prerequisite makes its dependent rejected. Otherwise a pending prerequisite makes an otherwise accepted dependent pending. Explicit reject and protected veto dominate. Pending never becomes accept by dependency. Propagate to fixed point; cycles without resolved authorization stay pending. Atomic dependencies govern whole insert/delete pairs in body or table, not individual runs."
+}

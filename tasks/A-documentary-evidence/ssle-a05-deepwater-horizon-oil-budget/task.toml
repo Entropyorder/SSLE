@@ -1,0 +1,34 @@
+schema_version = "1.4"
+artifacts = ["/app/submission"]
+
+[task]
+name = "entro-ai/a05-deepwater-horizon-oil-budget"
+
+[metadata.ssle]
+id = "ssle-a05-deepwater-horizon-oil-budget"
+domain = "A"
+domain_name = "Documentary evidence"
+legacy_domain = "A"
+legacy_name = "Documents/a05-deepwater-horizon-oil-budget-evidence"
+legacy_dir = "a05-deepwater-horizon-oil-budget-evidence"
+scoring = "ssle-rubric-v1"
+
+[agent]
+user = "root"
+timeout_sec = 7200
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 7200
+cpus = 2
+memory_mb = 4096
+
+[verifier]
+timeout_sec = 1800
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 7200
+cpus = 2
+memory_mb = 4096

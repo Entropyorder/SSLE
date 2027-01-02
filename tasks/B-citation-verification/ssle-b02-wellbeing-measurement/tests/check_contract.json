@@ -1,0 +1,15 @@
+{
+  "mode": "binary-all-required",
+  "model_calls": 0,
+  "checks": {
+    "P01-P18": "bounded handoff, exact reference scope, preserved public materials, bibliographic field truth with equivalent initials/styles, bounded unresolved searches, real snapshot hashes, authenticated public sources (Crossref live-equivalence permits only compared metadata projection as evidence), complete reader-visible citations and version/claim decisions",
+    "Q01": "all public atomic source-support assessments match independently researched facts",
+    "Q02": "each atomic finding has a recoverable substantive source quotation on the actual candidate PDF page or executable XML XPath/JSON Pointer/HTML id/text-line locator; quotation must be in publicly disclosed original source_ranges, with equivalent same-text source routes and pagination accepted; registry metadata cannot substitute for primary text",
+    "Q03": "each public proposition has one consistent assessment on its own labelled Markdown decision line or table row and source recoverability in that local reference section",
+    "Q04": "each local Markdown reference gives the resolved record, decision, changed fields and source pointers",
+    "Q05": "unresolved findings explicitly bounded, with two distinct query URLs and authenticated linked saved responses",
+    "Q06": "version/pinpoint adjudications, claim reasoning and source locators agree between Markdown and structured audit"
+  },
+  "limitation": "Free prose is retained for human editorial reading. The executable checks assess explicit structured scientific facts and actual source passages; they do not claim universal semantic interpretation of arbitrary free prose.",
+  "scan_quotation_recovery": "Exact PDF SHA256 plus actual physical page may recover only short visually checked original quotations; novel scans still use bounded OCR. No fuzzy matching or candidate transcription authority."
+}

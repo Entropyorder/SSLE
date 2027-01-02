@@ -1,0 +1,345 @@
+---
+title: "Voucher Lottery Assignment, Exam Registration, and Selected Mathematics Scores"
+subtitle: "Registration Effects and Bounds for Always-Observed Applicants under Random Assignment"
+author: ""
+date: ""
+documentclass: article
+fontsize: 11pt
+papersize: a4
+geometry: margin=25mm
+mainfont: "Liberation Serif"
+sansfont: "Liberation Serif"
+mathfont: "TeX Gyre Termes Math"
+colorlinks: false
+output:
+  pdf_document:
+    latex_engine: xelatex
+    number_sections: false
+    toc: false
+params:
+  workspace: "../Workspace"
+  bootstrap_reps: 9999
+header-includes:
+  - \makeatletter
+  - \renewcommand{\section}{\@startsection{section}{1}{0pt}{14pt}{6pt}{\normalfont\fontsize{12}{18}\selectfont\bfseries}}
+  - \makeatother
+  - \AtBeginDocument{\hypersetup{pdflang={en-US}}}
+  - \usepackage{booktabs}
+  - \usepackage{float}
+  - \usepackage{fancyhdr}
+  - \fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}\renewcommand{\footrulewidth}{0pt}}
+  - \pagestyle{plain}
+  - \makeatletter
+  - \renewcommand{\@maketitle}{\begin{center}\fontsize{17}{24}\selectfont\sffamily\bfseries\@title\par\end{center}\vspace{6pt}}
+  - '\renewcommand{\@makecaption}[2]{\vskip8pt\small\sbox\@tempboxa{#1\quad #2}\ifdim\wd\@tempboxa>\hsize #1\quad #2\par\else\global\@minipagefalse\hb@xt@\hsize{\hfil\box\@tempboxa\hfil}\fi\vskip5pt}'
+  - \makeatother
+  - \raggedbottom
+  - \clubpenalty=10000
+  - \widowpenalty=10000
+  - \displaywidowpenalty=10000
+  - \setlength{\parindent}{2em}
+  - \setlength{\parskip}{0pt}
+  - \linespread{1.05}
+  - \renewcommand{\tablename}{Table}
+  - \renewcommand{\figurename}{Figure}
+---
+
+```{r computation, include=FALSE}
+# All estimates and display values are computed from the input observations.
+knitr::opts_chunk$set(echo=FALSE, warning=FALSE, message=FALSE,
+                      fig.align="center", dev="cairo_pdf",
+                      dev.args=list(family="Liberation Serif"), fig.pos="H")
+options(scipen=12, digits=8)
+d <- read.csv(file.path(params$workspace, "applicants.csv"),
+              na.strings="NA", check.names=FALSE)
+required <- c("vouch0", "sex_name", "match_i", "match_ic", "match_i7",
+              "match_ic7", "age", "phone", "checkid", "math")
+stopifnot(identical(names(d), required), nrow(d)>0,
+          all(na.omit(d$vouch0) %in% 0:1),
+          all(na.omit(d$match_i) %in% 0:1))
+keep <- !is.na(d$checkid) & d$checkid==1 & !is.na(d$age) &
+        d$age>=9 & d$age<=25
+a <- d[keep, , drop=FALSE]
+stopifnot(!anyNA(a$vouch0), !anyNA(a$match_i),
+          all(a$math[!is.na(a$math)]>=0))
+# File availability is observed even when the numerical score itself is NA.
+# NA stays NA; availability=0 describes absence of a usable score, not absence
+# from the exam. Zero-code and NA counts remain distinct throughout.
+a$available <- !is.na(a$math) & a$math>0
+arm <- lapply(0:1, function(z) a[a$vouch0==z, , drop=FALSE])
+n <- vapply(arm,nrow,integer(1))
+nr <- vapply(arm,function(x)sum(x$match_i),numeric(1))
+ns <- vapply(arm,function(x)sum(x$available),numeric(1))
+nzero <- vapply(arm,function(x)sum(x$math==0,na.rm=TRUE),numeric(1))
+nna <- vapply(arm,function(x)sum(is.na(x$math)),numeric(1))
+p <- ns/n
+r <- nr/n
+y <- lapply(arm,function(x)x$math[x$available])
+mu <- vapply(y,mean,numeric(1))
+stopifnot(all(ns+nzero+nna==n), all(p>0), p[2]>p[1],
+          all(a$match_i[a$available]==1), sum(nna)==1,
+          sum(nna*c(0,1))==1)
+itt <- r[2]-r[1]
+itt_se <- sqrt(sum(r*(1-r)/(n-1)))
+itt_ci <- itt + c(-1,1)*qnorm(.975)*itt_se
+selection <- p[2]-p[1]
+selection_se <- sqrt(sum(p*(1-p)/(n-1)))
+selection_ci <- selection + c(-1,1)*qnorm(.975)*selection_se
+naive <- mu[2]-mu[1]
+naive_se <- sqrt(sum(vapply(y,var,numeric(1))/ns))
+naive_ci <- naive+c(-1,1)*qnorm(.975)*naive_se
+
+# Fractional empirical tail mean. Equal scores receive equal inclusion weight.
+tail_result <- function(v, mass, upper=FALSE) {
+  stopifnot(length(v)>0, mass>0, mass<=length(v)+1e-8, !anyNA(v))
+  k <- min(mass,length(v))
+  values <- sort(unique(v), decreasing=upper)
+  counts <- tabulate(match(v,values), nbins=length(values))
+  before <- c(0,head(cumsum(counts),-1))
+  take <- pmax(0,pmin(counts,k-before))
+  j <- which(take>0)[length(which(take>0))]
+  weights <- take/counts
+  stopifnot(abs(sum(take)-k)<1e-7, all(weights>=0 & weights<=1))
+  list(mean=sum(values*take)/k, cutoff=values[j],
+       cutoff_n=counts[j], cutoff_weight=weights[j],
+       mass=k, weights=weights, counts=counts, values=values)
+}
+bound_result <- function(v0,v1,n0,n1) {
+  p0 <- length(v0)/n0; p1 <- length(v1)/n1
+  # At the order-constraint boundary both fitted rates are pooled and q=1.
+  q <- min(1,p0/p1)
+  low <- tail_result(v1,q*length(v1),FALSE)
+  high <- tail_result(v1,q*length(v1),TRUE)
+  c(lower=low$mean-mean(v0), upper=high$mean-mean(v0))
+}
+q <- p[1]/p[2]
+k <- q*ns[2]
+tl <- tail_result(y[[2]], k, FALSE)
+tu <- tail_result(y[[2]], k, TRUE)
+bounds <- bound_result(y[[1]],y[[2]],n[1],n[2])
+
+# Resample entire application records independently within each assignment arm.
+# Missing-score records, zero-code records and positive-score records all enter.
+RNGkind("Mersenne-Twister", "Inversion", "Rejection")
+set.seed(20261116)
+B <- as.integer(params$bootstrap_reps)
+stopifnot(B>=1999)
+boot <- matrix(NA_real_,B,2,dimnames=list(NULL,c("lower","upper")))
+reversals <- 0L
+for (b in seq_len(B)) {
+  b0 <- arm[[1]][sample.int(n[1],n[1],replace=TRUE),,drop=FALSE]
+  b1 <- arm[[2]][sample.int(n[2],n[2],replace=TRUE),,drop=FALSE]
+  v0 <- b0$math[b0$available]; v1 <- b1$math[b1$available]
+  stopifnot(length(v0)>0,length(v1)>0)
+  reversals <- reversals + as.integer(length(v1)/n[2]<length(v0)/n[1])
+  boot[b,] <- bound_result(v0,v1,n[1],n[2])
+}
+boot_se <- apply(boot,2,sd)
+boot_quant <- apply(boot,2,quantile,probs=c(.025,.975),type=7)
+endpoint_ci <- rbind(2*bounds-boot_quant[2,],
+                     2*bounds-boot_quant[1,])
+rownames(endpoint_ci) <- c("lower95","upper95")
+outer <- c(endpoint_ci[1,1],endpoint_ci[2,2])
+stopifnot(all(is.finite(boot)), bounds[1]<=naive,
+          naive<=bounds[2], outer[1]<bounds[1],outer[2]>bounds[2])
+
+# Missing-score sensitivity: a separate completed-score observation process,
+# explicitly conditional on a score range. No NA or zero is silently recoded.
+support <- range(unlist(y))
+alt <- t(vapply(support,function(value) {
+  bound_result(y[[1]], c(y[[2]],value), n[1],n[2])
+},numeric(2)))
+alt_q <- p[1]/((ns[2]+1)/n[2])
+missing_envelope <- c(min(bounds[1],alt[,1]),max(bounds[2],alt[,2]))
+fmt <- function(x,digits=3) formatC(x,format="f",digits=digits)
+int <- function(x) formatC(x,format="d")
+pct <- function(x,digits=2) fmt(100*x,digits)
+ci <- function(x,digits=3) paste0("[",fmt(x[1],digits),", ",fmt(x[2],digits),"]")
+tab <- function(x,caption=NULL,note=NULL) {
+  out <- knitr::kable(x,format="latex",booktabs=TRUE,escape=TRUE,
+                     row.names=FALSE,align=c("l",rep("r",ncol(x)-1)),
+                     caption=caption,position="H")
+  if (!is.null(note)) {
+    out <- sub("\\end{tabular}",
+               paste0("\\end{tabular}\\par\\vspace{4pt}",
+                       "\\parbox{\\linewidth}{\\footnotesize Note: ",note,"}"),
+               out,fixed=TRUE)
+  }
+  cat("\\begingroup\\small\n",out,"\n\\endgroup\n",sep="")
+}
+```
+
+**Abstract.** Among the fixed population of `r int(nrow(a))` eligible application records, lottery selection increases the registration-match rate by `r pct(itt)` percentage points, with a 95% interval of `r ci(100*itt_ci,2)`. Under random assignment and monotonically increasing score availability, the average mathematics effect for always-observed applicants lies within `r ci(bounds)` points; the approximate 95% outer confidence set accounting for endpoint estimation error is `r ci(outer)` points.
+
+# 1. Research Question and Observed Population
+
+The voucher policy changes both opportunities for further schooling and the population entering the score database. This note uses random lottery assignment at application to estimate the intention-to-treat (ITT) effect of winning on exam-registration matching, then constructs bounds on the average mathematics effect for applicants with usable scores under either assignment. Registration effects are measured in percentage points and mathematics effects in original exam-score points.
+
+Application information was recorded before the lottery. The eligible population is fixed in advance as applicants with a valid ID check (`checkid=1`) and an application age of 9–25 years. The population is fixed before comparing winners and nonwinners. Every file row is retained as an application record, including numerically identical rows; the data contain no identity key that would establish whether records belong to the same person.
+
+```{r population-table, results='asis'}
+tab(data.frame(
+  "Measure"=c("Application records","Registration match M=1","Usable positive math score S=1",
+               "Math zero codes","Math genuine missing values","Registration-match rate (%)","Math availability rate (%)"),
+  "Nonwinners"=c(int(n[1]),int(nr[1]),int(ns[1]),int(nzero[1]),int(nna[1]),
+             pct(r[1]),pct(p[1])),
+  "Winners"=c(int(n[2]),int(nr[2]),int(ns[2]),int(nzero[2]),int(nna[2]),
+           pct(r[2]),pct(p[2])),check.names=FALSE),
+  "Fixed analysis population and the two outcome-observation states",
+  "Application records are restricted to valid IDs and application ages 9–25 years; positive scores, zero codes, and genuine missing values are counted separately.")
+```
+
+The sole primary registration rule is the ID-match indicator `match_i`, denoted $M$. Other matching fields do not select the primary outcome. Original mathematics values retain zero codes and `NA`: positive values are usable scores, zero codes denote no usable subject score, and `NA` denotes a genuinely missing numeric value. All positive mathematics scores come from registration-matched records. Another `r int(sum(nr)-sum(ns))` matched records have no usable mathematics score, including `r int(sum(nna))` genuinely missing value.
+
+Here $S=1$ explicitly means **a nonmissing, positive mathematics score is present in the record**. For a genuinely missing record, $S=0$ means no usable score is available in the file; the numeric value itself remains `NA`. Registration status, subject-score availability, actual exam participation, and eventual graduation have distinct observational meanings: a registration match does not establish that the applicant sat the examination, obtained a usable score, or graduated.
+
+# 2. Counterfactuals, Selection Strata, and Identification Bounds
+
+Let $Z\in\{0,1\}$ denote nonwinning and winning assignment. $M(z)$ is registration-match status under that assignment, and $S(z)$ is usable mathematics-score status under that assignment. $Y(z)$ is the original mathematics score when $S(z)=1$. Assume assignment is independent of all potential states, no interference across individuals, and consistent definitions of assignment, matching, and scores. The registration estimand in the predetermined population is
+
+\begin{equation}
+\tau_M=E[M(1)-M(0)]
+       =E[M\mid Z=1]-E[M\mid Z=0].
+\end{equation}
+
+The mathematics estimand is defined in the principal stratum $A=\{S(1)=S(0)=1\}$: applicants whose scores are observed whether or not they win:
+
+\begin{equation}
+\tau_A=E[Y(1)-Y(0)\mid A].
+\end{equation}
+
+For this score-observation process, additionally assume individual-level monotone selection, $S(1)\ge S(0)$. Winning does not make an otherwise usable mathematics score unavailable. This is an identifying assumption; comparing the two availability rates estimates principal-stratum shares.
+
+Under monotone selection, there are three principal strata: always-observed applicants $A$, applicants induced into observation by winning $I=\{S(0)=0,S(1)=1\}$, and never-observed applicants $N$. Define $p_z=P(S=1\mid Z=z)$. Then
+
+\begin{equation}
+P(A)=p_0,\qquad P(I)=p_1-p_0,\qquad P(N)=1-p_1.
+\end{equation}
+
+All observed nonwinners belong to $A$, so $\mu_0=E[Y\mid Z=0,S=1]=E[Y(0)\mid A]$. Observed winners mix $A$ and $I$, with the share of $A$ equal to $q=p_0/p_1$. Let $Q_1(u)$ be the generalized inverse quantile function of observed scores among winners. Across all subpopulations of share $q$, the bottom $q$ share has the smallest mean and the top $q$ share has the largest. Therefore
+
+```{=latex}
+\begin{equation}
+L=\frac{1}{q}\int_0^q Q_1(u)\,du-\mu_0
+\;\le\; \tau_A \;\le\;
+U=\frac{1}{q}\int_{1-q}^1 Q_1(u)\,du-\mu_0.
+\end{equation}
+```
+
+The two endpoints assign always-observed applicants to the bottom and top of the observed winner-score distribution, respectively. Under random assignment and monotone selection alone, both extreme assignments are compatible with the observed distribution, yielding sharp bounds. No further restriction links score ranks to principal-stratum membership.
+
+The ordinary observed mean difference compares the mixed population of winners with stratum $A$ among nonwinners. From the mixture relationship, defining $\mu_{1A}=E[Y(1)\mid A]$ and $\mu_{1I}=E[Y(1)\mid I]$ gives
+
+\begin{equation}
+\Delta_{\rm obs}=\tau_A+(1-q)(\mu_{1I}-\mu_{1A}).
+\end{equation}
+
+The direct mean difference is therefore displayed alongside the bounds below as an observed contrast; the sign of its selection term depends on the two strata's scores under winning assignment.
+
+# 3. Trimming Discrete Scores and Quantifying Uncertainty
+
+**Exact trimming.** The sample ratio is $\widehat q=\widehat p_0/\widehat p_1$. Among $n_{11}$ positive winner scores, retain $k=\widehat q n_{11}$ equivalent observations, allowing fractional $k$. Compute the lower bound from scores ordered from low to high and the upper bound from high to low. Fully retained observations on the relevant side of the cutoff receive weight 1; discarded observations receive weight 0. If the cutoff is $c$, the number fully retained is $h$, and $t$ applicants share the cutoff score, each tied applicant receives retention weight
+
+\begin{equation}
+w(c)=\frac{k-h}{t},\qquad
+\widehat\mu_{1,\mathrm{tail}}=
+\frac{\sum_j w(Y_j)Y_j}{k}.
+\end{equation}
+
+Tied records receive identical score weights, so original row order does not affect the result. This rule is the discrete implementation of the empirical quantile-function integral.
+
+```{r trimming-table, results='asis'}
+tab(data.frame(
+  "Trimming quantity"=c("Nonwinner math availability","Winner math availability","Retained share q",
+              "Removed share 1-q","Equivalent records retained k",
+              "Lower cutoff / number tied","Upper cutoff / number tied",
+              "Lower cutoff weight per record","Upper cutoff weight per record"),
+  "Value"=c(fmt(p[1],6),fmt(p[2],6),fmt(q,6),fmt(1-q,6),fmt(k,6),
+             paste0(fmt(tl$cutoff,0)," / ",int(tl$cutoff_n)),
+             paste0(fmt(tu$cutoff,0)," / ",int(tu$cutoff_n)),
+             fmt(tl$cutoff_weight,6),fmt(tu$cutoff_weight,6)),check.names=FALSE),
+  "Empirical trimming shares, cutoffs, and tie weights",
+  "Shares range from 0 to 1; equivalent record counts retain the exact fractional mass; records tied at the cutoff receive equal retention weights.")
+```
+
+**Registration inference.** Registration ITT uses the difference in the two group proportions. Its standard error is $\{\sum_{z=0}^1\widehat r_z(1-\widehat r_z)/(n_z-1)\}^{1/2}$, where $\widehat r_z$ is the within-group registration-match rate; intervals use the normal critical value 1.96. Under random assignment, this is also the heteroskedasticity-robust standard error of the mean difference for independently sampled application records. The mathematics-availability difference uses the same convention.
+
+**Bounds inference.** Entire application records are resampled with replacement separately within winners and nonwinners, retaining each group's original sample size. Every draw recomputes availability rates, the retained share, cutoffs, tie weights, and both endpoints. There are `r int(B)` bootstrap draws, with random seed 20261116. This jointly accounts for uncertainty in availability, the score distribution, and the trimming ratio.
+
+For either endpoint $T\in\{L,U\}$, let $Q^*_T(a)$ be a bootstrap-distribution quantile. Use the basic bootstrap interval $[2\widehat T-Q^*_T(.975),\;2\widehat T-Q^*_T(.025)]$. To cover the entire population identification interval, take
+
+\begin{equation}
+\mathcal C_{.95}=\left[
+2\widehat L-Q^*_L(.975),\quad
+2\widehat U-Q^*_U(.025)\right].
+\end{equation}
+
+Each outer side uses a 2.5% tail error; the union bound gives approximate overall coverage of at least 95%. The statistical target is the population bounds $[L,U]$. Tables and the figure distinguish the estimated identification interval from the outer confidence set. Sample cutoffs lie inside tie masses, handled with fractional score weights. If a bootstrap draw has $p_1^*<p_0^*$, fit a common availability rate under the monotonicity constraint and set $q^*=1$. This occurred `r int(reversals)` times here; all draws enter inference.
+
+# 4. Joint Evidence on Registration Effects and Mathematics Bounds
+
+Registration-match rates are `r pct(r[2])`% for winners and `r pct(r[1])`% for nonwinners. The difference is `r pct(itt)` percentage points, or `r pct(itt/r[1])`% of the nonwinner baseline. The policy effect identified by the lottery counterfactual comparison concerns the observed registration-match outcome. For scores, selection strata are instead defined separately by subject-score availability.
+
+Mathematics availability rises from `r pct(p[1])`% to `r pct(p[2])`%, a difference of `r pct(selection)` percentage points. Under monotone selection, always-observed applicants make up `r pct(q)`% of observed winners. Mean positive scores are `r fmt(mu[1])` points for nonwinners and `r fmt(mu[2])` for winners, a direct difference of `r fmt(naive)` points. Retaining the same bottom or top share gives trimmed winner means of `r fmt(tl$mean)` and `r fmt(tu$mean)` points, respectively, yielding the effect interval `r ci(bounds)` points.
+
+```{r results-table, results='asis'}
+tab(data.frame(
+  "Outcome / estimand"=c("Registration ITT (pp)","Math availability difference (pp)",
+                     "Observed math mean difference","Math effect lower bound L",
+                     "Math effect upper bound U"),
+  "Estimate"=c(pct(itt),pct(selection),fmt(naive),fmt(bounds[1]),fmt(bounds[2])),
+  "SE"=c(pct(itt_se),pct(selection_se),fmt(naive_se),
+             fmt(boot_se[1]),fmt(boot_se[2])),
+  "95% interval"=c(ci(100*itt_ci,2),ci(100*selection_ci,2),ci(naive_ci),
+               ci(endpoint_ci[,1]),ci(endpoint_ci[,2])),check.names=FALSE),
+   "Registration, selection, and mathematics-effect endpoints",
+   "Registration and availability use percentage points (pp); math uses score points. The first three rows use normal intervals; bound endpoints use basic intervals from 9,999 within-group, whole-record bootstrap draws.")
+```
+
+```{r bound-figure, fig.width=6.1, fig.height=2.25, fig.cap="Mathematics-effect identification bounds and statistical uncertainty"}
+par(mar=c(3.2,7.4,.6,1.0), mgp=c(1.9,.6,0),
+    family="Liberation Serif",cex=.9)
+plot(0,0,type="n",xlim=range(outer,endpoint_ci)*1.12,ylim=c(.6,4.4),
+     xlab="Mathematics-score effect (original points)",ylab="",yaxt="n",bty="n")
+abline(v=0,col="gray55",lty=3)
+axis(2,at=4:1,labels=c("Estimated bounds","95% outer set",
+                        "Lower endpoint","Upper endpoint"),las=1,tick=FALSE)
+segments(bounds[1],4,bounds[2],4,lwd=3)
+points(bounds,c(4,4),pch=16,cex=.8)
+segments(outer[1],3,outer[2],3,lty=2,lwd=1.5)
+for(j in 1:2) {
+  yy <- 3-j
+  segments(endpoint_ci[1,j],yy,endpoint_ci[2,j],yy,lwd=1)
+  segments(endpoint_ci[,j],yy-.08,endpoint_ci[,j],yy+.08)
+  points(bounds[j],yy,pch=16)
+}
+```
+
+\noindent{\footnotesize Note: The solid line denotes estimated bounds and the dashed line the approximate 95\% outer confidence set. Thin lines and dots denote marginal 95\% basic bootstrap intervals and point estimates for the endpoints. The horizontal axis uses original exam-score points.}\par
+
+The bounds span zero, allowing the average mathematics effect for always-observed applicants to be negative, zero, or positive. The `r fmt(diff(bounds))`-point width between endpoints comes from unknown principal-stratum membership; the outer set further reflects finite-sample variation. The positive registration-match effect and set identification of the score effect answer two distinct policy questions.
+
+# 5. The Single Genuine Missing Value and Scientific Conclusions
+
+The sole genuine missing mathematics value belongs to a winner with registration match 1 and application age `r fmt(a$age[is.na(a$math)],0)` years. This record enters all registration analyses and the score-availability denominator; mathematics means use only usable positive scores. The original missing-value symbol is retained intact. The primary analysis thus concerns the availability process $S(z)$ in the current score file, with monotonicity imposed on the entire process by which a score record becomes obtainable.
+
+To assess the distinction between a missing numeric value and inability to take the exam, separately consider the observation process after score information is completed. Treat this record as potentially having a positive score and vary its unknown score $y_m$ over an explicit sensitivity range. The scenario range is `r fmt(support[1],0)`–`r fmt(support[2],0)` points, the minimum and maximum existing positive scores. This range is an additional sensitivity assumption. The winner positive-score count then increases by 1, and the trimming retention ratio becomes `r fmt(alt_q,6)`.
+
+```{r missing-table, results='asis'}
+tab(data.frame(
+  "Observation process / scenario"=c("Current file (primary analysis)",
+                         paste0("Completed score: ",fmt(support[1],0)," points"),
+                         paste0("Completed score: ",fmt(support[2],0)," points")),
+  "Lower effect bound"=c(fmt(bounds[1]),fmt(alt[1,1]),fmt(alt[2,1])),
+  "Upper effect bound"=c(fmt(bounds[2]),fmt(alt[1,2]),fmt(alt[2,2])),
+   check.names=FALSE),"Sensitivity to genuine missingness (points; estimated bounds)",
+   "The application population and registration rule are fixed. Score completion is used only for range sensitivity; entries are estimated identification bounds.")
+```
+
+Both trimmed tail means are weakly increasing in the single added score, so the two range endpoints suffice to give an envelope across the entire scenario range. Including the primary analysis, that envelope is `r ci(missing_envelope)` points. Relative to the primary analysis, the maximum outward shifts are `r fmt(bounds[1]-missing_envelope[1])` points at the lower bound and `r fmt(missing_envelope[2]-bounds[2])` at the upper bound. These scenarios retain the same application population and primary registration rule, leaving registration ITT unchanged. The table describes sensitivity to missing information; the primary-result bootstrap intervals separately present sampling uncertainty.
+
+**Observation process and effect interpretation.** Original zero codes distinguish records lacking a positive score; their coding meaning is not treated as a true mathematics score. Genuine missing `NA` values allow numeric omissions to be traced explicitly. Monotone selection in availability defines the score target population as the principal stratum with usable scores under either assignment. The width of the identification bounds directly shows the consequences of missing membership information for causal conclusions.
+
+**Conclusion.** In the predetermined eligible application population, winning a voucher increases the exam-registration-match rate by `r pct(itt)` percentage points, with interval `r ci(100*itt_ci,2)`. The simultaneous increases in registration and mathematics availability create a substantive selection problem for score comparisons. For always-observed applicants, under random assignment and individual-level monotone selection, the sharp bounds on the average score effect are `r ci(bounds)` points, and the approximate 95% outer confidence set is `r ci(outer)` points. The data support a clear registration-match gain and restrict this principal stratum's mathematics effect to a range spanning zero. The registration estimand concerns matching itself, not examination participation, score attainment, or graduation, which are separate margins.
+
+**Computation.** Rendering requires R 4.3 or later, the R packages `rmarkdown` and `knitr` (and their installed dependencies), Pandoc and XeLaTeX with the configured LaTeX packages, Cairo PDF graphics, Liberation Serif and TeX Gyre Termes Math. Estimation and resampling use base R and its standard libraries. All numeric values, three-line tables, and the figure are generated by R computation chunks in this same source document. The only input is application records, with sample restrictions applied uniformly after import. Bootstrap draws retain all application records within each group and reconstruct trimming quantities. Rerunning fixes the random-number algorithm and seed, and tables and the figure update together with the computed results.

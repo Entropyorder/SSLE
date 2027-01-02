@@ -1,0 +1,152 @@
+[judge]
+judge = "platform"
+files = ["/app/out/abstract.md", "/app/out/results.md", "/app/out/discussion.md", "/app/materials/paper.md"]
+mode = "batched"
+samples = 3
+reasoning_effort = "low"
+timeout = 360
+prompt_template = "prompt.md"
+
+[scoring]
+aggregation = "weighted-mean"
+
+[[criterion]]
+id = "abstract_direction__abstract_moderation"
+name = "abstract_direction__abstract_moderation"
+type = "rubric"
+weight = 10
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/abstract.md. State both partner-relative relationships: advantaged actors favor other advantaged actors over disadvantaged partners (ingroup favoritism), whereas disadvantaged actors favor advantaged over disadvantaged partners (outgroup favoritism). This is not a claim that all rich actors trust more overall.\nRetained public evidence:\np023: they trusted higher income partners more (M = 44.93, SD = 25.42) than they trusted lower income partners (M = 33.46, SD = 18.16).\np023: lower income individuals trusted higher income partners (M = 57.33, SD = 25.99) more than lower income partners (M = 42.73, SD = 24.14).\n\nAssess ONLY /app/out/abstract.md. Identify ideological endorsement and system legitimacy as conditions on the bias, rather than claiming an unconditional universal preference. Directional elaboration may say the predicted pattern is concentrated among high justifiers and legitimate systems; qualified language recognizing limited moderation evidence is fully acceptable.\nRetained public evidence:\np016: I added a measure of economic system justification and demonstrated that system justification is only reflected in trusting behaviors of high system justifiers.\np016: when the system failed to comply with its own rules the pattern of results indicating the presence of a system justifying motivation disappeared.\n\nAdditional indispensable component (no standalone credit):\nAssess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/abstract.md. Explain system justification as motivation to view dependent social systems favorably and rationalize inequality, including inequality harmful to oneself or one's group; connect the research question to interpersonal trusting behavior rather than only institutional attitudes.\nRetained public evidence:\np011: a motivation to justify the system typically leads its members to defend, bolster, and rationalize forms of social and economic inequality, even if the inequality is disadvantageous to them and/or to their ingroup\np015: The aim of this research was to verify if system justifying motivation is reflected in the levels of trust within a social system.\n\nAssess ONLY /app/out/abstract.md. Summarize three trust-game experiments operationalizing relative income advantage/disadvantage through higher/lower initial endowments and examining trust toward same- versus different-income partners. Do not substitute naturally occurring income measurement for the experimental manipulation.\nRetained public evidence:\np020: To manipulate income, I provided participants with different initial endowments to use in the game.\np016: In Study 3 I hypothesized that system justifying motivation would be dependent on the legitimacy of the system.\np020: The partner could receive an equal income (equality condition) or an unequal income (inequality condition; when the participant had the lower income, their partner received the higher income and vice versa)."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "abstract"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 50
+
+[[criterion]]
+id = "abstract_implication"
+name = "abstract_implication"
+type = "rubric"
+weight = 5
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/abstract.md. Interpret convergence of advantaged and disadvantaged actors' trust on advantaged recipients as a mechanism that can secure privileged positions and reproduce inequality. Accept the published interpretation or an explicitly tentative version; do not require demonstrated long-term institutional causation.\nRetained public evidence:\np012: ideologies that serve to protect, perpetuate, and justify the status quo\np016: higher income individuals would express ingroup favoritism, i.e., more trust toward other higher income individuals than toward lower income individuals\np016: lower income individuals would express outgroup favoritism, i.e., more trust toward higher income individuals than toward their lower income fellows."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "abstract"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 50
+
+[[criterion]]
+id = "results_analysis_scope__results_unmoderated_contrasts"
+name = "results_analysis_scope__results_unmoderated_contrasts"
+type = "rubric"
+weight = 12
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/results.md. Frame Study 2's factorial analysis around behavioral trust, participant income and equality/inequality of partner income, with player order controlled. Explain that the informative pattern is conditional on the combination of factors rather than a uniform main effect. Exact omitted ANCOVA statistics or significance tests unavailable in retained tables are not required; a faithful original account of nonsignificant main effects is allowed but descriptive tables alone must not be presented as proving significance.\nRetained public evidence:\nTable 5: Summary of regression analysis of trust with income and inequality as predictors, economic system justification as a moderator and player order as a covariate.\nTable 4: <tr><td>Inequality / higher income</td><td>46</td><td>36.98</td><td>23.64</td></tr>\nTable 4: <tr><td>Equality / higher income</td><td>44</td><td>48.21</td><td>24.05</td></tr>\n\nAssess ONLY /app/out/results.md. Interpret the four Study 2 cells: high-income actors show more trust toward high-income/equal partners than low-income/unequal partners (48.21 versus 36.98); low-income actors' trust is numerically higher toward high-income/unequal than low-income/equal partners (49.94 versus 44.61), but gold reports no reliable simple effect there. Under inequality low-to-high exceeds high-to-low trust; equality cells are similar. Numerical reproduction is optional; do not convert descriptive differences into universal or necessarily significant effects. Published significance language or a cautious descriptive account is acceptable.\nRetained public evidence:\nTable 4: <tr><td>Inequality / lower income</td><td>46</td><td>49.94</td><td>24.83</td></tr>\nTable 4: <tr><td>Equality / lower income</td><td>38</td><td>44.61</td><td>22.39</td></tr>\nTable 4: <tr><td>Equality / higher income</td><td>44</td><td>48.21</td><td>24.05</td></tr>\nTable 4: <tr><td>Inequality / higher income</td><td>46</td><td>36.98</td><td>23.64</td></tr>"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "results"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 50
+
+[[criterion]]
+id = "results_moderation_model"
+name = "results_moderation_model"
+type = "rubric"
+weight = 12
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/results.md. Describe the regression testing measured economic system justification as moderator of the income-by-inequality relationship, adjusting for player order. Identify a positive three-way estimate with only marginal evidence (B=4.11, SE=2.45, p<.10 marking; exact p=.09 optional), within a significant model explaining modest variance (adjusted R2=.07). Do not treat measured ideology as randomly assigned or the three-way term as conventionally significant at .05. Accept the gold's model significance statement despite the .01 versus <.01 notation tension.\nRetained public evidence:\nTable 5: <tr><td>Income x Inequality x ESJ</td><td>4.11 (2.45)</td><td>0.85†</td></tr>\nTable 5: † p < .10. ** p < .01.\nTable 5: <tr><td>Adjusted R2</td><td colspan=\"2\">.07</td></tr>\nTable 5: <tr><td>F</td><td colspan=\"2\">2.62**</td></tr>\np028: At the beginning of the study participants were asked to fill out a measure of economic system justification."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "results"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 50
+
+[[criterion]]
+id = "results_conditional_pattern"
+name = "results_conditional_pattern"
+type = "rubric"
+weight = 11
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/results.md. Explain the high-versus-low ESJ conditional pattern: high justifiers show opposing slopes, low-income actors favoring high-income unequal partners and high-income actors favoring high-income equal partners; low justifiers do not show the same differentiated pattern. For high ESJ, unequal low-to-high trust exceeds high-to-low trust, whereas equality cells are much closer. Exact simple-slope tests are unavailable publicly and optional; qualitative concentration of the predicted pattern suffices. Do not infer absence of all trust effects among low justifiers, or demand both high-ESJ slopes be conventionally significant.\nRetained public evidence:\nFig 5: Study 2 results–high system justifiers. Mean trust toward unequal and equal income partner depending on participant’s income (lower vs higher) for participants with high scores on the economic system justification measure.\nFig 6: Study 2 results–low system justifiers. Mean trust toward unequal and equal income partner depending on participant’s income (lower vs higher) for participants with low scores on the economic system justification measure.\np016: I added a measure of economic system justification and demonstrated that system justification is only reflected in trusting behaviors of high system justifiers."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "results"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 50
+
+[[criterion]]
+id = "closing_synthesis"
+name = "closing_synthesis"
+type = "rubric"
+weight = 9
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Synthesize the three studies as support for a system-justification account: Study 1 combines advantaged ingroup and disadvantaged outgroup trust preference; Study 2 concentrates the predicted pattern at high ESJ; Study 3 links legitimacy to stronger disadvantaged-to-advantaged trust and disappearance of the asymmetric pattern under illegitimacy. Accept published shorthand or appropriately qualified evidence-supported wording; do not require literal proof that all effects disappear or that the framework is conclusively validated.\nRetained public evidence:\np016: This basic pattern indicating the presence of a system justifying motivation was demonstrated in Study 1.\np016: system justification is only reflected in trusting behaviors of high system justifiers.\np043: they trusted higher income partners more under conditions of legitimate (M = 63.00, SD = 27.69) than illegitimate inequality (M = 50.05, SD = 29.84)."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_1"
+gate_group_weight = 17
+
+[[criterion]]
+id = "closing_motive_alignment"
+name = "closing_motive_alignment"
+type = "rubric"
+weight = 8
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Explain why system-justifying trust may be more robust for advantaged actors: preserving the hierarchy aligns with self/group favorability for them, but requires disadvantaged actors to favor an outgroup/status quo at odds with self/group interests. Treat this as motivational interpretation, not a directly measured mediation. No requirement for unavailable generalized-trust correlations or exact comparative robustness tests.\nRetained public evidence:\np011: people are motivated to hold favorable attitudes about themselves and the social groups to which they belong\np012: For the advantaged, it means rationalizing one’s own position of advantage, which leads to expressions of ingroup favoritism.\np012: For the disadvantaged, the situation is reversed–rationalizing the status quo means accepting responsibility for, or simply accepting, being disadvantaged, and leads to outgroup favoritism"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_1"
+gate_group_weight = 17
+
+[[criterion]]
+id = "closing_expression_reciprocation"
+name = "closing_expression_reciprocation"
+type = "rubric"
+weight = 9
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Explain the functional reason for treating expression and reciprocation of trust together: both can channel benefits toward advantaged partners and maintain hierarchy whether arising from positive judgments of partner virtues or strategic gain/loss calculations. This is a shared possible system-justifying function, not proof of identical motives. Do not require unavailable tests that player order never interacted with other variables.\nRetained public evidence:\np019: The first player decides how much of their initial endowment they would like to send to the second player, knowing that the whole transfer will be tripled once the other person receives it.\np019: Then, the second player returns any fraction of currently possessed money (i.e., their initial endowment enlarged by the received transfer) to the first player.\np012: ideologies that serve to protect, perpetuate, and justify the status quo"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_2"
+gate_group_weight = 17
+
+[[criterion]]
+id = "closing_contextual_prosociality"
+name = "closing_contextual_prosociality"
+type = "rubric"
+weight = 8
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Use equality-versus-inequality results to qualify a simple income-to-prosociality account: comparable trust behavior in equal-income pairings contrasts with lower trust by advantaged actors toward disadvantaged partners than the reverse in unequal pairings. Explain inequality as a moderator/context, not evidence that rich people are uniformly selfish. Specific external generosity studies and entitlement mechanism are optional, not required.\nRetained public evidence:\nTable 4: <tr><td>Equality / higher income</td><td>44</td><td>48.21</td><td>24.05</td></tr>\nTable 4: <tr><td>Equality / lower income</td><td>38</td><td>44.61</td><td>22.39</td></tr>\nTable 4: <tr><td>Inequality / higher income</td><td>46</td><td>36.98</td><td>23.64</td></tr>\nTable 4: <tr><td>Inequality / lower income</td><td>46</td><td>49.94</td><td>24.83</td></tr>"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_2"
+gate_group_weight = 17
+
+[[criterion]]
+id = "closing_hierarchy_and_security"
+name = "closing_hierarchy_and_security"
+type = "rubric"
+weight = 16
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Develop the closing theoretical implication: trust directed toward privileged actors can sustain inequality and exclusion from its benefits, functioning as a relational resource for maintaining dominant positions rather than an invariably egalitarian good. Balance that structural cost with a possible psychological benefit of legitimizing an orderly, predictable, safe system. Present these as interpretive implications; exact Bourdieu wording, external harms, named needs, and unobserved redistribution effects are not required.\nRetained public evidence:\np012: ideologies that serve to protect, perpetuate, and justify the status quo\np014: When the system is perceived as more legitimate, the internalization of the existing social order is stronger, and so is the conviction that one lives in a predictable, safe, and supportive environment\np011: such systems are usually organized hierarchically, with some individuals or groups controlling others\np016: more trust toward higher income individuals than toward their lower income fellows.\n\nAdditional indispensable component (no standalone credit):\nAssess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Identify the Poland-based research context as a limit on broad generalization while recognizing convergence across student laboratory and online-panel samples. Explain why replication in another societal context would clarify external validity rather than negate these findings. Do not require unavailable comparative claims about post-Communist versus Western levels of system justification or a specific replication destination.\nRetained public evidence:\np027: members of a Polish online research panel Ariadna.\np018: Study 1 was conducted among 120 (73% female) students\np036: Study 3 was conducted among 120 (71.6% female) students\np017: at the Faculty of Psychology, University of Warsaw."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_3"
+gate_group_weight = 16
+

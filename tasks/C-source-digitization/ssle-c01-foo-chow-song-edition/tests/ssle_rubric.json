@@ -1,0 +1,126 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-c01-foo-chow-song-edition",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "characters-page-003",
+  "characters-page-004",
+  "characters-page-005",
+  "characters-page-006",
+  "characters-page-007",
+  "characters-page-008",
+  "characters-page-009",
+  "characters-page-010",
+  "characters-page-011",
+  "characters-page-012",
+  "characters-page-013",
+  "characters-page-014",
+  "characters-page-015",
+  "characters-page-016",
+  "characters-page-017",
+  "printed-headings",
+  "editable-page-anchors",
+  "upper-lower-pair-order",
+  "chapter-index-links"
+ ],
+ "unscored_native_ids": {},
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Upper and lower printed halves are paired and ordered as on the source page",
+   "native_ids": [
+    "upper-lower-pair-order"
+   ],
+   "pass_threshold": 0.5,
+   "rationale": "Transcribing the two printed halves as independent blocks splices couplets and destroys the text's reading order. Each native pair is an exact gold comparison of both halves (~16 characters), so a competent edition at CER<=2% still matches ~70-85% of pairs; matching fewer than half signals systematic mis-pairing (or fidelity collapse), which makes the edition unusable."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 23,
+   "title": "Character fidelity, page-003 to page-006",
+   "native_ids": [
+    "characters-page-003",
+    "characters-page-004",
+    "characters-page-005",
+    "characters-page-006"
+   ],
+   "rationale": "Character fidelity is the substance of a diplomatic transcription (70% natively, 84% here). Native page score is exp(-CER/0.03); item score is the unweighted mean of its pages; item weight is proportional to the group's known reference characters."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 22,
+   "title": "Character fidelity, page-007 to page-010",
+   "native_ids": [
+    "characters-page-007",
+    "characters-page-008",
+    "characters-page-009",
+    "characters-page-010"
+   ],
+   "rationale": "Character fidelity is the substance of a diplomatic transcription (70% natively, 84% here). Native page score is exp(-CER/0.03); item score is the unweighted mean of its pages; item weight is proportional to the group's known reference characters."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 22,
+   "title": "Character fidelity, page-011 to page-014",
+   "native_ids": [
+    "characters-page-011",
+    "characters-page-012",
+    "characters-page-013",
+    "characters-page-014"
+   ],
+   "rationale": "Character fidelity is the substance of a diplomatic transcription (70% natively, 84% here). Native page score is exp(-CER/0.03); item score is the unweighted mean of its pages; item weight is proportional to the group's known reference characters."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 17,
+   "title": "Character fidelity, page-015 to page-017",
+   "native_ids": [
+    "characters-page-015",
+    "characters-page-016",
+    "characters-page-017"
+   ],
+   "rationale": "Character fidelity is the substance of a diplomatic transcription (70% natively, 84% here). Native page score is exp(-CER/0.03); item score is the unweighted mean of its pages; item weight is proportional to the group's known reference characters."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Printed headings transcribed and classified as heading on every page",
+   "native_ids": [
+    "printed-headings"
+   ],
+   "rationale": "Heading text and classification determine the edition structure (title/chapter boundaries); content beyond plain body text."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Chapter index references the delivered heading and first/last pair records",
+   "native_ids": [
+    "chapter-index-links"
+   ],
+   "rationale": "Index integrity of the deliverable (self-consistency, not source fidelity); low weight."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Editable Markdown has ordered page anchors and agrees with the structured segments",
+   "native_ids": [
+    "editable-page-anchors"
+   ],
+   "rationale": "Presentation/format contract; never a veto."
+  }
+ ],
+ "review_notes": [
+  "Recorded replay predates the current verifier (old ids characters-<n>/join-<n>-<m>, old weights 30/35/15/10/10 and 1-CER page scores); replay old->new is not comparable and should be re-run.",
+  "The upper-lower-pair-order veto shares sensitivity with character errors at the measured positions; the 0.5 threshold was calibrated analytically ((1-CER)^16), not on current-verifier runs.",
+  "The native schema() integrity check (page order, consecutive order fields, no extra pages) is unscored and only gates headings/markdown; exposing it as its own check would give a cleaner content_corruption veto for missing or reordered pages."
+ ]
+}

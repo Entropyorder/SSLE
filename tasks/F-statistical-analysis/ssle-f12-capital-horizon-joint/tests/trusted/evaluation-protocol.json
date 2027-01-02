@@ -1,0 +1,17 @@
+{
+  "rubric_version": "capital-horizon-joint-1.0.4",
+  "visual_judge_protocol": "rendered-figure-judge-1.4.1",
+  "supporting_text_protocol": "narrative-judge-2.6.0",
+  "diagnosis_judge_protocol": "capital-horizon-joint-diagnosis-1.0.1",
+  "diagnosis_judge_source_sha256": "83987918fd0d782eed52a3b2229c9c693bbe81debe7572ec83b1d1d56d7203f2",
+  "visual_judge_source_sha256": "3dda49a2d459d9f2e09261fa4adcdace00fb56f2a614195cc0e76e3ac1390512",
+  "family_source_sha256": "afd84411fd3f99802be07109fe629de78a8958b52140f8610903bf6520838ae8",
+  "samples_per_assessment": 3,
+  "required_stability_repetitions": 8,
+  "visual_batch_size": 1,
+  "compact_visual_audit": false,
+  "visual_comparison_groups": null,
+  "maximum_visual_protocol_attempts": 2,
+  "model_identity": "Exact platform-configured model and returned fingerprint recorded at runtime",
+  "exact_scientific_values": "Program-graded; never included as gold in visual-judge inputs"
+}

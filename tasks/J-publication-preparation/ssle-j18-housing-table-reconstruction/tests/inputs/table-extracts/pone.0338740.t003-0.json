@@ -1,0 +1,56 @@
+{
+  "column_indices": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "rows": [
+    {
+      "source_row": 3,
+      "cells": [
+        "Bartlett’s (Sig.)",
+        "<.001",
+        "<.001",
+        "<.001",
+        "<.001",
+        "<.001"
+      ]
+    },
+    {
+      "source_row": 2,
+      "cells": [
+        "Bartlett’s (df)",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10"
+      ]
+    },
+    {
+      "source_row": 0,
+      "cells": [
+        "",
+        "Q2 (Finance)",
+        "Q4 (Time)",
+        "Q6 (Performance)",
+        "Q8 (Options)",
+        "Q10 (Risk)"
+      ]
+    },
+    {
+      "source_row": 1,
+      "cells": [
+        "KMO",
+        ".884",
+        ".785",
+        ".752",
+        ".867",
+        ".856"
+      ]
+    }
+  ]
+}

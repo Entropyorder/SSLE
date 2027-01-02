@@ -1,0 +1,34 @@
+schema_version = "1.4"
+artifacts = ["/app/submission"]
+[task]
+name = "entro-ai/f15-capital-two-spread"
+description = "Raw-data scientific figure and interpretation research"
+[metadata]
+qualification = "research_candidate"
+[metadata.ssle]
+id = "ssle-f15-capital-two-spread"
+domain = "F"
+domain_name = "Statistical analysis & figures"
+legacy_domain = "D"
+legacy_name = "ssle/capital-two-spread-v1-20261114-r18"
+legacy_dir = "15-双价差联合曲面与孤立原点"
+scoring = "ssle-rubric-v1"
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 1200
+cpus = 2
+memory_mb = 4096
+storage_mb = 8192
+[agent]
+timeout_sec = 7200
+network_mode = "no-network"
+[verifier]
+timeout_sec = 4800
+environment_mode = "separate"
+[verifier.environment]
+network_mode = "public"
+[verifier.env]
+JUDGE_BASE_URL = "${JUDGE_BASE_URL}"
+JUDGE_MODEL = "${JUDGE_MODEL}"
+JUDGE_API_KEY = "${JUDGE_API_KEY}"

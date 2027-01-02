@@ -1,0 +1,18 @@
+{
+  "task": "ssle-h09-reward-task-switching",
+  "files": [
+    {
+      "name": "original_paper.pdf",
+      "kind": "download",
+      "source": {
+        "url": "https://raw.githubusercontent.com/CenterForOpenScience/llm-benchmarking/fb6a804fd710764f3ad3c8b84e1323c2804c4776/replicatorbench/data/original/34/input/original_paper.pdf",
+        "bytes": 367966,
+        "sha256": "16d1596c4e9a7fd3d92f918430d0f64d84af967f447a7016acffe4ba115e145d"
+      },
+      "output": {
+        "bytes": 367966,
+        "sha256": "16d1596c4e9a7fd3d92f918430d0f64d84af967f447a7016acffe4ba115e145d"
+      }
+    }
+  ]
+}

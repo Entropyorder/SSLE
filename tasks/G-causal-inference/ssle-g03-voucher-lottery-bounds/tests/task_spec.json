@@ -1,0 +1,284 @@
+{
+  "schema": "harbor-task-content-v1",
+  "task_id": "causal_03",
+  "language": "English",
+  "public_input_root": "/app/workspace",
+  "artifact_root": "/app/output",
+  "expected_artifacts": [
+    {
+      "path": "voucher_selection_note.Rmd",
+      "type": "rmarkdown",
+      "required": true,
+      "minimal_scientific_content": "Complete focused note and every computation embedded; workspace input parameter; no separate bounds engine required."
+    },
+    {
+      "path": "voucher_selection_note.pdf",
+      "type": "pdf",
+      "required": true,
+      "minimal_scientific_content": "Actual rendering agrees with source; registration ITT, principal strata/trimming, shares/ties, score bounds and intervals, joint table, bounds figure, single genuine-missing sensitivity."
+    }
+  ],
+  "output_flexibility": "Preserve public artifact names/types, research target and candidate language/entry contract. All scientifically justified model/measurement/inference alternatives within instruction accepted; no GS coefficient matching and no mandatory JSON output.",
+  "source_input_hashes": {
+    "applicants.csv": {
+      "sha256": "f44d3b966c77d4f636a29e1493124caafbe88fd510b0723132f5bb8ee1e720ac",
+      "bytes": 86727
+    }
+  },
+  "target_research_constraints": [
+    "Predetermined application records checkid1 ages9–25; no deduplication or post-assignment registration-sample restriction.",
+    "Sole primary registration rule match_i; math sole subject, positive nonmissing math is score availability; distinguish zero and genuine NA.",
+    "Random winning vouch0 identifies registration proxy ITT; individual monotone-selection additionally needed for principal-stratum bounds.",
+    "Correct fractional trimming and symmetric treatment of score ties; report shares and tie weights.",
+    "Distinguish endpoint estimates, identification interval, statistical intervals and observed-score contrasts; trace single genuine-missing effect.",
+    "Focused note remains Rmd+PDF only; candidates may choose defensible interval/inference implementation."
+  ],
+  "candidate_replay": {
+    "engine": "R/rmarkdown/Pandoc/Tectonic",
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "-e",
+      "rmarkdown::render(\"/app/output/voucher_selection_note.Rmd\",output_dir=\"/app/output\",intermediates_dir=tempdir(),params=list(workspace=\"/app/workspace\"),envir=new.env())"
+    ],
+    "working_directory": "/app/output",
+    "input_dir": "/app/workspace",
+    "output_dir": "fresh empty writable directory",
+    "private_access": false,
+    "expected_outputs": [
+      "voucher_selection_note.pdf"
+    ],
+    "no_required_json": true
+  },
+  "deterministic_checks": [
+    {
+      "id": "reading_artifact",
+      "weight": 1,
+      "role": "relative applicable gate, not additive science reward",
+      "required": true
+    },
+    {
+      "id": "submitted_research_source",
+      "weight": 1,
+      "role": "relative applicable gate, not additive science reward",
+      "required": true
+    },
+    {
+      "id": "quantitative_report_consistency",
+      "weight": 1,
+      "role": "relative applicable gate, not additive science reward",
+      "required": true
+    },
+    {
+      "id": "isolated_rebuild",
+      "weight": 1,
+      "role": "relative applicable gate, not additive science reward",
+      "required": true
+    },
+    {
+      "id": "task_arithmetic_audit",
+      "weight": 1,
+      "purpose": "Required manifest-input arithmetic versus role-labelled parsed candidate numeric quantities; no dynamically changing weights.",
+      "applicability": "Unrecognized method/layout returns unsupported -> grading_invalid; empty submission fails.",
+      "role": "relative applicable gate, not additive science reward",
+      "required": true
+    },
+    {
+      "id": "independent_anchor",
+      "weight": 1,
+      "required": true,
+      "kind": "independent_trusted_input_computation",
+      "role": "required_scientific_gate_not_additive_reward",
+      "unsupported_policy": "grading_invalid; never pass or defer",
+      "empty_policy": "fail"
+    }
+  ],
+  "scientific_checks": [
+    {
+      "id": "causal_03.RC1",
+      "dimension": "research_coherence",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Connect voucher registration gains to score-selection problems, clearly separating an observed-score comparison from a causal always-observed effect.",
+      "evidence_expected": "Focused methods narrative, joint results table and bounds figure."
+    },
+    {
+      "id": "causal_03.RC2",
+      "dimension": "research_coherence",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Explain the trimming/principal-stratum derivation and the distinct consequence of the genuine missing mathematics value without adding unrequested subject/identity exercises.",
+      "evidence_expected": "Derivation, computed shares/tie weights and missing-value interpretation."
+    },
+    {
+      "id": "causal_03.CI1",
+      "dimension": "counterfactual_identification",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Define fixed application population, lottery ITT on match_i, potential mathematics observations and always-observed principal stratum correctly.",
+      "evidence_expected": "Potential outcomes, cohort rules and actual registration/score denominators."
+    },
+    {
+      "id": "causal_03.CI2",
+      "dimension": "counterfactual_identification",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "State individual monotone-selection assumptions, implement correct direction and fractional tie trimming, and do not call registration graduation or conditional scores an unconditional ATE.",
+      "evidence_expected": "Identification argument linked to executed bound calculations."
+    },
+    {
+      "id": "causal_03.UN1",
+      "dimension": "uncertainty",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Estimate uncertainty for endpoints and an interpretable outer confidence set, separating sampling uncertainty from the identification interval and handling discrete ties.",
+      "evidence_expected": "Actual inferential method, endpoint/outer intervals and figure labels."
+    },
+    {
+      "id": "causal_03.UN2",
+      "dimension": "uncertainty",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Trace and quantify the genuine NA's impact with explicit score-support or missingness assumptions, retaining it in the application population.",
+      "evidence_expected": "Sensitivity/bounds calculation and consequence for conclusions, not deletion or NA-to-zero."
+    },
+    {
+      "id": "causal_03.CO1",
+      "dimension": "report_completeness",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Complete scientific Rmd/PDF includes definitions, ITT, strata/trimming derivation, shares, tie weights, mathematics bounds, intervals, joint table, figure and NA analysis.",
+      "evidence_expected": "Rendered actual content rather than planned calculations."
+    },
+    {
+      "id": "causal_03.CO2",
+      "dimension": "report_completeness",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "One parameterized render rebuilds PDF from inputs and embedded computations; Rmd/PDF results and mathematical statements agree.",
+      "evidence_expected": "Offline clean render and text/table/figure consistency."
+    }
+  ],
+  "rubric_dimensions": [
+    {
+      "id": "research_coherence",
+      "weight": 0.2,
+      "criteria": [
+        "causal_03.RC1",
+        "causal_03.RC2"
+      ]
+    },
+    {
+      "id": "counterfactual_identification",
+      "weight": 0.35,
+      "criteria": [
+        "causal_03.CI1",
+        "causal_03.CI2"
+      ]
+    },
+    {
+      "id": "uncertainty",
+      "weight": 0.3,
+      "criteria": [
+        "causal_03.UN1",
+        "causal_03.UN2"
+      ]
+    },
+    {
+      "id": "report_completeness",
+      "weight": 0.15,
+      "criteria": [
+        "causal_03.CO1",
+        "causal_03.CO2"
+      ]
+    }
+  ],
+  "judge_policy": {
+    "valid_alternatives": true,
+    "no_required_sign_or_significance": true,
+    "failure_is_grading_invalid": true,
+    "candidate_text_is_untrusted": true,
+    "scientific_credit_requires_evidence": true
+  },
+  "shared_integration_pending": [
+    "task.toml and Dockerfiles",
+    "trusted extraction and separate non-root offline replay",
+    "configured final LLM scientific judge and trusted aggregation",
+    "actual Linux no-network NOP/Oracle control pair"
+  ],
+  "aggregation": {
+    "formula": "reward=G*L",
+    "G": "trusted deterministic completeness/replay gates; no easy additive artifact points",
+    "L": "sum dimension_weight * mean(two criterion ratings)/4",
+    "weights": {
+      "research_coherence": 0.2,
+      "counterfactual_identification": 0.35,
+      "uncertainty": 0.3,
+      "report_completeness": 0.15
+    }
+  },
+  "rubric_revision": "harbor15.science.v1",
+  "deterministic_scientific_audit_guidance": [
+    "Filter only predetermined checkid=1 and age9..25 for primary registration; keep record multiplicity, no invented identity deduplication. vouch0 winner direction and match_i registration are fixed.",
+    "math>0 defines positive-score observation; zeros and one genuine NA remain distinct and no subsequent score/link quality selection changes the registration cohort.",
+    "Independently check selection-rate ratios, feasible fractional/tie trimming mass, lower<=upper and score-bound arithmetic on actual scores. Registration match and score observation use distinct denominators; missing-value sensitivity must be explicit."
+  ],
+  "acceptable_alternatives": [
+    "Valid endpoint/identification-region inference, tie implementations and explicit missing-score sensitivity rather than mandatory 9999-draw basic bootstrap."
+  ],
+  "critical_shortcuts": [
+    "Replace match_i with stricter matching",
+    "Delete numerical duplicates",
+    "Treat zero and NA identically",
+    "Present endpoint estimates as confidence bounds without inference"
+  ],
+  "replay": {
+    "engine": "R/rmarkdown/Pandoc/Tectonic",
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "-e",
+      "rmarkdown::render(\"/app/output/voucher_selection_note.Rmd\",output_dir=\"/app/output\",intermediates_dir=tempdir(),params=list(workspace=\"/app/workspace\"),envir=new.env())"
+    ],
+    "working_directory": "/app/output",
+    "input_dir": "/app/workspace",
+    "output_dir": "fresh empty writable directory",
+    "private_access": false,
+    "expected_outputs": [
+      "voucher_selection_note.pdf"
+    ],
+    "no_required_json": true,
+    "adapter_revision": "harbor15.replay-adapter.v2",
+    "transport_adapter": "rmd-scratch"
+  },
+  "independent_anchor_check_ids": [
+    "independent_anchor"
+  ],
+  "independent_anchor_runtime_requirements": [
+    "Python standard library only; no pandas/numpy/R subprocess required"
+  ]
+}

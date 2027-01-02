@@ -1,0 +1,18 @@
+{
+  "task": "ssle-h02-bilingual-joint-posterior",
+  "files": [
+    {
+      "name": "original-paper.pdf",
+      "kind": "download",
+      "source": {
+        "url": "https://raw.githubusercontent.com/CenterForOpenScience/llm-benchmarking/fb6a804fd710764f3ad3c8b84e1323c2804c4776/replicatorbench/data/original/11/input/original_paper.pdf",
+        "bytes": 432603,
+        "sha256": "6f90e962c1aa7bbbc921e8f49bc161d8eed6a0976b610a30b1f8d20a8b41b857"
+      },
+      "output": {
+        "bytes": 432603,
+        "sha256": "6f90e962c1aa7bbbc921e8f49bc161d8eed6a0976b610a30b1f8d20a8b41b857"
+      }
+    }
+  ]
+}

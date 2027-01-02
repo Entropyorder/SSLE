@@ -1,0 +1,1127 @@
+{
+  "sources": [
+    {
+      "source_id": "oig-2018",
+      "filename": "oig-2018.pdf",
+      "sha256": "c4ea43671a6ddf763c9f01253618c130d208cdb27823083d12e2e2a32eab1dd4",
+      "pages": 74
+    },
+    {
+      "source_id": "emergency-order-2016",
+      "filename": "emergency-order-2016.pdf",
+      "sha256": "fc9c30b135f2b44b669241268029e36fa3d5e1308d5fb126c50c5e251622ca3c",
+      "pages": 18
+    },
+    {
+      "source_id": "residences-2015",
+      "filename": "residences-2015.pdf",
+      "sha256": "67d3504aff224b4ca5df998743d3b8623979779976cf13e423d29f6d4ff94931",
+      "pages": 28
+    },
+    {
+      "source_id": "filter-2016",
+      "filename": "filter-2016.pdf",
+      "sha256": "6a4d77becdf80a536c9800783e18444c313b6b85abcc11254ef2f1092e28b8f7",
+      "pages": 6
+    },
+    {
+      "source_id": "cdc-2016",
+      "filename": "cdc-2016.pdf",
+      "sha256": "20bb8579904485ed0400a1e521b84b7ccdd363e20c41b05316befd3b914e67b8",
+      "pages": 5
+    }
+  ],
+  "events": [
+    {
+      "id": "switch-epidemiological",
+      "date": "2014-04-25",
+      "date_kind": "source-switch-date",
+      "event": "CDC defines the Flint River exposure period from this date; the signed order says on or around April25.",
+      "citations": [
+        {
+          "source_id": "cdc-2016",
+          "page": 1,
+          "anchor": "During April 25, 2014"
+        },
+        {
+          "source_id": "emergency-order-2016",
+          "page": 2,
+          "anchor": "On or around April 25, 2014"
+        }
+      ]
+    },
+    {
+      "id": "switch-technical",
+      "date": "2014-04-30",
+      "date_kind": "conflicting-source-switch-date",
+      "event": "Final technical report gives April30; retain this disagreement rather than convert it into a second proven operational change.",
+      "citations": [
+        {
+          "source_id": "residences-2015",
+          "page": 3,
+          "anchor": "On April 30, 2014"
+        }
+      ]
+    },
+    {
+      "id": "house-city-1",
+      "date": "2015-02-18",
+      "date_kind": "sample",
+      "event": "City sample at investigated home:104 micrograms/L lead.",
+      "citations": [
+        {
+          "source_id": "residences-2015",
+          "page": 13,
+          "anchor": "February 18, 2015: 104"
+        }
+      ]
+    },
+    {
+      "id": "epa-notified",
+      "date": "2015-02-26",
+      "date_kind": "agency-notification",
+      "event": "Resident told EPA about lead result; EPA contacted MDEQ. This is later than sample collection.",
+      "citations": [
+        {
+          "source_id": "residences-2015",
+          "page": 3,
+          "anchor": "On February 26, 2015"
+        }
+      ]
+    },
+    {
+      "id": "house-city-2",
+      "date": "2015-03-03",
+      "date_kind": "sample",
+      "event": "City follow-up:397 micrograms/L.",
+      "citations": [
+        {
+          "source_id": "residences-2015",
+          "page": 13,
+          "anchor": "March 3, 2015"
+        }
+      ]
+    },
+    {
+      "id": "house-city-3",
+      "date": "2015-04-02",
+      "date_kind": "sample",
+      "event": "City third sample:707 micrograms/L; not provided to the resident when interim report written.",
+      "citations": [
+        {
+          "source_id": "residences-2015",
+          "page": 13,
+          "anchor": "April 2, 2015"
+        }
+      ]
+    },
+    {
+      "id": "cct-discovery",
+      "date": "2015-04-24",
+      "date_kind": "agency-notification",
+      "event": "MDEQ informed EPA that no corrosion control was in place, contrary to earlier assurance.",
+      "citations": [
+        {
+          "source_id": "emergency-order-2016",
+          "page": 3,
+          "anchor": "On or about April 24, 2015"
+        },
+        {
+          "source_id": "oig-2018",
+          "page": 39,
+          "anchor": "does not have any CCT"
+        }
+      ]
+    },
+    {
+      "id": "vt-sequential",
+      "date": "2015-04-28",
+      "date_kind": "sample",
+      "event": "Three sequential series at different flow rates after service shutoff, reopening and the recorded flushing/overnight protocol.",
+      "citations": [
+        {
+          "source_id": "residences-2015",
+          "page": 5,
+          "anchor": "April 28, 2015"
+        },
+        {
+          "source_id": "residences-2015",
+          "page": 13,
+          "anchor": "April 28, 2015"
+        }
+      ]
+    },
+    {
+      "id": "interim",
+      "date": "2015-06-24",
+      "date_kind": "interim-report",
+      "event": "Region5 scientist issued interim report; OIG says it was shared with affected resident and subsequently released publicly.",
+      "citations": [
+        {
+          "source_id": "oig-2018",
+          "page": 40,
+          "anchor": "June 24"
+        },
+        {
+          "source_id": "oig-2018",
+          "page": 28,
+          "anchor": "subsequently released to the public"
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "date": "2015-10-16",
+      "date_kind": "source-switch-date",
+      "event": "Returned to purchased treated water; does not prove immediate removal of infrastructure lead reservoirs.",
+      "citations": [
+        {
+          "source_id": "cdc-2016",
+          "page": 1,
+          "anchor": "On October 16, 2015"
+        },
+        {
+          "source_id": "emergency-order-2016",
+          "page": 4,
+          "anchor": "On or around October 16, 2015"
+        }
+      ]
+    },
+    {
+      "id": "final-report",
+      "date": "2015-10-21",
+      "date_kind": "underlying-report-date",
+      "event": "Final technical report date printed on its pages.",
+      "citations": [
+        {
+          "source_id": "residences-2015",
+          "page": 13,
+          "anchor": "Final Report, October 21, 2015"
+        }
+      ]
+    },
+    {
+      "id": "transmittal",
+      "date": "2015-11-04",
+      "date_kind": "transmittal",
+      "event": "Hyde transmits final redacted report to MDEQ and Flint; finalization is not first availability of evidence.",
+      "citations": [
+        {
+          "source_id": "residences-2015",
+          "page": 1,
+          "anchor": "DATE: November 4, 2015"
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "date": "2016-01-21",
+      "date_kind": "signed-order-date",
+      "event": "Signed emergency order; the legal text makes effectiveness upon respondents receipt rather than merely signature.",
+      "citations": [
+        {
+          "source_id": "emergency-order-2016",
+          "page": 18,
+          "anchor": "EFFECTIVE DATE"
+        },
+        {
+          "source_id": "oig-2018",
+          "page": 43,
+          "anchor": "January 21, 2016"
+        }
+      ]
+    },
+    {
+      "id": "filter-letter",
+      "date": "2016-06-22",
+      "date_kind": "assessment-and-letter-date",
+      "event": "EPA filter assessment and signed CDC/ATSDR health concurrence; conditional on approved filters correctly installed and maintained.",
+      "citations": [
+        {
+          "source_id": "filter-2016",
+          "page": 1,
+          "anchor": "June 22, 2016"
+        },
+        {
+          "source_id": "filter-2016",
+          "page": 6,
+          "anchor": "June 22, 2016"
+        }
+      ]
+    },
+    {
+      "id": "cdc-early",
+      "date": "2016-06-24",
+      "date_kind": "early-publication",
+      "event": "MMWR early release, distinct from issue date.",
+      "citations": [
+        {
+          "source_id": "cdc-2016",
+          "page": 1,
+          "anchor": "On June 24, 2016"
+        }
+      ]
+    },
+    {
+      "id": "cdc-issue",
+      "date": "2016-07-01",
+      "date_kind": "issue-publication",
+      "event": "MMWR issue date.",
+      "citations": [
+        {
+          "source_id": "cdc-2016",
+          "page": 1,
+          "anchor": "July 1, 2016"
+        }
+      ]
+    },
+    {
+      "id": "audit",
+      "date": "2018-07-19",
+      "date_kind": "retrospective-audit-publication",
+      "event": "OIG audit synthesizes records retrospectively; its knowledge cannot all be assigned to earlier officials.",
+      "citations": [
+        {
+          "source_id": "oig-2018",
+          "page": 1,
+          "anchor": "July 19, 2018"
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "date-conflicts",
+      "claim": "Can official dates be silently harmonized?",
+      "decision": "CDC uses April25 for exposure; final technical report p3 says April30, while the signed order p2 says on or around April25. Use CDC boundaries for reproducing surveillance; preserve the technical discrepancy without inventing two changes. OIG p30 Table3 also says January20 for the emergency order, whereas its p43 and signed instrument support January21. Prefer the signed instrument for signature and its receipt clause for legal effect. AppendixB p13 prints a stagnation interval ending April27,2014 after April3,2015; flag the impossible year and use p5 chronology as contextual support, not a silent emendation.",
+      "citations": [
+        {
+          "source_id": "cdc-2016",
+          "page": 1,
+          "anchor": "April 25, 2014"
+        },
+        {
+          "source_id": "residences-2015",
+          "page": 3,
+          "anchor": "April 30, 2014"
+        },
+        {
+          "source_id": "emergency-order-2016",
+          "page": 2,
+          "anchor": "On or around April 25"
+        },
+        {
+          "source_id": "oig-2018",
+          "page": 30,
+          "anchor": "January 20, 2016"
+        },
+        {
+          "source_id": "emergency-order-2016",
+          "page": 18,
+          "anchor": "effective immediately upon"
+        },
+        {
+          "source_id": "residences-2015",
+          "page": 13,
+          "anchor": "April 27, 2014"
+        }
+      ]
+    },
+    {
+      "id": "contemporaneous-knowledge",
+      "claim": "Did the final report create the first actionable evidence?",
+      "decision": "No. The February sample, February26 notification, April24 missing-CCT communication and June24 interim report precede October21 finalization and November4 transmittal. The final report adds later observations and a third sample not supplied at interim writing. OIG is retrospective evidence of an oversight failure, not a contemporaneous court ruling about causation.",
+      "citations": [
+        {
+          "source_id": "residences-2015",
+          "page": 3,
+          "anchor": "February 26, 2015"
+        },
+        {
+          "source_id": "residences-2015",
+          "page": 13,
+          "anchor": "interim report"
+        },
+        {
+          "source_id": "oig-2018",
+          "page": 40,
+          "anchor": "June 24"
+        },
+        {
+          "source_id": "residences-2015",
+          "page": 1,
+          "anchor": "November 4, 2015"
+        }
+      ]
+    },
+    {
+      "id": "regulatory-risk",
+      "claim": "Were below15 summaries proof that no action was warranted?",
+      "decision": "No.6 and11ppb are90th percentiles of selected compliance rounds, not maximum household exposures.5ppb PQL is part of the audit discussion of a corrosion-control exemption and associated requirements, not a second universal safe limit. Flint was an existing system changing source and should have maintained corrosion control according to Region5/OIG. Section1431 concerns imminent and substantial endangerment with inadequate state/local protection; it is not conditioned solely on crossing the compliance90th percentile. The order is an agency administrative finding, not a randomized study or a final judicial liability judgment.",
+      "citations": [
+        {
+          "source_id": "oig-2018",
+          "page": 10,
+          "anchor": "Practical Quantitation Limit"
+        },
+        {
+          "source_id": "oig-2018",
+          "page": 19,
+          "anchor": "existing system"
+        },
+        {
+          "source_id": "oig-2018",
+          "page": 30,
+          "anchor": "imminent and substantial"
+        },
+        {
+          "source_id": "emergency-order-2016",
+          "page": 1,
+          "anchor": "inadequate to protect public health"
+        }
+      ]
+    },
+    {
+      "id": "household-protocol",
+      "claim": "Do104,397,707 and sequential results identify a dose trend or clean effect?",
+      "decision": "They show serious selected-household hazard but are not a controlled longitudinal exposure series. Resident account says city samples were taken after filter removal; FWD account says first in place, second removed; EPA physical inspection found a sediment cartridge rather than an active iron treatment device. Preserve conflicting testimony and later observation. VirginiaTech sampled after extended shutoff and reopening at several flows; later EPA sampling followed service-line work. Service-line change, disturbance, stagnation, flushing and plumbing reservoirs preclude a clean single-cause effect or city prevalence inference.",
+      "citations": [
+        {
+          "source_id": "residences-2015",
+          "page": 4,
+          "anchor": "first sample"
+        },
+        {
+          "source_id": "residences-2015",
+          "page": 5,
+          "anchor": "no iron filter"
+        },
+        {
+          "source_id": "residences-2015",
+          "page": 6,
+          "anchor": "sequential samples"
+        },
+        {
+          "source_id": "residences-2015",
+          "page": 8,
+          "anchor": "Physical disturbances"
+        }
+      ]
+    },
+    {
+      "id": "filter-comparability",
+      "claim": "Can chart bars be combined into a population removal rate?",
+      "decision": "No. FG combines high prior results, resident requests and other recruited homes; FH targets lead service lines/vulnerable residents. The three groups have unequal tap denominators and not all are paired. FH usually lacks new-filter sampling except expired cases and uses a bypass instead of filter removal. No row-level linkage is provided, so ratios of chart means are not mean paired causal removal percentages. Chart means/percentiles and maxima describe selected observations; pooled household prevalence, individual dose and population compliance cannot be recovered.",
+      "citations": [
+        {
+          "source_id": "filter-2016",
+          "page": 3,
+          "anchor": "Sample locations"
+        },
+        {
+          "source_id": "filter-2016",
+          "page": 4,
+          "anchor": "Filter Grab"
+        },
+        {
+          "source_id": "filter-2016",
+          "page": 5,
+          "anchor": "FH samples"
+        }
+      ]
+    },
+    {
+      "id": "conditional-advice",
+      "claim": "Does the assessment declare all Flint water universally safe?",
+      "decision": "No. June22 letter concurs about approved properly installed and maintained filters, including pregnant women, nursing/bottle-fed children and children under six. It is not advice about all unfiltered taps or proof of zero total lead exposure. The FH chart labels15ppb as MCL; the historical lead rule uses an action level, not a household health-based MCL. Report the chart faithfully and correct its interpretation explicitly. Approximate80% nondetects use method detection limits in calculating means; these are not measured zeros and raw data/limits are insufficient for an alternative censored-data estimate.",
+      "citations": [
+        {
+          "source_id": "filter-2016",
+          "page": 2,
+          "anchor": "method detection limit"
+        },
+        {
+          "source_id": "filter-2016",
+          "page": 5,
+          "anchor": "MCL"
+        },
+        {
+          "source_id": "filter-2016",
+          "page": 6,
+          "anchor": "properly installed and maintained"
+        },
+        {
+          "source_id": "oig-2018",
+          "page": 11,
+          "anchor": "action level"
+        }
+      ]
+    },
+    {
+      "id": "blood-denominators",
+      "claim": "Does9422 equal unique affected children?",
+      "decision": "No.9622 is estimated eligible children in the service area,7306 is children tested,9672 tests before250 post-elevation subsequent tests were excluded, leaving9422 analyzed test-period records. Within each period highest result selected with venous preference; children below the threshold may appear across periods, and later tests after an elevated result are excluded.284 is elevated analyzed results, not all exposed residents;3.0% is of analyzed tests. Targeted Medicaid/poverty testing, incomplete coverage, age exit and infant under-testing limit population generalization.",
+      "citations": [
+        {
+          "source_id": "cdc-2016",
+          "page": 1,
+          "anchor": "single highest result"
+        },
+        {
+          "source_id": "cdc-2016",
+          "page": 2,
+          "anchor": "9,622"
+        },
+        {
+          "source_id": "cdc-2016",
+          "page": 3,
+          "anchor": "counted in multiple periods"
+        }
+      ]
+    },
+    {
+      "id": "odds-not-risk",
+      "claim": "Does46percent higher mean a46percentage-point probability change?",
+      "decision": "No. Table3 reports adjusted odds ratio1.46 withCI1.06\u20132.01. The prose uses probability wording but the supported estimate is odds; neither46percentage points nor an exact46percent risk increase follows. Counts give a crude risk ratio and crude odds ratio, whereas Table2 accounts for correlated tests across periods and Table3 adjusts age/season. They are distinct estimands/analyses and rounded tables need not reproduce a fitted repeated-measure OR exactly.",
+      "citations": [
+        {
+          "source_id": "cdc-2016",
+          "page": 1,
+          "anchor": "46% higher"
+        },
+        {
+          "source_id": "cdc-2016",
+          "page": 4,
+          "anchor": "TABLE 2"
+        },
+        {
+          "source_id": "cdc-2016",
+          "page": 4,
+          "anchor": "TABLE 3"
+        }
+      ]
+    },
+    {
+      "id": "attribution",
+      "claim": "Does the postreturn decline identify the effect of switching back or filters?",
+      "decision": "No. Observational association supports increased lead exposure concern, but exclusive attribution to source switch is limited by other lead sources, unmeasured/missing covariates, few infants tested and behavioral changes. Postreturn observations concentrate in winter and contain no summer tests; age mix also changes. Persistent bottled-water consumption may partly explain decline. Adjusted postreturn CI spans1. Water-filter and blood studies concern different selected units and dates, with no individual linkage; do not correlate aggregate charts or claim a mediated causal effect.",
+      "citations": [
+        {
+          "source_id": "cdc-2016",
+          "page": 3,
+          "anchor": "observational nature"
+        },
+        {
+          "source_id": "cdc-2016",
+          "page": 3,
+          "anchor": "bottled water"
+        },
+        {
+          "source_id": "cdc-2016",
+          "page": 3,
+          "anchor": "Summer"
+        },
+        {
+          "source_id": "cdc-2016",
+          "page": 4,
+          "anchor": "0.75"
+        }
+      ]
+    }
+  ],
+  "regulation": {
+    "units": "ppb (micrograms/L for these aqueous lead results)",
+    "compliance": [
+      {
+        "period_start": "2014-07-01",
+        "period_end": "2014-12-31",
+        "lead_90th_ppb": 6,
+        "citations": [
+          {
+            "source_id": "oig-2018",
+            "page": 19,
+            "anchor": "first round"
+          }
+        ]
+      },
+      {
+        "period_start": "2015-01-01",
+        "period_end": "2015-06-30",
+        "lead_90th_ppb": 11,
+        "citations": [
+          {
+            "source_id": "oig-2018",
+            "page": 19,
+            "anchor": "second round"
+          }
+        ]
+      }
+    ],
+    "action_level_ppb": 15,
+    "quantitation_ppb": 5,
+    "citations": [
+      {
+        "source_id": "oig-2018",
+        "page": 10,
+        "anchor": "Action level of 15 ppb"
+      },
+      {
+        "source_id": "oig-2018",
+        "page": 11,
+        "anchor": "90th percentile"
+      }
+    ],
+    "order": {
+      "signed_date": "2016-01-21",
+      "recipients": [
+        "City of Flint",
+        "Michigan Department of Environmental Quality",
+        "State of Michigan"
+      ],
+      "requirements": [
+        {
+          "paragraph": 51,
+          "requirement": "Publicly accessible reporting website, including sampling/status records; no personally identifiable information.",
+          "deadline_days": 5,
+          "citations": [
+            {
+              "source_id": "emergency-order-2016",
+              "page": 11,
+              "anchor": "Reporting Requirements"
+            }
+          ]
+        },
+        {
+          "paragraph": 53,
+          "requirement": "Provide water quality parameters, all city lead testing since2013 including noncompliance tests, and areas of elevated blood lead.",
+          "deadline_days": 10,
+          "citations": [
+            {
+              "source_id": "emergency-order-2016",
+              "page": 11,
+              "anchor": "Within 10 days"
+            },
+            {
+              "source_id": "emergency-order-2016",
+              "page": 12,
+              "anchor": "All lead in water"
+            }
+          ]
+        },
+        {
+          "paragraph": 58,
+          "requirement": "Continue adding corrosion inhibitors sufficient to re-optimize corrosion control.",
+          "deadline_days": null,
+          "citations": [
+            {
+              "source_id": "emergency-order-2016",
+              "page": 13,
+              "anchor": "corrosion inhibitors"
+            }
+          ]
+        },
+        {
+          "paragraph": 60,
+          "requirement": "No new-source transition until written plan addressing capacity, studies, testing and public participation.",
+          "deadline_days": null,
+          "citations": [
+            {
+              "source_id": "emergency-order-2016",
+              "page": 13,
+              "anchor": "shall not effectuate"
+            },
+            {
+              "source_id": "emergency-order-2016",
+              "page": 14,
+              "anchor": "performance period"
+            }
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "source_id": "emergency-order-2016",
+          "page": 1,
+          "anchor": "Respondents"
+        },
+        {
+          "source_id": "emergency-order-2016",
+          "page": 18,
+          "anchor": "EFFECTIVE DATE"
+        }
+      ]
+    }
+  },
+  "household": {
+    "units": "micrograms/L",
+    "city_samples": [
+      {
+        "date": "2015-02-18",
+        "lead": 104,
+        "citations": [
+          {
+            "source_id": "residences-2015",
+            "page": 13,
+            "anchor": "February 18, 2015"
+          }
+        ]
+      },
+      {
+        "date": "2015-03-03",
+        "lead": 397,
+        "citations": [
+          {
+            "source_id": "residences-2015",
+            "page": 13,
+            "anchor": "March 3, 2015"
+          }
+        ]
+      },
+      {
+        "date": "2015-04-02",
+        "lead": 707,
+        "citations": [
+          {
+            "source_id": "residences-2015",
+            "page": 13,
+            "anchor": "April 2, 2015"
+          }
+        ]
+      }
+    ],
+    "vt_low_flow": [
+      {
+        "sample_id": "M-1",
+        "volume_ml": 1000,
+        "lead": 2171,
+        "citations": [
+          {
+            "source_id": "residences-2015",
+            "page": 14,
+            "anchor": "M-1"
+          }
+        ]
+      },
+      {
+        "sample_id": "M-2",
+        "volume_ml": 1000,
+        "lead": 3550,
+        "citations": [
+          {
+            "source_id": "residences-2015",
+            "page": 14,
+            "anchor": "M-2"
+          }
+        ]
+      },
+      {
+        "sample_id": "M-3",
+        "volume_ml": 1000,
+        "lead": 5224,
+        "citations": [
+          {
+            "source_id": "residences-2015",
+            "page": 14,
+            "anchor": "M-3"
+          }
+        ]
+      },
+      {
+        "sample_id": "M-4",
+        "volume_ml": 1000,
+        "lead": 1412,
+        "citations": [
+          {
+            "source_id": "residences-2015",
+            "page": 14,
+            "anchor": "M-4"
+          }
+        ]
+      },
+      {
+        "sample_id": "M-5",
+        "volume_ml": 1000,
+        "lead": 3735,
+        "citations": [
+          {
+            "source_id": "residences-2015",
+            "page": 14,
+            "anchor": "M-5"
+          }
+        ]
+      },
+      {
+        "sample_id": "M-6",
+        "volume_ml": 1000,
+        "lead": 1038,
+        "citations": [
+          {
+            "source_id": "residences-2015",
+            "page": 14,
+            "anchor": "M-6"
+          }
+        ]
+      },
+      {
+        "sample_id": "M-7",
+        "volume_ml": 1000,
+        "lead": 2542,
+        "citations": [
+          {
+            "source_id": "residences-2015",
+            "page": 14,
+            "anchor": "M-7"
+          }
+        ]
+      },
+      {
+        "sample_id": "M-21",
+        "volume_ml": 125,
+        "lead": 1759,
+        "citations": [
+          {
+            "source_id": "residences-2015",
+            "page": 14,
+            "anchor": "M-21"
+          }
+        ]
+      },
+      {
+        "sample_id": "M-22",
+        "volume_ml": 125,
+        "lead": 552,
+        "citations": [
+          {
+            "source_id": "residences-2015",
+            "page": 14,
+            "anchor": "M-22"
+          }
+        ]
+      },
+      {
+        "sample_id": "M-23",
+        "volume_ml": 125,
+        "lead": 1857,
+        "citations": [
+          {
+            "source_id": "residences-2015",
+            "page": 14,
+            "anchor": "M-23"
+          }
+        ]
+      }
+    ],
+    "arithmetic_mean": 2384.0,
+    "volume_weighted_mean": 2738.0338983050847,
+    "calculation_scope": "Descriptive averages of this selected low-flow bottle series; volume weights reflect collected sample volume, not household consumption. Neither is a daily intake estimate, a representative population estimate, nor the regulatory90th percentile.",
+    "citations": [
+      {
+        "source_id": "residences-2015",
+        "page": 13,
+        "anchor": "Virginia Tech Sampling Results"
+      },
+      {
+        "source_id": "residences-2015",
+        "page": 14,
+        "anchor": "Low Flow"
+      }
+    ]
+  },
+  "filters": {
+    "units": "ppb (micrograms/L)",
+    "groups": [
+      {
+        "program": "FG",
+        "condition": "unfiltered",
+        "taps": 290,
+        "maximum": 4080,
+        "mean": 37.7,
+        "p90": 52,
+        "citations": [
+          {
+            "source_id": "filter-2016",
+            "page": 4,
+            "anchor": "Lead Concentrations"
+          }
+        ]
+      },
+      {
+        "program": "FG",
+        "condition": "new",
+        "taps": 214,
+        "maximum": 1,
+        "mean": 0.2,
+        "p90": 0.5,
+        "citations": [
+          {
+            "source_id": "filter-2016",
+            "page": 4,
+            "anchor": "Lead Concentrations"
+          }
+        ]
+      },
+      {
+        "program": "FG",
+        "condition": "used",
+        "taps": 215,
+        "maximum": 2.9,
+        "mean": 0.3,
+        "p90": 0.5,
+        "citations": [
+          {
+            "source_id": "filter-2016",
+            "page": 4,
+            "anchor": "Lead Concentrations"
+          }
+        ]
+      },
+      {
+        "program": "FH",
+        "condition": "unfiltered",
+        "taps": 51,
+        "maximum": 350,
+        "mean": 13.9,
+        "p90": 15,
+        "citations": [
+          {
+            "source_id": "filter-2016",
+            "page": 5,
+            "anchor": "Lead Concentrations"
+          }
+        ]
+      },
+      {
+        "program": "FH",
+        "condition": "new",
+        "taps": 10,
+        "maximum": 0.4,
+        "mean": 0.2,
+        "p90": 0.2,
+        "citations": [
+          {
+            "source_id": "filter-2016",
+            "page": 5,
+            "anchor": "Lead Concentrations"
+          }
+        ]
+      },
+      {
+        "program": "FH",
+        "condition": "used",
+        "taps": 46,
+        "maximum": 1.1,
+        "mean": 0.2,
+        "p90": 0.3,
+        "citations": [
+          {
+            "source_id": "filter-2016",
+            "page": 5,
+            "anchor": "Lead Concentrations"
+          }
+        ]
+      }
+    ],
+    "protocol": "FG aggregates FG,FGC,FGW recruitment; existing filter grab, removal and unfiltered first grab without preflush, new cartridge and about2min conditioning then grab. Expired existing filters can contribute extra observations. FH: no routine new-filter sample unless expired; unfiltered via bypass rather than removal. Approximately80% of results nondetect; MDL substituted for nondetection in reported means. No row-level pairing or city probability sampling is supplied.",
+    "citations": [
+      {
+        "source_id": "filter-2016",
+        "page": 2,
+        "anchor": "approximately 80%"
+      },
+      {
+        "source_id": "filter-2016",
+        "page": 3,
+        "anchor": "No cleaning or flushing"
+      },
+      {
+        "source_id": "filter-2016",
+        "page": 5,
+        "anchor": "by-pass valve"
+      }
+    ]
+  },
+  "blood": {
+    "units": "blood lead micrograms/dL; threshold >=5 in this historical report",
+    "record_flow": {
+      "estimated_children": 9622,
+      "tested_children": 7306,
+      "pre_exclusion_tests": 9672,
+      "excluded_subsequent_tests": 250,
+      "analyzed_tests": 9422,
+      "elevated_results": 284,
+      "citations": [
+        {
+          "source_id": "cdc-2016",
+          "page": 2,
+          "anchor": "9,622"
+        },
+        {
+          "source_id": "cdc-2016",
+          "page": 1,
+          "anchor": "284"
+        }
+      ]
+    },
+    "periods": [
+      {
+        "id": "before",
+        "start": "2013-04-25",
+        "end": "2014-04-24",
+        "tests": 2408,
+        "elevated": 74,
+        "reported_percent": 3.1,
+        "published_OR": null,
+        "published_OR_CI": null,
+        "adjusted_OR": null,
+        "adjusted_OR_CI": null,
+        "citations": [
+          {
+            "source_id": "cdc-2016",
+            "page": 3,
+            "anchor": "TABLE 1"
+          },
+          {
+            "source_id": "cdc-2016",
+            "page": 4,
+            "anchor": "TABLE 2"
+          },
+          {
+            "source_id": "cdc-2016",
+            "page": 4,
+            "anchor": "TABLE 3"
+          }
+        ]
+      },
+      {
+        "id": "early",
+        "start": "2014-04-25",
+        "end": "2015-01-02",
+        "tests": 1694,
+        "elevated": 84,
+        "reported_percent": 5.0,
+        "published_OR": 1.65,
+        "published_OR_CI": [
+          1.2,
+          2.26
+        ],
+        "adjusted_OR": 1.46,
+        "adjusted_OR_CI": [
+          1.06,
+          2.01
+        ],
+        "citations": [
+          {
+            "source_id": "cdc-2016",
+            "page": 3,
+            "anchor": "TABLE 1"
+          },
+          {
+            "source_id": "cdc-2016",
+            "page": 4,
+            "anchor": "TABLE 2"
+          },
+          {
+            "source_id": "cdc-2016",
+            "page": 4,
+            "anchor": "TABLE 3"
+          }
+        ]
+      },
+      {
+        "id": "late",
+        "start": "2015-01-03",
+        "end": "2015-10-15",
+        "tests": 1990,
+        "elevated": 78,
+        "reported_percent": 3.9,
+        "published_OR": 1.29,
+        "published_OR_CI": [
+          0.93,
+          1.78
+        ],
+        "adjusted_OR": 1.28,
+        "adjusted_OR_CI": [
+          0.92,
+          1.76
+        ],
+        "citations": [
+          {
+            "source_id": "cdc-2016",
+            "page": 3,
+            "anchor": "TABLE 1"
+          },
+          {
+            "source_id": "cdc-2016",
+            "page": 4,
+            "anchor": "TABLE 2"
+          },
+          {
+            "source_id": "cdc-2016",
+            "page": 4,
+            "anchor": "TABLE 3"
+          }
+        ]
+      },
+      {
+        "id": "return",
+        "start": "2015-10-16",
+        "end": "2016-03-16",
+        "tests": 3330,
+        "elevated": 48,
+        "reported_percent": 1.4,
+        "published_OR": 0.46,
+        "published_OR_CI": [
+          0.32,
+          0.67
+        ],
+        "adjusted_OR": 0.75,
+        "adjusted_OR_CI": [
+          0.51,
+          1.12
+        ],
+        "citations": [
+          {
+            "source_id": "cdc-2016",
+            "page": 3,
+            "anchor": "TABLE 1"
+          },
+          {
+            "source_id": "cdc-2016",
+            "page": 4,
+            "anchor": "TABLE 2"
+          },
+          {
+            "source_id": "cdc-2016",
+            "page": 4,
+            "anchor": "TABLE 3"
+          }
+        ]
+      }
+    ],
+    "early_vs_before": {
+      "risk_difference_pp": 1.8855879849537356,
+      "crude_risk_ratio": 1.6135805226714317,
+      "crude_odds_ratio": 1.6455934195064628,
+      "citations": [
+        {
+          "source_id": "cdc-2016",
+          "page": 3,
+          "anchor": "TABLE 1"
+        }
+      ]
+    },
+    "interpretation": "Tests/period records are not independent children; not a causal experiment. Table2 accounts for within-child correlation; Table3 parsimonious model uses age and season after sex/race lose statistical significance. Odds ratios are not percentage-point changes or exactly risk ratios.",
+    "citations": [
+      {
+        "source_id": "cdc-2016",
+        "page": 1,
+        "anchor": "single highest result"
+      },
+      {
+        "source_id": "cdc-2016",
+        "page": 4,
+        "anchor": "most parsimonious model"
+      }
+    ]
+  }
+}

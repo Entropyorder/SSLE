@@ -1,0 +1,1 @@
+CSV values are direct string extractions of the real publication tables, not newly simulated raw observations. Do not recalculate research estimates. Table metadata preserves source merged-grid structure.

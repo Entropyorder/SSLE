@@ -1,0 +1,109 @@
+{
+  "assessment_values": [
+    "supported",
+    "not-established"
+  ],
+  "meaning": "Assess what the specified retrieved passages establish, not whether a proposition might be true under some other unexamined source. not-established includes contradicted, unidentified, or requiring additional assumptions.",
+  "items": [
+    {
+      "id": "R01-A1",
+      "item_id": "R01",
+      "proposition": "Enumerating all donor placebos alone gives a finite-sample design-based type-I-error guarantee under nonrandom policy adoption.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.law.upenn.edu/live/files/8950-abadie2010pdf",
+          "physical_page": 6
+        }
+      ]
+    },
+    {
+      "id": "R01-A2",
+      "item_id": "R01",
+      "proposition": "The source distinguishes an exactly calculable empirical comparison distribution from classical randomized assignment inference.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.law.upenn.edu/live/files/8950-abadie2010pdf",
+          "physical_page": 6
+        }
+      ]
+    },
+    {
+      "id": "R02-A1",
+      "item_id": "R02",
+      "proposition": "Convex weights matching observed Z and a short preperiod fit alone guarantee unbiasedness without latent-loading or long-preperiod qualifications.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.law.upenn.edu/live/files/8950-abadie2010pdf",
+          "physical_page": 4
+        }
+      ]
+    },
+    {
+      "id": "R02-A2",
+      "item_id": "R02",
+      "proposition": "The factor-model argument distinguishes matching observed covariates from matching unobserved factor loadings.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.law.upenn.edu/live/files/8950-abadie2010pdf",
+          "physical_page": 4
+        }
+      ]
+    },
+    {
+      "id": "R03-A1",
+      "item_id": "R03",
+      "proposition": "The twice-California pre-MSPE filter and the all-donor post/pre-MSPE ratio figure give the same reference distribution and denominator 39.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.law.upenn.edu/live/files/8950-abadie2010pdf",
+          "physical_page": 11
+        },
+        {
+          "source_url": "https://www.law.upenn.edu/live/files/8950-abadie2010pdf",
+          "physical_page": 12
+        }
+      ]
+    },
+    {
+      "id": "R03-A2",
+      "item_id": "R03",
+      "proposition": "Figure 7 uses 19 controls plus California while Figure 8 uses all 38 donors plus California.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.law.upenn.edu/live/files/8950-abadie2010pdf",
+          "physical_page": 11
+        }
+      ]
+    },
+    {
+      "id": "R14-A1",
+      "item_id": "R14",
+      "proposition": "Lower donor-state smoking caused by the California intervention can attenuate the estimated negative California gap toward zero in the stated scenario.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.law.upenn.edu/live/files/8950-abadie2010pdf",
+          "physical_page": 3
+        },
+        {
+          "source_url": "https://www.law.upenn.edu/live/files/8950-abadie2010pdf",
+          "physical_page": 10
+        }
+      ]
+    },
+    {
+      "id": "R14-A2",
+      "item_id": "R14",
+      "proposition": "The paragraph establishes this direction for every possible border-spillover mechanism.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.law.upenn.edu/live/files/8950-abadie2010pdf",
+          "physical_page": 3
+        },
+        {
+          "source_url": "https://www.law.upenn.edu/live/files/8950-abadie2010pdf",
+          "physical_page": 10
+        }
+      ]
+    }
+  ]
+}

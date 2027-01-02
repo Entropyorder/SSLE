@@ -1,0 +1,188 @@
+{
+  "materials": [
+    {
+      "file": "page-005.png",
+      "sha256": "5ccd435e2a8a94e4c2568c394fb6c95a3dd27990bf1b37c214a1128a04b562ca",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf",
+      "license_evidence": "Commons exact-file metadata marks Public domain; extmetadata and immutable source identity stored in this evidence packet. Selected page raster is converted from downloaded JPEG to PNG without changing decoded RGB pixels. Original full file was not downloaded due HTTP429; original SHA1 is metadata only, not a local original-file verification.",
+      "derived_from": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf/page5-1920px-%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_file": "利瑪竇行實.pdf",
+        "source_page": 5,
+        "source_sha1_metadata": "25d5f921afeb67100fbf6eafd3f44d4275c59789",
+        "retrieved_at": 1794893144.525326,
+        "bytes": 313009,
+        "sha256": "b0cde8906b0ccf1871a766dcb906d726abf9596a1fe5a30ad6d00da0f6689222",
+        "type": "Commons generated page raster, not original file download"
+      }
+    },
+    {
+      "file": "page-006.png",
+      "sha256": "b9d7f4f1221ef00bbe11136a092d98a0189c924bc70064e84fe4628234a6dd9f",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf",
+      "license_evidence": "Commons exact-file metadata marks Public domain; extmetadata and immutable source identity stored in this evidence packet. Selected page raster is converted from downloaded JPEG to PNG without changing decoded RGB pixels. Original full file was not downloaded due HTTP429; original SHA1 is metadata only, not a local original-file verification.",
+      "derived_from": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf/page6-1920px-%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_file": "利瑪竇行實.pdf",
+        "source_page": 6,
+        "source_sha1_metadata": "25d5f921afeb67100fbf6eafd3f44d4275c59789",
+        "retrieved_at": 1794893145.781208,
+        "bytes": 441942,
+        "sha256": "9da28d0825f2f16f7f05238794f6927dd5692afc4f7bf7cfde118f0b1d16458e",
+        "type": "Commons generated page raster, not original file download"
+      }
+    }
+  ],
+  "source_file": "利瑪竇行實.pdf",
+  "source_metadata": {
+    "size": 6233723,
+    "width": 2133,
+    "height": 1737,
+    "pagecount": 37,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf",
+    "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/106493473",
+    "sha1": "25d5f921afeb67100fbf6eafd3f44d4275c59789",
+    "extmetadata": {
+      "DateTime": {
+        "value": "2021-06-11 21:02:00",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "利瑪竇行實",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Matteo Ricci|Giulio Alenio|PD-old-100-expired|CC-PD-Mark|Files from Gallica|PD-old missing SDC copyright status",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Biography of Matteo Ricci, manuscript at Bibliothèque nationale de France",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "1600s<div style=\"display: none;\">date QS:P,+1600-00-00T00:00:00Z/8</div>",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "This file comes from <a rel=\"nofollow\" class=\"external text\" href=\"https://gallica.bnf.fr/\">Gallica Digital Library</a> and is available under the digital ID <a rel=\"nofollow\" class=\"external text\" href=\"https://gallica.bnf.fr/ark:/12148/btv1b9002916w\">btv1b9002916w</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "Giulio Aleni",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Public domain",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Copyrighted": {
+        "value": "False",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "pd",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    }
+  },
+  "source_api_receipt": {
+    "url": "https://commons.wikimedia.org/w/api.php?format=json&formatversion=2&action=query&titles=File%3ACADAL01060126+%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu%7CFile%3ASibu+Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu%7CFile%3A%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf%7CFile%3AWUL-bunko08+d0414+%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf%7CFile%3AKoseinikki+%28%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98%29.pdf&prop=imageinfo&iiprop=url%7Csize%7Csha1%7Cextmetadata",
+    "resolved_url": "https://commons.wikimedia.org/w/api.php?format=json&formatversion=2&action=query&titles=File%3ACADAL01060126+%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu%7CFile%3ASibu+Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu%7CFile%3A%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf%7CFile%3AWUL-bunko08+d0414+%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf%7CFile%3AKoseinikki+%28%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98%29.pdf&prop=imageinfo&iiprop=url%7Csize%7Csha1%7Cextmetadata",
+    "retrieved_at": 1794892150.178724,
+    "bytes": 11158,
+    "sha256": "21876e30faa709310a229e73d73d4540942391f19f829f1673f2926882e95407",
+    "content_type": "application/json; charset=utf-8"
+  },
+  "reference_license": {
+    "batchcomplete": true,
+    "query": {
+      "rightsinfo": {
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.zh",
+        "text": "Creative Commons Attribution-Share Alike 4.0"
+      }
+    }
+  },
+  "reference_revisions": [
+    {
+      "title": "Page:利瑪竇行實.pdf/5",
+      "revid": 2036447,
+      "timestamp": "2021-06-11T21:31:46Z",
+      "quality": 3,
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2036447",
+      "raw_revision": {
+        "revid": 2036447,
+        "parentid": 2036441,
+        "timestamp": "2021-06-11T21:31:46Z",
+        "slots": {
+          "main": {
+            "contentmodel": "proofread-page",
+            "contentformat": "text/x-wiki",
+            "content": "<noinclude><pagequality level=\"3\" user=\"Stevenliuyi\" /></noinclude>{{gap}}大西利西泰子傳\n\n西泰利子瑪竇者大西歐羅巴州意大里國人也其翁媼奉　天主甚虔有名賢孟尼各利子少從受業十餘嵗即志密脩遵父命遊羅瑪京師就師習諸學三年益慨然欲修道求入耶穌圣会一切婚室利名不屑也因致書達意于翁翁思徃阻三徃三得疾翁乃霍然悟曰是殆　天主默眷欲此子傳教四方也因復書劝<noinclude></noinclude>"
+          }
+        }
+      }
+    },
+    {
+      "title": "Page:利瑪竇行實.pdf/6",
+      "revid": 2036511,
+      "timestamp": "2021-06-12T02:56:24Z",
+      "quality": 3,
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2036511",
+      "raw_revision": {
+        "revid": 2036511,
+        "parentid": 2036444,
+        "timestamp": "2021-06-12T02:56:24Z",
+        "slots": {
+          "main": {
+            "contentmodel": "proofread-page",
+            "contentformat": "text/x-wiki",
+            "content": "<noinclude><pagequality level=\"3\" user=\"Stevenliuyi\" /></noinclude>勉利子入會于文科理科俱通曉復精進于道科考至撒責耳鐸德之尊品遂靣辞教宗祈浮海廣傳聖教於　天主降生一千五百七十七年後勇自擔荷閱数國見礼于波耳都瓦耳之王航海東來歷怒濤狂沙掠人啖人之國並不遭傷次年方至小西泊舟為開示所學又次年為萬曆九年辛巳始抵粵東香山⿰山粵時制臺司馬陳文峰商澚事請耶穌會士羅子明鑒會議越明年癸未利子始同羅子入瑞州間製地圖渾儀天地球考時辰晷惜時之具以贈當道皆奇而喜之知利子有德多聞高士也利子素謙卑自牧人或見侮不較有踰垣偷柴者家人與爭利子念貧人也{{僻字|𤨏|⿰王⿱巛貝}}物何争為負柴就垣邊送之其人慙謝去利子居端州幾十載與有道士鍾銘仁黃明沙相友善習久遂曉中國語言旁通文字如六經子史等篇俱諳其義始著書發<noinclude></noinclude>"
+          }
+        }
+      }
+    }
+  ],
+  "attribution": "Wikisource page contributors, full revisions and editor metadata retained; CC BY-SA terms per stored rightsinfo",
+  "changes": [
+    {
+      "page_id": "page-006",
+      "change": "原校对稿用⿰山粵记录一个未编码字；规范为单字位〓，保留原稿和IDS证据，不猜Unicode。"
+    },
+    {
+      "change": "移除非正文wiki模板和链接，保留实际可见文字；标题归类为主代理根据同版图像的结构标注。"
+    }
+  ],
+  "expert_certified": false,
+  "material_group": "ricci-same-edition",
+  "image_receipts": "Actual selected page rasters and local hashes are verified; full source SHA1 is Commons metadata only."
+}

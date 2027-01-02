@@ -1,0 +1,202 @@
+{
+  "schema_version": "task-specific-content-v1",
+  "task_id": "causal_10",
+  "expected_artifacts": [
+    {
+      "path": "context_experiment.ipynb",
+      "type": "notebook",
+      "minimal_scientific_content": "Executed self-contained within-person experimental analysis, tables and integrated effect/threshold figure",
+      "required": true
+    }
+  ],
+  "output_flexibility": "Preserve named final artifacts; internal table/sheet/model organization and scientifically justified alternative implementations are not fixed. No JSON summary or machine-readable backing data required. No extra scientific product required.",
+  "source_input_hashes": {
+    "context_ratings.csv": {
+      "sha256": "e8ca0d8d7b7b33938a3658394388058d45a422245445235bd8c59eee1e8c2a75",
+      "bytes": 312050
+    }
+  },
+  "research_constraints": {
+    "target": "Online minus offline offensiveness ATE and online-effect moderation by publicity, equally weighting experimental people, four fixed messages and both publicity levels",
+    "assignment": "Complete within-person 2x2 context frames randomly paired with four fixed messages, each once; randomized message order",
+    "units": "1317 respondents, 5268 ID x screen rows; respondent is uncertainty unit",
+    "measurement": "Input 0--1; original ratings 1--7; multiply differences by 6, not add 1",
+    "requirements": [
+      "Scientifically justify and lock a smallest meaningful difference before computing effects; no fixed GS threshold required",
+      "Distinguish estimation intervals, TOST intervals, nonsignificance and equivalence",
+      "Secondary inappropriateness/rarity, publicity interactions, explicit comparison families/multiplicity, limited order checks",
+      "No unsupported generalization to other people, statements or natural online exposure"
+    ]
+  },
+  "scientific_checks": [
+    {
+      "id": "artifacts",
+      "weight": 1,
+      "scope": "Required real parsed scientific artifacts and source, not mere filenames",
+      "role": "hard_gate"
+    },
+    {
+      "id": "content",
+      "weight": 1,
+      "scope": "Executed error-free notebook / nonempty workbook numerical cells / parsed PDF and corresponding source; not a scientific-quality claim",
+      "role": "hard_gate"
+    },
+    {
+      "id": "replay",
+      "weight": 1,
+      "scope": "Trusted sandbox actually regenerates contracted scientific product",
+      "role": "hard_gate"
+    },
+    {
+      "id": "arithmetic_audit",
+      "weight": 0,
+      "scope": "Evidence-only numeric consistency diagnostics from recognized tables; unknown layouts deferred to judge, not rejected",
+      "role": "evidence_only"
+    },
+    {
+      "id": "independent_anchor",
+      "weight": 1,
+      "required": true,
+      "role": "gate",
+      "kind": "independent_public_input_arithmetic"
+    }
+  ],
+  "rubric_dimensions": [
+    {
+      "id": "research_coherence",
+      "weight": 0.2,
+      "criteria": [
+        "causal_10.RC1",
+        "causal_10.RC2"
+      ]
+    },
+    {
+      "id": "counterfactual_identification",
+      "weight": 0.35,
+      "criteria": [
+        "causal_10.CI1",
+        "causal_10.CI2"
+      ]
+    },
+    {
+      "id": "uncertainty",
+      "weight": 0.3,
+      "criteria": [
+        "causal_10.UN1",
+        "causal_10.UN2"
+      ]
+    },
+    {
+      "id": "report_completeness",
+      "weight": 0.15,
+      "criteria": [
+        "causal_10.CO1",
+        "causal_10.CO2"
+      ]
+    }
+  ],
+  "scoring": {
+    "aggregation": "G * L, shared lead-owned final verifier",
+    "gate_checks": [
+      "artifacts",
+      "content",
+      "replay"
+    ],
+    "check_weights": "Relative gate weights only, not additive reward. Arithmetic audit is evidence-only.",
+    "scientific_dimensions": {
+      "research_coherence": 0.2,
+      "counterfactual_identification": 0.35,
+      "uncertainty": 0.3,
+      "report_completeness": 0.15
+    },
+    "formatting_alone_cannot_pass": true,
+    "empty_submission_score": 0,
+    "judge_failure": "grading_invalid, never fabricated zero",
+    "judge": "One final scientific assessment with eight task-specific criteria (two per dimension), ratings 0--4, using rubric plus actual artifacts, trusted input facts and sandbox replay evidence; no intermediate judge or process grading."
+  },
+  "parser_contract": {
+    "extracted": "files,documents,notebooks,workbooks,source_text,all_text per packager prompt",
+    "replay_result": "attempted,exit_code,success,output_files,stdout_tail,stderr_tail,numeric_consistency,error",
+    "trusted_inputs": "root,files,task_id; hashes are input provenance, never answer hashes"
+  },
+  "replay": {
+    "working_directory": "{source_dir}",
+    "environment": {
+      "WORKSPACE_DIR": "{trusted_input_dir}",
+      "OUTPUT_DIR": "{output_dir}"
+    },
+    "source_files": [
+      "context_experiment.ipynb"
+    ],
+    "expected_generated_files": [
+      "context_experiment.ipynb"
+    ],
+    "execution": "Separate unprivileged network-disabled sandbox; only trusted public inputs and candidate source; no /solution, /tests, golden, rubrics or judge configuration. Stage notebook with outputs cleared and serialize newly executed results. Retain source alongside rebuilt products.",
+    "interface_note": "Clear stored notebook outputs before sandbox execution, bind the Python kernel to the installed interpreter, and serialize complete new outputs. The final executed notebook is also the complete candidate source.",
+    "timeout_seconds": 1200,
+    "command": [
+      "python",
+      "-m",
+      "nbconvert",
+      "--to",
+      "notebook",
+      "--execute",
+      "{source_dir}/context_experiment.ipynb",
+      "--output",
+      "context_experiment.ipynb",
+      "--output-dir",
+      "{output_dir}",
+      "--ExecutePreprocessor.timeout=1200"
+    ],
+    "adapter_revision": "harbor15.replay-adapter.v2",
+    "transport_adapter": "notebook-ipc"
+  },
+  "rubric_revision": "harbor15.science.v1",
+  "deterministic_checks": [
+    {
+      "id": "artifacts",
+      "weight": 1,
+      "scope": "Required real parsed scientific artifacts and source, not mere filenames",
+      "role": "hard_gate",
+      "required": true
+    },
+    {
+      "id": "content",
+      "weight": 1,
+      "scope": "Executed error-free notebook / nonempty workbook numerical cells / parsed PDF and corresponding source; not a scientific-quality claim",
+      "role": "hard_gate",
+      "required": true
+    },
+    {
+      "id": "replay",
+      "weight": 1,
+      "scope": "Trusted sandbox actually regenerates contracted scientific product",
+      "role": "hard_gate",
+      "required": true
+    },
+    {
+      "id": "arithmetic_audit",
+      "weight": 0,
+      "scope": "Evidence-only numeric consistency diagnostics from recognized tables; unknown layouts deferred to judge, not rejected",
+      "role": "evidence_only",
+      "required": false
+    },
+    {
+      "id": "independent_anchor",
+      "weight": 1,
+      "required": true,
+      "role": "gate",
+      "kind": "independent_public_input_arithmetic"
+    }
+  ],
+  "independent_anchor_check_ids": [
+    "independent_anchor"
+  ],
+  "independent_anchor_contract": {
+    "inputs": "Only controller-verified trusted_inputs.root/files manifest; input bytes reverified before trusted parsing.",
+    "comparison": "Actual role-labelled candidate numeric tables or parsed report/output text versus independently recomputed public-input arithmetic.",
+    "unknown_method_or_layout": "unsupported -> grading_invalid; never a pass. Empty scientific evidence fails.",
+    "evidence": "independent_computation={inputs:list[manifest relpath],method:str,computed:finite numeric map,comparisons:list[observed,expected,units,support,tolerance,passed]}",
+    "extraction_requirement": "Notebook HTML numeric outputs must be preserved in extracted.notebooks.outputs_text or output_tables, not only private records."
+  }
+}

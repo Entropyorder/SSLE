@@ -1,0 +1,109 @@
+{
+  "corpus": "United States old-age social-insurance establishment and initial operation",
+  "sources": [
+    {
+      "source_id": "1935-act",
+      "filename": "1935-act.pdf",
+      "title": "Social Security Act, Public Law 74-271, 49 Stat. 620–648",
+      "publication_date": "1935-08-14",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-49/pdf/STATUTE-49-Pg620.pdf",
+      "acquired_at": "2026-11-16",
+      "sha256": "5296895a2ffc7ded77892a07776be42ccab20f64d3cac65b48dea4b97c31d7d2",
+      "bytes": 6425936,
+      "quality": "Official Statutes at Large scan with OCR; marginal notes and section continuations",
+      "rights": "United States federal government work; public domain in the United States (17 USC 105). Govinfo official editions; CRS report reproduced without alteration by EveryCRSReport. No third-party image added by benchmark.",
+      "modifications": "none; byte-for-byte downloaded PDF"
+    },
+    {
+      "source_id": "1939-amendments",
+      "filename": "1939-amendments.pdf",
+      "title": "Social Security Act Amendments of 1939, Public Law 76-379, 53 Stat. 1360–1402",
+      "publication_date": "1939-08-10",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-53/pdf/STATUTE-53-Pg1360.pdf",
+      "acquired_at": "2026-11-16",
+      "sha256": "ce3ab6a4e192225682d36c0d3ff1482104738b4ac7d6b8fbf998027e2e61048c",
+      "bytes": 10496884,
+      "quality": "Official Statutes at Large scan with OCR; first/last leaves also include adjoining enactment text",
+      "rights": "United States federal government work; public domain in the United States (17 USC 105). Govinfo official editions; CRS report reproduced without alteration by EveryCRSReport. No third-party image added by benchmark.",
+      "modifications": "none; byte-for-byte downloaded PDF"
+    },
+    {
+      "source_id": "1939-reorganization",
+      "filename": "1939-reorganization.pdf",
+      "title": "Reorganization Plan No. I of 1939, 53 Stat. 1423–1430",
+      "publication_date": "1939-04-25",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-53/pdf/STATUTE-53-Pg1423.pdf",
+      "acquired_at": "2026-11-16",
+      "sha256": "b21affc331593730112daddf22cb936f57730ba9fd96ed49d141bc44dea2c525",
+      "bytes": 1985610,
+      "quality": "Official scan; marginal effective-date note and multi-agency subdivisions",
+      "rights": "United States federal government work; public domain in the United States (17 USC 105). Govinfo official editions; CRS report reproduced without alteration by EveryCRSReport. No third-party image added by benchmark.",
+      "modifications": "none; byte-for-byte downloaded PDF"
+    },
+    {
+      "source_id": "helvering-davis",
+      "filename": "helvering-davis.pdf",
+      "title": "Helvering v. Davis, 301 U.S. 619–646",
+      "publication_date": "1937-05-24",
+      "url": "https://www.govinfo.gov/content/pkg/USREPORTS-301/pdf/USREPORTS-301-619.pdf",
+      "acquired_at": "2026-11-16",
+      "sha256": "5b2855f703466cb1d08f0a1da8ae2e4691cdc95e1cf576690c7a65aea63e1ccb",
+      "bytes": 5216855,
+      "quality": "Official United States Reports scan with OCR; syllabus, arguments and opinion require distinction",
+      "rights": "United States federal government work; public domain in the United States (17 USC 105). Govinfo official editions; CRS report reproduced without alteration by EveryCRSReport. No third-party image added by benchmark.",
+      "modifications": "none; byte-for-byte downloaded PDF"
+    },
+    {
+      "source_id": "steward-machine",
+      "filename": "steward-machine.pdf",
+      "title": "Steward Machine Co. v. Davis, 301 U.S. 548–618",
+      "publication_date": "1937-05-24",
+      "url": "https://www.govinfo.gov/content/pkg/USREPORTS-301/pdf/USREPORTS-301-548.pdf",
+      "acquired_at": "2026-11-16",
+      "sha256": "f1d8e6a256065b42bc6d4328d6c5f331f982dbb243083b791b677d407e4b22be",
+      "bytes": 12834684,
+      "quality": "Official United States Reports scan with OCR; arguments, majority and dissents",
+      "rights": "United States federal government work; public domain in the United States (17 USC 105). Govinfo official editions; CRS report reproduced without alteration by EveryCRSReport. No third-party image added by benchmark.",
+      "modifications": "none; byte-for-byte downloaded PDF"
+    },
+    {
+      "source_id": "ssa-history-2005",
+      "filename": "ssa-history-2005.pdf",
+      "title": "Social Security: A Brief History, SSA Publication No. 21-059",
+      "publication_date": "2005-06",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-SSA1-PURL-LPS5800/pdf/GOVPUB-SSA1-PURL-LPS5800.pdf",
+      "acquired_at": "2026-11-16",
+      "sha256": "21c275b62f9316d60aaf108b12276b8cab6af902dc293deac3915fa3c20cee68",
+      "bytes": 4353090,
+      "quality": "Digital-layout historical pamphlet; two adjacent programme tables interleave in extraction",
+      "rights": "United States federal government work; public domain in the United States (17 USC 105). Govinfo official editions; CRS report reproduced without alteration by EveryCRSReport. No third-party image added by benchmark.",
+      "modifications": "none; byte-for-byte downloaded PDF"
+    },
+    {
+      "source_id": "crs-2001",
+      "filename": "crs-2001.pdf",
+      "title": "Major Decisions in the House and Senate on Social Security: 1935–2000, RL30920",
+      "publication_date": "2001-03-26",
+      "url": "https://www.everycrsreport.com/files/20010326_RL30920_135bcddecb9119f77fe440660bd39f83111b6b1e.pdf",
+      "acquired_at": "2026-11-16",
+      "sha256": "f19da1ee5ee796c24fc237265766058e1d6a2e9116514d8f97576547aa36887e",
+      "bytes": 388789,
+      "quality": "Original CRS digital PDF distributed by public report archive; body and footnotes have different reading order",
+      "rights": "United States federal government work; public domain in the United States (17 USC 105). Govinfo official editions; CRS report reproduced without alteration by EveryCRSReport. No third-party image added by benchmark.",
+      "modifications": "none; byte-for-byte downloaded PDF"
+    },
+    {
+      "source_id": "trustees-1947",
+      "filename": "trustees-1947.pdf",
+      "title": "Seventh Annual Report of the Board of Trustees of the Federal Old-Age and Survivors Insurance Trust Fund, Senate Document 18, 80th Congress",
+      "publication_date": "1947-01-08",
+      "url": "https://www.govinfo.gov/content/pkg/SERIALSET-11132_00_00-015-0018-0000/pdf/SERIALSET-11132_00_00-015-0018-0000.pdf",
+      "acquired_at": "2026-11-16",
+      "sha256": "09d0e8f5e6906d5b18e1b8ca89fe587d19f7362c784b15639ddc24842a0f642e",
+      "bytes": 20007426,
+      "quality": "Official historic scan with OCR errors in financial tables, footnotes and units",
+      "rights": "United States federal government work; public domain in the United States (17 USC 105). Govinfo official editions; CRS report reproduced without alteration by EveryCRSReport. No third-party image added by benchmark.",
+      "modifications": "none; byte-for-byte downloaded PDF"
+    }
+  ]
+}

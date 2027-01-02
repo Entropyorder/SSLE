@@ -1,0 +1,491 @@
+{
+  "task_id": "causal_14",
+  "schema_version": "harbor15.task_specific.v1",
+  "rubric_revision": "harbor15.science.v1",
+  "expected_artifacts": [
+    {
+      "path": "logistics_study.docx",
+      "type": "docx",
+      "required": true,
+      "minimal_scientific_content": "Complete empirical paper: both physical-unit outcomes, cohort ATT, fixed-population dynamics, pre-policy heterogeneity, joint inference and sensitivity; native editable equations, tables and figures."
+    },
+    {
+      "path": "logistics_study.pdf",
+      "type": "pdf",
+      "required": true,
+      "minimal_scientific_content": "Scientifically matching rendered paper, not an unrelated or empty PDF."
+    },
+    {
+      "path": "logistics_analysis.qmd",
+      "type": "qmd",
+      "required": true,
+      "minimal_scientific_content": "Executable end-to-end entry plus exact rebuild command, dependency, unit, sample and aggregation documentation; necessary implementation modules may accompany it."
+    }
+  ],
+  "artifact_flexibility": {
+    "implementation_modules": "Candidate chooses names; all necessary modules accompany QMD. Reference uses logistics_engine.py; not a mandatory candidate filename.",
+    "not_required": [
+      "results.json",
+      "database",
+      "per-figure backing CSV",
+      "separate intermediate result substrate"
+    ],
+    "table_layout": "No fixed reference layout or number of tables/figures; numeric recognizers only check facts/arithmetic, not scientific adequacy.",
+    "estimation": "Scientifically justified alternative implementation accepted without matching GS coefficients/sign/significance; preserve public primary target and constraints."
+  },
+  "source_input_hashes": {
+    "ATT250807000008OvR.xlsx": {
+      "sha256": "a871543d302f0ff548b9a4e11e327b17716f2c61c3257c724b02632cc56bcfda",
+      "bytes": 350426
+    },
+    "ATT250807000010yT$.xlsx": {
+      "sha256": "fa610a10103972c16646aa43b4a1a6bd96582f381356acbd7d032fc677340790",
+      "bytes": 140715
+    },
+    "ATT250807000011zU!.xlsx": {
+      "sha256": "8c0aeda1c270b7fa5f4c9ce812e04310fb5934ece90a8506ba7d2c1814d00746",
+      "bytes": 143272
+    },
+    "ATT250807000012!X3.xlsx": {
+      "sha256": "926067c5e7c1492a2c404192fe8b5f9b9319e8f50fedd15c482bb1fcce910dde",
+      "bytes": 99597
+    }
+  },
+  "trusted_input_interface": {
+    "root": "Read-only directory holding the four literal XLSX files",
+    "files": "map relative path -> {sha256,bytes}",
+    "task_id": "causal_14"
+  },
+  "research_constraints": {
+    "treatment": "Absorbing city pilot inclusion starting in 2014/2015/2016; nonrandom assignment.",
+    "outcomes": {
+      "CO2": "tonnes/person, per capita CO2",
+      "PM25": "micrograms/m^3, annual concentration"
+    },
+    "panel": {
+      "key": [
+        "Citycode",
+        "year"
+      ],
+      "metadata": [
+        "City",
+        "Province",
+        "Provincecode"
+      ],
+      "city_years": 3705,
+      "cities": 285,
+      "years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ]
+    },
+    "cohort_sizes": {
+      "2014": 3,
+      "2015": 11,
+      "2016": 18
+    },
+    "never_treated_cities": 253,
+    "primary_treated_cities": 32,
+    "counterfactual": "No already-treated city may be an untreated donor; justify conditional trends, no anticipation, support and other chosen identifying assumptions.",
+    "aggregation": "Fixed target and cohort/city weights across both outcomes and common-support dynamics; label other windows/targets. Maximum all-cohort common post support e=0..5; shorter justified common window remains permissible if fully labeled.",
+    "heterogeneity": "Information strictly before 2014; compare common cohorts and identical weights when a group is absent in a cohort.",
+    "post_treatment": "No total-effect adjustment for post-policy mediators.",
+    "small_cells": "Explicit small-cell model/coverage justification; total cities or resample count is insufficient. Conditional Gaussian path prediction requires independent city shocks, common target/donor covariance, actual donor df and target+regression uncertainty; if used, assess target SD x1.5 and x2. No random-assignment/distribution-robust guarantee.",
+    "diagnostics": "Optional 29-city/support-restricted or single-city-cohort estimates are point diagnostics only; do not replace all-32 primary target.",
+    "provenance": "Compiled observations already interpolated/winsorized; upstream registers and flags unavailable."
+  },
+  "candidate_replay_interface": {
+    "trusted_source_mount": "/candidate",
+    "workspace": "/app/workspace",
+    "output": "/app/output",
+    "scratch": "/app/scratch",
+    "canonical_result": {
+      "attempted": "bool",
+      "exit_code": "int|null",
+      "success": "bool",
+      "output_files": "list[str]",
+      "stdout_tail": "str",
+      "stderr_tail": "str",
+      "numeric_consistency": "dict",
+      "error": "str|null"
+    },
+    "security": "Central runner executes candidate in a separate unprivileged offline sandbox, no tests/solution/private source/credentials; Jupyter namespace-local loopback allowed. Never execute candidate under trusted verifier root.",
+    "source_handling": "Stage all candidate QMD/modules together at /candidate. Begin with empty output. Retain original source files as frozen artifacts; regenerate DOCX/PDF from code, never copy submitted paper to new output.",
+    "alternate_entry": "Default command applies only when candidate supplies that actual module interface. Resolve a different documented source command as literal argv under the same sandbox; never eval candidate prose/shell under trusted controller. Unsupported entry/evidence is grading-invalid, not scientific zero."
+  },
+  "replay": {
+    "command": [
+      "python",
+      "/candidate/logistics_engine.py",
+      "--workspace",
+      "/app/workspace",
+      "--output",
+      "/app/output",
+      "--soffice",
+      "soffice"
+    ],
+    "default_reference_interface_only": true,
+    "expected_outputs": [
+      "logistics_study.docx",
+      "logistics_study.pdf"
+    ],
+    "source_files": [
+      "logistics_analysis.qmd",
+      "logistics_engine.py"
+    ],
+    "timeout_seconds_requested": 1200,
+    "timeout_certified": false,
+    "adapter_revision": "harbor15.replay-adapter.v2",
+    "transport_adapter": "quarto-ipc"
+  },
+  "scientific_checks": [
+    {
+      "id": "paper_pair",
+      "weight": 3,
+      "weight_semantics": "relative diagnostic only, not additive reward; zero-weight semantic diagnostics still require valid evidence status",
+      "gate": "D1/D2",
+      "required": true,
+      "unsupported_policy": "grading-invalid evidence_extraction_unsupported; do not silently pass or assign candidate zero"
+    },
+    {
+      "id": "executable_qmd",
+      "weight": 3,
+      "weight_semantics": "relative diagnostic only, not additive reward; zero-weight semantic diagnostics still require valid evidence status",
+      "gate": "D1/D2",
+      "required": true,
+      "unsupported_policy": "grading-invalid evidence_extraction_unsupported; do not silently pass or assign candidate zero"
+    },
+    {
+      "id": "two_outcome_tables",
+      "weight": 4,
+      "weight_semantics": "relative diagnostic only, not additive reward; zero-weight semantic diagnostics still require valid evidence status",
+      "gate": "D2",
+      "required": true,
+      "unsupported_policy": "grading-invalid evidence_extraction_unsupported; do not silently pass or assign candidate zero"
+    },
+    {
+      "id": "editable_equations_and_figures",
+      "weight": 2,
+      "weight_semantics": "relative diagnostic only, not additive reward; zero-weight semantic diagnostics still require valid evidence status",
+      "gate": "D2",
+      "required": true,
+      "unsupported_policy": "grading-invalid evidence_extraction_unsupported; do not silently pass or assign candidate zero"
+    },
+    {
+      "id": "trusted_panel_anchor",
+      "weight": 3,
+      "weight_semantics": "relative diagnostic only, not additive reward; zero-weight semantic diagnostics still require valid evidence status",
+      "gate": "D5",
+      "required": true,
+      "unsupported_policy": "grading-invalid evidence_extraction_unsupported; do not silently pass or assign candidate zero"
+    },
+    {
+      "id": "cohort_accounting",
+      "weight": 0,
+      "weight_semantics": "relative diagnostic only, not additive reward; zero-weight semantic diagnostics still require valid evidence status",
+      "gate": "D5",
+      "required": true,
+      "unsupported_policy": "grading-invalid evidence_extraction_unsupported; do not silently pass or assign candidate zero"
+    },
+    {
+      "id": "fixed_weight_aggregation",
+      "weight": 0,
+      "weight_semantics": "relative diagnostic only, not additive reward; zero-weight semantic diagnostics still require valid evidence status",
+      "gate": "D5",
+      "required": true,
+      "unsupported_policy": "grading-invalid evidence_extraction_unsupported; do not silently pass or assign candidate zero"
+    },
+    {
+      "id": "interval_arithmetic",
+      "weight": 0,
+      "weight_semantics": "relative diagnostic only, not additive reward; zero-weight semantic diagnostics still require valid evidence status",
+      "gate": "D5",
+      "required": true,
+      "unsupported_policy": "grading-invalid evidence_extraction_unsupported; do not silently pass or assign candidate zero"
+    },
+    {
+      "id": "candidate_rebuild",
+      "weight": 6,
+      "weight_semantics": "relative diagnostic only, not additive reward; zero-weight semantic diagnostics still require valid evidence status",
+      "gate": "D3",
+      "required": true,
+      "unsupported_policy": "grading-invalid evidence_extraction_unsupported; do not silently pass or assign candidate zero"
+    },
+    {
+      "id": "independent_anchor",
+      "weight": 1,
+      "required": true,
+      "kind": "independent_trusted_data_anchor",
+      "description": "Actual trusted-input numerical computation compared with labelled candidate evidence; unsupported layouts are invalid, not pass."
+    }
+  ],
+  "canonical_science_criteria": [
+    {
+      "criterion_id": "causal_14.RC1",
+      "dimension": "research_coherence",
+      "requirement": "Develop logistics-standardization mechanisms for both carbon and local air pollution without constructing an unrequested synergy index or spatial exposure claim.",
+      "evidence_expected": "Theory and coherent joint interpretation of both outcomes."
+    },
+    {
+      "criterion_id": "causal_14.RC2",
+      "dimension": "research_coherence",
+      "requirement": "Integrate cohort effects, fixed-population dynamics, prepolicy heterogeneity and proportionate trend/window/donor sensitivities, acknowledging processed/interpolated/winsorized inputs.",
+      "evidence_expected": "Measurement/accounting, actual tables/figures and limited robustness narrative."
+    },
+    {
+      "criterion_id": "causal_14.CI1",
+      "dimension": "counterfactual_identification",
+      "requirement": "Specify each population/cohort/event-time/weight/assumption for a nonrandom staggered design; use only untreated donors and predetermined conditioning for total effects.",
+      "evidence_expected": "Cohort/donor calendar, explicit ATT/dynamic aggregation and identification rationale."
+    },
+    {
+      "criterion_id": "causal_14.CI2",
+      "dimension": "counterfactual_identification",
+      "requirement": "Retain the primary all32-city target and comparable windows/identical weights for contrasts; explain missing heterogeneity/cohort support and any diagnostic-only restrictions rather than replacing the estimand.",
+      "evidence_expected": "Support/weight tables and transparent common-target comparison rules."
+    },
+    {
+      "criterion_id": "causal_14.UN1",
+      "dimension": "uncertainty",
+      "requirement": "Provide honest small-treated-cell inference for3/11/18 cohorts, explicit distribution/dependence/prediction conditions and joint coverage across outcomes/dynamics/heterogeneity;285 cities or many resamples do not guarantee coverage.",
+      "evidence_expected": "Actual variance/reference assumptions, joint procedure and cell-specific support."
+    },
+    {
+      "criterion_id": "causal_14.UN2",
+      "dimension": "uncertainty",
+      "requirement": "Quantify relevant trend/donor/window and target-shock-scale sensitivity; if using the reference conditional prediction model, disclose Gaussian/equal-covariance/independent-city assumptions and1.5/2 scale stresses, not distribution-robust claims.",
+      "evidence_expected": "Executed sensitivity results and limitations; justified alternative inference judged on its own assumptions and credible stresses."
+    },
+    {
+      "criterion_id": "causal_14.CO1",
+      "dimension": "report_completeness",
+      "requirement": "Matching DOCX/PDF complete paper covers mechanisms/measurement/design, both-outcome main effects, dynamics, predetermined heterogeneity, joint inference, robustness and joint conclusion.",
+      "evidence_expected": "Actual readable tables/figures/native equations and matched report versions."
+    },
+    {
+      "criterion_id": "causal_14.CO2",
+      "dimension": "report_completeness",
+      "requirement": "QMD with necessary adjacent modules rebuilds every result and both report formats from four tables, with configurable paths, dependencies and empty output.",
+      "evidence_expected": "Full execution/render replay and cross-format/model reconciliation."
+    }
+  ],
+  "check_statuses": [
+    "pass",
+    "fail",
+    "unsupported",
+    "error"
+  ],
+  "independent_anchor": {
+    "implementation": "task_checks._trusted_panel; stdlib ZIP/XML XLSX read",
+    "computations": [
+      "all 4 key sets and metadata joined independently",
+      "3705 unique city-years, 285 complete 13-year city paths",
+      "binary absorbing treatment and first-treated cohort counts 3/11/18, never-treated 253",
+      "common all-cohort maximum post support 0..5",
+      "exact rational equal-city cohort shares 3/32,11/32,9/16 and sum=1"
+    ],
+    "not_an_answer_test": "No model-dependent coefficient targets, no Oracle/answer hash whitelist. Input hashes bind versions only."
+  },
+  "shared_required_checks": [
+    "D1 safe magic/container parse and file/path safety",
+    "D2 substantive nonempty evidence, not copied instructions",
+    "D3 isolated actual rerun with all dependencies and no cached final artifacts",
+    "D4 submitted-vs-rerun numerical reconciliation and DOCX/PDF scientific matching",
+    "D5 task-specific trusted-input and arithmetic checks; judge interpretation is never keyword pass"
+  ],
+  "rubric_dimensions": [
+    {
+      "id": "research_coherence",
+      "weight": 0.2,
+      "criteria": [
+        {
+          "criterion_id": "causal_14.RC1",
+          "title": "Policy mechanisms, measurement, and coherent research question",
+          "rating_min": 0,
+          "rating_max": 4
+        },
+        {
+          "criterion_id": "causal_14.RC2",
+          "title": "Integrated cohort, dynamic, heterogeneity and sensitivity evidence",
+          "rating_min": 0,
+          "rating_max": 4
+        }
+      ]
+    },
+    {
+      "id": "counterfactual_identification",
+      "weight": 0.35,
+      "criteria": [
+        {
+          "criterion_id": "causal_14.CI1",
+          "title": "Cohort counterfactuals, treatment, and primary target",
+          "rating_min": 0,
+          "rating_max": 4
+        },
+        {
+          "criterion_id": "causal_14.CI2",
+          "title": "Fixed aggregation, dynamic support, predetermined heterogeneity",
+          "rating_min": 0,
+          "rating_max": 4
+        }
+      ]
+    },
+    {
+      "id": "uncertainty",
+      "weight": 0.3,
+      "criteria": [
+        {
+          "criterion_id": "causal_14.UN1",
+          "title": "Joint two-outcome and small-treated-cell inference",
+          "rating_min": 0,
+          "rating_max": 4
+        },
+        {
+          "criterion_id": "causal_14.UN2",
+          "title": "Trend, window, donor and prediction-model sensitivity",
+          "rating_min": 0,
+          "rating_max": 4
+        }
+      ]
+    },
+    {
+      "id": "report_completeness",
+      "weight": 0.15,
+      "criteria": [
+        {
+          "criterion_id": "causal_14.CO1",
+          "title": "Complete paper and factual evidence",
+          "rating_min": 0,
+          "rating_max": 4
+        },
+        {
+          "criterion_id": "causal_14.CO2",
+          "title": "Offline executable source and code-report coherence",
+          "rating_min": 0,
+          "rating_max": 4
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "formula": "reward=G*L",
+    "G": "1 iff D1-D5 all pass; actual candidate failure G=0; infrastructure/judge failure grading-invalid without reward",
+    "L": "weighted four-dimensional science ratings; two mandatory 0..4 criteria per dimension",
+    "empty_submission": "all task-specific checks fail; zero valid-candidate reward, judge may be skipped",
+    "judge_failure": "invalid, no fabricated zero",
+    "no_identity_bypass": true
+  },
+  "integration_notes": [
+    "Static content interface, not Linux/Harbor validation.",
+    "Separate source identity and source hashes stay outside judge evidence.",
+    "cohort_accounting independent-input errors must be infrastructure-invalid, not blamed on candidate.",
+    "Unrecognized table/interval layout is not causal failure: arithmetic recognizers do not replace complete shared extraction, independent reconciliation or science judge."
+  ],
+  "deterministic_checks": [
+    {
+      "id": "paper_pair",
+      "weight": 3,
+      "weight_semantics": "relative diagnostic only, not additive reward; zero-weight semantic diagnostics still require valid evidence status",
+      "gate": "D1/D2",
+      "required": true,
+      "unsupported_policy": "grading-invalid evidence_extraction_unsupported; do not silently pass or assign candidate zero"
+    },
+    {
+      "id": "executable_qmd",
+      "weight": 3,
+      "weight_semantics": "relative diagnostic only, not additive reward; zero-weight semantic diagnostics still require valid evidence status",
+      "gate": "D1/D2",
+      "required": true,
+      "unsupported_policy": "grading-invalid evidence_extraction_unsupported; do not silently pass or assign candidate zero"
+    },
+    {
+      "id": "two_outcome_tables",
+      "weight": 4,
+      "weight_semantics": "relative diagnostic only, not additive reward; zero-weight semantic diagnostics still require valid evidence status",
+      "gate": "D2",
+      "required": true,
+      "unsupported_policy": "grading-invalid evidence_extraction_unsupported; do not silently pass or assign candidate zero"
+    },
+    {
+      "id": "editable_equations_and_figures",
+      "weight": 2,
+      "weight_semantics": "relative diagnostic only, not additive reward; zero-weight semantic diagnostics still require valid evidence status",
+      "gate": "D2",
+      "required": true,
+      "unsupported_policy": "grading-invalid evidence_extraction_unsupported; do not silently pass or assign candidate zero"
+    },
+    {
+      "id": "trusted_panel_anchor",
+      "weight": 3,
+      "weight_semantics": "relative diagnostic only, not additive reward; zero-weight semantic diagnostics still require valid evidence status",
+      "gate": "D5",
+      "required": true,
+      "unsupported_policy": "grading-invalid evidence_extraction_unsupported; do not silently pass or assign candidate zero"
+    },
+    {
+      "id": "cohort_accounting",
+      "weight": 0,
+      "weight_semantics": "relative diagnostic only, not additive reward; zero-weight semantic diagnostics still require valid evidence status",
+      "gate": "D5",
+      "required": true,
+      "unsupported_policy": "grading-invalid evidence_extraction_unsupported; do not silently pass or assign candidate zero"
+    },
+    {
+      "id": "fixed_weight_aggregation",
+      "weight": 0,
+      "weight_semantics": "relative diagnostic only, not additive reward; zero-weight semantic diagnostics still require valid evidence status",
+      "gate": "D5",
+      "required": true,
+      "unsupported_policy": "grading-invalid evidence_extraction_unsupported; do not silently pass or assign candidate zero"
+    },
+    {
+      "id": "interval_arithmetic",
+      "weight": 0,
+      "weight_semantics": "relative diagnostic only, not additive reward; zero-weight semantic diagnostics still require valid evidence status",
+      "gate": "D5",
+      "required": true,
+      "unsupported_policy": "grading-invalid evidence_extraction_unsupported; do not silently pass or assign candidate zero"
+    },
+    {
+      "id": "candidate_rebuild",
+      "weight": 6,
+      "weight_semantics": "relative diagnostic only, not additive reward; zero-weight semantic diagnostics still require valid evidence status",
+      "gate": "D3",
+      "required": true,
+      "unsupported_policy": "grading-invalid evidence_extraction_unsupported; do not silently pass or assign candidate zero"
+    },
+    {
+      "id": "independent_anchor",
+      "weight": 1,
+      "required": true,
+      "kind": "independent_trusted_data_anchor",
+      "description": "Actual trusted-input numerical computation compared with labelled candidate evidence; unsupported layouts are invalid, not pass."
+    }
+  ],
+  "independent_anchor_check_ids": [
+    "independent_anchor"
+  ],
+  "independent_anchor_runtime": "Python standard library only; trusted inputs from verified root/files manifest. No candidate execution or reference estimator.",
+  "runtime": {
+    "task_id": "causal_14",
+    "private_tmp_ipc": {
+      "path": "/tmp",
+      "max_bytes": 134217728
+    },
+    "memory_mb": 2097152,
+    "virtual_address_reservation_mb": 2097152,
+    "physical_memory_budget_mb": 8192,
+    "virtual_limit_note": "memory_mb is inherited RLIMIT_AS, not RSS; Deno V8 reserves a virtual cage. Physical RSS+swap stays enforced by audited Docker cgroup at 8 GiB."
+  }
+}

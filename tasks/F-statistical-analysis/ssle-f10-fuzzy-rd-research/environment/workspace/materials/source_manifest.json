@@ -1,0 +1,33 @@
+{
+  "appendix.pdf": {
+    "bytes": 211783,
+    "sha256": "e56a796f47f9e3260e5fd4e0a5c5ab6997185cfb434eff9ac646795437e9a569"
+  },
+  "paper.pdf": {
+    "bytes": 503977,
+    "sha256": "071b69dc991b611362f00116a2acf260ca06e1a282b32ede6d871cf56d509e97"
+  },
+  "rcp.csv": {
+    "bytes": 1956828,
+    "sha256": "a4e7ca4744f705cf6227a4e9b47c56e201b07b6501b7e82de62de4162073e33c"
+  },
+  "rcp.rda": {
+    "bytes": 259486,
+    "sha256": "8c48a7f38602986595029b048cbe9b629917f350a4fb0dbcc0f800277fb28da0"
+  },
+  "source-notes.md": {
+    "bytes": 2896,
+    "sha256": "76fae9e5da433d03cec778fcd4ae143c54f42751c466bcbfed4592cd397a9484"
+  },
+  "upstream_replication": {
+    "url": "https://zenodo.org/records/10724847/files/replication.zip",
+    "sha256": "fab747a45726a3dcf8c10eb521f2bf48d6d5e3b889e1ca32dfe75f8e1cb63c52",
+    "md5": "2900c610db6bdfc019916aa27b896eb1",
+    "license": "CC-BY-4.0",
+    "version": "v1"
+  },
+  "application_rcp.R": {
+    "bytes": 8602,
+    "sha256": "69f840a96454c756f96f0a3578d28ec1e5583d1bb83982fd8f53216fac5ea185"
+  }
+}

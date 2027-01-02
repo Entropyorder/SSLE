@@ -1,0 +1,42 @@
+{
+  "id": "A07-1",
+  "scene": 7,
+  "variant": 1,
+  "title": "Gender differences in research fields of bioeconomy and rural development-based on sustainable systems in Latin America and Africa regions",
+  "doi": "10.1371/journal.pone.0308713",
+  "target_profile": {
+    "font": "DejaVu Serif",
+    "body_pt": 11,
+    "spacing": 2,
+    "margin_mm": 25,
+    "page_cm": [
+      21,
+      29.7
+    ],
+    "line_numbers": true
+  },
+  "source_group": "doi:10.1371/journal.pone.0308713",
+  "required_outputs": [
+    "references_fixed.docx",
+    "references_fixed.pdf",
+    "bibliography.json",
+    "repair_log.json",
+    "execution_report.json",
+    "decisions.json",
+    "resolution_audit.json",
+    "editorial_engineering.json"
+  ],
+  "source_is_real": true,
+  "editorial_orders_are_benchmark_authored": true,
+  "edition": "2026-11-17-v4",
+  "incremental_required": true,
+  "scoring_contract": {
+    "independent_criteria": 20,
+    "maximum_criteria": 30,
+    "minimum_criteria": 10,
+    "total_points": 100,
+    "all_test_cases_including_incremental_and_negative_controls_share_criterion_ids": true
+  },
+  "bibliography_identity_policy": "V4 noisy capture pool: deduplicate equivalent identities; unique injective assignment of manuscript entries; uncited candidates may remain unused.",
+  "v4_contract": "引用库现在包含其他真实论文的书目记录、同一文献的重复抓取，以及原稿局部歧义。先识别同一书目身份，再做覆盖原稿的唯一单射匹配；未引用候选可以不用，不能把全部抓取记录强行塞进文章。候选数量、记录ID或来源顺序都不能决定对应关系。"
+}

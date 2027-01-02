@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "task_id": "ssle-a10-kosei-diary-short",
+  "layout": "continuous",
+  "pages": [
+    {
+      "page_id": "page-001",
+      "image": "page-001.png",
+      "source_page": 1
+    },
+    {
+      "page_id": "page-002",
+      "image": "page-002.png",
+      "source_page": 1
+    }
+  ],
+  "weights": {
+    "characters": 30,
+    "structure": 35,
+    "headings": 15,
+    "index": 10,
+    "markdown": 10
+  },
+  "heading_policy": "书名、卷题、篇题为heading；署名、官衔、正文、原书注释为body，排除重复版心、页码和馆藏章。页首独立印刷篇题为heading；各日日期与诗文仍为body。按上半部右至左，再下半部右至左阅读，不把左右两半误作连续竖列；不录75/76页脚编号。",
+  "materials": {
+    "page-001.png": "067b13c41035f403f5f516c70828d345f0db035ff5a064ee6c96810041cf6021",
+    "page-002.png": "a66b837897a0fef328b7f73464c62f590bf3ef2f17c33f855aee0dc109966cef"
+  },
+  "sources": [
+    {
+      "file": "page-001.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Koseinikki_(%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98).pdf"
+    },
+    {
+      "file": "page-002.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Koseinikki_(%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98).pdf"
+    }
+  ]
+}

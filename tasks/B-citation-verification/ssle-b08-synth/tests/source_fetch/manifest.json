@@ -1,0 +1,54 @@
+{
+  "task": "ssle-b08-synth",
+  "output": {
+    "name": "review-copy.pdf",
+    "bytes": 1189847,
+    "sha256": "54817245395524ff0dec1360f3d9460942609bb9affb1afd6ba64845885648fd"
+  },
+  "sources": [
+    {
+      "name": "jss-v42i13.pdf",
+      "url": "https://www.jstatsoft.org/article/view/v042i13/v42i13.pdf",
+      "bytes": 534929,
+      "sha256": "c831e42cdd6d2bff8c6a848e04443d2e757fd469c337df450b9bef556df004a8"
+    },
+    {
+      "name": "upenn-abadie2010.pdf",
+      "url": "https://www.law.upenn.edu/live/files/8950-abadie2010pdf",
+      "bytes": 416730,
+      "sha256": "ffe1c59a78ac062ce8ca169ac5565f41a88f59be5d22c82d8a9ea4cb0e4c1a32"
+    },
+    {
+      "name": "nber-w12831.pdf",
+      "url": "https://www.nber.org/system/files/working_papers/w12831/w12831.pdf",
+      "bytes": 327272,
+      "sha256": "f65db17b3378360ca9d7943226a7a2cd99cd0989128e052de6e9889b6c480c6a"
+    },
+    {
+      "name": "nber-t0335.pdf",
+      "url": "https://www.nber.org/system/files/working_papers/t0335/t0335.pdf",
+      "bytes": 326769,
+      "sha256": "d3c908284538b8b5e7728ae993dd4fb6a5d3c376181a2d24c4ee5b517bc055c5"
+    }
+  ],
+  "appendix": {
+    "filename": "appendix.pdf",
+    "bytes": 95325,
+    "sha256": "309d4db330a28ff81e14e07d8cce896fb9a8c02444758f2e2b7b9c3c463f446c"
+  },
+  "assembly": {
+    "parts": [
+      {"source": "jss-v42i13.pdf", "first": 0, "last": 14},
+      {"source": "upenn-abadie2010.pdf", "first": 0, "last": 12},
+      {"source": "nber-w12831.pdf", "first": 0, "last": 33},
+      {"source": "nber-t0335.pdf", "first": 0, "last": 33},
+      {"source": "appendix.pdf", "first": 0, "last": 2}
+    ],
+    "garbage": 4,
+    "deflate": true,
+    "trailer_id": [
+      "7163C2B2C298C391C38DC392613F115E",
+      "33616DD2069E3C6137BEE54CB2D8354C"
+    ]
+  }
+}

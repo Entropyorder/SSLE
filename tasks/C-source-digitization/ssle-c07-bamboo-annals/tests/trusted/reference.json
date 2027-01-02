@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "layout": "continuous",
+  "pages": [
+    {
+      "page_id": "page-004",
+      "image": "page-004.png",
+      "source_page": 1,
+      "source_file_page": 4,
+      "segments": [
+        {
+          "kind": "heading",
+          "text": "竹書紀年卷上"
+        },
+        {
+          "kind": "body",
+          "text": "梁沈約附註\n明范欽訂"
+        },
+        {
+          "kind": "heading",
+          "text": "黃帝軒轅氏"
+        },
+        {
+          "kind": "body",
+          "text": "毋曰附寳見大電繞北斗樞星光照郊野感\n而孕二十五月而生帝於壽丘弱而能言龍\n顏有聖德劾百神朝而使之應龍攻蚩尤戰\n虎豹熊羆四獸之力以女魃止淫雨天下旣\n定聖德光被羣瑞畢臻有屈軼之草生於庭"
+        }
+      ]
+    },
+    {
+      "page_id": "page-005",
+      "image": "page-005.png",
+      "source_page": 1,
+      "source_file_page": 5,
+      "segments": [
+        {
+          "kind": "body",
+          "text": "佞人入朝則草指之是以佞人不敢進\n元年帝卽位居有熊○初制冕服\n二十年景雲見以雲紀官\n有景雲之瑞赤方氣與靑方氣相連赤方中\n有兩星靑方中有一星凡三星皆黃色以天\n淸明時見於攝提名曰景星帝黃服齋于中\n宮坐于玄扈洛水之上有鳳凰集不食生蟲\n不履生草或止帝之東園或巢於阿閣或鳴\n於庭其雄自歌其雌自舞麒麟在囿神鳥來"
+        }
+      ]
+    }
+  ]
+}

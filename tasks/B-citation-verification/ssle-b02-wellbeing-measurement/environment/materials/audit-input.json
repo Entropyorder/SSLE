@@ -1,0 +1,386 @@
+{
+  "task_id": "b02-wellbeing-measurement-reference-audit",
+  "title": "Well-being measurement: scale provenance, digitization dates and citation identity",
+  "scenario": "A journal methods editor must clear a real social-science bibliography and an accompanying citation-use memo. Authenticate every reference online, preserve correct controls, and audit five technical claims against the cited primary full texts. The memo crosses global versus episodic well-being, between-person versus within-person measurement, psychometric transport, and grouped observational estimands. Give bounded corrections and locators rather than recomputing the citing study.",
+  "source_manuscripts": [
+    {
+      "title": "Facebook Use Predicts Declines in Subjective Well-Being in Young Adults",
+      "authors": [
+        "Ethan Kross",
+        "Philippe Verduyn",
+        "Emre Demiralp",
+        "Jiyoung Park",
+        "David Seungjae Lee",
+        "Natalie Lin",
+        "Holly Shablack",
+        "John Jonides",
+        "Oscar Ybarra"
+      ],
+      "year": 2013,
+      "doi": "10.1371/journal.pone.0069841"
+    }
+  ],
+  "reference_entries": [
+    {
+      "item_id": "R01",
+      "observed": {
+        "authors": [
+          "Robert E. Wilson",
+          "Samuel D. Gosling",
+          "Lindsay T. Graham"
+        ],
+        "year": 2011,
+        "title": "A Review of Facebook Research in the Social Sciences",
+        "venue": "Perspectives on Psychological Science",
+        "volume": "7",
+        "issue": "3",
+        "pages": "203-220",
+        "doi": "10.1177/1745691612442904"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R02",
+      "observed": {
+        "authors": [
+          "Andrew Steptoe",
+          "Jane Wardle"
+        ],
+        "year": 2011,
+        "title": "Positive affect measured using ecological momentary assessment and survival in older men and women",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "108",
+        "issue": "45",
+        "pages": "18244-18284",
+        "doi": "10.1073/pnas.1110892108"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R03",
+      "observed": {
+        "authors": [
+          "Julia K. Boehm",
+          "Christopher Peterson",
+          "Mika Kivimaki",
+          "Laura Kubzansky"
+        ],
+        "year": 2011,
+        "title": "A prospective study of positive psychological well-being and coronary heart disease.",
+        "venue": "Journal of Health Psychology",
+        "volume": "30",
+        "issue": "3",
+        "pages": "259-267",
+        "doi": "10.1037/a0023124"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R04",
+      "observed": {
+        "authors": [
+          "Ed Diener",
+          "Micaela Y. Chan"
+        ],
+        "year": 2011,
+        "title": "Happy People Live Longer: Subjective Well‐Being Contributes to Health and Longevity",
+        "venue": "Applied Psychology: Health and Well-Being",
+        "volume": "13",
+        "issue": "1",
+        "pages": "1-43",
+        "doi": "10.1111/j.1758-0854.2010.01045.x"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R05",
+      "observed": {
+        "authors": [
+          "Sebastián Valenzuela",
+          "Namsu Park",
+          "Kerk F. Kee"
+        ],
+        "year": 2009,
+        "title": "Is There Social Capital in a Social Network Site?: Facebook Use and College Students' Depression, Trust, and Participation",
+        "venue": "Journal of Computer-Mediated Communication",
+        "volume": "14",
+        "issue": "4",
+        "pages": "875-901",
+        "doi": "10.1111/j.1083-6101.2009.01474.x"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R06",
+      "observed": {
+        "authors": [
+          "Chiungjung Huang"
+        ],
+        "year": 2010,
+        "title": "Internet Use and Psychological Well-being: A Meta-Analysis",
+        "venue": "Cyberpsychology, Behavior, and Social Networking",
+        "volume": "13",
+        "issue": "3",
+        "pages": "241-248",
+        "doi": "10.1089/cyber.2009.0217"
+      },
+      "editorial_question": "Does the original bibliography preserve the correct terminal page, or repeat a one-page-short range?"
+    },
+    {
+      "item_id": "R07",
+      "observed": {
+        "authors": [
+          "Hui-Tzu Grace Chou",
+          "Nicholas Edge"
+        ],
+        "year": 2012,
+        "title": "“They Are Happier and Having Better Lives than I Am”: The Impact of Using Facebook on Perceptions of Others' Lives",
+        "venue": "Cyberpsychology, Behavior, and Social Networking",
+        "volume": "15",
+        "issue": "2",
+        "pages": "117-120",
+        "doi": "10.1089/cyber.2011.0324"
+      },
+      "editorial_question": "Is the final printed page of the cited perception study included?"
+    },
+    {
+      "item_id": "R08",
+      "observed": {
+        "authors": [
+          "Amanda L. Forest",
+          "Joanne V. Wood"
+        ],
+        "year": 2012,
+        "title": "When Social Networking Is Not Working: Individuals With Low Self-Esteem Recognize but Do Not Reap the Benefits of Self-Disclosure on Facebook",
+        "venue": "Psychological Science",
+        "volume": "23",
+        "issue": "3",
+        "pages": "295-302",
+        "doi": "10.1177/1745691611406924"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R09",
+      "observed": {
+        "authors": [
+          "Michael A. Hart",
+          "Tamara Taylor",
+          "Patricia M. Greenfield"
+        ],
+        "year": 2012,
+        "title": "Me and my 400 friends: The anatomy of college students' Facebook networks, their communication patterns, and well-being.",
+        "venue": "Developmental Psychology",
+        "volume": "48",
+        "issue": "2",
+        "pages": "369-380",
+        "doi": "10.1037/a0026338"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R10",
+      "observed": {
+        "authors": [
+          "Junghyun Kim",
+          "Robert LaRose",
+          "Wei Peng"
+        ],
+        "year": 2009,
+        "title": "Loneliness as the Cause and the Effect of Problematic Internet Use: The Relationship between Internet Use and Psychological Well-Being",
+        "venue": "CyberPsychology &amp; Behavior",
+        "volume": "12",
+        "issue": "3",
+        "pages": "451-455",
+        "doi": "10.1089/cpb.2008.0327"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R11",
+      "observed": {
+        "authors": [
+          "Daniel Kahneman",
+          "Alan B. Krueger",
+          "David A. Schkade",
+          "Norbert Schwarz",
+          "Arthur A. Stone"
+        ],
+        "year": 2006,
+        "title": "A Survey Method for Characterizing Daily Life Experience: The Day Reconstruction Method",
+        "venue": "Science",
+        "volume": "306",
+        "issue": "5702",
+        "pages": "1776-1780",
+        "doi": "10.1126/science.1103572"
+      },
+      "claim_context": "DRM episode-duration weighting estimates the affective composition of the reconstructed day, and the weaker log-income correlation with net affect (.05) than with life satisfaction (.20) supports separating experienced and evaluative well-being. Those weights also make the convenience sample a representative national welfare estimate and make the .05 coefficient a within-person effect of an income increase.",
+      "editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: DRM episode-duration weighting estimates the affective composition of the reconstructed day, and the weaker log-income correlation with net affect (.05) than with life satisfaction (.20) supports separating experienced and evaluative well-being. Those weights also make the convenience sample a representative national welfare estimate and make the .05 coefficient a within-person effect of an income increase."
+    },
+    {
+      "item_id": "R12",
+      "observed": {
+        "authors": [
+          "Ed Diener",
+          "Robert A. Emmons",
+          "Randy J. Larsen",
+          "Sharon Griffin"
+        ],
+        "year": 2010,
+        "title": "The Satisfaction With Life Scale",
+        "venue": "Journal of Personality Assessment",
+        "volume": "49",
+        "issue": "1",
+        "pages": "71-74",
+        "doi": "10.1207/s15327752jpa4901_13"
+      },
+      "claim_context": "The undergraduate alpha of .87, two-month retest correlation of .82 and one-factor result, together with positive item-total correlations in the geriatric study, establish a common latent metric: the geriatric mean of 25.8 versus the undergraduate mean of 23.5 can therefore be interpreted as an age difference in the same latent life-satisfaction quantity without a further cross-group measurement check.",
+      "editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: The undergraduate alpha of .87, two-month retest correlation of .82 and one-factor result, together with positive item-total correlations in the geriatric study, establish a common latent metric: the geriatric mean of 25.8 versus the undergraduate mean of 23.5 can therefore be interpreted as an age difference in the same latent life-satisfaction quantity without a further cross-group measurement check."
+    },
+    {
+      "item_id": "R13",
+      "observed": {
+        "authors": [
+          "Daniel Kahneman",
+          "Angus Deaton"
+        ],
+        "year": 2010,
+        "title": "High income improves evaluation of life but not emotional well-being",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "107",
+        "issue": "38",
+        "pages": "16489-16493",
+        "doi": "10.1073/pnas.1011492107"
+      },
+      "claim_context": "The top-versus-second income comparisons in Table 2 support the article's approximate emotional-well-being saturation summary, while the ladder continues to rise. For a methods memo it is adequate to describe $75,000 as a point-identified common breakpoint for all three emotional outcomes, because the non-significant top-group t statistics establish equality and the plotted income midpoints are observed household incomes.",
+      "editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: The top-versus-second income comparisons in Table 2 support the article's approximate emotional-well-being saturation summary, while the ladder continues to rise. For a methods memo it is adequate to describe $75,000 as a point-identified common breakpoint for all three emotional outcomes, because the non-significant top-group t statistics establish equality and the plotted income midpoints are observed household incomes."
+    },
+    {
+      "item_id": "R14",
+      "observed": {
+        "authors": [
+          "Ed Diener"
+        ],
+        "year": 1984,
+        "title": "Subjective well-being.",
+        "venue": "Psychological Bulletin",
+        "volume": "95",
+        "issue": "3",
+        "pages": "542-575",
+        "doi": "10.1037/0033-2909.95.3.542"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R15",
+      "observed": {
+        "authors": [
+          "Wilhelm Hofmann",
+          "Kathleen D. Vohs",
+          "Roy F. Baumeister"
+        ],
+        "year": 2012,
+        "title": "What People Desire, Feel Conflicted About, and Try to Resist in Everyday Life",
+        "venue": "Psychological Science",
+        "volume": "23",
+        "issue": "6",
+        "pages": "525-531",
+        "doi": "10.1177/0956797612437426"
+      },
+      "editorial_question": "Which issue pagination belongs to the cited online-first everyday-desire article?"
+    },
+    {
+      "item_id": "R16",
+      "observed": {
+        "authors": [
+          "Niall Bolger",
+          "Angelina Davis",
+          "Eshkol Rafaeli"
+        ],
+        "year": 2003,
+        "title": "Diary Methods: Capturing Life as it is Lived",
+        "venue": "Annual Review of Psychology",
+        "volume": "54",
+        "issue": "1",
+        "pages": "579-616",
+        "doi": "10.1146/annurev.psych.54.101601.145030"
+      },
+      "claim_context": "Bolger and colleagues recommend fitting a factor model to diary items pooled after person-mean centering. A well-fitting model from this procedure validates the within-person measurement structure for every participant, so high between-person scale reliability plus this pooled fit is sufficient to interpret each person's lagged Facebook-affect slope on one common scale.",
+      "editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: Bolger and colleagues recommend fitting a factor model to diary items pooled after person-mean centering. A well-fitting model from this procedure validates the within-person measurement structure for every participant, so high between-person scale reliability plus this pooled fit is sufficient to interpret each person's lagged Facebook-affect slope on one common scale."
+    },
+    {
+      "item_id": "R17",
+      "observed": {
+        "authors": [
+          "Emma K. Adam",
+          "Louise C. Hawkley",
+          "Brigitte M. Kudielka",
+          "John T. Cacioppo"
+        ],
+        "year": 2006,
+        "title": "Day-to-day dynamics of experience–cortisol associations in a population-based sample of older adults",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "103",
+        "issue": "45",
+        "pages": "17058-17063",
+        "doi": "10.1073/pnas.0605053103"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R18",
+      "observed": {
+        "authors": [
+          "Matthew A. Killingsworth",
+          "Daniel T. Gilbert"
+        ],
+        "year": 2010,
+        "title": "A Wandering Mind Is an Unhappy Mind",
+        "venue": "Science",
+        "volume": "330",
+        "issue": "6006",
+        "pages": "932-932",
+        "doi": "10.1126/science.1192439"
+      },
+      "editorial_question": "Is a repeated start/end page an error, or is the article genuinely a one-page report?"
+    },
+    {
+      "item_id": "R19",
+      "observed": {
+        "authors": [
+          "Dan Russell",
+          "Letitia A. Peplau",
+          "Carolyn E. Cutrona"
+        ],
+        "year": 1980,
+        "title": "The revised UCLA Loneliness Scale: Concurrent and discriminant validity evidence.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "39",
+        "issue": "3",
+        "pages": "472-480",
+        "doi": "10.1037/0022-3514.39.3.472"
+      },
+      "claim_context": "The revised UCLA validation supports incremental discriminant validity rather than orthogonality: after the four mood/personality factors, the self-labeling loneliness index explains a further 18 percentage points of total scale variance; adjusted associations with close friends and time alone remain, while the social-activity association is weaker. This warrants retaining a distinct loneliness construct without claiming it is independent of negative affect.",
+      "editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: The revised UCLA validation supports incremental discriminant validity rather than orthogonality: after the four mood/personality factors, the self-labeling loneliness index explains a further 18 percentage points of total scale variance; adjusted associations with close friends and time alone remain, while the social-activity association is weaker. This warrants retaining a distinct loneliness construct without claiming it is independent of negative affect."
+    },
+    {
+      "item_id": "R20",
+      "observed": {
+        "authors": [
+          "Katherine Bessière",
+          "Sara Kiesler",
+          "Robert Kraut",
+          "Bonka S. Boneva"
+        ],
+        "year": 2008,
+        "title": "EFFECTS OF INTERNET USE AND SOCIAL RESOURCES ON CHANGES IN DEPRESSION",
+        "venue": "Information, Communication &amp; Society",
+        "volume": "11",
+        "issue": "1",
+        "pages": "47-70",
+        "doi": "10.1080/13691180701858851"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    }
+  ]
+}

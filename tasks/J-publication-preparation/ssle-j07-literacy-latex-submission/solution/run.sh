@@ -1,0 +1,3 @@
+#!/bin/bash
+set -euo pipefail
+exec /usr/bin/python3 "$(dirname "$0")/produce.py" "${1:-/app/materials}" "${2:-/app/out}"

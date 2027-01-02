@@ -1,0 +1,190 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-j13-exercise-revision-resolution",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "A06-3-C01",
+  "A06-3-C02",
+  "A06-3-C03",
+  "A06-3-C04",
+  "A06-3-C05",
+  "A06-3-C06",
+  "A06-3-C07",
+  "A06-3-C08",
+  "A06-3-C09",
+  "A06-3-C10",
+  "A06-3-C11",
+  "A06-3-C12",
+  "A06-3-C13",
+  "A06-3-C14",
+  "A06-3-C15",
+  "A06-3-C16",
+  "A06-3-C17",
+  "A06-3-C18",
+  "A06-3-C19",
+  "A06-3-C20"
+ ],
+ "unscored_native_ids": {},
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Unauthorized body text, tables, figures, math and citations are not rewritten by the resolution logic",
+   "native_ids": [
+    "A06-3-C12"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Revision resolution may only change content covered by authorized decisions; any silent alteration of research text, numbers or citations corrupts the manuscript. Native score is the share of preserved objects, so any shortfall is a corruption."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Complete source rebuilds all outputs offline from the public inputs",
+   "native_ids": [
+    "A06-3-C19"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A revision-resolution pipeline that cannot be rerun from the inputs cannot be audited or reapplied to later amendments."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Dependency closure computed before approvals propagate; unresolved cycles not self-authorized",
+   "native_ids": [
+    "A06-3-C01"
+   ],
+   "rationale": "Core decision logic: which revisions are actually authorized."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 12,
+   "title": "Insert/delete pairs of one revision disposed atomically, respecting closure in body and tables",
+   "native_ids": [
+    "A06-3-C02"
+   ],
+   "rationale": "Half-accepted revisions produce text nobody approved."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 12,
+   "title": "Editor transactions merged per anchor and attribute rather than last-file-wins",
+   "native_ids": [
+    "A06-3-C03"
+   ],
+   "rationale": "Core merge semantics of competing editorial instructions."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Peer conflicts keep baseline and are reported; pending transactions and unauthored revisions stay unresolved; independent properties survive conflicts",
+   "native_ids": [
+    "A06-3-C04",
+    "A06-3-C05",
+    "A06-3-C06"
+   ],
+   "rationale": "Edge-case decision rules of the merge."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Accept/reject acts only on revision runs and on the correct table cells",
+   "native_ids": [
+    "A06-3-C07",
+    "A06-3-C08"
+   ],
+   "rationale": "Locality of edits; adjacent math/fields and cells preserved."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 14,
+   "title": "Clean draft applies approved proposals, keeps original text for rejected/pending items, no revision marks",
+   "native_ids": [
+    "A06-3-C09"
+   ],
+   "rationale": "Primary deliverable state."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Review draft keeps native IDs/authors/context of pending revisions; both drafts semantically identical otherwise",
+   "native_ids": [
+    "A06-3-C10",
+    "A06-3-C14"
+   ],
+   "rationale": "Second deliverable correctness."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Approved editorial notes kept as separate paragraphs, not merged into research conclusions",
+   "native_ids": [
+    "A06-3-C11"
+   ],
+   "rationale": "Prevents editorial commentary being presented as scientific findings."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Each approved note inserted exactly once per anchor (idempotent)",
+   "native_ids": [
+    "A06-3-C13"
+   ],
+   "rationale": "Duplicate or globally deleted text distorts the manuscript."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Decision rules remain valid after the late amendment (no reuse of baseline PDF)",
+   "native_ids": [
+    "A06-3-C15"
+   ],
+   "rationale": "Robustness of the pipeline to new inputs."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Disposition table lists base decision, dependency chain and final decision",
+   "native_ids": [
+    "A06-3-C17"
+   ],
+   "rationale": "Decision documentation."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Rendered layout is unclipped and each PDF is rendered from its own DOCX",
+   "native_ids": [
+    "A06-3-C16",
+    "A06-3-C18"
+   ],
+   "rationale": "Presentation/contract."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Execution receipt: hashes, input versions and run evidence consistent",
+   "native_ids": [
+    "A06-3-C20"
+   ],
+   "rationale": "Provenance documentation."
+  }
+ ],
+ "review_notes": [
+  "A06-3-C11 bundles a content-integrity concern (editorial notes merged into research conclusions) with paragraph-placement form; kept cumulative. A split native check would allow the merge case to be a content_corruption hard-fail."
+ ]
+}

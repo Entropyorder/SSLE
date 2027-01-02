@@ -1,0 +1,24 @@
+schema_version = "1.4"
+artifacts = ["/app/out", "/app/submission"]
+[task]
+name = "entro-ai/d11-california-weather-cleaning"
+[metadata.ssle]
+id = "ssle-d11-california-weather-cleaning"
+domain = "D"
+domain_name = "Data acquisition & harmonization"
+legacy_domain = "C"
+legacy_name = "Social-Science/c13"
+legacy_dir = "c-california-weather-cleaning"
+scoring = "ssle-rubric-v1"
+
+[agent]
+timeout_sec = 7200
+[environment]
+build_timeout_sec = 1800
+network_mode = "no-network"
+[verifier]
+timeout_sec = 300
+environment_mode = "separate"
+[verifier.environment]
+build_timeout_sec = 1800
+network_mode = "no-network"

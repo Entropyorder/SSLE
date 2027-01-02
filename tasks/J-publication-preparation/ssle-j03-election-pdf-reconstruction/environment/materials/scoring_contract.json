@@ -1,0 +1,132 @@
+{
+  "schema": "bounded-acceptance-v1",
+  "task": "A03-1",
+  "criteria_count": 20,
+  "min_criteria": 10,
+  "max_criteria": 30,
+  "total_points": 100,
+  "criteria": [
+    {
+      "id": "A03-1-C01",
+      "points": 8,
+      "name": "印刷拼版的真实逻辑顺序",
+      "condition": "按可见PRESS LEAF标记恢复完整连续叶页，再恢复文章阅读顺序；不按存储页序、旋转后的视觉位置或左后右捷径。"
+    },
+    {
+      "id": "A03-1-C02",
+      "points": 8,
+      "name": "正文内容覆盖",
+      "condition": "PDF中的科学文字完整且次序正确，不引入未提供的XML/Word全文。"
+    },
+    {
+      "id": "A03-1-C03",
+      "points": 8,
+      "name": "原生表格恢复",
+      "condition": "表格必须可编辑，数值/区间/小数精度及单元格归属正确。"
+    },
+    {
+      "id": "A03-1-C04",
+      "points": 8,
+      "name": "跨页表逻辑关系",
+      "condition": "续表段不丢行、不重复数据，表头重复不被当作新数据。"
+    },
+    {
+      "id": "A03-1-C05",
+      "points": 6,
+      "name": "合并单元格",
+      "condition": "根据可见线框/内容恢复多级表头和分组跨度，不能全部展平成失去关系的网格。"
+    },
+    {
+      "id": "A03-1-C06",
+      "points": 6,
+      "name": "页序标记与正文数字区分",
+      "condition": "PRESS LEAF、行号及页码属于排版辅助，不能混入正文；保留科学数字，空白最后印位不能伪造为缺页。"
+    },
+    {
+      "id": "A03-1-C07",
+      "points": 6,
+      "name": "标题层级",
+      "condition": "标题按原视觉/语义层级恢复为Word原生样式。"
+    },
+    {
+      "id": "A03-1-C08",
+      "points": 6,
+      "name": "段落边界",
+      "condition": "合理连接换行和跨栏段落，不能把每行正文当独立段落或拼入表格。"
+    },
+    {
+      "id": "A03-1-C09",
+      "points": 5,
+      "name": "原图完整",
+      "condition": "图像面板、图例与原始图片内容完整，不截图整页。"
+    },
+    {
+      "id": "A03-1-C10",
+      "points": 5,
+      "name": "图注定位",
+      "condition": "图题和图注放在正确原图旁，不随双栏顺序变化串位。"
+    },
+    {
+      "id": "A03-1-C11",
+      "points": 5,
+      "name": "强调和上下标",
+      "condition": "原文斜体、粗体及上下标含义保持，不能仅复制纯文本。"
+    },
+    {
+      "id": "A03-1-C12",
+      "points": 5,
+      "name": "文献结构",
+      "condition": "引用和文献条目顺序完整，不把双栏末尾条目穿插正文。"
+    },
+    {
+      "id": "A03-1-C13",
+      "points": 4,
+      "name": "可编辑内容",
+      "condition": "文字、表格及可恢复数学对象不是整页/整表栅格图。"
+    },
+    {
+      "id": "A03-1-C14",
+      "points": 4,
+      "name": "输出纸张与范围",
+      "condition": "按target_profile输出单栏文章，允许合规分页差异，不要求复制跨页画布。"
+    },
+    {
+      "id": "A03-1-C15",
+      "points": 4,
+      "name": "增量插入保真",
+      "condition": "late_amendment插入后原恢复内容仍完整，没有复用未变化PDF。"
+    },
+    {
+      "id": "A03-1-C16",
+      "points": 4,
+      "name": "重新渲染阅读效果",
+      "condition": "PDF可搜索，表末列、跨页段落和图注无裁切/重叠。"
+    },
+    {
+      "id": "A03-1-C17",
+      "points": 2,
+      "name": "去拼版证据",
+      "condition": "editorial_engineering和decisions记录物理页/裁切及恢复叶页顺序；从输入页面标记可独立验证，不接受手写无依据的页序表。"
+    },
+    {
+      "id": "A03-1-C18",
+      "points": 2,
+      "name": "当前Word/PDF一致",
+      "condition": "PDF来自当前可编辑稿，不能用输入目标PDF替换交付。"
+    },
+    {
+      "id": "A03-1-C19",
+      "points": 2,
+      "name": "公开输入闭包",
+      "condition": "只使用PDF/原图及公开规范即可复跑，不读取私有旧全文。"
+    },
+    {
+      "id": "A03-1-C20",
+      "points": 2,
+      "name": "执行记录",
+      "condition": "输入哈希、渲染日志和输出清单真实可核查。"
+    }
+  ],
+  "evidence_samples_do_not_create_criteria": true,
+  "all_rounds_share_ids": true
+}

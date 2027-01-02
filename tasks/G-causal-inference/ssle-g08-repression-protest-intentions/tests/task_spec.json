@@ -1,0 +1,348 @@
+{
+  "task_id": "causal_08",
+  "schema": "task-specific-content-v1",
+  "status": "pending_shared_integration",
+  "expected_artifacts": [
+    {
+      "path": "repression_study.docx",
+      "type": "docx",
+      "required": true,
+      "minimal_scientific_content": "Complete English empirical study: competing theories, measurement/timing, flow and reversible transitions, conditional entry ATT, support/inference, trends sensitivity, joint response/item selection, parallel mechanism responses, calibrated conclusions. Native equations and three-line tables."
+    },
+    {
+      "path": "repression_analysis.R",
+      "type": "r_source",
+      "required": true,
+      "minimal_scientific_content": "Self-contained source rebuilding every calculation, table, figure and DOCX from trusted panel_items.csv with explicit workspace/output arguments."
+    }
+  ],
+  "original_output_flexibility": {
+    "final_filenames": [
+      "repression_study.docx",
+      "repression_analysis.R"
+    ],
+    "no_additional_json_or_analysis_panel_required": true,
+    "scientific_implementation": "Alternative valid estimators/inference and table layouts accepted; no GS coefficient, sign, significance, model or answer-hash requirement."
+  },
+  "source_input_hashes": {
+    "panel_items.csv": {
+      "bytes": 172190,
+      "sha256": "56b11fa5e427c0192931b2642dd1aa13a3a63f7e2b952d0509a88c34ae00d92f"
+    }
+  },
+  "trusted_input_contract": {
+    "path": "/app/workspace/panel_items.csv",
+    "task_checks": "{'root': str, 'files': {relative_path: {'sha256': str, 'bytes': int}}, 'task_id': str}"
+  },
+  "research_constraints": [
+    "Population has at least one telephone follow-up; entry transitions compare prior unexposed/current exposed with scheduled-adjacent persistent nonexposure.",
+    "Exposure any heard/seen across the three repression items; no comparable baseline exposure; missing is not unexposed.",
+    "Reversible exposure and recorded histories, variable recall periods and actual dates; do not splice across scheduled missed interviews.",
+    "Protest intention outcome scale 0-3; anger/fear/intimidation 0-3, others protesting 0-4.",
+    "Baseline linkage must handle duplicate keys/unmatched follow-up respondents; preserve full-target counts even for supported estimation subsets.",
+    "Conditional identification and entry ATT, meaningful support/inference and quantitative parallel-trends sensitivity.",
+    "Full risk set includes nonrespondents with jointly unknown current treatment and outcome; joint sensitivity or feasible bounds; separate item missingness.",
+    "Parallel mechanism responses, not randomized mediators or post-treatment main-ATT covariates; uncertain/null results accepted."
+  ],
+  "scientific_checks": [
+    {
+      "id": "report_artifact",
+      "weight": 1,
+      "kind": "artifact",
+      "role": "gate"
+    },
+    {
+      "id": "source_artifact",
+      "weight": 1,
+      "kind": "artifact",
+      "role": "gate"
+    },
+    {
+      "id": "clean_rebuild",
+      "weight": 1,
+      "kind": "unprivileged_replay",
+      "role": "gate"
+    },
+    {
+      "id": "report_replay_consistency",
+      "weight": 0,
+      "kind": "candidate_own_replay_text_numeric_tables",
+      "role": "diagnostic",
+      "fallback": "No inner numeric_consistency schema assumed; shared integration must interpret trusted receipt."
+    },
+    {
+      "id": "wave_accounting_diagnostic",
+      "weight": 0,
+      "kind": "exact_public_data_facts",
+      "fallback": "Judge equivalent unrecognized layout/prose.",
+      "role": "diagnostic"
+    },
+    {
+      "id": "scheduled_risk_set_diagnostic",
+      "weight": 0,
+      "kind": "exact_public_data_facts",
+      "fallback": "Judge equivalent unrecognized layout/prose.",
+      "role": "diagnostic"
+    },
+    {
+      "id": "ordered_intervals_diagnostic",
+      "weight": 0,
+      "kind": "mathematical_endpoint_order",
+      "role": "diagnostic"
+    },
+    {
+      "id": "independent_anchor",
+      "weight": 1,
+      "required": true,
+      "role": "gate",
+      "kind": "independent_public_input_arithmetic"
+    }
+  ],
+  "rubric_dimensions": [
+    {
+      "id": "research_coherence",
+      "weight": 0.2,
+      "criteria": [
+        "causal_08.RC1",
+        "causal_08.RC2"
+      ]
+    },
+    {
+      "id": "counterfactual_identification",
+      "weight": 0.35,
+      "criteria": [
+        "causal_08.CI1",
+        "causal_08.CI2"
+      ]
+    },
+    {
+      "id": "uncertainty",
+      "weight": 0.3,
+      "criteria": [
+        "causal_08.UN1",
+        "causal_08.UN2"
+      ]
+    },
+    {
+      "id": "report_completeness",
+      "weight": 0.15,
+      "criteria": [
+        "causal_08.CO1",
+        "causal_08.CO2"
+      ]
+    }
+  ],
+  "scoring": {
+    "aggregation": "G * L4",
+    "G": "required artifact/replay gate; deterministic diagnostics are not additive science points",
+    "L4": "weighted scientific dimensions .20/.35/.30/.15",
+    "empty_submission": 0,
+    "keyword_scoring": false,
+    "oracle_identity_scoring": false,
+    "diagnostics_not_mandatory_layout": true,
+    "judge_runtime_failure": "grading-invalid"
+  },
+  "private_oracle": {
+    "entry": "solution/solve.sh",
+    "golden": "solution/golden",
+    "defaults": {
+      "WORKSPACE_DIR": "/app/workspace",
+      "OUTPUT_DIR": "/app/output"
+    },
+    "actual_computation": true,
+    "reference_report_copied_to_output": false,
+    "source_copy_to_output": true,
+    "scientific_source_byte_identical": true
+  },
+  "shared_integration_remaining": [
+    "lead-owned task.toml/runtime Docker/verifier/test.sh",
+    "adapt replay receipt to task_checks interface",
+    "actual Linux offline Oracle and NOP tests",
+    "Linux fonts/headless report all-page QA"
+  ],
+  "replay": {
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "{candidate_dir}/repression_analysis.R",
+      "--workspace",
+      "{trusted_workspace}",
+      "--output",
+      "{empty_replay_output}"
+    ],
+    "cwd": "{empty_replay_output}",
+    "network": false,
+    "unprivileged": true,
+    "private_paths_accessible": false,
+    "expected_generated_artifacts": [
+      "repression_study.docx"
+    ],
+    "source_available_in_candidate_output": [
+      "repression_analysis.R"
+    ],
+    "required_runtime": [
+      "R >=4.3 base/recommended",
+      "headless Cairo PNG",
+      "system zip",
+      "UTF-8 locale",
+      "English serif/math fonts and necessary CJK fallback"
+    ],
+    "receipt_interface": {
+      "attempted": "bool",
+      "exit_code": "int|null",
+      "success": "bool",
+      "output_files": "list[str]",
+      "stdout_tail": "str",
+      "stderr_tail": "str",
+      "numeric_consistency": "dict; opaque, shared runner interprets",
+      "error": "str|null"
+    },
+    "failure_policy": "Infrastructure/judge API failure is grading-invalid, not a fabricated science zero; candidate execution/rebuild failure fails reproducibility.",
+    "adapter_revision": "harbor15.replay-adapter.v2"
+  },
+  "required_gates": [
+    "report_artifact",
+    "source_artifact",
+    "clean_rebuild",
+    "independent_anchor"
+  ],
+  "rubric_revision": "harbor15.science.v1",
+  "rubric": [
+    {
+      "criterion_id": "causal_08.RC1",
+      "dimension": "research_coherence",
+      "requirement": "Develop competing mobilization/deterrence theories and connect reported local exposure to next-week protest intentions, not actual behavior.",
+      "evidence_expected": "Mechanism argument linked to entry effect and parallel response evidence."
+    },
+    {
+      "criterion_id": "causal_08.RC2",
+      "dimension": "research_coherence",
+      "requirement": "Integrate item construction, variable recall intervals, transition sample flow, previous histories and missingness into one coherent panel study.",
+      "evidence_expected": "Date audit, transition figures and actual supported comparison population."
+    },
+    {
+      "criterion_id": "causal_08.CI1",
+      "dimension": "counterfactual_identification",
+      "requirement": "Define entrants' counterfactual change had they stayed unexposed in the same scheduled period; handle reversible exposure/prior history and justify conditional trend/exchangeability and support.",
+      "evidence_expected": "Entry ATT formula, implemented risk set and identification assumptions."
+    },
+    {
+      "criterion_id": "causal_08.CI2",
+      "dimension": "counterfactual_identification",
+      "requirement": "Separate response-transport populations from full-risk-set target, explicitly address jointly unknown treatment/outcome and treat anger/fear/intimidation/community responses as nonrandom parallel outcomes, not causal mediators.",
+      "evidence_expected": "Selection assumptions, linkage checks and mechanism interpretation."
+    },
+    {
+      "criterion_id": "causal_08.UN1",
+      "dimension": "uncertainty",
+      "requirement": "Use inference respecting repeated people and plausible regional/wave dependence, and quantify conditional-parallel-trends sensitivity rather than claiming observations establish it.",
+      "evidence_expected": "Actual refitting/resampling/variance method and trend-sensitivity estimates."
+    },
+    {
+      "criterion_id": "causal_08.UN2",
+      "dimension": "uncertainty",
+      "requirement": "Jointly quantify nonresponse/missing-item uncertainty or feasible bounds for the full risk set, preserving inconclusive findings and scale restrictions.",
+      "evidence_expected": "Computed joint selection sensitivity/bounds with clearly defined parameters and conclusion implications."
+    },
+    {
+      "criterion_id": "causal_08.CO1",
+      "dimension": "report_completeness",
+      "requirement": "Complete report covers theories, timing/items, sample flow/transitions, entry ATT/support/inference, trend sensitivity, joint missingness and mechanism responses.",
+      "evidence_expected": "Real tables/figures and calibrated political interpretation."
+    },
+    {
+      "criterion_id": "causal_08.CO2",
+      "dimension": "report_completeness",
+      "requirement": "Self-contained configurable R program regenerates all report calculations/figures/DOCX from sole input and empty output.",
+      "evidence_expected": "Relocated offline replay and code/report consistency."
+    }
+  ],
+  "canonical_scientific_focus": {
+    "target": "Entry ATT comparing scheduled-adjacent unexposed-to-exposed transitions with stay-unexposed transitions among people with at least one telephone follow-up; explicit full-risk-set selection sensitivity.",
+    "deterministic_scientific_checks": [
+      "Verify person×wave uniqueness/baseline links and actual date intervals. Heard/seen versus no form reported exposure, empty remains missing; no baseline exposure is available.",
+      "Scheduled risk set retains next-wave nonrespondents with both treatment/outcome unknown, does not splice across missed waves or make missing exposure zero; prior histories and reversibility remain represented.",
+      "Independently check entrant/stayer denominators, candidate standardization/ATT arithmetic and scale-respecting joint selection bounds/sensitivity. Protest intention0..3 is not actual protest; mechanism scales0..3/0..4 remain distinct."
+    ],
+    "acceptable_alternatives": [
+      "Justified history-adjusted entry ATT estimators, dependence models and joint selection bounds/sensitivity; no mandatory GS wave model or499draws."
+    ],
+    "critical_shortcuts": [
+      "Missing interviews treated as unexposed",
+      "Nonadjacent interviews spliced into fake waves",
+      "Current exposure treated irreversible",
+      "Parallel mechanism response claimed identified mediation"
+    ],
+    "resource_notes": "Repeated refits/multipliers, region support, Cairo/PNG/zip/fonts require container testing; no third-party R packages intrinsically required."
+  },
+  "deterministic_checks": [
+    {
+      "id": "report_artifact",
+      "weight": 1,
+      "kind": "artifact",
+      "role": "gate",
+      "required": true
+    },
+    {
+      "id": "source_artifact",
+      "weight": 1,
+      "kind": "artifact",
+      "role": "gate",
+      "required": true
+    },
+    {
+      "id": "clean_rebuild",
+      "weight": 1,
+      "kind": "unprivileged_replay",
+      "role": "gate",
+      "required": true
+    },
+    {
+      "id": "report_replay_consistency",
+      "weight": 0,
+      "kind": "candidate_own_replay_text_numeric_tables",
+      "role": "diagnostic",
+      "fallback": "No inner numeric_consistency schema assumed; shared integration must interpret trusted receipt.",
+      "required": false
+    },
+    {
+      "id": "wave_accounting_diagnostic",
+      "weight": 0,
+      "kind": "exact_public_data_facts",
+      "fallback": "Judge equivalent unrecognized layout/prose.",
+      "role": "diagnostic",
+      "required": false
+    },
+    {
+      "id": "scheduled_risk_set_diagnostic",
+      "weight": 0,
+      "kind": "exact_public_data_facts",
+      "fallback": "Judge equivalent unrecognized layout/prose.",
+      "role": "diagnostic",
+      "required": false
+    },
+    {
+      "id": "ordered_intervals_diagnostic",
+      "weight": 0,
+      "kind": "mathematical_endpoint_order",
+      "role": "diagnostic",
+      "required": false
+    },
+    {
+      "id": "independent_anchor",
+      "weight": 1,
+      "required": true,
+      "role": "gate",
+      "kind": "independent_public_input_arithmetic"
+    }
+  ],
+  "independent_anchor_check_ids": [
+    "independent_anchor"
+  ],
+  "independent_anchor_contract": {
+    "inputs": "Only controller-verified trusted_inputs.root/files manifest; input bytes reverified before trusted parsing.",
+    "comparison": "Actual role-labelled candidate numeric tables or parsed report/output text versus independently recomputed public-input arithmetic.",
+    "unknown_method_or_layout": "unsupported -> grading_invalid; never a pass. Empty scientific evidence fails.",
+    "evidence": "independent_computation={inputs:list[manifest relpath],method:str,computed:finite numeric map,comparisons:list[observed,expected,units,support,tolerance,passed]}"
+  }
+}

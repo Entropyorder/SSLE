@@ -1,0 +1,304 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-f02-acs-dc-employment-disparity",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "C01",
+  "C02",
+  "C03",
+  "C04",
+  "C05",
+  "C06",
+  "C07",
+  "C08",
+  "C09",
+  "C10",
+  "C11",
+  "C12",
+  "C13",
+  "C14",
+  "C15",
+  "C16",
+  "C17",
+  "C18",
+  "C19",
+  "C20",
+  "C21",
+  "C22",
+  "C23",
+  "C24",
+  "C25",
+  "C26"
+ ],
+ "unscored_native_ids": {},
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Eligible sample accounting",
+   "native_ids": [
+    "C02"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Eligible-sample and domain population accounting from the ACS person file; a wrong universe invalidates every probability and bound."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Official SDR standard errors",
+   "native_ids": [
+    "C05"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Standard errors must come from the 80 official successive-difference replicate weights; naive or unweighted SEs are a weighting (口径) error that invalidates all projected bounds."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Observed joint probabilities",
+   "native_ids": [
+    "C01"
+   ],
+   "rationale": "Core result correctness against original-data estimands. Native weight 4."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Fixed common age standard",
+   "native_ids": [
+    "C03"
+   ],
+   "rationale": "Identification / estimand content. Native weight 4."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Replicate joint probability estimates",
+   "native_ids": [
+    "C04"
+   ],
+   "rationale": "Statistical inference and uncertainty quantification. Native weight 4."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Simultaneous probability region radii",
+   "native_ids": [
+    "C06"
+   ],
+   "rationale": "Statistical inference and uncertainty quantification. Native weight 4."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Exact-mode minimum feasible transport",
+   "native_ids": [
+    "C07"
+   ],
+   "rationale": "Identification / estimand content. Native weight 4."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Region-mode minimum feasible transport",
+   "native_ids": [
+    "C08"
+   ],
+   "rationale": "Identification / estimand content. Native weight 4."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Observed standardized gender gap",
+   "native_ids": [
+    "C09"
+   ],
+   "rationale": "Core result correctness against original-data estimands. Native weight 4."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Exact signed policy bounds",
+   "native_ids": [
+    "C10"
+   ],
+   "rationale": "Identification / estimand content. Native weight 16."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Exact absolute disparity bounds",
+   "native_ids": [
+    "C11"
+   ],
+   "rationale": "Identification / estimand content. Native weight 16."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Projected signed policy bounds",
+   "native_ids": [
+    "C12"
+   ],
+   "rationale": "Statistical inference and uncertainty quantification. Native weight 16."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Projected absolute disparity bounds",
+   "native_ids": [
+    "C13"
+   ],
+   "rationale": "Statistical inference and uncertainty quantification. Native weight 16."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Exact endpoint optimality certificates",
+   "native_ids": [
+    "C14"
+   ],
+   "rationale": "Identification / estimand content. Native weight 16."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Projected endpoint optimality certificates",
+   "native_ids": [
+    "C15"
+   ],
+   "rationale": "Statistical inference and uncertainty quantification. Native weight 16."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Infeasible sign-region separation",
+   "native_ids": [
+    "C16"
+   ],
+   "rationale": "Identification / estimand content. Native weight 8."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Exact breakdown location",
+   "native_ids": [
+    "C17"
+   ],
+   "rationale": "Robustness and sensitivity analysis. Native weight 16."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Uncertainty-aware breakdown location",
+   "native_ids": [
+    "C18"
+   ],
+   "rationale": "Robustness and sensitivity analysis. Native weight 16."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Breakdown endpoint certificates",
+   "native_ids": [
+    "C19"
+   ],
+   "rationale": "Robustness and sensitivity analysis. Native weight 16."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Computed signed and absolute conclusions",
+   "native_ids": [
+    "C20"
+   ],
+   "rationale": "Core result correctness against original-data estimands. Native weight 8."
+  },
+  {
+   "id": "R19",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Static editable SVG figures and matching rendered PNGs",
+   "native_ids": [
+    "C21"
+   ],
+   "rationale": "Presentation: editable SVG figures with matching PNGs."
+  },
+  {
+   "id": "R20",
+   "type": "cumulative",
+   "weight": 1,
+   "title": "The research briefing visibly embeds the submitted figures",
+   "native_ids": [
+    "C22"
+   ],
+   "rationale": "Presentation: briefing embeds the submitted figures."
+  },
+  {
+   "id": "R21",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The input provenance is tied to runnable source",
+   "native_ids": [
+    "C23"
+   ],
+   "rationale": "Documentation: input provenance tied to runnable source (declared hashes)."
+  },
+  {
+   "id": "R22",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "The independently isolated analysis reproduces scientifically valid results",
+   "native_ids": [
+    "C24"
+   ],
+   "rationale": "Reproducibility evidence. Natively this passes only if the isolated rerun output satisfies every scientific check (an all-pass replay), so it is credited cumulatively rather than as a veto."
+  },
+  {
+   "id": "R23",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The research briefing exposes numerical evidence in visible tables",
+   "native_ids": [
+    "C25"
+   ],
+   "rationale": "Presentation: numerical evidence in visible tables."
+  },
+  {
+   "id": "R24",
+   "type": "cumulative",
+   "weight": 1,
+   "title": "The invocation and actual software are declared",
+   "native_ids": [
+    "C26"
+   ],
+   "rationale": "Documentation: invocation and software versions declared."
+  }
+ ],
+ "review_notes": [
+  "C24 (isolated replay) cannot serve as the non_reproducible hard-fail here: replay.py only returns passed=True when every recomputed scientific check scores 1, so it encodes 'everything correct', not 'reproducible'. Recommend switching this family to REPLAY_CONSISTENCY (as in f10-f15) so that C24 can become a genuine reproducibility veto.",
+  "No negative-weight (penalty) checks exist in this rubric (staging and authoring copies identical); no penalty semantics needed handling.",
+  "Native feedback.json is only written when the native reward is exactly 0 or 1 (binary outcomes); otherwise the scoring layer reads metrics.json, whose checks carry fractional 'score'. Both paths map to the same ids.",
+  "No claim-calibration (J*) items exist in this older v4 rubric, so cumulative weight is concentrated on program-graded scientific checks."
+ ]
+}

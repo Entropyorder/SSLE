@@ -1,0 +1,380 @@
+{
+  "task_id": "b01-emotional-contagion-reference-audit",
+  "title": "Social contagion: journal, conference and working-paper reference identity audit",
+  "scenario": "An editor is clearing a social-network methods manuscript for publication. The audit copy contains a mixture of unchanged, corrupted and inherited erroneous references; verify every supplied reference online and produce a correction report. The scientific conclusions are not being reestimated.",
+  "source_manuscripts": [
+    {
+      "title": "Detecting Emotional Contagion in Massive Social Networks",
+      "authors": [
+        "Lorenzo Coviello",
+        "Yunkyu Sohn",
+        "Adam D. I. Kramer",
+        "Cameron Marlow",
+        "Massimo Franceschetti",
+        "Nicholas A. Christakis",
+        "James H. Fowler"
+      ],
+      "year": 2014,
+      "doi": "10.1371/journal.pone.0090315"
+    }
+  ],
+  "reference_entries": [
+    {
+      "item_id": "R01",
+      "observed": {
+        "authors": [
+          "Daniel Kahneman",
+          "Alan B. Krueger",
+          "David Schkade",
+          "Norbert Schwarz",
+          "Arthur A. Stone"
+        ],
+        "year": 2008,
+        "title": "Would You Be Happier If You Were Richer? A Focusing Illusion",
+        "venue": "Science",
+        "volume": "312",
+        "issue": "5782",
+        "pages": "1908-1910",
+        "doi": "10.1126/science.1129688"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R02",
+      "observed": {
+        "authors": [
+          "Karen A. Burk",
+          "Theresa M. Franz",
+          "Danielle N. Miller",
+          "Geoffrey Schoenbaum"
+        ],
+        "year": 2008,
+        "title": "The role of the orbitofrontal cortex in the pursuit of happiness and more specific rewards",
+        "venue": "Nature",
+        "volume": "454",
+        "issue": "7202",
+        "pages": "340-344",
+        "doi": "10.1038/nature06993"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R03",
+      "observed": {
+        "authors": [
+          "Richard A. Easterlin"
+        ],
+        "year": 2003,
+        "title": "Explaining Happiness in Online Social Networks",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "100",
+        "issue": "19",
+        "pages": "11176-11183",
+        "doi": "10.1073/pnas.1633144100"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R04",
+      "observed": {
+        "authors": [
+          "Johan Bollen",
+          "Bruno Gonçalves",
+          "Guangchen Ruan",
+          "Huina Mao"
+        ],
+        "year": 2011,
+        "title": "Happiness Is Assortative in Online Social Networks",
+        "venue": "Artificial Life",
+        "volume": "173",
+        "issue": "",
+        "pages": "237-251",
+        "doi": "10.1162/artl_a_00034"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R05",
+      "observed": {
+        "authors": [
+          "R. B. Zajonc"
+        ],
+        "year": 1985,
+        "title": "Emotion and Facial Efference: An Ignored Theory Reclaimed",
+        "venue": "Science",
+        "volume": "5",
+        "issue": "4695",
+        "pages": "15-21",
+        "doi": "10.1126/science.3883492"
+      },
+      "editorial_question": "Does the title and volume match the journal of record, or does the source bibliography itself contain an error?"
+    },
+    {
+      "item_id": "R06",
+      "observed": {
+        "authors": [
+          "Elaine Hatfield",
+          "John T. Cacioppo",
+          "Richard L. Rapson"
+        ],
+        "year": 1993,
+        "title": "Emotional Contagion",
+        "venue": "Current Directions in Psychological Science",
+        "volume": "2",
+        "issue": "3",
+        "pages": "96-100",
+        "doi": "10.1136/bmj.a2338"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R07",
+      "observed": {
+        "authors": [
+          "J. H Fowler",
+          "N. A Christakis"
+        ],
+        "year": 2008,
+        "title": "Dynamic spread of happiness in a large social network: longitudinal analysis over 20 years in the Framingham Heart Study",
+        "venue": "BMJ",
+        "volume": "337",
+        "issue": "",
+        "pages": "1-9",
+        "doi": "10.1136/bmj.a2338"
+      },
+      "claim_context": "The cited Framingham study randomly assigned happiness to network members and therefore identifies a causal effect extending three degrees to all individuals.",
+      "editorial_question": "For the quoted editorial claim, determine whether this citation supports it, supports it only with qualifications, or fails to support it. Locate the exact original passage and explain the design/estimand or scope boundary. The cited Framingham study randomly assigned happiness to network members and therefore identifies a causal effect extending three degrees to all individuals."
+    },
+    {
+      "item_id": "R08",
+      "observed": {
+        "authors": [
+          "John T. Cacioppo",
+          "James H. Fowler",
+          "Nicholas A. Christakis"
+        ],
+        "year": 2009,
+        "title": "Alone in the crowd: The structure and spread of loneliness in a large social network.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "97",
+        "issue": "6",
+        "pages": "977-991",
+        "doi": "10.1037/a0016076"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R09",
+      "observed": {
+        "authors": [
+          "Nicholas A. Christakis",
+          "James H. Fowler"
+        ],
+        "year": 2009,
+        "title": "Social network visualization in epidemiology",
+        "venue": "International Journal of Epidemiology",
+        "volume": "19",
+        "issue": "1",
+        "pages": "5-16",
+        "doi": "10.5324/nje.v19i1.6"
+      },
+      "claim_context": "The network-visualization review establishes that observing a cluster in a plotted graph is sufficient to identify contagion rather than homophily or shared context.",
+      "editorial_question": "For the quoted editorial claim, determine whether this citation supports it, supports it only with qualifications, or fails to support it. Locate the exact original passage and explain the design/estimand or scope boundary. The network-visualization review establishes that observing a cluster in a plotted graph is sufficient to identify contagion rather than homophily or shared context."
+    },
+    {
+      "item_id": "R10",
+      "observed": {
+        "authors": [
+          "Jamie Guillory",
+          "Jason Spiegel",
+          "Molly Drislane",
+          "Benjamin Weiss",
+          "Walter Donner",
+          "Jeffrey Hancock"
+        ],
+        "year": 2011,
+        "title": "Upset now?: emotion contagion in distributed groups",
+        "venue": "CHI Extended Abstracts on Human Factors in Computing Systems",
+        "volume": "",
+        "issue": "",
+        "pages": "745-748",
+        "doi": "10.1145/1978942.1979049"
+      },
+      "editorial_question": "Does this work belong to main proceedings or an extended-abstracts companion?"
+    },
+    {
+      "item_id": "R11",
+      "observed": {
+        "authors": [
+          "Adam D.I. Kramer"
+        ],
+        "year": 2011,
+        "title": "The spread of emotion via facebook",
+        "venue": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+        "volume": "",
+        "issue": "",
+        "pages": "767-770",
+        "doi": "10.1145/2207676.2207787"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R12",
+      "observed": {
+        "authors": [
+          "Nicholas A. Christakis",
+          "James H. Fowler"
+        ],
+        "year": 2013,
+        "title": "Social contagion theory: examining dynamic social networks and human behavior",
+        "venue": "Statistics in Medicine",
+        "volume": "32",
+        "issue": "4",
+        "pages": "556-577",
+        "doi": "10.1002/sim.5408"
+      },
+      "editorial_question": "How should online-first and issue dates be represented for the cited version?"
+    },
+    {
+      "item_id": "R13",
+      "observed": {
+        "authors": [
+          "Robert M. Bond",
+          "Christopher J. Fariss",
+          "Jason J. Jones",
+          "Adam D. I. Kramer",
+          "Cameron Marlow",
+          "Jaime E. Settle",
+          "James H. Fowler"
+        ],
+        "year": 2012,
+        "title": "A 61-million-person experiment in social influence and political mobilization",
+        "venue": "Nature",
+        "volume": "489",
+        "issue": "7415",
+        "pages": "295-298",
+        "doi": "10.1038/nature11421"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R14",
+      "observed": {
+        "authors": [
+          "James H. Fowler",
+          "Nicholas A. Christakis"
+        ],
+        "year": 2010,
+        "title": "Cooperative behavior cascades in human social networks",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "107",
+        "issue": "12",
+        "pages": "5334-5338",
+        "doi": "10.1073/pnas.0913149107"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R15",
+      "observed": {
+        "authors": [
+          "Sinan Aral",
+          "Dylan Walker"
+        ],
+        "year": 2012,
+        "title": "Identifying Influential and Susceptible Members of Social Networks",
+        "venue": "Science",
+        "volume": "337",
+        "issue": "6092",
+        "pages": "1-5",
+        "doi": "10.1126/science.1215842"
+      },
+      "claim_context": "Aral and Walker randomized influence-mediating messages in a Facebook application, so the experiment directly establishes causal emotional contagion for all online behaviours.",
+      "editorial_question": "For the quoted editorial claim, determine whether this citation supports it, supports it only with qualifications, or fails to support it. Locate the exact original passage and explain the design/estimand or scope boundary. Aral and Walker randomized influence-mediating messages in a Facebook application, so the experiment directly establishes causal emotional contagion for all online behaviours."
+    },
+    {
+      "item_id": "R16",
+      "observed": {
+        "authors": [
+          "Damon Centola"
+        ],
+        "year": 2010,
+        "title": "The Spread of Behavior in an Online Social Network Experiment",
+        "venue": "Science",
+        "volume": "329",
+        "issue": "5996",
+        "pages": "1194-1197",
+        "doi": "10.1126/science.1185231"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R17",
+      "observed": {
+        "authors": [
+          "Damon Centola"
+        ],
+        "year": 2011,
+        "title": "An Experimental Study of Homophily in the Adoption of Health Behavior",
+        "venue": "Science",
+        "volume": "334",
+        "issue": "6060",
+        "pages": "1269-1272",
+        "doi": "10.1126/science.1207055"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R18",
+      "observed": {
+        "authors": [
+          "Joshua D. Angrist",
+          "Guido W. Imbens",
+          "Donald B. Rubin"
+        ],
+        "year": 1993,
+        "title": "Identification of Causal Effects Using Instrumental Variables",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "91",
+        "issue": "434",
+        "pages": "444-455",
+        "doi": "10.3386/t0136"
+      },
+      "claim_context": "The Angrist–Imbens–Rubin article shows that any valid instrumental-variable ratio equals the average treatment effect for the entire population, without monotonicity or compliance restrictions.",
+      "editorial_question": "For the quoted editorial claim, determine whether this citation supports it, supports it only with qualifications, or fails to support it. Locate the exact original passage and explain the design/estimand or scope boundary. The Angrist–Imbens–Rubin article shows that any valid instrumental-variable ratio equals the average treatment effect for the entire population, without monotonicity or compliance restrictions."
+    },
+    {
+      "item_id": "R19",
+      "observed": {
+        "authors": [
+          "W. S. Robinson"
+        ],
+        "year": 1950,
+        "title": "Ecological Correlations and the Behavior of Individuals",
+        "venue": "American Sociological Review",
+        "volume": "15",
+        "issue": "3",
+        "pages": "315-357",
+        "doi": "10.2307/2087176"
+      },
+      "editorial_question": "Does the registry give a complete page range or only a starting page?"
+    },
+    {
+      "item_id": "R20",
+      "observed": {
+        "authors": [
+          "Yla R. Tausczik",
+          "James W. Pennebaker"
+        ],
+        "year": 2010,
+        "title": "The Psychological Meaning of Words: LIWC and Computerized Text Analysis Methods",
+        "venue": "Journal of Language and Social Psychology",
+        "volume": "29",
+        "issue": "1",
+        "pages": "24-54",
+        "doi": "10.1177/0261927x09351676"
+      },
+      "editorial_question": "Is the issue year valid despite an earlier online-first publication date?"
+    }
+  ]
+}

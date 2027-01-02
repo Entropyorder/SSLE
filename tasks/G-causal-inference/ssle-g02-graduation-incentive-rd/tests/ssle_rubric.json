@@ -1,0 +1,238 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-g02-graduation-incentive-rd",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "D1.artifact_parse",
+  "D2.nonempty_content",
+  "D3.isolated_rerun",
+  "D4.code_report_consistency",
+  "D5.scientific_invariants",
+  "binary.judge_response",
+  "02-01",
+  "02-02",
+  "02-03",
+  "02-04",
+  "02-05",
+  "02-06",
+  "02-07",
+  "02-08",
+  "02-09",
+  "02-10",
+  "02-11",
+  "02-12",
+  "02-13",
+  "02-14",
+  "02-15",
+  "02-16",
+  "02-17",
+  "02-18"
+ ],
+ "unscored_native_ids": {
+  "D1.artifact_parse": "structural precondition (artifacts present/parse); on failure no later gate or criterion is emitted, so cumulative credit is 0 and D3 is absent (HF fires)",
+  "D2.nonempty_content": "structural precondition (non-empty research content); on failure no later gate or criterion is emitted, so the score is already 0",
+  "D4.code_report_consistency": "operational: asserts the reconciliation step completed (advisory); measured mismatches are judged inside the criterion rows",
+  "D5.scientific_invariants": "operational: asserts the trusted task-check step completed (advisory, passes even when individual task checks fail); outcomes feed the judge evidence, not this id",
+  "binary.judge_response": "operational: judge call returned a valid response"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Submitted source rebuilds all required artifacts in the isolated sandbox from an empty output directory",
+   "native_ids": [
+    "D3.isolated_rerun"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "If the documented command cannot regenerate the report from the frozen inputs, no number in it is verifiable; the native gate already stops grading here."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Treatment is school invitation on the full 39-school support (no cooperator-only sample)",
+   "native_ids": [
+    "02-01"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Coding award receipt/cooperation as treatment or dropping noncooperating invited schools breaks the randomized comparison. (judge-scored binary row 02-01, 4 native pts)."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Primary estimand uses equal school weights over the 39 schools",
+   "native_ids": [
+    "02-02"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A student-weighted primary estimate while claiming the equal-school target is a weighting/estimand error (listed critical shortcut). (judge-scored binary row 02-02, 8 native pts)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "The design account reconciles 40 schools in 20 original pairs with 39 observed after closure, and verifies in the observed records that …",
+   "native_ids": [
+    "02-03"
+   ],
+   "rationale": "Scientific content; native rubric row 02-03 (4 pts), weight proportional to native points. Evidence: Design account, unique school assignment/pair roster and grouping checks."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 18,
+   "title": "The principal 39-school interval procedure handles few assignment/dependence groups and the original matching structure with a justified …",
+   "native_ids": [
+    "02-04"
+   ],
+   "rationale": "Scientific content; native rubric row 02-04 (16 pts), weight proportional to native points. Evidence: Main estimates' intervals, variance method and implemented finite-sample adjustment or other justified inference."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 18,
+   "title": "A separate design check estimates the school invitation contrast on the 36 schools in the 18 intact original pairs, excluding all of …",
+   "native_ids": [
+    "02-05"
+   ],
+   "rationale": "Scientific content; native rubric row 02-05 (16 pts), weight proportional to native points. Evidence: Intact-pair sample selection, within-pair statistics and separate results."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Historical comparisons use repeated school cohorts: rates are measured within the historical files and joined by school_id, not by …",
+   "native_ids": [
+    "02-06"
+   ],
+   "rationale": "Scientific content; native rubric row 02-06 (4 pts), weight proportional to native points. Evidence: Annual files' construction, join keys, data/design account."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "The main or comparison results quantify a historical adjustment using school-level pretreatment outcomes, with calculation and …",
+   "native_ids": [
+    "02-07"
+   ],
+   "rationale": "Scientific content; native rubric row 02-07 (4 pts), weight proportional to native points. Evidence: Historical-adjustment estimator and its reported effect."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "The prior-achievement grouping uses pre-intervention lagscore with a declared rule that assigns equal scores together and keeps valid …",
+   "native_ids": [
+    "02-08"
+   ],
+   "rationale": "Scientific content; native rubric row 02-08 (4 pts), weight proportional to native points. Evidence: Threshold definition, grouping code and sample description."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "The gender and achievement figure shows actual school-equal invitation estimates with intervals and defines each subgroup's school support, …",
+   "native_ids": [
+    "02-09"
+   ],
+   "rationale": "Scientific content; native rubric row 02-09 (4 pts), weight proportional to native points. Evidence: Heterogeneity figure and note, subgroup aggregation and supports."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Quantified subgroup-effect differences contrast the subgroups on common schools, using the within-school rate gap or an equivalent …",
+   "native_ids": [
+    "02-10"
+   ],
+   "rationale": "Scientific content; native rubric row 02-10 (8 pts), weight proportional to native points. Evidence: Subgroup contrast table, support intersection and contrast estimator."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Exam-response results actually estimate invitation contrasts for binary examination behaviors or requirements (e.g., att20 for attempts, …",
+   "native_ids": [
+    "02-11"
+   ],
+   "rationale": "Scientific content; native rubric row 02-11 (4 pts), weight proportional to native points. Evidence: Response table, selected outcome mappings, and outcome denominators in the code."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Multiple testing is handled for the selected subgroup contrasts and exam-response effects using a defined family/families and actual …",
+   "native_ids": [
+    "02-12"
+   ],
+   "rationale": "Scientific content; native rubric row 02-12 (4 pts), weight proportional to native points. Evidence: Testing-family definitions, adjustment code and result notes."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The mechanism explains how rewarding eligibility changes an actionable exam choice or constraint, and maps it to the reported secondary …",
+   "native_ids": [
+    "02-13"
+   ],
+   "rationale": "Scientific content; native rubric row 02-13 (4 pts), weight proportional to native points. Evidence: Incentive mechanism and interpretation of behavioral results."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "A school-equal result is contrasted with a student-weighted comparison and the different policy targets are interpreted",
+   "native_ids": [
+    "02-14"
+   ],
+   "rationale": "Scientific content; native rubric row 02-14 (4 pts), weight proportional to native points. Evidence: Weighting comparison, computed results and policy interpretation."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "A robustness table actually recomputes results for at least one credible alternative specification and states what feature changes (e.g., …",
+   "native_ids": [
+    "02-15"
+   ],
+   "rationale": "Scientific content; native rubric row 02-15 (4 pts), weight proportional to native points. Evidence: Robustness table and corresponding analysis code."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The substantive conclusion distinguishes the estimate's direction from what its uncertainty establishes, and does not infer a subgroup …",
+   "native_ids": [
+    "02-16"
+   ],
+   "rationale": "Scientific content; native rubric row 02-16 (4 pts), weight proportional to native points. Evidence: Abstract, main result and conclusion, cross-checked against uncertainty summaries."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The supplied R entry point, dependencies and invocation with configurable input/output enable an offline rebuild into empty output",
+   "native_ids": [
+    "02-17"
+   ],
+   "rationale": "Deliverable/reproducibility documentation; native rubric row 02-17 (2 pts), weight proportional to native points. Evidence: Entry-point documentation, report-generation code and clean replay evidence if available."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The English DOCX presents editable equations and tables/figures that remain legible with black-and-white encoding",
+   "native_ids": [
+    "02-18"
+   ],
+   "rationale": "Deliverable/reproducibility documentation; native rubric row 02-18 (2 pts), weight proportional to native points. Evidence: Document's equation objects and displayed tables/figure."
+  }
+ ],
+ "review_notes": [
+  "Measurement hard-fails are judge-scored binary rubric rows (LLM), so judge variance can veto the run. Deterministic count/coding checks (task_checks: independent_anchor, cohort/count integrity) are only written to feedback.task_checks and never appear in `checks`, so ssle_score cannot see them. Expose them as check ids so a deterministic check can back each measurement hard-fail.",
+  "D4/D5 are advisory: they only record that the step ran and pass even when task checks fail. They are left unscored.",
+  "Replay run 0.46 -> 0: the paper makes the student-weighted ITT primary (02-02 fails). This is the listed critical shortcut."
+ ]
+}

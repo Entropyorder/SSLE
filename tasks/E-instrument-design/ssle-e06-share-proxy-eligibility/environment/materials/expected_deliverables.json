@@ -1,0 +1,39 @@
+{
+  "task": "H18",
+  "outputs": [
+    {
+      "path": "questionnaire.docx",
+      "content": "范围内原核心模块及新增3题的可编辑访问稿：引导语、题号、回答选项、资格/跳转、访员或自填提示、原文出处。完整官方问卷保留为输入原件，无须无关模块全文重抄。"
+    },
+    {
+      "path": "questionnaire.pdf",
+      "content": "由当前Word导出，量尺、题干、选项和跳题说明可直接阅读/打印；不能用原官方PDF充数。"
+    },
+    {
+      "path": "share_proxy_eligibility.xlsx",
+      "content": "逐题交接工作簿，含下面的必需工作表和真实内容，不是待填空表。"
+    },
+    {
+      "path": "review_and_sampling.pdf",
+      "content": "方法审查报告：真实问题与证据页、修改理由、估计总体/分子/分母/抽样单位、概率/权重公式、已知与未知参数、可行后续验证；不能伪称完成调查或认知访谈。"
+    },
+    {
+      "path": "questionnaire_spec.json 与 validation.json",
+      "content": "与办公文件对应的机器可读题图和实际路径验证记录；测试案例必须标test_fixture，不能混入实证数据。"
+    }
+  ],
+  "workbook": "share_proxy_eligibility.xlsx",
+  "sheets": [
+    "ReadMe",
+    "SourceQuestions",
+    "Eligibility",
+    "Routing",
+    "Codebook",
+    "NewItems",
+    "VersionCrosswalk",
+    "SamplingInputs",
+    "Estimands",
+    "Evidence"
+  ],
+  "these_are_required_candidate_outputs_not_generated_golden_answers": true
+}

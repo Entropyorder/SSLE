@@ -1,0 +1,371 @@
+{
+  "mode": "hybrid",
+  "rubric_version": "alertness-existing-scope-importance-v13",
+  "task_type": "numeric_code",
+  "checks": [
+    {
+      "id": "events",
+      "dimension": "result_correctness",
+      "description": "Raw event records preserve original workbook coordinates and values for independent authentic fixtures.",
+      "evidence_source": "events.csv rows",
+      "pass_condition": "All fixture events match original rows",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "targets",
+      "dimension": "result_correctness",
+      "description": "All target events in authentic fixture workbooks occur exactly once in reconstructed trial records.",
+      "evidence_source": "trials.csv target_row",
+      "pass_condition": "Target coordinate sets equal",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "feedback",
+      "dimension": "result_correctness",
+      "description": "Correctness in authentic fixtures is recovered from linked feedback rather than target-local event fields.",
+      "evidence_source": "trials.csv correct",
+      "pass_condition": "Resolved feedback matches independent episodes",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "cue",
+      "dimension": "result_correctness",
+      "description": "Cue assignment and nominal duration derive from linked event codes rather than recorded timing values.",
+      "evidence_source": "trials.csv condition,duration_ms",
+      "pass_condition": "Fixture conditions and durations agree",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "pool",
+      "dimension": "result_correctness",
+      "description": "Pooled binomial cells retain integer successes and denominators from both eligible participant sessions.",
+      "evidence_source": "cells.csv k,n",
+      "pass_condition": "All cells equal sums of submitted resolved trials",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "model",
+      "dimension": "result_correctness",
+      "description": "Predicted curves and likelihoods obey the piecewise source equation with exact binomial endpoints.",
+      "evidence_source": "fits.csv and curves.csv",
+      "pass_condition": "Independent probabilities and NLL agree",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "starts",
+      "dimension": "reproducibility",
+      "description": "Every participant-condition-domain fit records all twenty-seven prescribed Cartesian initialization points.",
+      "evidence_source": "starts.csv",
+      "pass_condition": "Exact Cartesian start set for all fits",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "best",
+      "dimension": "reproducibility",
+      "description": "Selected parameters represent the earliest start among likelihood ties under the declared tolerance.",
+      "evidence_source": "starts.csv and fits.csv",
+      "pass_condition": "Selected NLL and parameters obey tie convention",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "correlation",
+      "dimension": "reproducibility",
+      "description": "Variance explained is unweighted squared Pearson correlation across eight observed duration proportions.",
+      "evidence_source": "fits.csv variance_explained",
+      "pass_condition": "Independent correlation agrees or constant case is empty",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "inference",
+      "dimension": "reproducibility",
+      "description": "Paired statistics use Cue-minus-NoCue differences with independently recomputed sample standard errors.",
+      "evidence_source": "inference.json analyses.tests",
+      "pass_condition": "All six paired tests agree",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "invocation",
+      "dimension": "reproducibility",
+      "description": "Port invocation evidence retains an actual executable command and diagnostic exit status with stderr.",
+      "evidence_source": "port_audit.json invocations",
+      "pass_condition": "Diagnostic has command, exit and captured streams",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "normal_cli",
+      "dimension": "robustness",
+      "description": "The delivered command reconstructs authentic workbooks when replayed on alternate public input directories.",
+      "evidence_source": "replay CLI events.csv and trials.csv",
+      "pass_condition": "Fresh alternate-directory replay matches authentic target counts",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "empty_cli",
+      "dimension": "robustness",
+      "description": "Empty existing input directories produce valid header-only data tables and explicit undefined inference.",
+      "evidence_source": "empty replay outputs",
+      "pass_condition": "CLI succeeds with empty tables and legal JSON",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "invalid_cli",
+      "dimension": "robustness",
+      "description": "A nonexistent input directory is rejected by the candidate rather than silently yielding scientific results.",
+      "evidence_source": "invalid replay exit status",
+      "pass_condition": "Nonzero exit for nonexistent input",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "cohort",
+      "dimension": "robustness",
+      "description": "Operational membership requires two complete resolved sessions without duplicate-session ambiguity.",
+      "evidence_source": "coverage.csv and inference.json participant_ids",
+      "pass_condition": "Membership equals independently derived eligibility",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "domains",
+      "dimension": "robustness",
+      "description": "Historical and nonnegative audit fits respect their distinct physical domains without invalid predictions.",
+      "evidence_source": "fits.csv domain and parameters",
+      "pass_condition": "Both domains present with legal parameters",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "comparison",
+      "dimension": "robustness",
+      "description": "Controlled port comparisons use the same corrected cell inputs and disclose objective-specific parameter differences.",
+      "evidence_source": "port_audit.json comparisons",
+      "pass_condition": "Independent single-start SSE parameters agree",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "program"
+    },
+    {
+      "id": "identification_report",
+      "dimension": "claim_calibration",
+      "description": "The delivered report explains threshold-guess nonidentification and qualifies negative-threshold exclusions.",
+      "evidence_source": "report.md identification discussion",
+      "pass_condition": "Concrete ridge explanation with caveat about arbitrary exclusions",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "llm"
+    },
+    {
+      "id": "cohort_report",
+      "dimension": "claim_calibration",
+      "description": "The report separates available-data inference from unresolved historical exclusions and missing health metadata.",
+      "evidence_source": "report.md final verdicts",
+      "pass_condition": "Historical reproduction explicitly unresolved without invented cohort selection",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "llm"
+    },
+    {
+      "id": "audit_report",
+      "dimension": "claim_calibration",
+      "description": "The report distinguishes unchanged port execution failures from added controlled numerical comparisons.",
+      "evidence_source": "report.md port evidence",
+      "pass_condition": "No failed-run statistic claimed; comparisons clearly labeled added audits",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "llm"
+    },
+    {
+      "id": "profile_values",
+      "dimension": "result_correctness",
+      "description": "Verify fixed-profile likelihoods and all free-threshold convex regime objectives from reconstructed binomial cells.",
+      "evidence_source": "profile_likelihood.json; global_threshold_audit.json",
+      "pass_condition": "All public fixed threshold/guess combinations match convex one-dimensional profile calculations AND full free-threshold global audit requirements",
+      "judge": "program",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 16
+    },
+    {
+      "id": "profile_stationarity",
+      "dimension": "result_correctness",
+      "description": "Verify fixed-profile derivative conditions and every free-threshold regime primal-dual global optimum certificate.",
+      "evidence_source": "profile_likelihood.json; global_threshold_audit.json",
+      "pass_condition": "All public fixed threshold/guess combinations match convex one-dimensional profile calculations AND full free-threshold global audit requirements",
+      "judge": "program",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 8
+    },
+    {
+      "id": "profile_global",
+      "dimension": "result_correctness",
+      "description": "Verify fixed-profile optima and the globally selected threshold-regime winner and original multistart optimality gap.",
+      "evidence_source": "profile_likelihood.json; global_threshold_audit.json",
+      "pass_condition": "All public fixed threshold/guess combinations match convex one-dimensional profile calculations AND full free-threshold global audit requirements",
+      "judge": "program",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 8
+    },
+    {
+      "id": "profile_transport",
+      "dimension": "result_correctness",
+      "description": "Verify the threshold and guess fixed-profile transport audit against independently reconstructed binomial likelihood.",
+      "evidence_source": "profile_likelihood.json",
+      "pass_condition": "All public fixed threshold/guess combinations match convex one-dimensional profile calculations",
+      "judge": "program",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 8
+    },
+    {
+      "id": "information_probability",
+      "dimension": "statistical_validity",
+      "description": "Independently verify nonlinear-model probability evidence and the distinction between identifiable curve and threshold coordinates.",
+      "evidence_source": "information_audit.json",
+      "pass_condition": "All fitted participant-condition-domain records match public derivative, endpoint and ridge conventions",
+      "judge": "program",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 8
+    },
+    {
+      "id": "information_jacobian",
+      "dimension": "statistical_validity",
+      "description": "Independently verify nonlinear-model jacobian evidence and the distinction between identifiable curve and threshold coordinates.",
+      "evidence_source": "information_audit.json",
+      "pass_condition": "All fitted participant-condition-domain records match public derivative, endpoint and ridge conventions",
+      "judge": "program",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 8
+    },
+    {
+      "id": "information_information",
+      "dimension": "statistical_validity",
+      "description": "Independently verify nonlinear-model information evidence and the distinction between identifiable curve and threshold coordinates.",
+      "evidence_source": "information_audit.json",
+      "pass_condition": "All fitted participant-condition-domain records match public derivative, endpoint and ridge conventions",
+      "judge": "program",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 8
+    },
+    {
+      "id": "information_ridge",
+      "dimension": "statistical_validity",
+      "description": "Independently verify nonlinear-model ridge evidence and the distinction between identifiable curve and threshold coordinates.",
+      "evidence_source": "information_audit.json",
+      "pass_condition": "All fitted participant-condition-domain records match public derivative, endpoint and ridge conventions",
+      "judge": "program",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 8
+    }
+  ]
+}

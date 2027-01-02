@@ -1,0 +1,215 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-g10-online-offline-context-frame",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "D1.artifact_parse",
+  "D2.nonempty_content",
+  "D3.isolated_rerun",
+  "D4.code_report_consistency",
+  "D5.scientific_invariants",
+  "binary.judge_response",
+  "10-01",
+  "10-02",
+  "10-03",
+  "10-04",
+  "10-05",
+  "10-06",
+  "10-07",
+  "10-08",
+  "10-09",
+  "10-10",
+  "10-11",
+  "10-12",
+  "10-13",
+  "10-14",
+  "10-15",
+  "10-16"
+ ],
+ "unscored_native_ids": {
+  "D1.artifact_parse": "structural precondition (artifacts present/parse); on failure no later gate or criterion is emitted, so cumulative credit is 0 and D3 is absent (HF fires)",
+  "D2.nonempty_content": "structural precondition (non-empty research content); on failure no later gate or criterion is emitted, so the score is already 0",
+  "D4.code_report_consistency": "operational: asserts the reconciliation step completed (advisory); measured mismatches are judged inside the criterion rows",
+  "D5.scientific_invariants": "operational: asserts the trusted task-check step completed (advisory, passes even when individual task checks fail); outcomes feed the judge evidence, not this id",
+  "binary.judge_response": "operational: judge call returned a valid response"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Submitted source rebuilds all required artifacts in the isolated sandbox from an empty output directory",
+   "native_ids": [
+    "D3.isolated_rerun"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "If the documented command cannot regenerate the report from the frozen inputs, no number in it is verifiable; the native gate already stops grading here."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Primary contrast weights respondents, messages and publicity levels equally",
+   "native_ids": [
+    "10-03"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Weighting by unequal realized frequencies or using one publicity level estimates a different contrast. (judge-scored binary row 10-03, 4 native pts)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The notebook verifies the complete within-person factorial structure: the 5,268 ratings form 1,317 respondent blocks with four unique …",
+   "native_ids": [
+    "10-01"
+   ],
+   "rationale": "Scientific content; native rubric row 10-01 (2 pts), weight proportional to native points. Evidence: Notebook input, participant keys and within-respondent audit."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The causal interpretation is a rating contrast for the same respondent and one of the four fixed statements under two assigned context …",
+   "native_ids": [
+    "10-02"
+   ],
+   "rationale": "Scientific content; native rubric row 10-02 (2 pts), weight proportional to native points. Evidence: Notebook design and counterfactual explanation."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The publicity moderation estimand and estimated contrast are (online minus offline under public) minus (online minus offline under …",
+   "native_ids": [
+    "10-04"
+   ],
+   "rationale": "Scientific content; native rubric row 10-04 (4 pts), weight proportional to native points. Evidence: Interaction construction and estimates."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The uncertainty used for the main design contrasts preserves dependence within respondents, for example via respondent contrasts and their …",
+   "native_ids": [
+    "10-05"
+   ],
+   "rationale": "Scientific content; native rubric row 10-05 (4 pts), weight proportional to native points. Evidence: SE or resampling implementation and the primary and interaction intervals."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The primary SESOI is a justified positive magnitude on the original 1–7 scale, fixed before the primary effect or its precision is examined …",
+   "native_ids": [
+    "10-06"
+   ],
+   "rationale": "Scientific content; native rubric row 10-06 (4 pts), weight proportional to native points. Evidence: Notebook analysis commitment before effect calculations."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The computed rule for primary equivalence is an intersection–union test of the two exterior nulls: at one-sided level α, reject both τ ≤ −Δ …",
+   "native_ids": [
+    "10-07"
+   ],
+   "rationale": "Scientific content; native rubric row 10-07 (2 pts), weight proportional to native points. Evidence: Executable TOST or interval-based decision code and its input statistics."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The tables separately report the ordinary estimation interval and the TOST-associated interval for the same primary contrast on the …",
+   "native_ids": [
+    "10-08"
+   ],
+   "rationale": "Scientific content; native rubric row 10-08 (4 pts), weight proportional to native points. Evidence: Primary and equivalence interval outputs and their numerical construction."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Inappropriateness and rarity are analyzed as separate ratings with online ATEs and publicity moderation, on the correct difference scale …",
+   "native_ids": [
+    "10-09"
+   ],
+   "rationale": "Scientific content; native rubric row 10-09 (2 pts), weight proportional to native points. Evidence: Secondary outcome computations, table rows and interpretation."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 17,
+   "title": "The notebook commits to comparison families before the effects, assigns the two secondary ATEs and reported outcome interactions to …",
+   "native_ids": [
+    "10-10"
+   ],
+   "rationale": "Scientific content; native rubric row 10-10 (16 pts), weight proportional to native points. Evidence: Pre-analysis commitments, test-to-family mapping, adjustment code and reported decisions."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 17,
+   "title": "Limited order diagnostics use the randomized screen sequence to estimate and report uncertainty for order-related contrasts relevant to the …",
+   "native_ids": [
+    "10-11"
+   ],
+   "rationale": "Scientific content; native rubric row 10-11 (16 pts), weight proportional to native points. Evidence: Order-check definition, execution code, result table and conclusion."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 17,
+   "title": "One integrated figure makes the primary online effect, ordinary interval, TOST interval, and chosen equivalence bounds distinguishable on …",
+   "native_ids": [
+    "10-12"
+   ],
+   "rationale": "Scientific content; native rubric row 10-12 (16 pts), weight proportional to native points. Evidence: Figure, legend or caption, plotting code, and corresponding result rows."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The research answer interprets the two reported findings separately: detection of a nonzero difference and evidence of an effect smaller …",
+   "native_ids": [
+    "10-13"
+   ],
+   "rationale": "Scientific content; native rubric row 10-13 (2 pts), weight proportional to native points. Evidence: Final answer and the two reported findings it interprets."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The notebook documents dependencies and a sequential rebuild command, and its executable computations derive the scientific tables and …",
+   "native_ids": [
+    "10-14"
+   ],
+   "rationale": "Deliverable/reproducibility documentation; native rubric row 10-14 (4 pts), weight proportional to native points. Evidence: Execution instructions, input loader, and analysis-to-table/figure calls."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The sole scientific product is context_experiment.ipynb and its saved outputs cover the complete, sequentially executed analysis including …",
+   "native_ids": [
+    "10-15"
+   ],
+   "rationale": "Deliverable/reproducibility documentation; native rubric row 10-15 (2 pts), weight proportional to native points. Evidence: Delivered file list, code execution counts, and saved outputs."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 17,
+   "title": "The notebook contains an executable mapping from each reported comparison to its declared family and applies the declared multiplicity …",
+   "native_ids": [
+    "10-16"
+   ],
+   "rationale": "Scientific content; native rubric row 10-16 (16 pts), weight proportional to native points. Evidence: Comparison-family registry, adjustment code and the reported decisions it produces."
+  }
+ ],
+ "review_notes": [
+  "Measurement hard-fails are judge-scored binary rubric rows (LLM), so judge variance can veto the run. Deterministic count/coding checks (task_checks: independent_anchor, cohort/count integrity) are only written to feedback.task_checks and never appear in `checks`, so ssle_score cannot see them. Expose them as check ids so a deterministic check can back each measurement hard-fail.",
+  "D4/D5 are advisory: they only record that the step ran and pass even when task checks fail. They are left unscored.",
+  "Replay feedback comes from older rubric revisions (different points; most runs lack 10-16). Its old->new deltas (1.0->0.83, 0.7->0.24) are revision artefacts, not scoring changes."
+ ]
+}

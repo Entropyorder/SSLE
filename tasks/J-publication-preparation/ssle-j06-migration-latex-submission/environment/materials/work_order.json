@@ -1,0 +1,44 @@
+{
+  "id": "A04-1",
+  "scene": 4,
+  "variant": 1,
+  "title": "Stochastic evolution model for international migration",
+  "doi": "10.1371/journal.pone.0332886",
+  "target_profile": {
+    "font": "DejaVu Serif",
+    "body_pt": 11,
+    "spacing": 1.5,
+    "margin_mm": 25,
+    "page_cm": [
+      21,
+      29.7
+    ],
+    "line_numbers": false
+  },
+  "source_group": "doi:10.1371/journal.pone.0332886",
+  "required_outputs": [
+    "latex/main.tex",
+    "latex/build.sh",
+    "article.pdf",
+    "execution_report.json",
+    "decisions.json",
+    "relocation_report.json",
+    "resolution_audit.json",
+    "editorial_engineering.json",
+    "latex/supplement_1.tex",
+    "latex/supplement_2.tex"
+  ],
+  "source_is_real": true,
+  "editorial_orders_are_benchmark_authored": true,
+  "edition": "2026-11-17-v4",
+  "relocation_required": true,
+  "scoring_contract": {
+    "independent_criteria": 20,
+    "maximum_criteria": 30,
+    "minimum_criteria": 10,
+    "total_points": 100,
+    "all_test_cases_including_incremental_and_negative_controls_share_criterion_ids": true
+  },
+  "supplement_policy": "V4: assemble supplement_B.docx then supplement.docx with independent labels and appendix-qualified A/B table numbering, live pageref navigation, final two-directory clean builds. This replaces V3 single S-prefixed supplement policy.",
+  "v4_contract": "增加第二份真实论文对象摘录supplement_B.docx。两个补充材料局部标题及编号冲突；按supplement_assembly.json顺序组装，使用独立命名空间和附录限定表号。编辑导航必须用真实pageref链接两份补充材料。前插一页后页引用应自动变化，主稿对象身份不变；最终完整工程重新双路径干净构建。"
+}

@@ -1,0 +1,626 @@
+[
+  {
+    "id": "C01",
+    "dimension": "result_correctness",
+    "description": "Observed joint probabilities",
+    "evidence_source": "diagnostics.json.observed.probabilities",
+    "pass_condition": "Observed joint probabilities agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 4,
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 1.0
+        }
+      ],
+      "required_units": 1
+    }
+  },
+  {
+    "id": "C02",
+    "dimension": "result_correctness",
+    "description": "Eligible sample accounting",
+    "evidence_source": "results.audit;observed.counts,populations",
+    "pass_condition": "Eligible sample accounting agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 4,
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 1.0
+        }
+      ],
+      "required_units": 1
+    }
+  },
+  {
+    "id": "C03",
+    "dimension": "identification",
+    "description": "Fixed common age standard",
+    "evidence_source": "diagnostics.json.observed.age_standard",
+    "pass_condition": "Fixed common age standard agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 4,
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 1.0
+        }
+      ],
+      "required_units": 1
+    }
+  },
+  {
+    "id": "C04",
+    "dimension": "statistical_validity",
+    "description": "Replicate joint probability estimates",
+    "evidence_source": "diagnostics.json.observed.replicates",
+    "pass_condition": "Replicate joint probability estimates agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 4,
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 1.0
+        }
+      ],
+      "required_units": 1
+    }
+  },
+  {
+    "id": "C05",
+    "dimension": "statistical_validity",
+    "description": "Official SDR standard errors",
+    "evidence_source": "diagnostics.json.observed.se",
+    "pass_condition": "Official SDR standard errors agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 4,
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 1.0
+        }
+      ],
+      "required_units": 1
+    }
+  },
+  {
+    "id": "C06",
+    "dimension": "statistical_validity",
+    "description": "Simultaneous probability region radii",
+    "evidence_source": "diagnostics.json.observed.radius",
+    "pass_condition": "Simultaneous probability region radii agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 4,
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 1.0
+        }
+      ],
+      "required_units": 1
+    }
+  },
+  {
+    "id": "C07",
+    "dimension": "identification",
+    "description": "Exact-mode minimum feasible transport",
+    "evidence_source": "diagnostics.json.minimum_transport.exact",
+    "pass_condition": "Exact-mode minimum feasible transport agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 4,
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 1.0
+        }
+      ],
+      "required_units": 1
+    }
+  },
+  {
+    "id": "C08",
+    "dimension": "identification",
+    "description": "Region-mode minimum feasible transport",
+    "evidence_source": "diagnostics.json.minimum_transport.uncertain",
+    "pass_condition": "Region-mode minimum feasible transport agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 4,
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 1.0
+        }
+      ],
+      "required_units": 1
+    }
+  },
+  {
+    "id": "C09",
+    "dimension": "result_correctness",
+    "description": "Observed standardized gender gap",
+    "evidence_source": "results.baseline_gap",
+    "pass_condition": "Observed standardized gender gap agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 4,
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 1.0
+        }
+      ],
+      "required_units": 1
+    }
+  },
+  {
+    "id": "C10",
+    "dimension": "identification",
+    "description": "Exact signed policy bounds",
+    "evidence_source": "results.scenarios[].signed",
+    "pass_condition": "Exact signed policy bounds agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 16,
+    "score": "ordinal",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 0.3333333333333333
+        },
+        {
+          "matched_units": 2,
+          "score": 0.6666666666666666
+        },
+        {
+          "matched_units": 3,
+          "score": 1.0
+        }
+      ],
+      "required_units": 3,
+      "units": [
+        "kappa=0",
+        "kappa=0.01",
+        "kappa=0.05"
+      ]
+    }
+  },
+  {
+    "id": "C11",
+    "dimension": "identification",
+    "description": "Exact absolute disparity bounds",
+    "evidence_source": "results.scenarios[].absolute",
+    "pass_condition": "Exact absolute disparity bounds agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 16,
+    "score": "ordinal",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 0.3333333333333333
+        },
+        {
+          "matched_units": 2,
+          "score": 0.6666666666666666
+        },
+        {
+          "matched_units": 3,
+          "score": 1.0
+        }
+      ],
+      "required_units": 3,
+      "units": [
+        "kappa=0",
+        "kappa=0.01",
+        "kappa=0.05"
+      ]
+    }
+  },
+  {
+    "id": "C12",
+    "dimension": "statistical_validity",
+    "description": "Projected signed policy bounds",
+    "evidence_source": "results.scenarios[].signed",
+    "pass_condition": "Projected signed policy bounds agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 16,
+    "score": "ordinal",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 0.3333333333333333
+        },
+        {
+          "matched_units": 2,
+          "score": 0.6666666666666666
+        },
+        {
+          "matched_units": 3,
+          "score": 1.0
+        }
+      ],
+      "required_units": 3,
+      "units": [
+        "kappa=0",
+        "kappa=0.01",
+        "kappa=0.05"
+      ]
+    }
+  },
+  {
+    "id": "C13",
+    "dimension": "statistical_validity",
+    "description": "Projected absolute disparity bounds",
+    "evidence_source": "results.scenarios[].absolute",
+    "pass_condition": "Projected absolute disparity bounds agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 16,
+    "score": "ordinal",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 0.3333333333333333
+        },
+        {
+          "matched_units": 2,
+          "score": 0.6666666666666666
+        },
+        {
+          "matched_units": 3,
+          "score": 1.0
+        }
+      ],
+      "required_units": 3,
+      "units": [
+        "kappa=0",
+        "kappa=0.01",
+        "kappa=0.05"
+      ]
+    }
+  },
+  {
+    "id": "C14",
+    "dimension": "identification",
+    "description": "Exact endpoint optimality certificates",
+    "evidence_source": "diagnostics.json.certificates",
+    "pass_condition": "Exact endpoint optimality certificates agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 16,
+    "score": "ordinal",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 0.3333333333333333
+        },
+        {
+          "matched_units": 2,
+          "score": 0.6666666666666666
+        },
+        {
+          "matched_units": 3,
+          "score": 1.0
+        }
+      ],
+      "required_units": 3,
+      "units": [
+        "kappa=0",
+        "kappa=0.01",
+        "kappa=0.05"
+      ]
+    }
+  },
+  {
+    "id": "C15",
+    "dimension": "statistical_validity",
+    "description": "Projected endpoint optimality certificates",
+    "evidence_source": "diagnostics.json.certificates",
+    "pass_condition": "Projected endpoint optimality certificates agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 16,
+    "score": "ordinal",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 0.3333333333333333
+        },
+        {
+          "matched_units": 2,
+          "score": 0.6666666666666666
+        },
+        {
+          "matched_units": 3,
+          "score": 1.0
+        }
+      ],
+      "required_units": 3,
+      "units": [
+        "kappa=0",
+        "kappa=0.01",
+        "kappa=0.05"
+      ]
+    }
+  },
+  {
+    "id": "C16",
+    "dimension": "identification",
+    "description": "Infeasible sign-region separation",
+    "evidence_source": "diagnostics.json.certificates[].infeasible",
+    "pass_condition": "Infeasible sign-region separation agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 8,
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 1.0
+        }
+      ],
+      "required_units": 1
+    }
+  },
+  {
+    "id": "C17",
+    "dimension": "robustness",
+    "description": "Exact breakdown location",
+    "evidence_source": "diagnostics.json.frontier",
+    "pass_condition": "Exact breakdown location agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 16,
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 1.0
+        }
+      ],
+      "required_units": 1
+    }
+  },
+  {
+    "id": "C18",
+    "dimension": "robustness",
+    "description": "Uncertainty-aware breakdown location",
+    "evidence_source": "diagnostics.json.uncertainty_frontier",
+    "pass_condition": "Uncertainty-aware breakdown location agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 16,
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 1.0
+        }
+      ],
+      "required_units": 1
+    }
+  },
+  {
+    "id": "C19",
+    "dimension": "robustness",
+    "description": "Breakdown endpoint certificates",
+    "evidence_source": "diagnostics.json.certificates[frontier]",
+    "pass_condition": "Breakdown endpoint certificates agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 16,
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 1.0
+        }
+      ],
+      "required_units": 1
+    }
+  },
+  {
+    "id": "C20",
+    "dimension": "result_correctness",
+    "description": "Computed signed and absolute conclusions",
+    "evidence_source": "results.scenarios[].signed_conclusion,absolute_conclusion",
+    "pass_condition": "Computed signed and absolute conclusions agrees with trusted evidence or a valid equivalent mathematical certificate.",
+    "weight": 8,
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Array order ignored for keyed scenarios/certificates; any feasible primal/dual optimizer or separating ray accepted. Numeric atol=2e-7, rtol=1e-6. Frontier brackets may differ within 1e-5.",
+    "partial_credit": {
+      "levels": [
+        {
+          "matched_units": 0,
+          "score": 0.0
+        },
+        {
+          "matched_units": 1,
+          "score": 1.0
+        }
+      ],
+      "required_units": 1
+    }
+  },
+  {
+    "id": "C21",
+    "dimension": "presentation",
+    "weight": 2,
+    "description": "Static editable SVG figures and matching rendered PNGs.",
+    "evidence_source": "figures/*.svg; figures/*.png",
+    "pass_condition": "Every requested figure contains visible text and vector data marks; its PNG agrees with an actual SVG rasterization.",
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Equivalent static scientific layouts, nested SVG groups, normal plotting-library exports and software choices are accepted."
+  },
+  {
+    "id": "C22",
+    "dimension": "presentation",
+    "weight": 2,
+    "description": "The research briefing visibly embeds the submitted figures.",
+    "evidence_source": "report.docx: document.xml, relationships and media",
+    "pass_condition": "All requested PNGs are visibly embedded in the document body.",
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Equivalent static scientific layouts, nested SVG groups, normal plotting-library exports and software choices are accepted."
+  },
+  {
+    "id": "C23",
+    "dimension": "reproducibility",
+    "weight": 2,
+    "description": "The input provenance is tied to runnable source.",
+    "evidence_source": "analysis.py; run.json: source_sha256",
+    "pass_condition": "Nonempty analysis source and matching original input hashes are present.",
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Equivalent static scientific layouts, nested SVG groups, normal plotting-library exports and software choices are accepted."
+  },
+  {
+    "id": "C24",
+    "dimension": "reproducibility",
+    "weight": 2,
+    "description": "The independently isolated analysis reproduces scientifically valid results.",
+    "evidence_source": "Verifier-controlled replay: results.json and diagnostics.json",
+    "pass_condition": "The low-privilege no-network Linux replay completes and its scientific values and witnesses satisfy the same published research targets.",
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Equivalent static scientific layouts, nested SVG groups, normal plotting-library exports and software choices are accepted."
+  },
+  {
+    "id": "C25",
+    "dimension": "presentation",
+    "weight": 2,
+    "description": "The research briefing exposes numerical evidence in visible tables.",
+    "evidence_source": "report.docx: visible table cells and paragraphs",
+    "pass_condition": "A numerical table supports the scientific briefing; at least four numerical cells and substantive report text are visible.",
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Equivalent static scientific layouts, nested SVG groups, normal plotting-library exports and software choices are accepted."
+  },
+  {
+    "id": "C26",
+    "dimension": "reproducibility",
+    "weight": 2,
+    "description": "The invocation and actual software are declared.",
+    "evidence_source": "run.json: command and versions",
+    "pass_condition": "A nonempty invocation and nonempty strings for the declared software versions are provided; software choice is unrestricted.",
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Equivalent static scientific layouts, nested SVG groups, normal plotting-library exports and software choices are accepted."
+  }
+]

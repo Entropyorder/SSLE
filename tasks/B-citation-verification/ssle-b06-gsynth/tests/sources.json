@@ -1,0 +1,24 @@
+{
+  "task": "ssle-b06-gsynth",
+  "files": [
+    {
+      "kind": "merge_pdf",
+      "name": "review-copy.pdf",
+      "source": {
+        "urls": [
+          "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S1047198716000024"
+        ],
+        "bytes": 1618871,
+        "sha256": "2de2ea30e20bfcc96540bae2ee1584071ee57821f4dbe924fd19a8b30403f794"
+      },
+      "appendix": "review_appendix.pdf",
+      "appendix_bytes": 299615,
+      "appendix_sha256": "471a039ab964d9e8227576d8340da62e7aaa0d286fe15a3562bbc401daf3ea34",
+      "keep_pages": 17,
+      "id_region": "/ID[<5FC3B4C28A18C3AB2110C2B8C2AFC298><BF37724DC48EEA96283021FF7CE3FE9E>]",
+      "bytes": 1888578,
+      "sha256": "7dfef29272781e8767fee4db06768fdaa86a1906429e971ddc08ce4ac23502a6",
+      "note": "The publisher PDF is downloaded from Cambridge Core and verified by exact SHA-256. review-copy.pdf is rebuilt deterministically by inserting the task-generated editorial appendix pages into the downloaded source PDF and pinning the trailer /ID; the resulting bytes match the original task material exactly, including the original review-copy.pdf SHA-256 recorded in tests/trusted/case.json."
+    }
+  ]
+}

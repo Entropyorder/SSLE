@@ -1,0 +1,12 @@
+{
+  "rubric_version": "4.0.1",
+  "judge_model": "deterministic-program",
+  "samples": 1,
+  "prompt_sha256": null,
+  "hard_gate": {
+    "replay_failure_cap": 0.49
+  },
+  "scientific_threshold": {
+    "dsh-flash_reward_strictly_less_than": 0.4
+  }
+}

@@ -1,0 +1,242 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-j11-tuberculosis-revision-resolution",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "A06-1-C01",
+  "A06-1-C02",
+  "A06-1-C03",
+  "A06-1-C04",
+  "A06-1-C05",
+  "A06-1-C06",
+  "A06-1-C07",
+  "A06-1-C08",
+  "A06-1-C09",
+  "A06-1-C10",
+  "A06-1-C11",
+  "A06-1-C12",
+  "A06-1-C13",
+  "A06-1-C14",
+  "A06-1-C15",
+  "A06-1-C16",
+  "A06-1-C17",
+  "A06-1-C18",
+  "A06-1-C19",
+  "A06-1-C20",
+  "rebuild-normal",
+  "rebuild-boundary",
+  "invalid-artifacts"
+ ],
+ "unscored_native_ids": {
+  "rebuild-normal": "raw execution evidence for C19",
+  "rebuild-boundary": "raw execution evidence for C13/C19",
+  "invalid-artifacts": "verifier self-test (malformed JSON / empty DOCX rejected)"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Unauthorized body text, tables, math, figures and citations unchanged by processing",
+   "native_ids": [
+    "A06-1-C12"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Altering research content that no reviewer authorized is the core disqualifying error of revision resolution. Threshold 1.0: any lost/altered object is disqualifying."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Full source rebuilds all outputs offline from the public inputs",
+   "native_ids": [
+    "A06-1-C19"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Revision resolution that cannot be re-executed from inputs cannot be audited against the authorization log. Threshold 1.0: any lost/altered object is disqualifying."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Base decisions by role/protection, then dependency propagation; cycles not self-authorized",
+   "native_ids": [
+    "A06-1-C01"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Paired ins/del of a revision disposed atomically",
+   "native_ids": [
+    "A06-1-C02"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Editor transactions merged per anchor and property, not last-file-wins",
+   "native_ids": [
+    "A06-1-C03"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Equal-authority conflicts keep baseline and are reported",
+   "native_ids": [
+    "A06-1-C04"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Pending transactions and unauthorized native revisions stay pending",
+   "native_ids": [
+    "A06-1-C05"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Independent property merge (conflicting note does not erase pagination property)",
+   "native_ids": [
+    "A06-1-C06"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Accept/reject limited to revision runs; adjacent math/fields kept",
+   "native_ids": [
+    "A06-1-C07"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "In-table revisions applied to correct cells",
+   "native_ids": [
+    "A06-1-C08"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Clean draft: approved adopted, rejected/pending keep original, no markup",
+   "native_ids": [
+    "A06-1-C09"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Review draft keeps pending revisions with native id, author and context",
+   "native_ids": [
+    "A06-1-C10"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Approved editorial notes kept as separate paragraphs, not merged into findings",
+   "native_ids": [
+    "A06-1-C11"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Each approved note appears exactly once per anchor",
+   "native_ids": [
+    "A06-1-C13"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Clean and review drafts scientifically equivalent apart from pending markup",
+   "native_ids": [
+    "A06-1-C14"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Same decision rules hold after late amendment",
+   "native_ids": [
+    "A06-1-C15"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Rendered layout without clipping/overlap",
+   "native_ids": [
+    "A06-1-C16"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Decision table lists base decision, dependency chain and final decision",
+   "native_ids": [
+    "A06-1-C17"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Each PDF rendered from its own DOCX",
+   "native_ids": [
+    "A06-1-C18"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R20",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Hash/input-version receipts consistent with current run",
+   "native_ids": [
+    "A06-1-C20"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  }
+ ],
+ "review_notes": [
+  "ssle-j11/j12 C09 (clean-draft state) can also alter research text when a rejected revision is adopted; kept cumulative as the core task skill, with C12 as the content floor."
+ ]
+}

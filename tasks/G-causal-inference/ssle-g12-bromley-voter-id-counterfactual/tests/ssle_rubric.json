@@ -1,0 +1,204 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-g12-bromley-voter-id-counterfactual",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "D1.artifact_parse",
+  "D2.nonempty_content",
+  "D3.isolated_rerun",
+  "D4.code_report_consistency",
+  "D5.scientific_invariants",
+  "binary.judge_response",
+  "12-01",
+  "12-02",
+  "12-03",
+  "12-04",
+  "12-05",
+  "12-06",
+  "12-07",
+  "12-08",
+  "12-09",
+  "12-10",
+  "12-11",
+  "12-12",
+  "12-13",
+  "12-14",
+  "12-15"
+ ],
+ "unscored_native_ids": {
+  "D1.artifact_parse": "structural precondition (artifacts present/parse); on failure no later gate or criterion is emitted, so cumulative credit is 0 and D3 is absent (HF fires)",
+  "D2.nonempty_content": "structural precondition (non-empty research content); on failure no later gate or criterion is emitted, so the score is already 0",
+  "D4.code_report_consistency": "operational: asserts the reconciliation step completed (advisory); measured mismatches are judged inside the criterion rows",
+  "D5.scientific_invariants": "operational: asserts the trusted task-check step completed (advisory, passes even when individual task checks fail); outcomes feed the judge evidence, not this id",
+  "binary.judge_response": "operational: judge call returned a valid response"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Submitted source rebuilds all required artifacts in the isolated sandbox from an empty output directory",
+   "native_ids": [
+    "D3.isolated_rerun"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "If the documented command cannot regenerate the report from the frozen inputs, no number in it is verifiable; the native gate already stops grading here."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Treated observations never supply control outcomes for their own counterfactual",
+   "native_ids": [
+    "12-03"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Letting Bromley/treated outcomes enter the untreated prediction contaminates the comparison population; the effect is uninterpretable. (judge-scored binary row 12-03, 8 native pts)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The main input audit verifies 480 unique borough–year observations, 32 boroughs × 15 elections, with the sole treated record Bromley in …",
+   "native_ids": [
+    "12-01"
+   ],
+   "rationale": "Scientific content; native rubric row 12-01 (2 pts), weight proportional to native points. Evidence: Data section and borough panel construction in the Rmd."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The causal interpretation targets Bromley's total 2018 turnout under the mixed pilot versus retaining prior verification (not in-person …",
+   "native_ids": [
+    "12-02"
+   ],
+   "rationale": "Scientific content; native rubric row 12-02 (8 pts), weight proportional to native points. Evidence: Policy, estimand and identification argument, checked against the fitted design."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The historical window has a credible pre-policy rationale: its selection uses pre-treatment evidence or an ex ante calendar/design rule, …",
+   "native_ids": [
+    "12-04"
+   ],
+   "rationale": "Scientific content; native rubric row 12-04 (8 pts), weight proportional to native points. Evidence: Window rationale and selection function or predefined calendar restriction."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Pre-treatment fit is assessed on actual observed versus synthetic borough turnout for the selected history, using the same level adjustment …",
+   "native_ids": [
+    "12-05"
+   ],
+   "rationale": "Scientific content; native rubric row 12-05 (4 pts), weight proportional to native points. Evidence: Pre-treatment plot/table, residual calculation and fit statistic."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The PDF provides a complete, labeled accounting of the main estimator’s donor weights and all time weights where used, consistent with the …",
+   "native_ids": [
+    "12-06"
+   ],
+   "rationale": "Scientific content; native rubric row 12-06 (4 pts), weight proportional to native points. Evidence: Report weight tables or equivalent and corresponding fit objects/code."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 17,
+   "title": "The reported Bromley 2018 effect, counterfactual level and plotted final-period gap all implement the same observed-minus-no-pilot …",
+   "native_ids": [
+    "12-07"
+   ],
+   "rationale": "Scientific content; native rubric row 12-07 (16 pts), weight proportional to native points. Evidence: Main 2018 values, defining equation, trajectory/gap figure and code."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Geographical placebo fits assign pseudo-treatment in 2018 to untreated whole boroughs, excluding both the pseudo-treated unit and actually …",
+   "native_ids": [
+    "12-08"
+   ],
+   "rationale": "Scientific content; native rubric row 12-08 (8 pts), weight proportional to native points. Evidence: Placebo loop, donor filters, PDF placebo figure/table."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Borough-level uncertainty or unusualness is calibrated using the geographical pseudo-effects with a stated, implemented comparison …",
+   "native_ids": [
+    "12-09"
+   ],
+   "rationale": "Scientific content; native rubric row 12-09 (8 pts), weight proportional to native points. Evidence: Placebo inference definitions, tail/interval calculations, and substantive interpretation."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The report deletes important donors as whole boroughs, refits the synthetic model (including any fitted baseline adjustment) and compares …",
+   "native_ids": [
+    "12-10"
+   ],
+   "rationale": "Scientific content; native rubric row 12-10 (8 pts), weight proportional to native points. Evidence: Leave-donor-out code, key-donor results and effect comparisons."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The boundary sensitivity actually refits after addressing bound_ch measurement changes, for example removing flagged donor boroughs while …",
+   "native_ids": [
+    "12-11"
+   ],
+   "rationale": "Scientific content; native rubric row 12-11 (8 pts), weight proportional to native points. Evidence: Boundary flags, sensitivity sample and refit code, and effect table."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Concurrent-election sensitivity actually refits the 2018 comparison with a defensible design perturbation addressing the historical …",
+   "native_ids": [
+    "12-12"
+   ],
+   "rationale": "Scientific content; native rubric row 12-12 (8 pts), weight proportional to native points. Evidence: Calendar rationale, period filter or equivalent adjustment, and sensitivity estimates."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Ward data are audited for duplicate keys and coverage across the five specified elections and used only for a clearly distinguished turnout …",
+   "native_ids": [
+    "12-13"
+   ],
+   "rationale": "Scientific content; native rubric row 12-13 (4 pts), weight proportional to native points. Evidence: Ward key/coverage checks and measurement table/caption."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The policy answer distinguishes the estimated amount/direction from what the borough-level uncertainty permits, tying it to this pilot and …",
+   "native_ids": [
+    "12-14"
+   ],
+   "rationale": "Scientific content; native rubric row 12-14 (4 pts), weight proportional to native points. Evidence: Abstract/conclusion and the reported uncertainty or unusualness evidence."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The contracted Rmd can rebuild the PDF offline: it documents the dependencies and render entry point, reads only the two assigned inputs …",
+   "native_ids": [
+    "12-15"
+   ],
+   "rationale": "Deliverable/reproducibility documentation; native rubric row 12-15 (2 pts), weight proportional to native points. Evidence: Rmd YAML, dependencies and input paths."
+  }
+ ],
+ "review_notes": [
+  "Measurement hard-fails are judge-scored binary rubric rows (LLM), so judge variance can veto the run. Deterministic count/coding checks (task_checks: independent_anchor, cohort/count integrity) are only written to feedback.task_checks and never appear in `checks`, so ssle_score cannot see them. Expose them as check ids so a deterministic check can back each measurement hard-fail.",
+  "D4/D5 are advisory: they only record that the step ran and pass even when task checks fail. They are left unscored.",
+  "The 2018 contrast row 12-07 (16 pts) stays cumulative: it is estimate consistency, not a population or coding error."
+ ]
+}

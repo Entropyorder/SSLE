@@ -1,0 +1,72 @@
+[
+  {
+    "source_id": "oig-2018",
+    "filename": "oig-2018.pdf",
+    "title": "Management Weaknesses Delayed Response to Flint Water Crisis",
+    "publisher": "EPA Office of Inspector General",
+    "publication_date": "2018-07-19",
+    "url": "https://www.epa.gov/sites/default/files/2018-07/documents/_epaoig_20180719-18-p-0221.pdf",
+    "retrieved_date": "2026-11-16",
+    "pages": 74,
+    "bytes": 1366849,
+    "sha256": "c4ea43671a6ddf763c9f01253618c130d208cdb27823083d12e2e2a32eab1dd4",
+    "quality": "Digital official audit with chronology, regulatory analysis, agency response and multi-page tables.",
+    "license": "Official US federal government publication, publicly released; US federal-authored material is generally public domain under17 USC105. Embedded credited third-party material retains its original rights. Supplied unchanged for research evidence analysis with attribution; logos imply no endorsement."
+  },
+  {
+    "source_id": "emergency-order-2016",
+    "filename": "emergency-order-2016.pdf",
+    "title": "Emergency Administrative Order, SDWA-05-2016-0001",
+    "publisher": "US Environmental Protection Agency",
+    "publication_date": "2016-01-21",
+    "url": "https://www.epa.gov/sites/default/files/2016-01/documents/1_21_sdwa_1431_emergency_admin_order_012116.pdf",
+    "retrieved_date": "2026-11-16",
+    "pages": 18,
+    "bytes": 3383136,
+    "sha256": "fc9c30b135f2b44b669241268029e36fa3d5e1308d5fb126c50c5e251622ca3c",
+    "quality": "Genuine image-only signed legal instrument; no embedded searchable text.",
+    "license": "Official US federal government publication, publicly released; US federal-authored material is generally public domain under17 USC105. Embedded credited third-party material retains its original rights. Supplied unchanged for research evidence analysis with attribution; logos imply no endorsement."
+  },
+  {
+    "source_id": "residences-2015",
+    "filename": "residences-2015.pdf",
+    "title": "Transmittal of Final Report \u2014 High Lead at Three Residences in Flint, Michigan",
+    "publisher": "EPA Region 5",
+    "publication_date": "2015-11-04",
+    "url": "https://www.epa.gov/sites/default/files/2015-11/documents/transmittal_of_final_redacted_report_to_mdeq.pdf",
+    "retrieved_date": "2026-11-16",
+    "pages": 28,
+    "bytes": 4123825,
+    "sha256": "67d3504aff224b4ca5df998743d3b8623979779976cf13e423d29f6d4ff94931",
+    "quality": "Genuine image-only redacted final technical report and laboratory appendices. Transmittal and underlying report dates differ.",
+    "license": "Official US federal government publication, publicly released; US federal-authored material is generally public domain under17 USC105. Embedded credited third-party material retains its original rights. Supplied unchanged for research evidence analysis with attribution; logos imply no endorsement."
+  },
+  {
+    "source_id": "filter-2016",
+    "filename": "filter-2016.pdf",
+    "title": "Flint, MI Filter Challenge Assessment",
+    "publisher": "US EPA in coordination with the Unified Command Group",
+    "publication_date": "2016-06-22",
+    "url": "https://www.epa.gov/sites/default/files/2016-06/documents/filter_challenge_assesment_field_report_-_epa_v5.pdf",
+    "retrieved_date": "2026-11-16",
+    "pages": 6,
+    "bytes": 287861,
+    "sha256": "6a4d77becdf80a536c9800783e18444c313b6b85abcc11254ef2f1092e28b8f7",
+    "quality": "Digital narrative, embedded chart summaries with unequal denominators, and scanned signed CDC/ATSDR letter.",
+    "license": "Official US federal government publication, publicly released; US federal-authored material is generally public domain under17 USC105. Embedded credited third-party material retains its original rights. Supplied unchanged for research evidence analysis with attribution; logos imply no endorsement."
+  },
+  {
+    "source_id": "cdc-2016",
+    "filename": "cdc-2016.pdf",
+    "title": "Blood Lead Levels Among Children Aged <6 Years \u2014 Flint, Michigan, 2013\u20132016",
+    "publisher": "CDC, Morbidity and Mortality Weekly Report",
+    "publication_date": "2016-07-01",
+    "url": "https://www.cdc.gov/mmwr/volumes/65/wr/pdfs/mm6525e1.pdf",
+    "retrieved_date": "2026-11-16",
+    "pages": 5,
+    "bytes": 247300,
+    "sha256": "20bb8579904485ed0400a1e521b84b7ccdd363e20c41b05316befd3b914e67b8",
+    "quality": "Official digital issue pages650\u2013654 with an early-release date, multi-level tables and epidemiological limitations.",
+    "license": "Official US federal government publication, publicly released; US federal-authored material is generally public domain under17 USC105. Embedded credited third-party material retains its original rights. Supplied unchanged for research evidence analysis with attribution; logos imply no endorsement."
+  }
+]

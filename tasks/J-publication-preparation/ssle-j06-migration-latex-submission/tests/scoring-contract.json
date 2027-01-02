@@ -1,0 +1,210 @@
+{
+  "schema": "public-weighted-rubric-v1",
+  "fixed_check_ids": true,
+  "document_sha256": "d0dc44bf9802d6375444c6facc5decc239235f166274de7e36ff1e661ef1e604",
+  "criteria": [
+    {
+      "id": "A04-1-C01",
+      "max_points": 1,
+      "title": "正文与作者信息完整",
+      "evidence": "**正文与作者信息完整**：Word全文及全部作者/单位不得被转换器元数据覆盖而丢失。",
+      "source_line": "| A04-1-C01 | 8 | **正文与作者信息完整**：Word全文及全部作者/单位不得被转换器元数据覆盖而丢失。 |",
+      "original_max_points": 8,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A04-1-C02",
+      "max_points": 4,
+      "title": "原生数学转换",
+      "evidence": "**原生数学转换**：公式结构、分式、求和、上下标和标签语义完整，允许等价折行。",
+      "source_line": "| A04-1-C02 | 8 | **原生数学转换**：公式结构、分式、求和、上下标和标签语义完整，允许等价折行。 |",
+      "original_max_points": 8,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A04-1-C03",
+      "max_points": 4,
+      "title": "双补充命名空间",
+      "evidence": "**双补充命名空间**：两个补充同名标题/同号对象具有独立稳定标签，主稿不受污染；附录顺序及限定表号符合supplement_assembly。",
+      "source_line": "| A04-1-C03 | 8 | **双补充命名空间**：两个补充同名标题/同号对象具有独立稳定标签，主稿不受污染；附录顺序及限定表号符合supplement_assembly。 |",
+      "original_max_points": 8,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A04-1-C04",
+      "max_points": 10,
+      "title": "动态图表引用",
+      "evidence": "**动态图表引用**：正文使用真实label/ref，不以原编号硬编码伪装可更新关系。",
+      "source_line": "| A04-1-C04 | 8 | **动态图表引用**：正文使用真实label/ref，不以原编号硬编码伪装可更新关系。 |",
+      "original_max_points": 8,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A04-1-C05",
+      "max_points": 4,
+      "title": "补充材料保真",
+      "evidence": "**补充材料保真**：supplement.docx中的表格或数学摘录完整进入项目，明确为编辑转载。",
+      "source_line": "| A04-1-C05 | 6 | **补充材料保真**：supplement.docx中的表格或数学摘录完整进入项目，明确为编辑转载。 |",
+      "original_max_points": 6,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A04-1-C06",
+      "max_points": 4,
+      "title": "页引用重排验证",
+      "evidence": "**页引用重排验证**：导航用真实pageref绑定两份补充入口；前插一页后两处显示页码自动变化且仍指正确入口，不硬编码数字。",
+      "source_line": "| A04-1-C06 | 6 | **页引用重排验证**：导航用真实pageref绑定两份补充入口；前插一页后两处显示页码自动变化且仍指正确入口，不硬编码数字。 |",
+      "original_max_points": 6,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A04-1-C07",
+      "max_points": 10,
+      "title": "新增对象后的更新",
+      "evidence": "**新增对象后的更新**：插入编辑图/表后原对象REF自动更新，科学内容不变。",
+      "source_line": "| A04-1-C07 | 6 | **新增对象后的更新**：插入编辑图/表后原对象REF自动更新，科学内容不变。 |",
+      "original_max_points": 6,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A04-1-C08",
+      "max_points": 4,
+      "title": "合并后再次构建",
+      "evidence": "**合并后再次构建**：补充材料加入后的最终工程在两处新目录均清缓存构建，不引用加入前验收记录。",
+      "source_line": "| A04-1-C08 | 6 | **合并后再次构建**：补充材料加入后的最终工程在两处新目录均清缓存构建，不引用加入前验收记录。 |",
+      "original_max_points": 6,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A04-1-C09",
+      "max_points": 1,
+      "title": "原生表格合并结构",
+      "evidence": "**原生表格合并结构**：表头、跨行/列和数值精度保持，不能只保留纯文本近似表。",
+      "source_line": "| A04-1-C09 | 5 | **原生表格合并结构**：表头、跨行/列和数值精度保持，不能只保留纯文本近似表。 |",
+      "original_max_points": 5,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A04-1-C10",
+      "max_points": 4,
+      "title": "图片与图注身份",
+      "evidence": "**图片与图注身份**：所有原图及图注绑定正确，不依赖Word宿主路径。",
+      "source_line": "| A04-1-C10 | 5 | **图片与图注身份**：所有原图及图注绑定正确，不依赖Word宿主路径。 |",
+      "original_max_points": 5,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A04-1-C11",
+      "max_points": 10,
+      "title": "源码资源闭包",
+      "evidence": "**源码资源闭包**：主文件、include、宏和图片都位于工程内，可从归档独立编译。",
+      "source_line": "| A04-1-C11 | 5 | **源码资源闭包**：主文件、include、宏和图片都位于工程内，可从归档独立编译。 |",
+      "original_max_points": 5,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A04-1-C12",
+      "max_points": 3,
+      "title": "无未定义引用",
+      "evidence": "**无未定义引用**：最终两轮编译无未定义引用、重复标签和缺字。",
+      "source_line": "| A04-1-C12 | 5 | **无未定义引用**：最终两轮编译无未定义引用、重复标签和缺字。 |",
+      "original_max_points": 5,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A04-1-C13",
+      "max_points": 10,
+      "title": "长表页面质量",
+      "evidence": "**长表页面质量**：长表跨页表头、宽表方向及最右列可读，表体≥9pt。",
+      "source_line": "| A04-1-C13 | 4 | **长表页面质量**：长表跨页表头、宽表方向及最右列可读，表体≥9pt。 |",
+      "original_max_points": 4,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A04-1-C14",
+      "max_points": 1,
+      "title": "长式和网址阅读",
+      "evidence": "**长式和网址阅读**：数学及长链接不越界，合法断行不改变字符含义。",
+      "source_line": "| A04-1-C14 | 4 | **长式和网址阅读**：数学及长链接不越界，合法断行不改变字符含义。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A04-1-C15",
+      "max_points": 1,
+      "title": "文献内容守恒",
+      "evidence": "**文献内容守恒**：引文/文献列表完整，不在转换中漏掉作者和条目。",
+      "source_line": "| A04-1-C15 | 4 | **文献内容守恒**：引文/文献列表完整，不在转换中漏掉作者和条目。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A04-1-C16",
+      "max_points": 3,
+      "title": "两目录内容一致",
+      "evidence": "**两目录内容一致**：两个干净路径构建的实际页面和文本一致，忽略无意义PDF元数据差异。",
+      "source_line": "| A04-1-C16 | 4 | **两目录内容一致**：两个干净路径构建的实际页面和文本一致，忽略无意义PDF元数据差异。 |",
+      "original_max_points": 4,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A04-1-C17",
+      "max_points": 3,
+      "title": "动态测试证据",
+      "evidence": "**动态测试证据**：报告列出插入前后标签值及同作用域目标，不能只声明通过。",
+      "source_line": "| A04-1-C17 | 2 | **动态测试证据**：报告列出插入前后标签值及同作用域目标，不能只声明通过。 |",
+      "original_max_points": 2,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A04-1-C18",
+      "max_points": 3,
+      "title": "最终PDF对应",
+      "evidence": "**最终PDF对应**：article.pdf来自最终含补充材料的当前源码。",
+      "source_line": "| A04-1-C18 | 2 | **最终PDF对应**：article.pdf来自最终含补充材料的当前源码。 |",
+      "original_max_points": 2,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A04-1-C19",
+      "max_points": 10,
+      "title": "最终工程双路径编译",
+      "evidence": "**最终工程双路径编译**：含两份补充的最终工程在两个新绝对路径清缓存重编译，正文相同；旧版单补充编译记录不能替代。",
+      "source_line": "| A04-1-C19 | 2 | **最终工程双路径编译**：含两份补充的最终工程在两个新绝对路径清缓存重编译，正文相同；旧版单补充编译记录不能替代。 |",
+      "original_max_points": 2,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A04-1-C20",
+      "max_points": 10,
+      "title": "依赖/哈希记录",
+      "evidence": "**依赖/哈希记录**：最终工程、输入及输出的实际清单可追溯。",
+      "source_line": "| A04-1-C20 | 2 | **依赖/哈希记录**：最终工程、输入及输出的实际清单可追溯。 |",
+      "original_max_points": 2,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    }
+  ],
+  "revision": "experimental-shared-ease-reweight-v1",
+  "supersedes_weight_table_only": true,
+  "original_instruction_sha256": "20c355c37b7a657d96959576006728e3f11087f257371deb006e40555634b9de"
+}

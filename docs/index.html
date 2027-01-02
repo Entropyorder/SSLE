@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f1">
+  <title>SSLE — Social Scientists' Last Exam</title>
+  <meta name="description" content="Can AI agents deliver research without a fatal flaw? Explore SSLE results for 11 models and 118 expert-written social science research tasks.">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer src="assets/benchmark-data.js"></script>
+  <script defer src="assets/tasks-data.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body id="overview">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="filter" viewBox="0 0 24 24"><path d="M3 7h6m4 0h8M3 17h10m4 0h4"/><circle cx="11" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></symbol>
+  </svg>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="#overview"><strong>SSLE</strong><span>Social Scientists' Last Exam</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#results">Results</a>
+        <a href="#inside" hidden>Inside a task</a>
+        <a href="#tasks">Tasks</a>
+        <button type="button" id="menu-toggle" aria-expanded="false" aria-controls="resources" aria-label="Project links">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg>
+        </button>
+        <div id="resources">
+          <a href="https://arxiv.org/" target="_blank" rel="noreferrer">Paper <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          <a href="https://github.com/Entropyorder/SSLE" target="_blank" rel="noreferrer">GitHub <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          <a href="https://huggingface.co/datasets/EntroAI/SSLE" target="_blank" rel="noreferrer">Hugging Face <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+      </nav>
+    </div>
+    <div class="reading-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <header class="hero wrap">
+      <div class="hero-copy">
+        <h1>Social Scientists’<br><em>Last Exam</em></h1>
+        <p class="question">Can AI agents deliver research without a fatal flaw?</p>
+        <p class="description">SSLE tests AI agents on 118 expert-written research tasks across 10 social science domains. A single critical error can invalidate an entire submission.</p>
+        <div class="actions">
+          <a class="button primary" href="https://arxiv.org/" target="_blank" rel="noreferrer" aria-label="Paper on arXiv">
+            <svg class="icon file" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h5"/></svg>
+            Paper <svg class="icon external" aria-hidden="true"><use href="#out"/></svg>
+          </a>
+          <a class="button" href="https://github.com/Entropyorder/SSLE" target="_blank" rel="noreferrer">
+            <img src="assets/logos/github.svg" alt="" width="19" height="19">GitHub <svg class="icon external" aria-hidden="true"><use href="#out"/></svg>
+          </a>
+          <a class="button" href="https://huggingface.co/datasets/EntroAI/SSLE" target="_blank" rel="noreferrer">
+            <img src="assets/logos/huggingface.svg" alt="" width="23" height="23">Hugging Face <svg class="icon external" aria-hidden="true"><use href="#out"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <img src="assets/art/inquiry.webp" srcset="assets/art/inquiry-small.webp 816w, assets/art/inquiry.webp 1536w" sizes="(max-width: 760px) 95vw, (min-width: 1440px) 684px, 48vw" width="1536" height="1024" fetchpriority="high" alt="">
+        <svg class="marginalia" viewBox="0 0 690 460" fill="none" stroke="currentColor">
+          <path d="M75 184A224 224 0 0 1 421 21" stroke-dasharray="2 5"/>
+          <circle cx="135" cy="55" r="4" fill="currentColor"/>
+          <path d="M128 55h14m-7-7v14"/>
+          <circle class="signal" cx="664" cy="88" r="9"/>
+        </svg>
+      </div>
+    </header>
+
+    <section id="results" aria-labelledby="results-title">
+      <div class="stat-strip">
+        <dl class="stats wrap">
+          <div>
+            <dt><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M10 7h18v24H10zM14 3h18v24M6 11v23h18M15 13h8m-8 5h8m-8 5h5"/></svg>Research tasks</dt>
+            <dd>118</dd>
+          </div>
+          <div>
+            <dt><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="14"/><ellipse cx="18" cy="18" rx="6.5" ry="14"/><path d="M4 18h28M7 10q11 4 22 0M7 26q11-4 22 0"/></svg>Domains</dt>
+            <dd>10</dd>
+          </div>
+          <div>
+            <dt><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M4 4h10v10H4zM22 4h10v10H22zM22 22h10v10H22zM4 22h10v10H4zM14 9h8m5 5v8m-5 5h-8"/></svg>Research stages</dt>
+            <dd>4</dd>
+          </div>
+          <div>
+            <dt><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M12 6H6v26h24V6h-6M13 3h10v6H13zM11 15l2 2 4-5m-6 12 2 2 4-5m3-6h5m-5 9h5"/></svg>Rubric items</dt>
+            <dd>2,181</dd>
+          </div>
+          <div>
+            <dt><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 3Q12 7 5 8v8q0 11 13 17 13-6 13-17V8Q24 7 18 3ZM14 13l8 8m0-8-8 8"/></svg>Hard-fail vetoes</dt>
+            <dd>254</dd>
+          </div>
+          <div>
+            <dt><svg viewBox="0 0 36 36" aria-hidden="true"><path d="m18 2 14 8-14 8-14-8zM4 17l14 8 14-8M4 24l14 8 14-8"/></svg>Models</dt>
+            <dd>11</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="wrap results-content">
+        <div class="section-row">
+          <h2 id="results-title"><span class="section-no">01</span>Results</h2>
+          <a class="jump" href="#leaderboard">View leaderboard <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <noscript>JavaScript is required for the interactive charts, leaderboard and task catalog. <a href="https://github.com/Entropyorder/SSLE">View SSLE on GitHub</a>.</noscript>
+        <div class="charts">
+          <figure>
+            <h3>Model performance <span class="figure-no">Fig. 1</span></h3>
+            <div class="legend">
+              <span><i class="swatch rv"></i>Research Validity</span>
+              <span><i class="swatch cc"></i>Capability Coverage</span>
+            </div>
+            <div class="plot" id="leaderboard-bars"></div>
+            <figcaption>RV (upper bar) and CC (lower bar) are mean scores on a 0–100 scale, with equal weight for each task. Whiskers show 95% confidence intervals.</figcaption>
+          </figure>
+          <figure>
+            <h3>Cost vs. validity <span class="figure-no">Fig. 2</span></h3>
+            <div class="legend">
+              <span><i class="bubble-key" aria-hidden="true"></i>Bubble area represents median agent turns</span>
+              <span><i class="pareto-key" aria-hidden="true"></i>Pareto frontier</span>
+            </div>
+            <div class="plot" id="resource-plot"></div>
+            <figcaption>Each point represents one model. Cost is the median estimated spend per task at published list prices; bubble area shows median agent turns. The dashed frontier marks models not matched by another model that is both cheaper and higher on Research Validity; the shaded region below it is Pareto-dominated.</figcaption>
+          </figure>
+        </div>
+        <dl class="metrics">
+          <div><dt><span class="rv">RV</span>Research Validity</dt><dd>A task earns its cumulative score only if it passes every hard-fail check. Otherwise it scores zero.</dd></div>
+          <div><dt><span class="cc">CC</span>Capability Coverage</dt><dd>Average credit across all rubric items, including partial credit on tasks that fail a critical check.</dd></div>
+          <div><dt><span>FP</span>Full-Pass Rate</dt><dd>The percentage of task runs that pass every rubric item, including all hard-fail checks.</dd></div>
+        </dl>
+
+        <section id="leaderboard" aria-labelledby="leaderboard-title">
+          <div class="table-tools">
+            <h3 id="leaderboard-title">Leaderboard</h3>
+            <label class="search-field">
+              <svg class="icon" aria-hidden="true"><use href="#search"/></svg>
+              <input type="search" id="model-search" placeholder="Filter models" aria-label="Filter models by name" aria-controls="results-tbody">
+            </label>
+          </div>
+          <p class="scroll-hint">Scroll for more columns <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></p>
+          <section class="table-scroll" tabindex="0" aria-label="Sortable model results">
+            <table aria-describedby="table-note">
+              <caption class="sr-only">SSLE model results, ranked by Research Validity. Use column headings to sort.</caption>
+              <thead>
+                <tr>
+                  <th scope="col"><button type="button" data-key="rank" aria-label="Rank by Research Validity">#</button></th>
+                  <th scope="col"><button type="button" data-key="model">Model</button></th>
+                  <th scope="col" aria-sort="descending"><button type="button" data-key="rv">Research<br>Validity</button></th>
+                  <th scope="col"><button type="button" data-key="cc">Capability<br>Coverage</button></th>
+                  <th scope="col"><button type="button" data-key="fp">Full-Pass<br>Rate</button></th>
+                  <th scope="col"><button type="button" data-key="positive">Positive<br>tasks</button></th>
+                  <th scope="col"><button type="button" data-key="cost">Median<br>cost (USD)</button></th>
+                  <th scope="col"><button type="button" data-key="turns">Median<br>agent turns</button></th>
+                </tr>
+              </thead>
+              <tbody id="results-tbody"></tbody>
+            </table>
+          </section>
+          <p class="sr-only" role="status" id="model-count"></p>
+          <p class="note" id="table-note">Rank reflects Research Validity. Brackets show 95% percentile bootstrap intervals from 4,000 task resamples. Positive tasks have Research Validity above zero. Cost is estimated from token counts at published list prices (cached reads at cache-read rates); turn medians cover completed panel runs.</p>
+        </section>
+
+        <section id="domains" aria-labelledby="domains-title">
+          <div class="table-tools">
+            <h3 id="domains-title">Domain profile</h3>
+            <div class="heat-legend" aria-hidden="true"><span>0</span><i></i><span>100</span></div>
+          </div>
+          <div class="heatmap-scroll" tabindex="0" aria-label="Mean Research Validity by model and domain">
+            <table class="heatmap" aria-describedby="heatmap-note">
+              <caption class="sr-only">Mean Research Validity by model and domain</caption>
+              <thead><tr id="heatmap-head"></tr></thead>
+              <tbody id="heatmap-body"></tbody>
+            </table>
+          </div>
+          <p class="note" id="heatmap-note">Cell values are mean Research Validity on a 0–100 scale for the tasks in each domain. Select a domain heading to filter the task catalog.</p>
+        </section>
+
+        <section id="evidence" aria-labelledby="evidence-title">
+          <div class="table-tools">
+            <h3 id="evidence-title">Failure diagnostics</h3>
+          </div>
+          <div class="paper-figures">
+            <figure class="paper-figure">
+              <img src="assets/figures/fig6_veto_diagnostics.svg" alt="Zero Research Validity outcomes by domain and hard-fail failure rates by class" loading="lazy">
+              <figcaption><b>Zero scores and vetoes.</b> Of the 653 runs with zero Research Validity, 564 earned cumulative credit but triggered a hard-fail veto and 89 earned no credit. Panel (b) shows the failure rate of each hard-fail class.</figcaption>
+            </figure>
+            <figure class="paper-figure">
+              <img src="assets/figures/fig7_near_miss.svg" alt="Rubric-item pass rates against Research Validity, and the share of runs reaching each threshold" loading="lazy">
+              <figcaption><b>Near misses.</b> Each dot is a run. Of the 525 runs passing at least 75% of rubric items, 110 (21.0%) still scored zero. The curves show the share of runs reaching each threshold.</figcaption>
+            </figure>
+            <figure class="paper-figure">
+              <img src="assets/figures/fig11_model_hardfail.svg" alt="Hard-fail rates by model and error class" loading="lazy">
+              <figcaption><b>Hard-fail signatures.</b> Filled circles show each model's failure rate by error class; dashed circles show class means across the eleven models. Area encodes the rate, and models are ranked by mean Research Validity.</figcaption>
+            </figure>
+            <figure class="paper-figure">
+              <img src="assets/figures/fig13_domain_gap.svg" alt="Capability Coverage versus Research Validity by domain, with domain scores, veto rates and typical rejection risks" loading="lazy">
+              <figcaption><b>Domain gaps.</b> Each point is a domain mean over runs with both scores; its distance below the diagonal is mean Capability Coverage minus mean Research Validity, with parallel lines marking gaps of 20 and 40 points. Panel (b) lists domain scores, the share of paired runs vetoed despite positive credit, and one typical rejection risk per domain.</figcaption>
+            </figure>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="inside" aria-labelledby="inside-title" hidden>
+      <div class="wrap">
+        <div class="section-row">
+          <h2 id="inside-title"><span class="section-no">02</span>Inside a task</h2>
+          <button type="button" id="tour" class="jump" aria-controls="explorer">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z"/></svg>
+            <span>Play tour</span>
+          </button>
+        </div>
+        <div id="explorer">
+          <div id="stage-options" role="group" aria-label="Research stage"></div>
+          <div class="plate">
+            <div id="domain-options" role="group" aria-label="Domain"></div>
+            <div class="transformation">
+              <div class="artifact">
+                <span>Raw input</span>
+                <svg viewBox="0 0 210 150" aria-hidden="true"><use id="input-art"/></svg>
+                <strong id="raw"></strong>
+              </div>
+              <svg class="transfer" aria-hidden="true" viewBox="0 0 164 60" fill="none" stroke="currentColor">
+                <path class="arrow-shaft" d="M1 30h155" stroke-width="1.8"/>
+                <path class="arrow-head" d="m148 23 8 7-8 7" stroke-width="1.8"/>
+                <path d="m80 19 11 11-11 11-11-11z" fill="var(--sheet)"/><path d="m80 25 5 5-5 5-5-5z" fill="currentColor"/>
+              </svg>
+              <div class="artifact">
+                <span>Deliverable</span>
+                <svg viewBox="0 0 210 150" aria-hidden="true"><use id="output-art"/></svg>
+                <strong id="deliverable"></strong>
+              </div>
+            </div>
+            <div class="plate-caption">
+              <div><h3 id="domain-name"></h3><span id="rubric-count"></span></div>
+              <a id="domain-tasks" class="button" href="#tasks"><span></span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+          </div>
+          <div class="sr-only" role="status" id="artifact-status"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tasks" aria-labelledby="tasks-title">
+      <div class="wrap">
+        <div class="catalog-intro">
+          <div>
+            <h2 id="tasks-title"><span class="section-no">03</span>Tasks</h2>
+            <label class="search-field">
+              <svg class="icon" aria-hidden="true"><use href="#search"/></svg>
+              <input type="search" id="task-search" placeholder="Search by title, topic or task ID" aria-label="Search tasks" aria-controls="task-grid">
+            </label>
+          </div>
+          <img src="assets/art/archives.webp" alt="" width="1104" height="529" loading="lazy" decoding="async">
+        </div>
+        <button id="filter-toggle" type="button" class="button" aria-expanded="false" aria-controls="task-filters">
+          <svg class="icon" aria-hidden="true"><use href="#filter"/></svg><span>All domains</span>
+        </button>
+        <div id="task-filters" role="group" aria-label="Filter by domain"></div>
+        <div class="catalog-tools" id="catalog-tools" tabindex="-1">
+          <p id="task-count" role="status"></p>
+          <button class="reset" id="reset-tasks" type="button" hidden>Clear filters</button>
+          <label>Sort by
+            <select id="task-sort" aria-label="Sort tasks">
+              <option value="mixed">Domain mix</option>
+              <option value="id">Task ID</option>
+              <option value="title">Title A–Z</option>
+            </select>
+          </label>
+        </div>
+        <div id="task-grid"></div>
+        <template id="task-template">
+          <a class="task-card" href="https://github.com/Entropyorder/SSLE/tree/main/tasks" target="_blank" rel="noreferrer">
+            <div class="task-head"><b></b><span></span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></div>
+            <h3>Research task</h3>
+            <p></p>
+            <div class="task-link"><img src="assets/logos/github.svg" alt="GitHub" width="16" height="16"><code></code><span class="task-rubric"></span></div>
+          </a>
+        </template>
+        <nav class="pagination" aria-label="Task pages" hidden>
+          <button type="button" id="prev-page"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg> Previous</button>
+          <span id="page-count"></span>
+          <button type="button" id="next-page">Next <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </nav>
+      </div>
+    </section>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="#overview"><img src="assets/logo-mark.png" width="36" height="36" alt=""><strong>SSLE</strong><span>Social Scientists' Last Exam</span></a>
+      <nav aria-label="Project links">
+        <a href="https://arxiv.org/" target="_blank" rel="noreferrer"><img src="assets/logos/arxiv.svg" alt="arXiv" width="48" height="22"></a>
+        <a href="https://github.com/Entropyorder/SSLE" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://huggingface.co/datasets/EntroAI/SSLE" target="_blank" rel="noreferrer">Hugging Face</a>
+        <a href="https://github.com/Entropyorder/SSLE/blob/main/LICENSE" target="_blank" rel="noreferrer">License</a>
+      </nav>
+      <a class="back-top" href="#overview" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
+
+  <dialog id="task-dialog" class="task-dialog" aria-labelledby="task-dialog-title">
+    <div class="dialog-inner">
+      <header class="dialog-head">
+        <div><span class="dialog-id" id="task-dialog-id"></span><span class="dialog-domain" id="task-dialog-domain"></span></div>
+        <button type="button" class="dialog-close" id="task-dialog-close" aria-label="Close task details">Close</button>
+      </header>
+      <h3 id="task-dialog-title"></h3>
+      <p class="dialog-topic" id="task-dialog-topic"></p>
+      <p class="dialog-brief" id="task-dialog-brief"></p>
+      <dl class="dialog-facts">
+        <div><dt>Stage</dt><dd id="task-dialog-stage"></dd></div>
+        <div><dt>Rubric items</dt><dd id="task-dialog-items"></dd></div>
+        <div><dt>Hard-fail checks</dt><dd id="task-dialog-hard"></dd></div>
+        <div><dt>Tasks in domain</dt><dd id="task-dialog-count"></dd></div>
+      </dl>
+      <div class="dialog-actions">
+        <a class="button primary" id="task-dialog-link" target="_blank" rel="noreferrer">Open task package <svg class="icon external" aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

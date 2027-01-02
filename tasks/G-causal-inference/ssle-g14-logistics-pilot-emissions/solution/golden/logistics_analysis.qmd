@@ -1,0 +1,64 @@
+---
+title: "Do Logistics Standardization Pilots Reduce Both Pollution and Carbon Emissions?"
+subtitle: "Evidence from City Cohorts, Common-Support Dynamics, and Pre-Policy Conditions"
+lang: en-US
+format:
+  docx:
+    toc: false
+    number-sections: false
+    fig-width: 6.4
+    fig-height: 2.6
+jupyter: python3
+execute:
+  echo: false
+  warning: false
+  cache: false
+---
+
+```{python}
+#| label: study-computation
+# This entry reads only the four basic XLSX tables; the adjacent module contains full inspectable computations and manuscript functions.
+# Execute to generate matching manuscript formats:
+# python logistics_engine.py --workspace ../Workspace --output /app/output --soffice soffice
+# Dependencies: Python 3.12+, numpy, pandas, scipy, statsmodels, openpyxl, matplotlib,
+# python-docx, IPython/ipykernel, Quarto CLI, LibreOffice; Liberation Serif, STIX Math, and Noto Serif CJK SC/Noto Sans CJK SC for literal East Asian input names.
+# The engine explicitly normalizes Word run, paragraph-mark, style, default, and theme font selection, removing conflicting theme overrides.
+# For direct Quarto rendering, set LOGISTICS_WORKSPACE and LOGISTICS_SCRATCH, render this QMD, then call engine.style_document.
+# The Python command applies formal academic layout, three-line tables, native equations, author–year citations,
+# no section headers, centered footer page numbers, and headless conversion of the matching DOCX to PDF.
+import os, json, sys, importlib
+from pathlib import Path
+from IPython.display import display, Markdown
+from logistics_engine import analyse, manuscript
+workspace=Path(os.environ['LOGISTICS_WORKSPACE']).resolve()
+scratch=Path(os.environ['LOGISTICS_SCRATCH']).resolve()
+runtime={'executable':sys.executable,'sys_path':sys.path,'user_site_enabled':__import__('site').ENABLE_USER_SITE,'dependencies':{name:importlib.import_module(name).__file__ for name in ['numpy','pandas','scipy','statsmodels','openpyxl','matplotlib','docx','IPython','ipykernel']}}
+(scratch/'runtime.json').write_text(json.dumps(runtime,indent=2),encoding='utf-8')
+result=analyse(workspace,scratch)
+# Table-key checks → predetermined 2009 adjustment → cohort ATT → fixed-weight dynamics → heterogeneity and joint inference.
+# Main effect: all 32 pilot cities, e=0–5, cohort shares 3/32, 11/32, 18/32.
+# Heterogeneity: 2009–2013 conditions; common cohorts 2015 and 2016, shares 11/29 and 18/29.
+text=manuscript(result,scratch)
+(scratch/'manuscript.md').write_text(text,encoding='utf-8')
+numbers={
+    'sample': {'city_years':len(result['d']),'cities':result['s'].n,'cohorts':result['s'].ng},
+    'main':result['main'].value.tolist(), 'main_scale_bound':result['ms']['se'].tolist(),
+    'main_halfwidth':result['ms']['halfwidth'].tolist(),
+    'main_directional_p':result['ms']['pdir'].tolist(),
+    'main_family_size':result['ms']['family_size'],
+    'main_lo':result['ms']['lo'].tolist(),'main_hi':result['ms']['hi'].tolist(),
+    'joint_p':result['ms']['p_joint'],'pretrend_wald_p':result['prep'],
+    'dynamic':{str(e):v.value.tolist() for e,v in result['events'].items()},
+    'all_group_time':{f'{g}-{t}':v.value.tolist() for (g,t),v in result['allgt'].items()},
+    'heterogeneity_differences':{c:v[2].value.tolist() for c,v in result['het'].items()},
+    'sensitivity':{c:v.value.tolist() for c,v in result['specs'].items()},
+    'support_target_counts':result['support_counts'],
+    'support_point_only':result['supported'].value.tolist(),
+    'variance_pressure':{str(rho):{k:(v.tolist() if hasattr(v,'tolist') else v) for k,v in st.items()} for rho,st in result['variance_pressure'].items()},
+    'small_cells':result['small_cells'],
+    'dynamic_lo':result['es']['lo'].tolist(), 'dynamic_hi':result['es']['hi'].tolist(),
+    'heterogeneity_lo':result['hs']['lo'].tolist(),'heterogeneity_hi':result['hs']['hi'].tolist(),
+}
+(scratch/'analysis_numbers.json').write_text(json.dumps(numbers,ensure_ascii=False,indent=2,default=lambda v:v.tolist() if hasattr(v,'tolist') else int(v)),encoding='utf-8')
+display(Markdown(text))
+```

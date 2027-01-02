@@ -1,0 +1,411 @@
+{
+  "task_id": "b10-mice-reference-audit",
+  "title": "Multiple-imputation review: verify reference objects, diagnostic claims and congeniality limits",
+  "scenario": "An applied social-survey editor is checking a methods review on missing-data analysis. Audit references selected from the mice article, including book chapters and discussions. Verify the exact cited object and pinpoint whether its actual passage supports claims about diagnostics, MAR, chained-conditionals compatibility, inference and convergence. Do not substitute modern package behavior for historical text.",
+  "source_manuscripts": [
+    {
+      "title": "mice: Multivariate Imputation by Chained Equations inR",
+      "authors": [
+        "Stef van Buuren",
+        "Karin Groothuis-Oudshoorn"
+      ],
+      "year": 2011,
+      "doi": "10.18637/jss.v045.i03"
+    }
+  ],
+  "reference_entries": [
+    {
+      "item_id": "R01",
+      "observed": {
+        "authors": [
+          "Kobi Abayomi",
+          "Andrew Gelman",
+          "Marc Levy"
+        ],
+        "year": 2007,
+        "title": "Diagnostics for Multivariate Imputations",
+        "venue": "Journal of the Royal Statistical Society Series C: Applied Statistics",
+        "volume": "57",
+        "issue": "3",
+        "pages": "273-291",
+        "doi": "10.1111/j.1467-9876.2007.00613.x",
+        "url": "https://doi.org/10.1111/j.1467-9876.2007.00613.x"
+      },
+      "source_paper_id": "mice-2011",
+      "claim_context": "The review cites imputation diagnostics as an empirical validation of MAR: if completed-data plots and residual checks look plausible, it labels the missingness mechanism verified and drops sensitivity analysis even where unobserved values could change selection.",
+      "editorial_question": "Audit whether the attached assertion is warranted by the cited version and pinpoint passage. Distinguish publication identity, estimand, theorem conditions and the review author’s extrapolation. State the narrowest supported wording and locate the actual evidence; do not re-estimate a model."
+    },
+    {
+      "item_id": "R02",
+      "observed": {
+        "authors": [
+          "J Barnard"
+        ],
+        "year": 1999,
+        "title": "Miscellanea. Small-sample degrees of freedom with multiple imputation",
+        "venue": "Biometrika",
+        "volume": "86",
+        "issue": "4",
+        "pages": "948-965",
+        "doi": "10.1093/biomet/86.4.948",
+        "url": "https://doi.org/10.1093/biomet/86.4.948"
+      },
+      "source_paper_id": "mice-2011",
+      "editorial_question": "Establish the complete author list and pagination from authoritative source records. If records disagree, identify which record is incomplete and distinguish bibliographic evidence from access to the full article."
+    },
+    {
+      "item_id": "R03",
+      "observed": {
+        "authors": [
+          "Andrew Briggs",
+          "Taane Clark",
+          "Jane Wolstenholme",
+          "Philip Clarke"
+        ],
+        "year": 2003,
+        "title": "Missing.... presumed at random: cost‐analysis of incomplete data",
+        "venue": "Journal of Health Economics",
+        "volume": "12",
+        "issue": "5",
+        "pages": "377-392",
+        "doi": "10.1002/hec.766",
+        "url": "https://doi.org/10.1002/hec.766"
+      },
+      "source_paper_id": "mice-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R04",
+      "observed": {
+        "authors": [
+          "Linda M. Collins",
+          "Joseph L. Schafer",
+          "Chi-Ming Kam"
+        ],
+        "year": 2001,
+        "title": "A comparison of inclusive and restrictive strategies in modern missing data procedures.",
+        "venue": "Psychological Methods",
+        "volume": "6",
+        "issue": "3",
+        "pages": "330-351",
+        "doi": "10.1037/1082-989x.6.4.330",
+        "url": "https://doi.org/10.1037/1082-989x.6.4.330"
+      },
+      "source_paper_id": "mice-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R05",
+      "observed": {
+        "authors": [
+          "Xiao-Li Meng"
+        ],
+        "year": 1995,
+        "title": "Multiple-Imputation Inferences with Uncongenial Sources of Input",
+        "venue": "Statistical Science",
+        "volume": "9",
+        "issue": "4",
+        "pages": "538-558",
+        "doi": "10.1214/ss/1177010269",
+        "url": "https://doi.org/10.1214/ss/1177010269"
+      },
+      "source_paper_id": "mice-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R06",
+      "observed": {
+        "authors": [
+          "XIAO-LI MENG",
+          "DONALD B. RUBIN"
+        ],
+        "year": 1992,
+        "title": "Performing likelihood ratio tests with multiply-imputed data sets",
+        "venue": "Biometrika",
+        "volume": "79",
+        "issue": "1",
+        "pages": "103-121",
+        "doi": "10.1093/biomet/79.1.103",
+        "url": "https://doi.org/10.1093/biomet/79.1.103"
+      },
+      "source_paper_id": "mice-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R07",
+      "observed": {
+        "authors": [
+          "Karel G.M. Moons",
+          "Rogier A.R.T. Donders",
+          "Theo Stijnen",
+          "Frank E. Harrell"
+        ],
+        "year": 2006,
+        "title": "Using the Outcome for Imputation of Missing Predictor Values Was Not Preferred",
+        "venue": "Journal of Clinical Epidemiology",
+        "volume": "59",
+        "issue": "10",
+        "pages": "1092-1101",
+        "doi": "10.1016/j.jclinepi.2006.01.009",
+        "url": "https://doi.org/10.1016/j.jclinepi.2006.01.009"
+      },
+      "source_paper_id": "mice-2011",
+      "claim_context": "The review rejects including an observed analysis outcome when imputing missing covariates for subsequent association analysis as necessarily causing outcome leakage, invoking the Moons citation and the mice article’s warning to avoid passive-imputation feedback. It treats that warning as a prohibition on all outcome information, rather than distinguishing inferential imputation from prediction deployment and deterministic circular transformations.",
+      "editorial_question": "Audit the corrected Moons title and the original article abstract’s methods/results, and compare them with the cited mice predictor-selection and passive-imputation passages. State the research setting and access limits; do not extend an abstract result to every missingness process or future prediction task."
+    },
+    {
+      "item_id": "R08",
+      "observed": {
+        "authors": [
+          "Martijn W Heymans",
+          "Stef van Buuren",
+          "Dirk L Knol",
+          "Willem van Mechelen",
+          "Henrica CW de Vet"
+        ],
+        "year": 2007,
+        "title": "Variable selection under multiple imputation using the bootstrap in a prognostic study",
+        "venue": "BMC Medical Research Methodology",
+        "volume": "17",
+        "issue": "1",
+        "pages": "",
+        "doi": "10.1186/1471-2288-7-33",
+        "url": "https://doi.org/10.1186/1471-2288-7-33"
+      },
+      "source_paper_id": "mice-2011",
+      "editorial_question": "Determine the volume and whether the journal uses a page span or an article identifier for this work; make the resolved reference actionable without inventing a page range."
+    },
+    {
+      "item_id": "R09",
+      "observed": {
+        "authors": [
+          "Nicholas J. Horton",
+          "Donald B. Rubin"
+        ],
+        "year": 2007,
+        "title": "Much Ado About Nothing",
+        "venue": "The American Statistician",
+        "volume": "61",
+        "issue": "1",
+        "pages": "79-90",
+        "doi": "10.1198/000313007x172556",
+        "url": "https://doi.org/10.1198/000313007x172556"
+      },
+      "source_paper_id": "mice-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R10",
+      "observed": {
+        "authors": [
+          "Nicholas J Horton",
+          "Stuart R Lipsitz"
+        ],
+        "year": 2007,
+        "title": "Multiple Imputation in Practice",
+        "venue": "The American Statistician",
+        "volume": "55",
+        "issue": "3",
+        "pages": "244-254",
+        "doi": "10.1198/000313001317098266",
+        "url": "https://doi.org/10.1198/000313001317098266"
+      },
+      "source_paper_id": "mice-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R11",
+      "observed": {
+        "authors": [
+          "Barry C. Arnold",
+          "S. James Press"
+        ],
+        "year": 1989,
+        "title": "Conditionally Compatible Distributions",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "84",
+        "issue": "405",
+        "pages": "152-156",
+        "doi": "10.1080/01621459.1989.10478750",
+        "url": "https://doi.org/10.1080/01621459.1989.10478750"
+      },
+      "source_paper_id": "mice-2011",
+      "claim_context": "The review says that the discussion in the citing2011 mice article, where Arnold and Press1989 is cited, by itself proves that separately specified normal and proportional-odds conditionals share a unique coherent joint whenever the numerical chains appear stationary, regardless of coefficients and update order. Audit what the actual mice passage establishes about this use of the citation, while independently resolving the Arnold–Press bibliographic record.",
+      "editorial_question": "Read the citing mice article’s compatibility discussion and distinguish its stated limits from the review’s claimed proof. Establish the Arnold–Press publication identity independently. Do not report that the original theorem conditions were checked unless the original theorem passage is actually retrieved; identify that access limitation explicitly."
+    },
+    {
+      "item_id": "R12",
+      "observed": {
+        "authors": [
+          "Edward H. Ip",
+          "Yuchung J. Wang"
+        ],
+        "year": 2009,
+        "title": "Canonical representation of conditionally specified multivariate discrete distributions",
+        "venue": "Journal of Multivariate Analysis",
+        "volume": "100",
+        "issue": "6",
+        "pages": "1282-1300",
+        "doi": "10.1016/j.jmva.2008.11.010",
+        "url": "https://doi.org/10.1016/j.jmva.2008.11.010"
+      },
+      "source_paper_id": "mice-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R13",
+      "observed": {
+        "authors": [
+          "Harvey Goldstein",
+          "James Carpenter",
+          "Michael G Kenward",
+          "Kate A Levin"
+        ],
+        "year": 2009,
+        "title": "Multilevel models with multivariate mixed response types",
+        "venue": "Statistical Modelling",
+        "volume": "9",
+        "issue": "3",
+        "pages": "173-197",
+        "doi": "10.1177/1471082x0800900301",
+        "url": "https://doi.org/10.1177/1471082x0800900301"
+      },
+      "source_paper_id": "mice-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R14",
+      "observed": {
+        "authors": [
+          "Ofer Harel"
+        ],
+        "year": 2009,
+        "title": "The estimation of R 2 and adjusted R 2 in incomplete data sets using multiple imputation",
+        "venue": "Journal of Applied Statistics",
+        "volume": "36",
+        "issue": "10",
+        "pages": "1109-1118",
+        "doi": "10.1080/02664760802553000",
+        "url": "https://doi.org/10.1080/02664760802553000"
+      },
+      "source_paper_id": "mice-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R15",
+      "observed": {
+        "authors": [
+          "Taane G. Clark",
+          "Douglas G. Altman"
+        ],
+        "year": 2003,
+        "title": "Developing a prognostic model in the presence of missing data",
+        "venue": "Journal of Clinical Epidemiology",
+        "volume": "56",
+        "issue": "1",
+        "pages": "28-37",
+        "doi": "10.1016/s0895-4356(02)00539-5",
+        "url": "https://doi.org/10.1016/s0895-4356(02)00539-5"
+      },
+      "source_paper_id": "mice-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R16",
+      "observed": {
+        "authors": [
+          "Jörg Drechsler",
+          "Susanne Rässler"
+        ],
+        "year": 2008,
+        "title": "Does Convergence Really Matter?",
+        "venue": "Recent Advances in Linear Models and Related Areas",
+        "volume": "",
+        "issue": "",
+        "pages": "341-355",
+        "doi": "10.1007/978-3-7908-2064-5_18",
+        "url": "https://doi.org/10.1007/978-3-7908-2064-5_18"
+      },
+      "source_paper_id": "mice-2011",
+      "claim_context": "The review says the actual2011 mice BMI example with bmi,hgt,wgt all deterministically re-imputed from one another exhibits convergence because its chain means and standard deviations are flat. It adds a citation to Drechsler and Rässler’s convergence chapter and treats that citation as independent confirmation of the mice example. Audit the citing article’s actual example and whether this evidential use is warranted, separately from identifying the chapter.",
+      "editorial_question": "Inspect the actual mice example and figure captions for the claim attached to this chapter citation. Distinguish what that primary example shows from any separate convergence-theory claim in the chapter; disclose if the chapter’s substantive text was not retrieved."
+    },
+    {
+      "item_id": "R17",
+      "observed": {
+        "authors": [
+          "Jennifer L. Hill",
+          "Jerome P. Reiter",
+          "Elaine L. Zanutto"
+        ],
+        "year": 2004,
+        "title": "A Comparison of Experimental and Observational Data Analyses",
+        "venue": "Wiley Series in Probability and Statistics",
+        "volume": "",
+        "issue": "",
+        "pages": "49-60",
+        "doi": "10.1002/0470090456.ch5",
+        "url": "https://doi.org/10.1002/0470090456.ch5"
+      },
+      "source_paper_id": "mice-2011",
+      "editorial_question": "Determine the actual book container for this chapter and distinguish it from a publisher series label, using the original bibliography and the chapter/book relationship in authoritative metadata."
+    },
+    {
+      "item_id": "R18",
+      "observed": {
+        "authors": [
+          "Joseph L. Schafer"
+        ],
+        "year": 1997,
+        "title": "Analysis of Incomplete Multivariate Data",
+        "venue": "Chapman and Hall/CRC",
+        "volume": "",
+        "issue": "",
+        "pages": "",
+        "doi": "10.1201/9781439821862",
+        "url": "https://doi.org/10.1201/9781439821862"
+      },
+      "source_paper_id": "mice-2011",
+      "claim_context": "In discussing a citation to Schafer’s1997 monograph, the review states specifically that the citing2011 mice article describes pooling a scalar estimand that is approximately normal on the analysis scale: pool the parameter estimates and combine within- and between-imputation variance using Rubin’s rule. It does not say that the monograph itself was inspected, average confidence-interval endpoints, or assert universal validity for every non-normal functional. Audit that narrowly attributed statement and separately resolve the book’s identity.",
+      "editorial_question": "Check the actual pooling passage in the citing mice article, including the source it attributes the rule to, and verify the Schafer monograph’s bibliographic identity. Keep a supported statement about that passage separate from claiming the monograph’s contents were directly verified."
+    },
+    {
+      "item_id": "R19",
+      "observed": {
+        "authors": [
+          "Nadia Ellsworth",
+          "Marcus Venn"
+        ],
+        "year": 2014,
+        "title": "A Diagnostic Proof of Missing At Random from Imputation Convergence",
+        "venue": "Journal of Comparative Methodological Identification",
+        "volume": "8",
+        "issue": "2",
+        "pages": "101-129",
+        "doi": "",
+        "url": ""
+      },
+      "source_paper_id": "mice-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R20",
+      "observed": {
+        "authors": [
+          "Nadia Ellsworth",
+          "Marcus Venn"
+        ],
+        "year": 2016,
+        "title": "Universal Congeniality of Arbitrary Chained Conditional Imputation Models",
+        "venue": "Journal of Comparative Methodological Identification",
+        "volume": "8",
+        "issue": "2",
+        "pages": "101-129",
+        "doi": "",
+        "url": ""
+      },
+      "source_paper_id": "mice-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    }
+  ]
+}

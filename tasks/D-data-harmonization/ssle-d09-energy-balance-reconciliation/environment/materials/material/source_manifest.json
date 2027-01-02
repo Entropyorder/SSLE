@@ -1,0 +1,96 @@
+{
+  "task": "C11",
+  "files": [
+    {
+      "id": "full_eu_nrg_bal_c",
+      "filename": "full_eu_nrg_bal_c.json",
+      "upstream_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_c?lang=EN&sinceTimePeriod=2015&untilTimePeriod=2023&geo=DE&geo=FR&geo=IT&geo=ES&geo=PL&geo=NL&unit=KTOE&siec=TOTAL&siec=C0000X0350-0370&siec=O4000XBIO&siec=G3000&siec=RA000&siec=E7000&siec=H8000",
+      "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_c?lang=EN&sinceTimePeriod=2015&untilTimePeriod=2023&geo=DE&geo=FR&geo=IT&geo=ES&geo=PL&geo=NL&unit=KTOE&siec=TOTAL&siec=C0000X0350-0370&siec=O4000XBIO&siec=G3000&siec=RA000&siec=E7000&siec=H8000",
+      "bytes": 758965,
+      "sha256": "5188e80f9e90497b999fb4cd882f4987f474e3d411655d03c5f8dceea04ae264",
+      "retrieved_at_utc": "2026-11-17T07:28:33.724650+00:00",
+      "format": "eurostat",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "dataset": "Complete energy balances",
+      "dimensions": [
+        "freq",
+        "nrg_bal",
+        "siec",
+        "unit",
+        "geo",
+        "time"
+      ],
+      "sizes": [
+        1,
+        142,
+        7,
+        1,
+        6,
+        9
+      ],
+      "non_null": 34452,
+      "updated": "2026-08-27T11:00:00+0200",
+      "labels": {
+        "siec": {
+          "TOTAL": "Total",
+          "C0000X0350-0370": "Solid fossil fuels",
+          "G3000": "Natural gas",
+          "O4000XBIO": "Oil and petroleum products (excluding biofuel portion)",
+          "RA000": "Renewables and biofuels",
+          "E7000": "Electricity",
+          "H8000": "Heat"
+        },
+        "unit": {
+          "KTOE": "Thousand tonnes of oil equivalent"
+        },
+        "geo": {
+          "DE": "Germany",
+          "ES": "Spain",
+          "FR": "France",
+          "IT": "Italy",
+          "NL": "Netherlands",
+          "PL": "Poland"
+        }
+      }
+    },
+    {
+      "id": "eu_api",
+      "filename": "eu_api.html",
+      "upstream_url": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-introduction",
+      "final_url": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-introduction",
+      "bytes": 217119,
+      "sha256": "a6c7899ee76415825a9bd286246f7e7c3b2ee347461e6e17609f2041a10acf97",
+      "retrieved_at_utc": "2026-11-17T07:26:34.601787+00:00",
+      "format": "html",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "title": "API - Introduction - User guides - Eurostat",
+      "text_characters": 8467
+    },
+    {
+      "id": "eu_energy_method",
+      "filename": "eu_energy_method.html",
+      "upstream_url": "https://ec.europa.eu/eurostat/web/energy/methodology",
+      "final_url": "https://ec.europa.eu/eurostat/web/energy/methodology",
+      "bytes": 206712,
+      "sha256": "0c265ffc5e6db53f323c70d3399599a61c43132a00dc5572b018445eda6883fb",
+      "retrieved_at_utc": "2026-11-17T07:26:34.602697+00:00",
+      "format": "html",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "title": "Methodology - Energy - Eurostat",
+      "text_characters": 4792
+    }
+  ],
+  "raw_bytes_unmodified": true,
+  "acquired": true,
+  "status": "format_and_content_profile_verified_not_full_task_oracle",
+  "derivative_files": [
+    "source_manifest.json",
+    "request.json"
+  ]
+}

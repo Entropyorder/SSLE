@@ -1,0 +1,52 @@
+{
+  "source_xml_sha256": "c70de66605c9f2a3a4f819060d0d91564c513dda9661f31391286676b254e325",
+  "complete_paper_sha256": "6cb3802803efb751c1f2b5c7164a0dcf128b6e0870f1cb276cd864014c951ac7",
+  "doi": "10.1371/journal.pone.0177369",
+  "source_bundle": "/Users/zhangrongzhou/Desktop/SJZX/tb4-prd/runs/abstractpack-five-20261117/bundles-complete/ssle-w03-immigrant-trust-abstract",
+  "targets": {
+    "abstract": {
+      "source_ids": [
+        "front/article-meta/abstract"
+      ],
+      "gold_sha256": "c692f6f181d550cba9185f20643a2c3492a1593ecb8e09f07e820f7f35f083e1",
+      "words": 188
+    },
+    "results": {
+      "source_ids": [
+        "p021"
+      ],
+      "gold_sha256": "9e39a153169caed285331fe6fc5d03e676742470d76c68c5e5af7af43a3421af",
+      "words": 174
+    },
+    "closing": {
+      "source_ids": [
+        "p022",
+        "p024"
+      ],
+      "gold_sha256": "b45396596135cc11b914454dfb8d0e5cc4ba9c10535b37597e5eed5140b57888",
+      "words": 561
+    }
+  },
+  "removed_context": [
+    {
+      "paragraph_id": "p003",
+      "text_sha256": "05224e12104474e558c4eb302e6e0ea9d464d397619dba5b5735d254cff68221"
+    },
+    {
+      "paragraph_id": "p021",
+      "text_sha256": "75c50408cc999596813939b82c98fe7fc8f28e4d072560490bea0dcdb4024800"
+    },
+    {
+      "paragraph_id": "p022",
+      "text_sha256": "5cf69f5dc5183686ee0f300f77e50046cb68007c8220321f0e9b6c238653949f"
+    },
+    {
+      "paragraph_id": "p023",
+      "text_sha256": "ea713dec0f96681fbc083dff4a1a55282aa2f6a17308941e94ad36133c4bd9b6"
+    },
+    {
+      "paragraph_id": "p024",
+      "text_sha256": "98bde6abc23d925f51b6c9f98a059d0153c4786ca7ebbfdbfdff64de7611b814"
+    }
+  ]
+}

@@ -1,0 +1,4940 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Conditional pricing diagnostics-schema.json field interchange",
+  "description": "Names and types only: no default answers, numeric examples or mandatory optimizer/random stream. Additional fields are accepted; scientific obligations are in the research contract.",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "type": "string"
+    },
+    "cases": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "group": {
+                "type": "string"
+              },
+              "horizon": {
+                "type": "number"
+              },
+              "mean_scale": {
+                "type": "number"
+              },
+              "beta_scale": {
+                "type": "number"
+              },
+              "m": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "b": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "influence": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "calendar_T": {
+                "type": "number"
+              },
+              "first_pass_n": {
+                "type": "number"
+              },
+              "hac_lag": {
+                "type": "number"
+              },
+              "omega": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "contrast": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "geometry": {
+                "type": "object",
+                "properties": {
+                  "resolved": {
+                    "type": "boolean"
+                  },
+                  "threshold": {
+                    "type": "number"
+                  },
+                  "components": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "roots": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "rank": {
+                    "type": "number"
+                  },
+                  "reason": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "points": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "Q": {
+                          "type": "number"
+                        },
+                        "nearest": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "distance": {
+                          "type": "number"
+                        },
+                        "dual": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "lambda": {
+                          "type": "number"
+                        },
+                        "asset_mean": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "asset_beta": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "intercept": {
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "Q",
+                        "nearest",
+                        "distance",
+                        "dual",
+                        "lambda",
+                        "asset_mean",
+                        "asset_beta",
+                        "intercept"
+                      ],
+                      "additionalProperties": true
+                    }
+                  },
+                  "tails": {
+                    "type": "object",
+                    "properties": {
+                      "P0": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "P1": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "P2": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "cutoff": {
+                        "type": "number"
+                      },
+                      "leading_min": {
+                        "type": "number"
+                      },
+                      "perturbation": {
+                        "type": "number"
+                      },
+                      "accepted": {
+                        "type": "boolean"
+                      }
+                    },
+                    "required": [
+                      "P0",
+                      "P1",
+                      "P2",
+                      "cutoff",
+                      "leading_min",
+                      "perturbation",
+                      "accepted"
+                    ],
+                    "additionalProperties": true
+                  }
+                },
+                "required": [
+                  "resolved",
+                  "threshold",
+                  "components",
+                  "roots",
+                  "rank",
+                  "reason",
+                  "points",
+                  "tails"
+                ],
+                "additionalProperties": true
+              },
+              "sensitivity": {
+                "type": "object",
+                "properties": {
+                  "m": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "b": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "influence": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "calendar_T": {
+                    "type": "number"
+                  },
+                  "first_pass_n": {
+                    "type": "number"
+                  },
+                  "hac_lag": {
+                    "type": "number"
+                  },
+                  "omega": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "contrast": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "geometry": {
+                    "type": "object",
+                    "properties": {
+                      "resolved": {
+                        "type": "boolean"
+                      },
+                      "threshold": {
+                        "type": "number"
+                      },
+                      "components": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "roots": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "rank": {
+                        "type": "number"
+                      },
+                      "reason": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "points": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "Q": {
+                              "type": "number"
+                            },
+                            "nearest": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "distance": {
+                              "type": "number"
+                            },
+                            "dual": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "lambda": {
+                              "type": "number"
+                            }
+                          },
+                          "required": [
+                            "Q",
+                            "nearest",
+                            "distance",
+                            "dual",
+                            "lambda"
+                          ],
+                          "additionalProperties": true
+                        }
+                      },
+                      "tails": {
+                        "type": "object",
+                        "properties": {
+                          "P0": {
+                            "type": "array",
+                            "items": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            }
+                          },
+                          "P1": {
+                            "type": "array",
+                            "items": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            }
+                          },
+                          "P2": {
+                            "type": "array",
+                            "items": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            }
+                          },
+                          "cutoff": {
+                            "type": "number"
+                          },
+                          "leading_min": {
+                            "type": "number"
+                          },
+                          "perturbation": {
+                            "type": "number"
+                          },
+                          "accepted": {
+                            "type": "boolean"
+                          }
+                        },
+                        "required": [
+                          "P0",
+                          "P1",
+                          "P2",
+                          "cutoff",
+                          "leading_min",
+                          "perturbation",
+                          "accepted"
+                        ],
+                        "additionalProperties": true
+                      }
+                    },
+                    "required": [
+                      "resolved",
+                      "threshold",
+                      "components",
+                      "roots",
+                      "rank",
+                      "reason",
+                      "points",
+                      "tails"
+                    ],
+                    "additionalProperties": true
+                  }
+                },
+                "required": [
+                  "m",
+                  "b",
+                  "influence",
+                  "calendar_T",
+                  "first_pass_n",
+                  "hac_lag",
+                  "omega",
+                  "contrast",
+                  "geometry"
+                ],
+                "additionalProperties": true
+              },
+              "normal": {
+                "type": "object",
+                "properties": {
+                  "d": {
+                    "type": "number"
+                  },
+                  "threshold": {
+                    "type": "number"
+                  },
+                  "joint_probability": {
+                    "type": "number"
+                  },
+                  "projected_probability": {
+                    "type": "number"
+                  },
+                  "method": {
+                    "type": "string"
+                  },
+                  "lambda": {
+                    "type": "number"
+                  },
+                  "seed": {
+                    "type": "number"
+                  },
+                  "errors": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "Q": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "distances": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "trials": {
+                    "type": "number"
+                  },
+                  "joint_count": {
+                    "type": "number"
+                  },
+                  "projected_count": {
+                    "type": "number"
+                  },
+                  "joint_interval": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "projected_interval": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "required": [
+                  "d",
+                  "threshold",
+                  "joint_probability",
+                  "projected_probability",
+                  "method",
+                  "lambda",
+                  "seed",
+                  "errors",
+                  "Q",
+                  "distances",
+                  "trials",
+                  "joint_count",
+                  "projected_count",
+                  "joint_interval",
+                  "projected_interval"
+                ],
+                "additionalProperties": true
+              },
+              "invariance": {
+                "type": "object",
+                "properties": {
+                  "shift": {
+                    "type": "object",
+                    "properties": {
+                      "mean_shift": {
+                        "type": "number"
+                      },
+                      "beta_shift": {
+                        "type": "number"
+                      },
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      }
+                    },
+                    "required": [
+                      "mean_shift",
+                      "beta_shift",
+                      "m",
+                      "b"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "scale": {
+                    "type": "object",
+                    "properties": {
+                      "mean_scale": {
+                        "type": "number"
+                      },
+                      "beta_scale": {
+                        "type": "number"
+                      },
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "omega": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "price": {
+                        "type": "number"
+                      },
+                      "Q": {
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "mean_scale",
+                      "beta_scale",
+                      "m",
+                      "b",
+                      "omega",
+                      "price",
+                      "Q"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "basis": {
+                    "type": "object",
+                    "properties": {
+                      "matrix": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "omega": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "price": {
+                        "type": "number"
+                      },
+                      "Q": {
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "matrix",
+                      "m",
+                      "b",
+                      "omega",
+                      "price",
+                      "Q"
+                    ],
+                    "additionalProperties": true
+                  }
+                },
+                "required": [
+                  "shift",
+                  "scale",
+                  "basis"
+                ],
+                "additionalProperties": true
+              },
+              "counterexamples": {
+                "type": "object",
+                "properties": {
+                  "singular": {
+                    "type": "object",
+                    "properties": {
+                      "rank": {
+                        "type": "number"
+                      },
+                      "threshold": {
+                        "type": "number"
+                      },
+                      "counterexamples": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "reference": {
+                        "type": "string"
+                      },
+                      "components": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "roots": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "tail_Q": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "scale": {
+                        "type": "number"
+                      },
+                      "tail_accepted": {
+                        "type": "boolean"
+                      },
+                      "certificate": {
+                        "type": "object",
+                        "properties": {
+                          "method": {
+                            "type": "string"
+                          },
+                          "support_rank": {
+                            "type": "number"
+                          },
+                          "proportional": {
+                            "type": "boolean"
+                          },
+                          "ratio": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "method",
+                          "support_rank",
+                          "proportional",
+                          "ratio"
+                        ],
+                        "additionalProperties": true
+                      },
+                      "resolved": {
+                        "type": "boolean"
+                      },
+                      "reason": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "witnesses": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "omega": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "support_rank": {
+                        "type": "number"
+                      },
+                      "exact_equation_rank": {
+                        "type": "number"
+                      },
+                      "compatible_prices": {
+                        "type": "array",
+                        "items": {}
+                      }
+                    },
+                    "required": [
+                      "rank",
+                      "threshold",
+                      "counterexamples",
+                      "reference",
+                      "components",
+                      "roots",
+                      "tail_Q",
+                      "scale",
+                      "tail_accepted",
+                      "certificate",
+                      "resolved",
+                      "reason",
+                      "witnesses",
+                      "m",
+                      "b",
+                      "omega",
+                      "support_rank",
+                      "exact_equation_rank",
+                      "compatible_prices"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "proportional": {
+                    "type": "object",
+                    "properties": {
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "price": {
+                        "type": "number"
+                      },
+                      "residual": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      }
+                    },
+                    "required": [
+                      "m",
+                      "b",
+                      "price",
+                      "residual"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "common": {
+                    "type": "object",
+                    "properties": {
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "prices": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "residuals": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      }
+                    },
+                    "required": [
+                      "m",
+                      "b",
+                      "prices",
+                      "residuals"
+                    ],
+                    "additionalProperties": true
+                  }
+                },
+                "required": [
+                  "singular",
+                  "proportional",
+                  "common"
+                ],
+                "additionalProperties": true
+              },
+              "bootstrap": {
+                "type": "object",
+                "properties": {
+                  "observed": {
+                    "type": "object",
+                    "properties": {
+                      "theta": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "cov": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "statistic": {
+                        "type": "number"
+                      },
+                      "df": {
+                        "type": "number"
+                      },
+                      "rank": {
+                        "type": "number"
+                      },
+                      "contrast_intercept": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "contrast": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "beta": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "residuals": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "intercept": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "n": {
+                        "type": "number"
+                      },
+                      "N": {
+                        "type": "number"
+                      },
+                      "H": {
+                        "type": "number"
+                      },
+                      "bandwidth": {
+                        "type": "number"
+                      },
+                      "normalization": {
+                        "type": "string"
+                      },
+                      "null": {
+                        "type": "string"
+                      },
+                      "asymptotic_pvalue": {
+                        "type": "number"
+                      },
+                      "reference_warning": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "theta",
+                      "cov",
+                      "statistic",
+                      "df",
+                      "rank",
+                      "contrast_intercept",
+                      "contrast",
+                      "beta",
+                      "residuals",
+                      "intercept",
+                      "n",
+                      "N",
+                      "H",
+                      "bandwidth",
+                      "normalization",
+                      "null",
+                      "asymptotic_pvalue",
+                      "reference_warning"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "restricted_data": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "draws": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "theta": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "statistic": {
+                          "type": "number"
+                        },
+                        "df": {
+                          "type": "number"
+                        },
+                        "rank": {
+                          "type": "number"
+                        },
+                        "contrast_intercept": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "theta",
+                        "statistic",
+                        "df",
+                        "rank",
+                        "contrast_intercept"
+                      ],
+                      "additionalProperties": true
+                    }
+                  },
+                  "draw_covariance_audits": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "draw_index": {
+                          "type": "number"
+                        },
+                        "cov": {
+                          "type": "array",
+                          "items": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          }
+                        }
+                      },
+                      "required": [
+                        "draw_index",
+                        "cov"
+                      ],
+                      "additionalProperties": true
+                    }
+                  },
+                  "block_starts": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "indices": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "seed": {
+                    "type": "number"
+                  },
+                  "rng": {
+                    "type": "string"
+                  },
+                  "B": {
+                    "type": "number"
+                  },
+                  "block": {
+                    "type": "number"
+                  },
+                  "n": {
+                    "type": "number"
+                  },
+                  "N": {
+                    "type": "number"
+                  },
+                  "H": {
+                    "type": "number"
+                  },
+                  "sampling": {
+                    "type": "string"
+                  },
+                  "exceedances": {
+                    "type": "number"
+                  },
+                  "pvalue": {
+                    "type": "number"
+                  },
+                  "pvalue_rule": {
+                    "type": "string"
+                  },
+                  "mc_interval": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "mc_confidence": {
+                    "type": "number"
+                  },
+                  "mc_interval_target": {
+                    "type": "string"
+                  },
+                  "mc_se_max": {
+                    "type": "number"
+                  },
+                  "pvalue_resolution": {
+                    "type": "number"
+                  },
+                  "failed_draws": {
+                    "type": "array",
+                    "items": {}
+                  },
+                  "singular_policy": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "observed",
+                  "restricted_data",
+                  "draws",
+                  "draw_covariance_audits",
+                  "block_starts",
+                  "indices",
+                  "seed",
+                  "rng",
+                  "B",
+                  "block",
+                  "n",
+                  "N",
+                  "H",
+                  "sampling",
+                  "exceedances",
+                  "pvalue",
+                  "pvalue_rule",
+                  "mc_interval",
+                  "mc_confidence",
+                  "mc_interval_target",
+                  "mc_se_max",
+                  "pvalue_resolution",
+                  "failed_draws",
+                  "singular_policy"
+                ],
+                "additionalProperties": true
+              },
+              "relations": {
+                "type": "object",
+                "properties": {
+                  "ols_residual_norm": {
+                    "type": "number"
+                  },
+                  "beta_contrast_norm": {
+                    "type": "number"
+                  },
+                  "zero_accepted": {
+                    "type": "boolean"
+                  },
+                  "component_count": {
+                    "type": "number"
+                  },
+                  "tail_accepted": {
+                    "type": "boolean"
+                  },
+                  "joint_df": {
+                    "type": "number"
+                  },
+                  "projected_df": {
+                    "type": "number"
+                  },
+                  "normal_joint_probability": {
+                    "type": "number"
+                  },
+                  "projected_probability": {
+                    "type": "number"
+                  },
+                  "empirical_covariance": {
+                    "type": "string"
+                  },
+                  "coverage_scope": {
+                    "type": "string"
+                  },
+                  "exact_pricing_required": {
+                    "type": "boolean"
+                  },
+                  "empirical_finite_sample_certified": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "ols_residual_norm",
+                  "beta_contrast_norm",
+                  "zero_accepted",
+                  "component_count",
+                  "tail_accepted",
+                  "joint_df",
+                  "projected_df",
+                  "normal_joint_probability",
+                  "projected_probability",
+                  "empirical_covariance",
+                  "coverage_scope",
+                  "exact_pricing_required",
+                  "empirical_finite_sample_certified"
+                ],
+                "additionalProperties": true
+              }
+            },
+            "required": [
+              "group",
+              "horizon",
+              "mean_scale",
+              "beta_scale",
+              "m",
+              "b",
+              "influence",
+              "calendar_T",
+              "first_pass_n",
+              "hac_lag",
+              "omega",
+              "contrast",
+              "geometry",
+              "sensitivity",
+              "normal",
+              "invariance",
+              "counterexamples",
+              "bootstrap",
+              "relations"
+            ],
+            "additionalProperties": true
+          },
+          {
+            "type": "object",
+            "properties": {
+              "group": {
+                "type": "string"
+              },
+              "horizon": {
+                "type": "number"
+              },
+              "mean_scale": {
+                "type": "number"
+              },
+              "beta_scale": {
+                "type": "number"
+              },
+              "m": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "b": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "influence": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "calendar_T": {
+                "type": "number"
+              },
+              "first_pass_n": {
+                "type": "number"
+              },
+              "hac_lag": {
+                "type": "number"
+              },
+              "omega": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "contrast": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "geometry": {
+                "type": "object",
+                "properties": {
+                  "resolved": {
+                    "type": "boolean"
+                  },
+                  "threshold": {
+                    "type": "number"
+                  },
+                  "components": {
+                    "type": "array",
+                    "items": {}
+                  },
+                  "roots": {
+                    "type": "array",
+                    "items": {}
+                  },
+                  "rank": {
+                    "type": "number"
+                  },
+                  "reason": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "points": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "Q": {
+                          "type": "number"
+                        },
+                        "nearest": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "distance": {
+                          "type": "number"
+                        },
+                        "dual": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "lambda": {
+                          "type": "number"
+                        },
+                        "asset_mean": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "asset_beta": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "intercept": {
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "Q",
+                        "nearest",
+                        "distance",
+                        "dual",
+                        "lambda",
+                        "asset_mean",
+                        "asset_beta",
+                        "intercept"
+                      ],
+                      "additionalProperties": true
+                    }
+                  },
+                  "tails": {
+                    "type": "object",
+                    "properties": {
+                      "P0": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "P1": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "P2": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "cutoff": {
+                        "type": "number"
+                      },
+                      "leading_min": {
+                        "type": "number"
+                      },
+                      "perturbation": {
+                        "type": "number"
+                      },
+                      "accepted": {
+                        "type": "boolean"
+                      }
+                    },
+                    "required": [
+                      "P0",
+                      "P1",
+                      "P2",
+                      "cutoff",
+                      "leading_min",
+                      "perturbation",
+                      "accepted"
+                    ],
+                    "additionalProperties": true
+                  }
+                },
+                "required": [
+                  "resolved",
+                  "threshold",
+                  "components",
+                  "roots",
+                  "rank",
+                  "reason",
+                  "points",
+                  "tails"
+                ],
+                "additionalProperties": true
+              },
+              "sensitivity": {
+                "type": "object",
+                "properties": {
+                  "m": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "b": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "influence": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "calendar_T": {
+                    "type": "number"
+                  },
+                  "first_pass_n": {
+                    "type": "number"
+                  },
+                  "hac_lag": {
+                    "type": "number"
+                  },
+                  "omega": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "contrast": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "geometry": {
+                    "type": "object",
+                    "properties": {
+                      "resolved": {
+                        "type": "boolean"
+                      },
+                      "threshold": {
+                        "type": "number"
+                      },
+                      "components": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "roots": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "rank": {
+                        "type": "number"
+                      },
+                      "reason": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "points": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "Q": {
+                              "type": "number"
+                            },
+                            "nearest": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "distance": {
+                              "type": "number"
+                            },
+                            "dual": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "lambda": {
+                              "type": "number"
+                            }
+                          },
+                          "required": [
+                            "Q",
+                            "nearest",
+                            "distance",
+                            "dual",
+                            "lambda"
+                          ],
+                          "additionalProperties": true
+                        }
+                      },
+                      "tails": {
+                        "type": "object",
+                        "properties": {
+                          "P0": {
+                            "type": "array",
+                            "items": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            }
+                          },
+                          "P1": {
+                            "type": "array",
+                            "items": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            }
+                          },
+                          "P2": {
+                            "type": "array",
+                            "items": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            }
+                          },
+                          "cutoff": {
+                            "type": "number"
+                          },
+                          "leading_min": {
+                            "type": "number"
+                          },
+                          "perturbation": {
+                            "type": "number"
+                          },
+                          "accepted": {
+                            "type": "boolean"
+                          }
+                        },
+                        "required": [
+                          "P0",
+                          "P1",
+                          "P2",
+                          "cutoff",
+                          "leading_min",
+                          "perturbation",
+                          "accepted"
+                        ],
+                        "additionalProperties": true
+                      }
+                    },
+                    "required": [
+                      "resolved",
+                      "threshold",
+                      "components",
+                      "roots",
+                      "rank",
+                      "reason",
+                      "points",
+                      "tails"
+                    ],
+                    "additionalProperties": true
+                  }
+                },
+                "required": [
+                  "m",
+                  "b",
+                  "influence",
+                  "calendar_T",
+                  "first_pass_n",
+                  "hac_lag",
+                  "omega",
+                  "contrast",
+                  "geometry"
+                ],
+                "additionalProperties": true
+              },
+              "normal": {
+                "type": "object",
+                "properties": {
+                  "d": {
+                    "type": "number"
+                  },
+                  "threshold": {
+                    "type": "number"
+                  },
+                  "joint_probability": {
+                    "type": "number"
+                  },
+                  "projected_probability": {
+                    "type": "number"
+                  },
+                  "method": {
+                    "type": "string"
+                  },
+                  "lambda": {
+                    "type": "number"
+                  },
+                  "seed": {
+                    "type": "number"
+                  },
+                  "errors": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "Q": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "distances": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "trials": {
+                    "type": "number"
+                  },
+                  "joint_count": {
+                    "type": "number"
+                  },
+                  "projected_count": {
+                    "type": "number"
+                  },
+                  "joint_interval": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "projected_interval": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "required": [
+                  "d",
+                  "threshold",
+                  "joint_probability",
+                  "projected_probability",
+                  "method",
+                  "lambda",
+                  "seed",
+                  "errors",
+                  "Q",
+                  "distances",
+                  "trials",
+                  "joint_count",
+                  "projected_count",
+                  "joint_interval",
+                  "projected_interval"
+                ],
+                "additionalProperties": true
+              },
+              "invariance": {
+                "type": "object",
+                "properties": {
+                  "shift": {
+                    "type": "object",
+                    "properties": {
+                      "mean_shift": {
+                        "type": "number"
+                      },
+                      "beta_shift": {
+                        "type": "number"
+                      },
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      }
+                    },
+                    "required": [
+                      "mean_shift",
+                      "beta_shift",
+                      "m",
+                      "b"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "scale": {
+                    "type": "object",
+                    "properties": {
+                      "mean_scale": {
+                        "type": "number"
+                      },
+                      "beta_scale": {
+                        "type": "number"
+                      },
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "omega": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "price": {
+                        "type": "number"
+                      },
+                      "Q": {
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "mean_scale",
+                      "beta_scale",
+                      "m",
+                      "b",
+                      "omega",
+                      "price",
+                      "Q"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "basis": {
+                    "type": "object",
+                    "properties": {
+                      "matrix": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "omega": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "price": {
+                        "type": "number"
+                      },
+                      "Q": {
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "matrix",
+                      "m",
+                      "b",
+                      "omega",
+                      "price",
+                      "Q"
+                    ],
+                    "additionalProperties": true
+                  }
+                },
+                "required": [
+                  "shift",
+                  "scale",
+                  "basis"
+                ],
+                "additionalProperties": true
+              },
+              "counterexamples": {
+                "type": "object",
+                "properties": {
+                  "singular": {
+                    "type": "object",
+                    "properties": {
+                      "rank": {
+                        "type": "number"
+                      },
+                      "threshold": {
+                        "type": "number"
+                      },
+                      "counterexamples": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "reference": {
+                        "type": "string"
+                      },
+                      "components": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "roots": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "tail_Q": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "scale": {
+                        "type": "number"
+                      },
+                      "tail_accepted": {
+                        "type": "boolean"
+                      },
+                      "certificate": {
+                        "type": "object",
+                        "properties": {
+                          "method": {
+                            "type": "string"
+                          },
+                          "support_rank": {
+                            "type": "number"
+                          },
+                          "proportional": {
+                            "type": "boolean"
+                          },
+                          "ratio": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "method",
+                          "support_rank",
+                          "proportional",
+                          "ratio"
+                        ],
+                        "additionalProperties": true
+                      },
+                      "resolved": {
+                        "type": "boolean"
+                      },
+                      "reason": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "witnesses": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "omega": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "support_rank": {
+                        "type": "number"
+                      },
+                      "exact_equation_rank": {
+                        "type": "number"
+                      },
+                      "compatible_prices": {
+                        "type": "array",
+                        "items": {}
+                      }
+                    },
+                    "required": [
+                      "rank",
+                      "threshold",
+                      "counterexamples",
+                      "reference",
+                      "components",
+                      "roots",
+                      "tail_Q",
+                      "scale",
+                      "tail_accepted",
+                      "certificate",
+                      "resolved",
+                      "reason",
+                      "witnesses",
+                      "m",
+                      "b",
+                      "omega",
+                      "support_rank",
+                      "exact_equation_rank",
+                      "compatible_prices"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "proportional": {
+                    "type": "object",
+                    "properties": {
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "price": {
+                        "type": "number"
+                      },
+                      "residual": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      }
+                    },
+                    "required": [
+                      "m",
+                      "b",
+                      "price",
+                      "residual"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "common": {
+                    "type": "object",
+                    "properties": {
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "prices": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "residuals": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      }
+                    },
+                    "required": [
+                      "m",
+                      "b",
+                      "prices",
+                      "residuals"
+                    ],
+                    "additionalProperties": true
+                  }
+                },
+                "required": [
+                  "singular",
+                  "proportional",
+                  "common"
+                ],
+                "additionalProperties": true
+              },
+              "bootstrap": {
+                "type": "object",
+                "properties": {
+                  "observed": {
+                    "type": "object",
+                    "properties": {
+                      "theta": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "cov": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "statistic": {
+                        "type": "number"
+                      },
+                      "df": {
+                        "type": "number"
+                      },
+                      "rank": {
+                        "type": "number"
+                      },
+                      "contrast_intercept": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "contrast": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "beta": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "residuals": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "intercept": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "n": {
+                        "type": "number"
+                      },
+                      "N": {
+                        "type": "number"
+                      },
+                      "H": {
+                        "type": "number"
+                      },
+                      "bandwidth": {
+                        "type": "number"
+                      },
+                      "normalization": {
+                        "type": "string"
+                      },
+                      "null": {
+                        "type": "string"
+                      },
+                      "asymptotic_pvalue": {
+                        "type": "number"
+                      },
+                      "reference_warning": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "theta",
+                      "cov",
+                      "statistic",
+                      "df",
+                      "rank",
+                      "contrast_intercept",
+                      "contrast",
+                      "beta",
+                      "residuals",
+                      "intercept",
+                      "n",
+                      "N",
+                      "H",
+                      "bandwidth",
+                      "normalization",
+                      "null",
+                      "asymptotic_pvalue",
+                      "reference_warning"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "restricted_data": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "draws": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "theta": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "statistic": {
+                          "type": "number"
+                        },
+                        "df": {
+                          "type": "number"
+                        },
+                        "rank": {
+                          "type": "number"
+                        },
+                        "contrast_intercept": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "theta",
+                        "statistic",
+                        "df",
+                        "rank",
+                        "contrast_intercept"
+                      ],
+                      "additionalProperties": true
+                    }
+                  },
+                  "draw_covariance_audits": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "draw_index": {
+                          "type": "number"
+                        },
+                        "cov": {
+                          "type": "array",
+                          "items": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          }
+                        }
+                      },
+                      "required": [
+                        "draw_index",
+                        "cov"
+                      ],
+                      "additionalProperties": true
+                    }
+                  },
+                  "block_starts": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "indices": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "seed": {
+                    "type": "number"
+                  },
+                  "rng": {
+                    "type": "string"
+                  },
+                  "B": {
+                    "type": "number"
+                  },
+                  "block": {
+                    "type": "number"
+                  },
+                  "n": {
+                    "type": "number"
+                  },
+                  "N": {
+                    "type": "number"
+                  },
+                  "H": {
+                    "type": "number"
+                  },
+                  "sampling": {
+                    "type": "string"
+                  },
+                  "exceedances": {
+                    "type": "number"
+                  },
+                  "pvalue": {
+                    "type": "number"
+                  },
+                  "pvalue_rule": {
+                    "type": "string"
+                  },
+                  "mc_interval": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "mc_confidence": {
+                    "type": "number"
+                  },
+                  "mc_interval_target": {
+                    "type": "string"
+                  },
+                  "mc_se_max": {
+                    "type": "number"
+                  },
+                  "pvalue_resolution": {
+                    "type": "number"
+                  },
+                  "failed_draws": {
+                    "type": "array",
+                    "items": {}
+                  },
+                  "singular_policy": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "observed",
+                  "restricted_data",
+                  "draws",
+                  "draw_covariance_audits",
+                  "block_starts",
+                  "indices",
+                  "seed",
+                  "rng",
+                  "B",
+                  "block",
+                  "n",
+                  "N",
+                  "H",
+                  "sampling",
+                  "exceedances",
+                  "pvalue",
+                  "pvalue_rule",
+                  "mc_interval",
+                  "mc_confidence",
+                  "mc_interval_target",
+                  "mc_se_max",
+                  "pvalue_resolution",
+                  "failed_draws",
+                  "singular_policy"
+                ],
+                "additionalProperties": true
+              },
+              "relations": {
+                "type": "object",
+                "properties": {
+                  "ols_residual_norm": {
+                    "type": "number"
+                  },
+                  "beta_contrast_norm": {
+                    "type": "number"
+                  },
+                  "zero_accepted": {
+                    "type": "boolean"
+                  },
+                  "component_count": {
+                    "type": "number"
+                  },
+                  "tail_accepted": {
+                    "type": "boolean"
+                  },
+                  "joint_df": {
+                    "type": "number"
+                  },
+                  "projected_df": {
+                    "type": "number"
+                  },
+                  "normal_joint_probability": {
+                    "type": "number"
+                  },
+                  "projected_probability": {
+                    "type": "number"
+                  },
+                  "empirical_covariance": {
+                    "type": "string"
+                  },
+                  "coverage_scope": {
+                    "type": "string"
+                  },
+                  "exact_pricing_required": {
+                    "type": "boolean"
+                  },
+                  "empirical_finite_sample_certified": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "ols_residual_norm",
+                  "beta_contrast_norm",
+                  "zero_accepted",
+                  "component_count",
+                  "tail_accepted",
+                  "joint_df",
+                  "projected_df",
+                  "normal_joint_probability",
+                  "projected_probability",
+                  "empirical_covariance",
+                  "coverage_scope",
+                  "exact_pricing_required",
+                  "empirical_finite_sample_certified"
+                ],
+                "additionalProperties": true
+              }
+            },
+            "required": [
+              "group",
+              "horizon",
+              "mean_scale",
+              "beta_scale",
+              "m",
+              "b",
+              "influence",
+              "calendar_T",
+              "first_pass_n",
+              "hac_lag",
+              "omega",
+              "contrast",
+              "geometry",
+              "sensitivity",
+              "normal",
+              "invariance",
+              "counterexamples",
+              "bootstrap",
+              "relations"
+            ],
+            "additionalProperties": true
+          },
+          {
+            "type": "object",
+            "properties": {
+              "group": {
+                "type": "string"
+              },
+              "horizon": {
+                "type": "number"
+              },
+              "mean_scale": {
+                "type": "number"
+              },
+              "beta_scale": {
+                "type": "number"
+              },
+              "m": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "b": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "influence": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "calendar_T": {
+                "type": "number"
+              },
+              "first_pass_n": {
+                "type": "number"
+              },
+              "hac_lag": {
+                "type": "number"
+              },
+              "omega": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "contrast": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "geometry": {
+                "type": "object",
+                "properties": {
+                  "resolved": {
+                    "type": "boolean"
+                  },
+                  "threshold": {
+                    "type": "number"
+                  },
+                  "components": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "roots": {
+                    "type": "array",
+                    "items": {}
+                  },
+                  "rank": {
+                    "type": "number"
+                  },
+                  "reason": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "points": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "Q": {
+                          "type": "number"
+                        },
+                        "nearest": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "distance": {
+                          "type": "number"
+                        },
+                        "dual": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "lambda": {
+                          "type": "number"
+                        },
+                        "asset_mean": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "asset_beta": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "intercept": {
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "Q",
+                        "nearest",
+                        "distance",
+                        "dual",
+                        "lambda",
+                        "asset_mean",
+                        "asset_beta",
+                        "intercept"
+                      ],
+                      "additionalProperties": true
+                    }
+                  },
+                  "tails": {
+                    "type": "object",
+                    "properties": {
+                      "P0": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "P1": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "P2": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "cutoff": {
+                        "type": "number"
+                      },
+                      "leading_min": {
+                        "type": "number"
+                      },
+                      "perturbation": {
+                        "type": "number"
+                      },
+                      "accepted": {
+                        "type": "boolean"
+                      }
+                    },
+                    "required": [
+                      "P0",
+                      "P1",
+                      "P2",
+                      "cutoff",
+                      "leading_min",
+                      "perturbation",
+                      "accepted"
+                    ],
+                    "additionalProperties": true
+                  }
+                },
+                "required": [
+                  "resolved",
+                  "threshold",
+                  "components",
+                  "roots",
+                  "rank",
+                  "reason",
+                  "points",
+                  "tails"
+                ],
+                "additionalProperties": true
+              },
+              "sensitivity": {
+                "type": "object",
+                "properties": {
+                  "m": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "b": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "influence": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "calendar_T": {
+                    "type": "number"
+                  },
+                  "first_pass_n": {
+                    "type": "number"
+                  },
+                  "hac_lag": {
+                    "type": "number"
+                  },
+                  "omega": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "contrast": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "geometry": {
+                    "type": "object",
+                    "properties": {
+                      "resolved": {
+                        "type": "boolean"
+                      },
+                      "threshold": {
+                        "type": "number"
+                      },
+                      "components": {
+                        "type": "array",
+                        "items": {
+                          "anyOf": [
+                            {
+                              "type": "array",
+                              "items": {
+                                "anyOf": [
+                                  {
+                                    "type": "string"
+                                  },
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "type": "array",
+                              "items": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  },
+                                  {
+                                    "type": "string"
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "roots": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "rank": {
+                        "type": "number"
+                      },
+                      "reason": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "points": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "Q": {
+                              "type": "number"
+                            },
+                            "nearest": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "distance": {
+                              "type": "number"
+                            },
+                            "dual": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "lambda": {
+                              "type": "number"
+                            }
+                          },
+                          "required": [
+                            "Q",
+                            "nearest",
+                            "distance",
+                            "dual",
+                            "lambda"
+                          ],
+                          "additionalProperties": true
+                        }
+                      },
+                      "tails": {
+                        "type": "object",
+                        "properties": {
+                          "P0": {
+                            "type": "array",
+                            "items": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            }
+                          },
+                          "P1": {
+                            "type": "array",
+                            "items": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            }
+                          },
+                          "P2": {
+                            "type": "array",
+                            "items": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            }
+                          },
+                          "cutoff": {
+                            "type": "number"
+                          },
+                          "leading_min": {
+                            "type": "number"
+                          },
+                          "perturbation": {
+                            "type": "number"
+                          },
+                          "accepted": {
+                            "type": "boolean"
+                          }
+                        },
+                        "required": [
+                          "P0",
+                          "P1",
+                          "P2",
+                          "cutoff",
+                          "leading_min",
+                          "perturbation",
+                          "accepted"
+                        ],
+                        "additionalProperties": true
+                      }
+                    },
+                    "required": [
+                      "resolved",
+                      "threshold",
+                      "components",
+                      "roots",
+                      "rank",
+                      "reason",
+                      "points",
+                      "tails"
+                    ],
+                    "additionalProperties": true
+                  }
+                },
+                "required": [
+                  "m",
+                  "b",
+                  "influence",
+                  "calendar_T",
+                  "first_pass_n",
+                  "hac_lag",
+                  "omega",
+                  "contrast",
+                  "geometry"
+                ],
+                "additionalProperties": true
+              },
+              "normal": {
+                "type": "object",
+                "properties": {
+                  "d": {
+                    "type": "number"
+                  },
+                  "threshold": {
+                    "type": "number"
+                  },
+                  "joint_probability": {
+                    "type": "number"
+                  },
+                  "projected_probability": {
+                    "type": "number"
+                  },
+                  "method": {
+                    "type": "string"
+                  },
+                  "lambda": {
+                    "type": "number"
+                  },
+                  "seed": {
+                    "type": "number"
+                  },
+                  "errors": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "Q": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "distances": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "trials": {
+                    "type": "number"
+                  },
+                  "joint_count": {
+                    "type": "number"
+                  },
+                  "projected_count": {
+                    "type": "number"
+                  },
+                  "joint_interval": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "projected_interval": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "required": [
+                  "d",
+                  "threshold",
+                  "joint_probability",
+                  "projected_probability",
+                  "method",
+                  "lambda",
+                  "seed",
+                  "errors",
+                  "Q",
+                  "distances",
+                  "trials",
+                  "joint_count",
+                  "projected_count",
+                  "joint_interval",
+                  "projected_interval"
+                ],
+                "additionalProperties": true
+              },
+              "invariance": {
+                "type": "object",
+                "properties": {
+                  "shift": {
+                    "type": "object",
+                    "properties": {
+                      "mean_shift": {
+                        "type": "number"
+                      },
+                      "beta_shift": {
+                        "type": "number"
+                      },
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      }
+                    },
+                    "required": [
+                      "mean_shift",
+                      "beta_shift",
+                      "m",
+                      "b"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "scale": {
+                    "type": "object",
+                    "properties": {
+                      "mean_scale": {
+                        "type": "number"
+                      },
+                      "beta_scale": {
+                        "type": "number"
+                      },
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "omega": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "price": {
+                        "type": "number"
+                      },
+                      "Q": {
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "mean_scale",
+                      "beta_scale",
+                      "m",
+                      "b",
+                      "omega",
+                      "price",
+                      "Q"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "basis": {
+                    "type": "object",
+                    "properties": {
+                      "matrix": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "omega": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "price": {
+                        "type": "number"
+                      },
+                      "Q": {
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "matrix",
+                      "m",
+                      "b",
+                      "omega",
+                      "price",
+                      "Q"
+                    ],
+                    "additionalProperties": true
+                  }
+                },
+                "required": [
+                  "shift",
+                  "scale",
+                  "basis"
+                ],
+                "additionalProperties": true
+              },
+              "counterexamples": {
+                "type": "object",
+                "properties": {
+                  "singular": {
+                    "type": "object",
+                    "properties": {
+                      "rank": {
+                        "type": "number"
+                      },
+                      "threshold": {
+                        "type": "number"
+                      },
+                      "counterexamples": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "reference": {
+                        "type": "string"
+                      },
+                      "components": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "roots": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "tail_Q": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "scale": {
+                        "type": "number"
+                      },
+                      "tail_accepted": {
+                        "type": "boolean"
+                      },
+                      "certificate": {
+                        "type": "object",
+                        "properties": {
+                          "method": {
+                            "type": "string"
+                          },
+                          "support_rank": {
+                            "type": "number"
+                          },
+                          "proportional": {
+                            "type": "boolean"
+                          },
+                          "ratio": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "method",
+                          "support_rank",
+                          "proportional",
+                          "ratio"
+                        ],
+                        "additionalProperties": true
+                      },
+                      "resolved": {
+                        "type": "boolean"
+                      },
+                      "reason": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "witnesses": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "omega": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "support_rank": {
+                        "type": "number"
+                      },
+                      "exact_equation_rank": {
+                        "type": "number"
+                      },
+                      "compatible_prices": {
+                        "type": "array",
+                        "items": {}
+                      }
+                    },
+                    "required": [
+                      "rank",
+                      "threshold",
+                      "counterexamples",
+                      "reference",
+                      "components",
+                      "roots",
+                      "tail_Q",
+                      "scale",
+                      "tail_accepted",
+                      "certificate",
+                      "resolved",
+                      "reason",
+                      "witnesses",
+                      "m",
+                      "b",
+                      "omega",
+                      "support_rank",
+                      "exact_equation_rank",
+                      "compatible_prices"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "proportional": {
+                    "type": "object",
+                    "properties": {
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "price": {
+                        "type": "number"
+                      },
+                      "residual": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      }
+                    },
+                    "required": [
+                      "m",
+                      "b",
+                      "price",
+                      "residual"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "common": {
+                    "type": "object",
+                    "properties": {
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "prices": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "residuals": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      }
+                    },
+                    "required": [
+                      "m",
+                      "b",
+                      "prices",
+                      "residuals"
+                    ],
+                    "additionalProperties": true
+                  }
+                },
+                "required": [
+                  "singular",
+                  "proportional",
+                  "common"
+                ],
+                "additionalProperties": true
+              },
+              "bootstrap": {
+                "type": "object",
+                "properties": {
+                  "observed": {
+                    "type": "object",
+                    "properties": {
+                      "theta": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "cov": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "statistic": {
+                        "type": "number"
+                      },
+                      "df": {
+                        "type": "number"
+                      },
+                      "rank": {
+                        "type": "number"
+                      },
+                      "contrast_intercept": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "contrast": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "beta": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "residuals": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "intercept": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "n": {
+                        "type": "number"
+                      },
+                      "N": {
+                        "type": "number"
+                      },
+                      "H": {
+                        "type": "number"
+                      },
+                      "bandwidth": {
+                        "type": "number"
+                      },
+                      "normalization": {
+                        "type": "string"
+                      },
+                      "null": {
+                        "type": "string"
+                      },
+                      "asymptotic_pvalue": {
+                        "type": "number"
+                      },
+                      "reference_warning": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "theta",
+                      "cov",
+                      "statistic",
+                      "df",
+                      "rank",
+                      "contrast_intercept",
+                      "contrast",
+                      "beta",
+                      "residuals",
+                      "intercept",
+                      "n",
+                      "N",
+                      "H",
+                      "bandwidth",
+                      "normalization",
+                      "null",
+                      "asymptotic_pvalue",
+                      "reference_warning"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "restricted_data": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "draws": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "theta": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "statistic": {
+                          "type": "number"
+                        },
+                        "df": {
+                          "type": "number"
+                        },
+                        "rank": {
+                          "type": "number"
+                        },
+                        "contrast_intercept": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "theta",
+                        "statistic",
+                        "df",
+                        "rank",
+                        "contrast_intercept"
+                      ],
+                      "additionalProperties": true
+                    }
+                  },
+                  "draw_covariance_audits": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "draw_index": {
+                          "type": "number"
+                        },
+                        "cov": {
+                          "type": "array",
+                          "items": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          }
+                        }
+                      },
+                      "required": [
+                        "draw_index",
+                        "cov"
+                      ],
+                      "additionalProperties": true
+                    }
+                  },
+                  "block_starts": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "indices": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "seed": {
+                    "type": "number"
+                  },
+                  "rng": {
+                    "type": "string"
+                  },
+                  "B": {
+                    "type": "number"
+                  },
+                  "block": {
+                    "type": "number"
+                  },
+                  "n": {
+                    "type": "number"
+                  },
+                  "N": {
+                    "type": "number"
+                  },
+                  "H": {
+                    "type": "number"
+                  },
+                  "sampling": {
+                    "type": "string"
+                  },
+                  "exceedances": {
+                    "type": "number"
+                  },
+                  "pvalue": {
+                    "type": "number"
+                  },
+                  "pvalue_rule": {
+                    "type": "string"
+                  },
+                  "mc_interval": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "mc_confidence": {
+                    "type": "number"
+                  },
+                  "mc_interval_target": {
+                    "type": "string"
+                  },
+                  "mc_se_max": {
+                    "type": "number"
+                  },
+                  "pvalue_resolution": {
+                    "type": "number"
+                  },
+                  "failed_draws": {
+                    "type": "array",
+                    "items": {}
+                  },
+                  "singular_policy": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "observed",
+                  "restricted_data",
+                  "draws",
+                  "draw_covariance_audits",
+                  "block_starts",
+                  "indices",
+                  "seed",
+                  "rng",
+                  "B",
+                  "block",
+                  "n",
+                  "N",
+                  "H",
+                  "sampling",
+                  "exceedances",
+                  "pvalue",
+                  "pvalue_rule",
+                  "mc_interval",
+                  "mc_confidence",
+                  "mc_interval_target",
+                  "mc_se_max",
+                  "pvalue_resolution",
+                  "failed_draws",
+                  "singular_policy"
+                ],
+                "additionalProperties": true
+              },
+              "relations": {
+                "type": "object",
+                "properties": {
+                  "ols_residual_norm": {
+                    "type": "number"
+                  },
+                  "beta_contrast_norm": {
+                    "type": "number"
+                  },
+                  "zero_accepted": {
+                    "type": "boolean"
+                  },
+                  "component_count": {
+                    "type": "number"
+                  },
+                  "tail_accepted": {
+                    "type": "boolean"
+                  },
+                  "joint_df": {
+                    "type": "number"
+                  },
+                  "projected_df": {
+                    "type": "number"
+                  },
+                  "normal_joint_probability": {
+                    "type": "number"
+                  },
+                  "projected_probability": {
+                    "type": "number"
+                  },
+                  "empirical_covariance": {
+                    "type": "string"
+                  },
+                  "coverage_scope": {
+                    "type": "string"
+                  },
+                  "exact_pricing_required": {
+                    "type": "boolean"
+                  },
+                  "empirical_finite_sample_certified": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "ols_residual_norm",
+                  "beta_contrast_norm",
+                  "zero_accepted",
+                  "component_count",
+                  "tail_accepted",
+                  "joint_df",
+                  "projected_df",
+                  "normal_joint_probability",
+                  "projected_probability",
+                  "empirical_covariance",
+                  "coverage_scope",
+                  "exact_pricing_required",
+                  "empirical_finite_sample_certified"
+                ],
+                "additionalProperties": true
+              }
+            },
+            "required": [
+              "group",
+              "horizon",
+              "mean_scale",
+              "beta_scale",
+              "m",
+              "b",
+              "influence",
+              "calendar_T",
+              "first_pass_n",
+              "hac_lag",
+              "omega",
+              "contrast",
+              "geometry",
+              "sensitivity",
+              "normal",
+              "invariance",
+              "counterexamples",
+              "bootstrap",
+              "relations"
+            ],
+            "additionalProperties": true
+          },
+          {
+            "type": "object",
+            "properties": {
+              "group": {
+                "type": "string"
+              },
+              "horizon": {
+                "type": "number"
+              },
+              "mean_scale": {
+                "type": "number"
+              },
+              "beta_scale": {
+                "type": "number"
+              },
+              "m": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "b": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "influence": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "calendar_T": {
+                "type": "number"
+              },
+              "first_pass_n": {
+                "type": "number"
+              },
+              "hac_lag": {
+                "type": "number"
+              },
+              "omega": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "contrast": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "geometry": {
+                "type": "object",
+                "properties": {
+                  "resolved": {
+                    "type": "boolean"
+                  },
+                  "threshold": {
+                    "type": "number"
+                  },
+                  "components": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "roots": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "rank": {
+                    "type": "number"
+                  },
+                  "reason": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "points": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "Q": {
+                          "type": "number"
+                        },
+                        "nearest": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "distance": {
+                          "type": "number"
+                        },
+                        "dual": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "lambda": {
+                          "type": "number"
+                        },
+                        "asset_mean": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "asset_beta": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "intercept": {
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "Q",
+                        "nearest",
+                        "distance",
+                        "dual",
+                        "lambda",
+                        "asset_mean",
+                        "asset_beta",
+                        "intercept"
+                      ],
+                      "additionalProperties": true
+                    }
+                  },
+                  "tails": {
+                    "type": "object",
+                    "properties": {
+                      "P0": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "P1": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "P2": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "cutoff": {
+                        "type": "number"
+                      },
+                      "leading_min": {
+                        "type": "number"
+                      },
+                      "perturbation": {
+                        "type": "number"
+                      },
+                      "accepted": {
+                        "type": "boolean"
+                      }
+                    },
+                    "required": [
+                      "P0",
+                      "P1",
+                      "P2",
+                      "cutoff",
+                      "leading_min",
+                      "perturbation",
+                      "accepted"
+                    ],
+                    "additionalProperties": true
+                  }
+                },
+                "required": [
+                  "resolved",
+                  "threshold",
+                  "components",
+                  "roots",
+                  "rank",
+                  "reason",
+                  "points",
+                  "tails"
+                ],
+                "additionalProperties": true
+              },
+              "sensitivity": {
+                "type": "object",
+                "properties": {
+                  "m": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "b": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "influence": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "calendar_T": {
+                    "type": "number"
+                  },
+                  "first_pass_n": {
+                    "type": "number"
+                  },
+                  "hac_lag": {
+                    "type": "number"
+                  },
+                  "omega": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "contrast": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "geometry": {
+                    "type": "object",
+                    "properties": {
+                      "resolved": {
+                        "type": "boolean"
+                      },
+                      "threshold": {
+                        "type": "number"
+                      },
+                      "components": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "roots": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "rank": {
+                        "type": "number"
+                      },
+                      "reason": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "points": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "Q": {
+                              "type": "number"
+                            },
+                            "nearest": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "distance": {
+                              "type": "number"
+                            },
+                            "dual": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "lambda": {
+                              "type": "number"
+                            }
+                          },
+                          "required": [
+                            "Q",
+                            "nearest",
+                            "distance",
+                            "dual",
+                            "lambda"
+                          ],
+                          "additionalProperties": true
+                        }
+                      },
+                      "tails": {
+                        "type": "object",
+                        "properties": {
+                          "P0": {
+                            "type": "array",
+                            "items": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            }
+                          },
+                          "P1": {
+                            "type": "array",
+                            "items": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            }
+                          },
+                          "P2": {
+                            "type": "array",
+                            "items": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            }
+                          },
+                          "cutoff": {
+                            "type": "number"
+                          },
+                          "leading_min": {
+                            "type": "number"
+                          },
+                          "perturbation": {
+                            "type": "number"
+                          },
+                          "accepted": {
+                            "type": "boolean"
+                          }
+                        },
+                        "required": [
+                          "P0",
+                          "P1",
+                          "P2",
+                          "cutoff",
+                          "leading_min",
+                          "perturbation",
+                          "accepted"
+                        ],
+                        "additionalProperties": true
+                      }
+                    },
+                    "required": [
+                      "resolved",
+                      "threshold",
+                      "components",
+                      "roots",
+                      "rank",
+                      "reason",
+                      "points",
+                      "tails"
+                    ],
+                    "additionalProperties": true
+                  }
+                },
+                "required": [
+                  "m",
+                  "b",
+                  "influence",
+                  "calendar_T",
+                  "first_pass_n",
+                  "hac_lag",
+                  "omega",
+                  "contrast",
+                  "geometry"
+                ],
+                "additionalProperties": true
+              },
+              "normal": {
+                "type": "object",
+                "properties": {
+                  "d": {
+                    "type": "number"
+                  },
+                  "threshold": {
+                    "type": "number"
+                  },
+                  "joint_probability": {
+                    "type": "number"
+                  },
+                  "projected_probability": {
+                    "type": "number"
+                  },
+                  "method": {
+                    "type": "string"
+                  },
+                  "lambda": {
+                    "type": "number"
+                  },
+                  "seed": {
+                    "type": "number"
+                  },
+                  "errors": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "Q": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "distances": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "trials": {
+                    "type": "number"
+                  },
+                  "joint_count": {
+                    "type": "number"
+                  },
+                  "projected_count": {
+                    "type": "number"
+                  },
+                  "joint_interval": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "projected_interval": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "required": [
+                  "d",
+                  "threshold",
+                  "joint_probability",
+                  "projected_probability",
+                  "method",
+                  "lambda",
+                  "seed",
+                  "errors",
+                  "Q",
+                  "distances",
+                  "trials",
+                  "joint_count",
+                  "projected_count",
+                  "joint_interval",
+                  "projected_interval"
+                ],
+                "additionalProperties": true
+              },
+              "invariance": {
+                "type": "object",
+                "properties": {
+                  "shift": {
+                    "type": "object",
+                    "properties": {
+                      "mean_shift": {
+                        "type": "number"
+                      },
+                      "beta_shift": {
+                        "type": "number"
+                      },
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      }
+                    },
+                    "required": [
+                      "mean_shift",
+                      "beta_shift",
+                      "m",
+                      "b"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "scale": {
+                    "type": "object",
+                    "properties": {
+                      "mean_scale": {
+                        "type": "number"
+                      },
+                      "beta_scale": {
+                        "type": "number"
+                      },
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "omega": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "price": {
+                        "type": "number"
+                      },
+                      "Q": {
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "mean_scale",
+                      "beta_scale",
+                      "m",
+                      "b",
+                      "omega",
+                      "price",
+                      "Q"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "basis": {
+                    "type": "object",
+                    "properties": {
+                      "matrix": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "omega": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "price": {
+                        "type": "number"
+                      },
+                      "Q": {
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "matrix",
+                      "m",
+                      "b",
+                      "omega",
+                      "price",
+                      "Q"
+                    ],
+                    "additionalProperties": true
+                  }
+                },
+                "required": [
+                  "shift",
+                  "scale",
+                  "basis"
+                ],
+                "additionalProperties": true
+              },
+              "counterexamples": {
+                "type": "object",
+                "properties": {
+                  "singular": {
+                    "type": "object",
+                    "properties": {
+                      "rank": {
+                        "type": "number"
+                      },
+                      "threshold": {
+                        "type": "number"
+                      },
+                      "counterexamples": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "reference": {
+                        "type": "string"
+                      },
+                      "components": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "roots": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "tail_Q": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "scale": {
+                        "type": "number"
+                      },
+                      "tail_accepted": {
+                        "type": "boolean"
+                      },
+                      "certificate": {
+                        "type": "object",
+                        "properties": {
+                          "method": {
+                            "type": "string"
+                          },
+                          "support_rank": {
+                            "type": "number"
+                          },
+                          "proportional": {
+                            "type": "boolean"
+                          },
+                          "ratio": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "method",
+                          "support_rank",
+                          "proportional",
+                          "ratio"
+                        ],
+                        "additionalProperties": true
+                      },
+                      "resolved": {
+                        "type": "boolean"
+                      },
+                      "reason": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "witnesses": {
+                        "type": "array",
+                        "items": {}
+                      },
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "omega": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "support_rank": {
+                        "type": "number"
+                      },
+                      "exact_equation_rank": {
+                        "type": "number"
+                      },
+                      "compatible_prices": {
+                        "type": "array",
+                        "items": {}
+                      }
+                    },
+                    "required": [
+                      "rank",
+                      "threshold",
+                      "counterexamples",
+                      "reference",
+                      "components",
+                      "roots",
+                      "tail_Q",
+                      "scale",
+                      "tail_accepted",
+                      "certificate",
+                      "resolved",
+                      "reason",
+                      "witnesses",
+                      "m",
+                      "b",
+                      "omega",
+                      "support_rank",
+                      "exact_equation_rank",
+                      "compatible_prices"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "proportional": {
+                    "type": "object",
+                    "properties": {
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "price": {
+                        "type": "number"
+                      },
+                      "residual": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      }
+                    },
+                    "required": [
+                      "m",
+                      "b",
+                      "price",
+                      "residual"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "common": {
+                    "type": "object",
+                    "properties": {
+                      "m": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "b": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "prices": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "residuals": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      }
+                    },
+                    "required": [
+                      "m",
+                      "b",
+                      "prices",
+                      "residuals"
+                    ],
+                    "additionalProperties": true
+                  }
+                },
+                "required": [
+                  "singular",
+                  "proportional",
+                  "common"
+                ],
+                "additionalProperties": true
+              },
+              "bootstrap": {
+                "type": "object",
+                "properties": {
+                  "observed": {
+                    "type": "object",
+                    "properties": {
+                      "theta": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "cov": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "statistic": {
+                        "type": "number"
+                      },
+                      "df": {
+                        "type": "number"
+                      },
+                      "rank": {
+                        "type": "number"
+                      },
+                      "contrast_intercept": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "contrast": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "beta": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "residuals": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "intercept": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      },
+                      "n": {
+                        "type": "number"
+                      },
+                      "N": {
+                        "type": "number"
+                      },
+                      "H": {
+                        "type": "number"
+                      },
+                      "bandwidth": {
+                        "type": "number"
+                      },
+                      "normalization": {
+                        "type": "string"
+                      },
+                      "null": {
+                        "type": "string"
+                      },
+                      "asymptotic_pvalue": {
+                        "type": "number"
+                      },
+                      "reference_warning": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "theta",
+                      "cov",
+                      "statistic",
+                      "df",
+                      "rank",
+                      "contrast_intercept",
+                      "contrast",
+                      "beta",
+                      "residuals",
+                      "intercept",
+                      "n",
+                      "N",
+                      "H",
+                      "bandwidth",
+                      "normalization",
+                      "null",
+                      "asymptotic_pvalue",
+                      "reference_warning"
+                    ],
+                    "additionalProperties": true
+                  },
+                  "restricted_data": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "draws": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "theta": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "statistic": {
+                          "type": "number"
+                        },
+                        "df": {
+                          "type": "number"
+                        },
+                        "rank": {
+                          "type": "number"
+                        },
+                        "contrast_intercept": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "theta",
+                        "statistic",
+                        "df",
+                        "rank",
+                        "contrast_intercept"
+                      ],
+                      "additionalProperties": true
+                    }
+                  },
+                  "draw_covariance_audits": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "draw_index": {
+                          "type": "number"
+                        },
+                        "cov": {
+                          "type": "array",
+                          "items": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          }
+                        }
+                      },
+                      "required": [
+                        "draw_index",
+                        "cov"
+                      ],
+                      "additionalProperties": true
+                    }
+                  },
+                  "block_starts": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "indices": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "seed": {
+                    "type": "number"
+                  },
+                  "rng": {
+                    "type": "string"
+                  },
+                  "B": {
+                    "type": "number"
+                  },
+                  "block": {
+                    "type": "number"
+                  },
+                  "n": {
+                    "type": "number"
+                  },
+                  "N": {
+                    "type": "number"
+                  },
+                  "H": {
+                    "type": "number"
+                  },
+                  "sampling": {
+                    "type": "string"
+                  },
+                  "exceedances": {
+                    "type": "number"
+                  },
+                  "pvalue": {
+                    "type": "number"
+                  },
+                  "pvalue_rule": {
+                    "type": "string"
+                  },
+                  "mc_interval": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "mc_confidence": {
+                    "type": "number"
+                  },
+                  "mc_interval_target": {
+                    "type": "string"
+                  },
+                  "mc_se_max": {
+                    "type": "number"
+                  },
+                  "pvalue_resolution": {
+                    "type": "number"
+                  },
+                  "failed_draws": {
+                    "type": "array",
+                    "items": {}
+                  },
+                  "singular_policy": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "observed",
+                  "restricted_data",
+                  "draws",
+                  "draw_covariance_audits",
+                  "block_starts",
+                  "indices",
+                  "seed",
+                  "rng",
+                  "B",
+                  "block",
+                  "n",
+                  "N",
+                  "H",
+                  "sampling",
+                  "exceedances",
+                  "pvalue",
+                  "pvalue_rule",
+                  "mc_interval",
+                  "mc_confidence",
+                  "mc_interval_target",
+                  "mc_se_max",
+                  "pvalue_resolution",
+                  "failed_draws",
+                  "singular_policy"
+                ],
+                "additionalProperties": true
+              },
+              "relations": {
+                "type": "object",
+                "properties": {
+                  "ols_residual_norm": {
+                    "type": "number"
+                  },
+                  "beta_contrast_norm": {
+                    "type": "number"
+                  },
+                  "zero_accepted": {
+                    "type": "boolean"
+                  },
+                  "component_count": {
+                    "type": "number"
+                  },
+                  "tail_accepted": {
+                    "type": "boolean"
+                  },
+                  "joint_df": {
+                    "type": "number"
+                  },
+                  "projected_df": {
+                    "type": "number"
+                  },
+                  "normal_joint_probability": {
+                    "type": "number"
+                  },
+                  "projected_probability": {
+                    "type": "number"
+                  },
+                  "empirical_covariance": {
+                    "type": "string"
+                  },
+                  "coverage_scope": {
+                    "type": "string"
+                  },
+                  "exact_pricing_required": {
+                    "type": "boolean"
+                  },
+                  "empirical_finite_sample_certified": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "ols_residual_norm",
+                  "beta_contrast_norm",
+                  "zero_accepted",
+                  "component_count",
+                  "tail_accepted",
+                  "joint_df",
+                  "projected_df",
+                  "normal_joint_probability",
+                  "projected_probability",
+                  "empirical_covariance",
+                  "coverage_scope",
+                  "exact_pricing_required",
+                  "empirical_finite_sample_certified"
+                ],
+                "additionalProperties": true
+              }
+            },
+            "required": [
+              "group",
+              "horizon",
+              "mean_scale",
+              "beta_scale",
+              "m",
+              "b",
+              "influence",
+              "calendar_T",
+              "first_pass_n",
+              "hac_lag",
+              "omega",
+              "contrast",
+              "geometry",
+              "sensitivity",
+              "normal",
+              "invariance",
+              "counterexamples",
+              "bootstrap",
+              "relations"
+            ],
+            "additionalProperties": true
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "cases"
+  ],
+  "additionalProperties": true
+}

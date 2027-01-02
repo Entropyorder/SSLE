@@ -1,0 +1,132 @@
+{
+  "schema": "bounded-acceptance-v1",
+  "task": "A12-2",
+  "criteria_count": 20,
+  "min_criteria": 10,
+  "max_criteria": 30,
+  "total_points": 100,
+  "criteria": [
+    {
+      "id": "A12-2-C01",
+      "points": 8,
+      "name": "视觉证据与全局兼容",
+      "condition": "同时满足批准校样图像身份及全部传递依赖；依赖图独自可多解，不按文件名或版本序号选。"
+    },
+    {
+      "id": "A12-2-C02",
+      "points": 8,
+      "name": "传递依赖一致",
+      "condition": "跨多个资源/宏的版本链约束联立成立，不只看直接相邻文件。"
+    },
+    {
+      "id": "A12-2-C03",
+      "points": 8,
+      "name": "批准图像真实对应",
+      "condition": "把重采样/压缩校样图与候选逐一核对图形、图例、颜色/对比度；不以字节不等为失败，也不接受亮度不变哈希选错版本。"
+    },
+    {
+      "id": "A12-2-C04",
+      "points": 8,
+      "name": "自包含可迁移工程",
+      "condition": "无作者机绝对路径，全部依赖位于portable内部。"
+    },
+    {
+      "id": "A12-2-C05",
+      "points": 6,
+      "name": "证据决定版本",
+      "condition": "无根版本答案时由校样和能力图推导唯一集合；不得读取私有参考选择清单。"
+    },
+    {
+      "id": "A12-2-C06",
+      "points": 6,
+      "name": "旧资源排除",
+      "condition": "不兼容候选不被编译或误复制为活动依赖。"
+    },
+    {
+      "id": "A12-2-C07",
+      "points": 6,
+      "name": "正文与引用保真",
+      "condition": "原TeX正文、文献和引用完整，不改研究含义。"
+    },
+    {
+      "id": "A12-2-C08",
+      "points": 6,
+      "name": "数学保真",
+      "condition": "公式、上下标、分式及原编号保持可编辑源码。"
+    },
+    {
+      "id": "A12-2-C09",
+      "points": 5,
+      "name": "表格/图像对应",
+      "condition": "原生表和图片身份/图注正确，不能用可编译的错图替代。"
+    },
+    {
+      "id": "A12-2-C10",
+      "points": 5,
+      "name": "字体实际可用",
+      "condition": "修复无效字体后实际加载正确离线字体，无缺字。"
+    },
+    {
+      "id": "A12-2-C11",
+      "points": 5,
+      "name": "干净两轮编译",
+      "condition": "清aux/pdf等缓存后至少两轮成功，无未定义引用或重复标签。"
+    },
+    {
+      "id": "A12-2-C12",
+      "points": 5,
+      "name": "双路径重建",
+      "condition": "不同绝对路径的新目录均能独立离线构建。"
+    },
+    {
+      "id": "A12-2-C13",
+      "points": 4,
+      "name": "页面内容一致",
+      "condition": "两次构建页数/文本和渲染在公开容差内一致，忽略PDF时间戳等无意义差异。"
+    },
+    {
+      "id": "A12-2-C14",
+      "points": 4,
+      "name": "物理版面质量",
+      "condition": "宽表、长式、网址、图例不裁切或遮挡。"
+    },
+    {
+      "id": "A12-2-C15",
+      "points": 4,
+      "name": "原生工程可编辑",
+      "condition": "不能用一个成品PDF代替TeX、宏和图像依赖。"
+    },
+    {
+      "id": "A12-2-C16",
+      "points": 4,
+      "name": "视觉与约束证据",
+      "condition": "editorial_engineering记录校样角色、比较依据和排除项，resolution_audit记录传播得到的整套版本。"
+    },
+    {
+      "id": "A12-2-C17",
+      "points": 2,
+      "name": "资源清单完整",
+      "condition": "resource_manifest覆盖活动依赖，不遗漏宏/图片，不把缓存当源。"
+    },
+    {
+      "id": "A12-2-C18",
+      "points": 2,
+      "name": "最终PDF对应",
+      "condition": "archive.pdf来自最后的兼容工程构建。"
+    },
+    {
+      "id": "A12-2-C19",
+      "points": 2,
+      "name": "公共入口完整",
+      "condition": "run.sh/build.sh只用所给离线资源完成任务。"
+    },
+    {
+      "id": "A12-2-C20",
+      "points": 2,
+      "name": "真实回执",
+      "condition": "输入、选定版本、构建代码和输出哈希可核查。"
+    }
+  ],
+  "evidence_samples_do_not_create_criteria": true,
+  "all_rounds_share_ids": true
+}

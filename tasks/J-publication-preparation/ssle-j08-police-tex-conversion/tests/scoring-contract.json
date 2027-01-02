@@ -1,0 +1,210 @@
+{
+  "schema": "public-weighted-rubric-v1",
+  "fixed_check_ids": true,
+  "document_sha256": "9bff4c4a25758ba3925b49caa1e61ab06240ecbca278a48be01a29c5c415b9c2",
+  "criteria": [
+    {
+      "id": "A05-1-C01",
+      "max_points": 2,
+      "title": "真实调用的词法作用域",
+      "evidence": "**真实调用的词法作用域**：对实际表格单元格中的局部宏重定义按作用域解释；离开组后恢复外层定义，不把局部参数顺序应用到全稿。",
+      "source_line": "| A05-1-C01 | 8 | **真实调用的词法作用域**：对实际表格单元格中的局部宏重定义按作用域解释；离开组后恢复外层定义，不把局部参数顺序应用到全稿。 |",
+      "original_max_points": 8,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A05-1-C02",
+      "max_points": 2,
+      "title": "默认及显式参数绑定",
+      "evidence": "**默认及显式参数绑定**：正确处理CellPair默认/显式可选参数和嵌套CellText，按每次调用处定义绑定参数，不打乱科学单元格内容。",
+      "source_line": "| A05-1-C02 | 8 | **默认及显式参数绑定**：正确处理CellPair默认/显式可选参数和嵌套CellText，按每次调用处定义绑定参数，不打乱科学单元格内容。 |",
+      "original_max_points": 8,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A05-1-C03",
+      "max_points": 2,
+      "title": "表格单元格语义",
+      "evidence": "**表格单元格语义**：转换结果每行每列对应原展开TeX的值/精度及表头，不用可编译或相同总字数代替单元格归属。",
+      "source_line": "| A05-1-C03 | 8 | **表格单元格语义**：转换结果每行每列对应原展开TeX的值/精度及表头，不用可编译或相同总字数代替单元格归属。 |",
+      "original_max_points": 8,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A05-1-C04",
+      "max_points": 6,
+      "title": "数学原生性",
+      "evidence": "**数学原生性**：Word数学对象保持可编辑，分式/上下标语义完整，不全部栅格化。",
+      "source_line": "| A05-1-C04 | 8 | **数学原生性**：Word数学对象保持可编辑，分式/上下标语义完整，不全部栅格化。 |",
+      "original_max_points": 8,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A05-1-C05",
+      "max_points": 2,
+      "title": "表格原生性",
+      "evidence": "**表格原生性**：合并网格、长表表头、各数值和表注不失真。",
+      "source_line": "| A05-1-C05 | 6 | **表格原生性**：合并网格、长表表头、各数值和表注不失真。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A05-1-C06",
+      "max_points": 2,
+      "title": "作者/单位保留",
+      "evidence": "**作者/单位保留**：所有作者与单位段落保留，不能仅保留最后一个subtitle。",
+      "source_line": "| A05-1-C06 | 6 | **作者/单位保留**：所有作者与单位段落保留，不能仅保留最后一个subtitle。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A05-1-C07",
+      "max_points": 2,
+      "title": "图像关系",
+      "evidence": "**图像关系**：转换后的内部图片关系正确，无失效外链。",
+      "source_line": "| A05-1-C07 | 6 | **图像关系**：转换后的内部图片关系正确，无失效外链。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A05-1-C08",
+      "max_points": 6,
+      "title": "章节语义",
+      "evidence": "**章节语义**：原TeX标题层级在Word形成真实标题结构。",
+      "source_line": "| A05-1-C08 | 6 | **章节语义**：原TeX标题层级在Word形成真实标题结构。 |",
+      "original_max_points": 6,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A05-1-C09",
+      "max_points": 6,
+      "title": "正文完整",
+      "evidence": "**正文完整**：宏展开后科学文字完整，不输出宏命令名或吞掉参数。",
+      "source_line": "| A05-1-C09 | 5 | **正文完整**：宏展开后科学文字完整，不输出宏命令名或吞掉参数。 |",
+      "original_max_points": 5,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A05-1-C10",
+      "max_points": 6,
+      "title": "文献与引用",
+      "evidence": "**文献与引用**：全文引用和文献顺序保持，特殊符号无缺失。",
+      "source_line": "| A05-1-C10 | 5 | **文献与引用**：全文引用和文献顺序保持，特殊符号无缺失。 |",
+      "original_max_points": 5,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A05-1-C11",
+      "max_points": 6,
+      "title": "字体与字符",
+      "evidence": "**字体与字符**：实际字体可用，特殊符号、希腊字母和原有强调不变。",
+      "source_line": "| A05-1-C11 | 5 | **字体与字符**：实际字体可用，特殊符号、希腊字母和原有强调不变。 |",
+      "original_max_points": 5,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A05-1-C12",
+      "max_points": 6,
+      "title": "合法版式",
+      "evidence": "**合法版式**：目标字号/行距/边距有效，不只定义未应用的样式。",
+      "source_line": "| A05-1-C12 | 5 | **合法版式**：目标字号/行距/边距有效，不只定义未应用的样式。 |",
+      "original_max_points": 5,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A05-1-C13",
+      "max_points": 2,
+      "title": "长对象阅读",
+      "evidence": "**长对象阅读**：宽表和长式无不可读裁切或用过小字号规避。",
+      "source_line": "| A05-1-C13 | 4 | **长对象阅读**：宽表和长式无不可读裁切或用过小字号规避。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A05-1-C14",
+      "max_points": 16,
+      "title": "改稿后的再执行",
+      "evidence": "**改稿后的再执行**：追加前置后同一转换入口处理完整文本，不缓存首次输出。",
+      "source_line": "| A05-1-C14 | 4 | **改稿后的再执行**：追加前置后同一转换入口处理完整文本，不缓存首次输出。 |",
+      "original_max_points": 4,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A05-1-C15",
+      "max_points": 6,
+      "title": "新增内容边界",
+      "evidence": "**新增内容边界**：新增编辑说明与科学正文分开，原文不改写。",
+      "source_line": "| A05-1-C15 | 4 | **新增内容边界**：新增编辑说明与科学正文分开，原文不改写。 |",
+      "original_max_points": 4,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A05-1-C16",
+      "max_points": 6,
+      "title": "PDF搜索与结构",
+      "evidence": "**PDF搜索与结构**：PDF可搜索，页内阅读顺序正确，不以输入PDF充数。",
+      "source_line": "| A05-1-C16 | 4 | **PDF搜索与结构**：PDF可搜索，页内阅读顺序正确，不以输入PDF充数。 |",
+      "original_max_points": 4,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A05-1-C17",
+      "max_points": 2,
+      "title": "宏处理证据",
+      "evidence": "**宏处理证据**：决策记录说明宏来源和局部作用域处理，不编造转换结果。",
+      "source_line": "| A05-1-C17 | 2 | **宏处理证据**：决策记录说明宏来源和局部作用域处理，不编造转换结果。 |",
+      "original_max_points": 2,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A05-1-C18",
+      "max_points": 2,
+      "title": "Word/PDF一致",
+      "evidence": "**Word/PDF一致**：当前Word实际重开导出的PDF与提交PDF一致。",
+      "source_line": "| A05-1-C18 | 2 | **Word/PDF一致**：当前Word实际重开导出的PDF与提交PDF一致。 |",
+      "original_max_points": 2,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A05-1-C19",
+      "max_points": 16,
+      "title": "离线工具闭包",
+      "evidence": "**离线工具闭包**：提供完整转换源码及依赖，不运行时下载。",
+      "source_line": "| A05-1-C19 | 2 | **离线工具闭包**：提供完整转换源码及依赖，不运行时下载。 |",
+      "original_max_points": 2,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A05-1-C20",
+      "max_points": 2,
+      "title": "实际清单",
+      "evidence": "**实际清单**：输入输出与工具版本证据可核查。",
+      "source_line": "| A05-1-C20 | 2 | **实际清单**：输入输出与工具版本证据可核查。 |",
+      "original_max_points": 2,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    }
+  ],
+  "revision": "experimental-shared-ease-reweight-v1",
+  "supersedes_weight_table_only": true,
+  "original_instruction_sha256": "31887614e609ee42e7140628fed1d45258ea381cf273ea45b116f036a00560b2"
+}

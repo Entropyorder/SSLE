@@ -1,0 +1,34 @@
+schema_version = "1.4"
+artifacts = ["/app/out", "/app/submission"]
+
+[task]
+name = "entro-ai/j01-climate-journal-transfer"
+
+[metadata.ssle]
+id = "ssle-j01-climate-journal-transfer"
+domain = "J"
+domain_name = "Publication preparation"
+legacy_domain = "I"
+legacy_name = "Documents/a01-1"
+legacy_dir = "i-climate-journal-transfer"
+scoring = "ssle-rubric-v1"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+build_timeout_sec = 1800
+network_mode = "no-network"
+cpus = 2
+memory_mb = 2048
+
+[verifier]
+timeout_sec = 1800
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.environment]
+build_timeout_sec = 1800
+network_mode = "no-network"
+cpus = 2
+memory_mb = 2048

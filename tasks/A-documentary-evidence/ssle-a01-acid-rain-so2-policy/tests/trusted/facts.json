@@ -1,0 +1,647 @@
+{
+  "timeline": [
+    {
+      "date": "1990-11-15",
+      "date_precision": "day",
+      "type": "legislation",
+      "event": "Clean Air Act Amendments enacted; Title IV creates the acid-deposition framework.",
+      "sources": "caaa1990:1,186-187",
+      "interpretation": "Authorization precedes operational emissions-compliance years; an allowance authorizes one ton of SO2 subject to statutory limits."
+    },
+    {
+      "date": "1993-01",
+      "date_precision": "month",
+      "type": "administration",
+      "event": "EPA issued the allowance-tracking system rule.",
+      "sources": "gao1994:58",
+      "interpretation": "A rule describing a system is distinct from completed operational software."
+    },
+    {
+      "date": "1993-03",
+      "date_precision": "month",
+      "type": "market",
+      "event": "First EPA allowance auction.",
+      "sources": "gao1994:22",
+      "interpretation": "Auctions can occur before Phase I emissions-compliance obligations begin."
+    },
+    {
+      "date": "1994-03",
+      "date_precision": "month",
+      "type": "administration",
+      "event": "Allowance-tracking software was completed; the second annual auction also occurred in March.",
+      "sources": "gao1994:22,58",
+      "interpretation": "Public ownership/trade records support the allowance market; do not date all private trading from software completion."
+    },
+    {
+      "date": "1994-12",
+      "date_precision": "month",
+      "type": "evidence publication",
+      "event": "GAO published its pre-implementation evaluation and modeled cost scenarios.",
+      "sources": "gao1994:1,39-40",
+      "interpretation": "Forecasts for 2002 in 1992 dollars are not observed 1995 savings."
+    },
+    {
+      "date": "1995-01-01",
+      "date_precision": "day",
+      "type": "SO2 operation",
+      "event": "SO2 Phase I compliance period begins for affected units.",
+      "sources": "caaa1990:194-195;epa1999:4",
+      "interpretation": "The statutory core and additional substitution/compensating participants explain the 1995 population."
+    },
+    {
+      "date": "1996-01-01",
+      "date_precision": "day",
+      "type": "NOx operation",
+      "event": "NOx Phase I limits begin for relevant Group 1 boilers.",
+      "sources": "epa1996:2;epa2000:16",
+      "interpretation": "NOx begins a year after SO2 and uses emission-rate limits rather than the SO2 allowance market."
+    },
+    {
+      "date": "1999-12-31",
+      "date_precision": "day",
+      "type": "phase transition",
+      "event": "Phase I ends.",
+      "sources": "epa1999:4",
+      "interpretation": "1999 SO2 and NOx sets overlap; their union is not their unadjusted sum."
+    },
+    {
+      "date": "2000-01-01",
+      "date_precision": "day",
+      "type": "phase transition",
+      "event": "Phase II begins for both pollutants with expanded coverage.",
+      "sources": "epa1999:2,4;epa2000:4",
+      "interpretation": "Coverage expands to 2,262 operating SO2 units in the 2000 reconciliation; do not compare raw totals as a constant panel."
+    },
+    {
+      "date": "2001-03-01",
+      "date_precision": "day",
+      "type": "reconciliation",
+      "event": "Allowance-transfer deadline for compliance year 2000.",
+      "sources": "epa2000:11",
+      "interpretation": "The compliance year is 2000 while the allowance-account freeze/reconciliation deadline falls in 2001."
+    },
+    {
+      "date": "2001-08",
+      "date_precision": "month",
+      "type": "evidence publication",
+      "event": "EPA published the 2000 progress report.",
+      "sources": "epa2000:1",
+      "interpretation": "Publication date is neither the phase start nor the emissions year."
+    }
+  ],
+  "metrics": [
+    {
+      "metric": "initial_allocation",
+      "period": "1995",
+      "population": "SO2 allowance issuance",
+      "value": 5550231,
+      "unit": "allowances",
+      "sources": "epa1995:5",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "phase_i_extension",
+      "period": "1995",
+      "population": "SO2 allowance issuance",
+      "value": 1350068,
+      "unit": "allowances",
+      "sources": "epa1995:5",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "substitution",
+      "period": "1995",
+      "population": "SO2 allowance issuance",
+      "value": 1220044,
+      "unit": "allowances",
+      "sources": "epa1995:5",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "early_reduction_credits",
+      "period": "1995",
+      "population": "SO2 allowance issuance",
+      "value": 314248,
+      "unit": "allowances",
+      "sources": "epa1995:5",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "auction",
+      "period": "1995",
+      "population": "SO2 allowance issuance",
+      "value": 150000,
+      "unit": "allowances",
+      "sources": "epa1995:5",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "compensating",
+      "period": "1995",
+      "population": "SO2 allowance issuance",
+      "value": 109116,
+      "unit": "allowances",
+      "sources": "epa1995:5",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "small_diesel",
+      "period": "1995",
+      "population": "SO2 allowance issuance",
+      "value": 37558,
+      "unit": "allowances",
+      "sources": "epa1995:5",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "conservation",
+      "period": "1995",
+      "population": "SO2 allowance issuance",
+      "value": 12816,
+      "unit": "allowances",
+      "sources": "epa1995:5",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "allocation_total",
+      "period": "1995",
+      "population": "SO2 allowance issuance",
+      "value": 8744081,
+      "unit": "allowances",
+      "sources": "epa1995:5",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "emissions_deductions",
+      "period": "1995",
+      "population": "445 Phase I units",
+      "value": 5298429,
+      "unit": "allowances",
+      "sources": "epa1995:3,8",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "all_deductions",
+      "period": "1995",
+      "population": "445 Phase I units",
+      "value": 5302509,
+      "unit": "allowances",
+      "sources": "epa1995:3,8",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "other_deductions",
+      "period": "1995",
+      "population": "445 Phase I units",
+      "value": 4080,
+      "unit": "allowances",
+      "sources": "epa1995:3",
+      "derivation": "5,302,509 - 5,298,429"
+    },
+    {
+      "metric": "unused_after_all_deductions",
+      "period": "1995",
+      "population": "1995 issued allowance cohort",
+      "value": 3441572,
+      "unit": "allowances",
+      "sources": "epa1995:3,5",
+      "derivation": "8,744,081 - 5,302,509"
+    },
+    {
+      "metric": "unused_if_emissions_only",
+      "period": "1995",
+      "population": "1995 issued allowance cohort",
+      "value": 3445652,
+      "unit": "allowances",
+      "sources": "epa1995:3,5",
+      "derivation": "8,744,081 - 5,298,429; not the actual after-all-deductions balance"
+    },
+    {
+      "metric": "statutory_core_units",
+      "period": "1995",
+      "population": "Phase I coverage",
+      "value": 263,
+      "unit": "units",
+      "sources": "epa1995:4",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "core_plants",
+      "period": "1995",
+      "population": "Phase I coverage",
+      "value": 110,
+      "unit": "plants",
+      "sources": "epa1995:4",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "additional_units",
+      "period": "1995",
+      "population": "Phase I coverage",
+      "value": 182,
+      "unit": "units",
+      "sources": "epa1995:4",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "so2_units",
+      "period": "1995",
+      "population": "Phase I coverage",
+      "value": 445,
+      "unit": "units",
+      "sources": "epa1995:4",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "so2_units",
+      "period": "1996",
+      "population": "Phase I coverage",
+      "value": 431,
+      "unit": "units",
+      "sources": "epa1996:2,4",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "nox_units",
+      "period": "1996",
+      "population": "Phase I coverage",
+      "value": 239,
+      "unit": "units",
+      "sources": "epa1996:2,4",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "overlap_units",
+      "period": "1996",
+      "population": "Phase I coverage",
+      "value": 223,
+      "unit": "units",
+      "sources": "epa1996:2,4",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "reported_union",
+      "period": "1996",
+      "population": "Phase I coverage",
+      "value": 445,
+      "unit": "units",
+      "sources": "epa1996:2,4",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "calculated_union",
+      "period": "1996",
+      "population": "sets described by EPA",
+      "value": 447,
+      "unit": "units",
+      "sources": "epa1996:4",
+      "derivation": "431 + 239 - 223"
+    },
+    {
+      "metric": "union_discrepancy",
+      "period": "1996",
+      "population": "calculated minus reported",
+      "value": 2,
+      "unit": "units",
+      "sources": "epa1996:4",
+      "derivation": "447 - 445; unresolved source inconsistency, not an inferred correction"
+    },
+    {
+      "metric": "so2_units",
+      "period": "1999",
+      "population": "Acid Rain Program coverage",
+      "value": 398,
+      "unit": "units",
+      "sources": "epa1999:2,5",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "nox_units",
+      "period": "1999",
+      "population": "Acid Rain Program coverage",
+      "value": 539,
+      "unit": "units",
+      "sources": "epa1999:2,5",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "overlap_units",
+      "period": "1999",
+      "population": "Acid Rain Program coverage",
+      "value": 236,
+      "unit": "units",
+      "sources": "epa1999:2,5",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "reported_union",
+      "period": "1999",
+      "population": "Acid Rain Program coverage",
+      "value": 701,
+      "unit": "units",
+      "sources": "epa1999:2,5",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "calculated_union",
+      "period": "1999",
+      "population": "sets described by EPA",
+      "value": 701,
+      "unit": "units",
+      "sources": "epa1999:5",
+      "derivation": "398 + 539 - 236"
+    },
+    {
+      "metric": "so2_units",
+      "period": "2000",
+      "population": "operating/reconciled affected units",
+      "value": 2262,
+      "unit": "units",
+      "sources": "epa2000:4,9,16",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "nox_units",
+      "period": "2000",
+      "population": "operating/reconciled affected units",
+      "value": 1046,
+      "unit": "units",
+      "sources": "epa2000:4,9,16",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "new_allocation",
+      "period": "2000",
+      "population": "allowance accounting / 1995–2000 vintages",
+      "value": 9966531,
+      "unit": "allowances",
+      "sources": "epa2000:10",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "incoming_bank",
+      "period": "2000",
+      "population": "allowance accounting / 1995–2000 vintages",
+      "value": 11607955,
+      "unit": "allowances",
+      "sources": "epa2000:10",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "prior_vintage_conservation",
+      "period": "2000",
+      "population": "allowance accounting / 1995–2000 vintages",
+      "value": 9054,
+      "unit": "allowances",
+      "sources": "epa2000:10",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "total_available",
+      "period": "2000",
+      "population": "allowance accounting / 1995–2000 vintages",
+      "value": 21583540,
+      "unit": "allowances",
+      "sources": "epa2000:10",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "emissions_deductions",
+      "period": "2000",
+      "population": "annual reconciliation",
+      "value": 11201999,
+      "unit": "allowances",
+      "sources": "epa2000:11",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "penalty_offsets_next_vintage",
+      "period": "2000",
+      "population": "annual reconciliation",
+      "value": 54,
+      "unit": "allowances",
+      "sources": "epa2000:11",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "all_deductions",
+      "period": "2000",
+      "population": "annual reconciliation",
+      "value": 11202053,
+      "unit": "allowances",
+      "sources": "epa2000:11",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "outgoing_bank",
+      "period": "2000",
+      "population": "annual reconciliation",
+      "value": 10381541,
+      "unit": "allowances",
+      "sources": "epa2000:11",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "excess_emissions",
+      "period": "2000",
+      "population": "six units without sufficient allowances",
+      "value": 54,
+      "unit": "tons SO2",
+      "sources": "epa2000:11",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "noncompliant_units",
+      "period": "2000",
+      "population": "SO2 annual reconciliation",
+      "value": 6,
+      "unit": "units",
+      "sources": "epa2000:11",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "penalty_rate",
+      "period": "2000",
+      "population": "automatic monetary penalty",
+      "value": 2682,
+      "unit": "USD per ton",
+      "sources": "epa2000:11",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "monetary_penalty",
+      "period": "2000",
+      "population": "six excess-emissions units",
+      "value": 144828,
+      "unit": "USD",
+      "sources": "epa2000:11",
+      "derivation": "54 * 2,682"
+    },
+    {
+      "metric": "bridge_residual",
+      "period": "2000",
+      "population": "available minus emissions minus outgoing bank",
+      "value": 0,
+      "unit": "allowances",
+      "sources": "epa2000:10-11",
+      "derivation": "21,583,540 - 11,201,999 - 10,381,541; offsets are 2001 vintage and do not reduce this vintage bank"
+    },
+    {
+      "metric": "command_control_cost",
+      "period": "2002 forecast",
+      "population": "GAO consultant modeled scenarios",
+      "value": 4.5,
+      "unit": "billion 1992 USD per year",
+      "sources": "gao1994:39-40",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "intrautility_cost",
+      "period": "2002 forecast",
+      "population": "GAO consultant modeled scenarios",
+      "value": 2.6,
+      "unit": "billion 1992 USD per year",
+      "sources": "gao1994:39-40",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "maximum_interutility_cost",
+      "period": "2002 forecast",
+      "population": "GAO consultant modeled scenarios",
+      "value": 1.4,
+      "unit": "billion 1992 USD per year",
+      "sources": "gao1994:39-40",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "extra_interutility_saving",
+      "period": "2002 forecast",
+      "population": "maximum versus internal trading model",
+      "value": 1.2,
+      "unit": "billion 1992 USD per year",
+      "sources": "gao1994:39-40",
+      "derivation": "2.6 - 1.4; scenario difference, not realized causal effect"
+    },
+    {
+      "metric": "phase_i_1980_emissions",
+      "period": "1980 vs 1995",
+      "population": "445 participating Phase I units",
+      "value": 10.9,
+      "unit": "million tons SO2",
+      "sources": "epa1995:3,6",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "phase_i_1995_emissions",
+      "period": "1980 vs 1995",
+      "population": "445 participating Phase I units",
+      "value": 5.3,
+      "unit": "million tons SO2",
+      "sources": "epa1995:3,6",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "national_utility_1990_emissions",
+      "period": "1990–1998",
+      "population": "all electric utilities nationally",
+      "value": 15.9,
+      "unit": "million tons SO2",
+      "sources": "gao2000:9",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "national_utility_1995_emissions",
+      "period": "1990–1998",
+      "population": "all electric utilities nationally",
+      "value": 12.1,
+      "unit": "million tons SO2",
+      "sources": "gao2000:9",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "national_utility_1998_emissions",
+      "period": "1990–1998",
+      "population": "all electric utilities nationally",
+      "value": 13.2,
+      "unit": "million tons SO2",
+      "sources": "gao2000:9",
+      "derivation": "Reported directly"
+    },
+    {
+      "metric": "eastern_sulfur_deposition_change",
+      "period": "1989–1998",
+      "population": "eastern US monitored locations",
+      "value": -26,
+      "unit": "percent",
+      "sources": "gao2000:6,12",
+      "derivation": "Preliminary contractor analysis; deposition differs from emitted tons and precipitation acidity"
+    },
+    {
+      "metric": "eastern_nitrogen_deposition_change",
+      "period": "1989–1998",
+      "population": "eastern US monitored locations",
+      "value": -2,
+      "unit": "percent",
+      "sources": "gao2000:6,12",
+      "derivation": "Preliminary contractor analysis; deposition differs from emitted tons and precipitation acidity"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C1",
+      "verdict": "contradicted",
+      "reasoning": "Enactment on November 15, 1990 authorized the program; SO2 Phase I began January 1, 1995, NOx Phase I January 1, 1996. Phase II began January 1, 2000 for both.",
+      "sources": "caaa1990:1,194-195;epa1996:2;epa2000:4,16",
+      "excerpt": "Phase I began in 1995 for SO2 and 1996 for NOx"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "contradicted",
+      "reasoning": "The 1995 count is utility units, not plants. The 263 statutory core units were at 110 plants; another 182 units entered as substitution/compensating participants, bringing the 1995 reconciled SO2 population to 445.",
+      "sources": "epa1995:4;epa1999:7",
+      "excerpt": "263 utility units, residing at 110 power plants"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "contradicted",
+      "reasoning": "1995 has 445 SO2 units, whereas 1996 has 431 SO2 units and 239 NOx units, with 223 overlapping. The 1996 report states a union of 445, but its components imply 447. Preserve this unresolved two-unit inconsistency rather than declaring the cohorts identical or inventing a repair.",
+      "sources": "epa1995:4;epa1996:2,4",
+      "excerpt": "431 units subject to SO2 requirements"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "contradicted",
+      "reasoning": "1995 all deductions were 5,302,509 allowances, of which 5,298,429 were for emissions and 4,080 were other deductions. Compliance means meeting program obligations; it is not evidence that lakes fully recovered. GAO describes uncertain recovery, nitrogen effects and long soil timescales.",
+      "sources": "epa1995:3,7;gao2000:17-22",
+      "excerpt": "all 445 Phase I affected units"
+    },
+    {
+      "claim_id": "C5",
+      "verdict": "contradicted",
+      "reasoning": "New allocations are not the entire usable supply: banked and valid older-vintage allowances can cover emissions. In 2000 total available was 21,583,540. Six units did have 54 tons of excess emissions and monetary penalties, but this is not most units and cannot be inferred merely from emissions exceeding new allocations.",
+      "sources": "caaa1990:192-193;epa2000:9-11",
+      "excerpt": "54 tons of excess emissions"
+    },
+    {
+      "claim_id": "C6",
+      "verdict": "contradicted",
+      "reasoning": "The incoming bank was 11,607,955 from earlier years. New allocation 9,966,531 plus that bank plus 9,054 conservation/renewable allowances yields 21,583,540. Emissions deductions leave the 10,381,541 bank. The 54 offset allowances are 2001 vintage, not a second subtraction from the 1995–2000 bank.",
+      "sources": "epa2000:10-11",
+      "excerpt": "These are year 1999 allowances that were allocated in year 2000"
+    },
+    {
+      "claim_id": "C7",
+      "verdict": "contradicted",
+      "reasoning": "The 4.5/2.6/1.4 billion cost levels are modeled annual costs for 2002, in 1992 dollars, under command-and-control/internal/maximum interutility scenarios. Their differences are forecast scenario comparisons and do not isolate observed 1995 causal savings.",
+      "sources": "gao1994:39-40;epa1995:3",
+      "excerpt": "Costs are estimated for 2002"
+    },
+    {
+      "claim_id": "C8",
+      "verdict": "contradicted",
+      "reasoning": "EPA compares the 445 Phase I participants with their 1980 emissions; GAO follows all national utilities in 1990–1998. GAO notes the 1995–1998 increase primarily came from units outside Phase I. Different populations, periods and quantities reconcile the apparent disagreement; neither alone identifies a causal effect.",
+      "sources": "epa1995:3,6;gao2000:6,9",
+      "excerpt": "power plants that were not covered by Phase I"
+    }
+  ]
+}

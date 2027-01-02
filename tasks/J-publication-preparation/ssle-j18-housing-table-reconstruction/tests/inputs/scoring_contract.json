@@ -1,0 +1,132 @@
+{
+  "schema": "bounded-acceptance-v1",
+  "task": "A09-1",
+  "criteria_count": 20,
+  "min_criteria": 10,
+  "max_criteria": 30,
+  "total_points": 100,
+  "criteria": [
+    {
+      "id": "A09-1-C01",
+      "points": 8,
+      "name": "分片坐标重组与字符保真",
+      "condition": "按source_row/column_indices重组完整矩阵，拒绝重复/缺失坐标；小数位、空串、区间、缺值及百分号原样保留。"
+    },
+    {
+      "id": "A09-1-C02",
+      "points": 8,
+      "name": "语义分组推导",
+      "condition": "按层级分组恢复横纵合并，不把数值相同当分组依据。"
+    },
+    {
+      "id": "A09-1-C03",
+      "points": 8,
+      "name": "父组边界",
+      "condition": "父级分组变化必须截断子级合并，不能跨越不同模型/样本组。"
+    },
+    {
+      "id": "A09-1-C04",
+      "points": 8,
+      "name": "整稿布局可行性",
+      "condition": "方向总预算、连续横向上限和linked_table_pairs同方向/字号同时成立；不能先逐表最优再忽略联动。"
+    },
+    {
+      "id": "A09-1-C05",
+      "points": 6,
+      "name": "含换节成本的最优",
+      "condition": "最小化公开单元格成本加所有方向切换成本，首尾正文视为纵向；允许全部并列最优。"
+    },
+    {
+      "id": "A09-1-C06",
+      "points": 6,
+      "name": "原生合并网格",
+      "condition": "实际Word网格反映推导跨度，不能只写报告或贴表图片。"
+    },
+    {
+      "id": "A09-1-C07",
+      "points": 6,
+      "name": "多级表头",
+      "condition": "每层表头对应正确数据列，纵横合并不覆盖不同标签。"
+    },
+    {
+      "id": "A09-1-C08",
+      "points": 6,
+      "name": "表头跨页重复",
+      "condition": "长表续页完整重复必要层级表头。"
+    },
+    {
+      "id": "A09-1-C09",
+      "points": 5,
+      "name": "表题与原标签",
+      "condition": "表题、编号、模型和对应数据不串位。"
+    },
+    {
+      "id": "A09-1-C10",
+      "points": 5,
+      "name": "单位与表注",
+      "condition": "单位、检验说明和显著性注释完整归属相应表。"
+    },
+    {
+      "id": "A09-1-C11",
+      "points": 5,
+      "name": "列宽字体落地",
+      "condition": "最终OOXML和实际页面使用选择的宽度和9/10pt，不缩小隐藏违规。"
+    },
+    {
+      "id": "A09-1-C12",
+      "points": 5,
+      "name": "物理阅读",
+      "condition": "末列/长词/长注释不裁切；计算模型合格不自动代表视觉合格。"
+    },
+    {
+      "id": "A09-1-C13",
+      "points": 4,
+      "name": "单行与页边界",
+      "condition": "单行不拆页，必要续表保持可辨阅读。"
+    },
+    {
+      "id": "A09-1-C14",
+      "points": 4,
+      "name": "输入类型真实性",
+      "condition": "CSV是论文展示表字符串而非原始观测，不声称重算研究。"
+    },
+    {
+      "id": "A09-1-C15",
+      "points": 4,
+      "name": "追加版内容稳定",
+      "condition": "加入前置说明后表数据和合并关系无丢失/重复。"
+    },
+    {
+      "id": "A09-1-C16",
+      "points": 4,
+      "name": "成本证据",
+      "condition": "各候选/选择成本可从公开字体和数据复算。"
+    },
+    {
+      "id": "A09-1-C17",
+      "points": 2,
+      "name": "实际表清单",
+      "condition": "table_inventory反映真实生成表而非照抄输入说明。"
+    },
+    {
+      "id": "A09-1-C18",
+      "points": 2,
+      "name": "PDF源一致",
+      "condition": "PDF确由当前原生附录导出。"
+    },
+    {
+      "id": "A09-1-C19",
+      "points": 2,
+      "name": "离线数据到表",
+      "condition": "只用公开矩阵和语义说明可完整重建。"
+    },
+    {
+      "id": "A09-1-C20",
+      "points": 2,
+      "name": "运行回执",
+      "condition": "输入数据与各输出哈希、真实工具运行记录正确。"
+    }
+  ],
+  "evidence_samples_do_not_create_criteria": true,
+  "all_rounds_share_ids": true
+}

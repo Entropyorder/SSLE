@@ -1,0 +1,155 @@
+{
+  "column_indices": [
+    1,
+    3
+  ],
+  "rows": [
+    {
+      "source_row": 10,
+      "cells": [
+        "Digital transformation of agriculture (Dige-agri)",
+        "Fixed assets investment in scientific research and technology service industry (RMB: 100 million yuan)"
+      ]
+    },
+    {
+      "source_row": 13,
+      "cells": [
+        "Agricultural production service informatization (Dige-serv)",
+        "The sum of main business income of agricultural and sideline food processing industries (12 industries) (RMB: ten thousand yuan)"
+      ]
+    },
+    {
+      "source_row": 4,
+      "cells": [
+        "Rural digitalinfrastructure(Dige-base)",
+        "Actual number of rural radio and television users/ total number of rural households (%)"
+      ]
+    },
+    {
+      "source_row": 20,
+      "cells": [
+        "Digitization of rural life(Dige-life)",
+        "Total business volume of post and telecommunication (RMB: 100 million yuan)"
+      ]
+    },
+    {
+      "source_row": 16,
+      "cells": [
+        "Digitization of rural life(Dige-life)",
+        "The length of the route delivered to rural users (kilometer)"
+      ]
+    },
+    {
+      "source_row": 8,
+      "cells": [
+        "Digital transformation of agriculture (Dige-agri)",
+        "Rural electricity consumption (100 million KWH)"
+      ]
+    },
+    {
+      "source_row": 15,
+      "cells": [
+        "Agricultural production service informatization (Dige-serv)",
+        "Output value of production services in agriculture, forestry, animal husbandry and fishery/ total output value of agriculture, forestry and animal husbandry and fishery(%)"
+      ]
+    },
+    {
+      "source_row": 5,
+      "cells": [
+        "Digital transformation of agriculture (Dige-agri)",
+        "The added value created by the digital economy (RMB: 100 million yuan)"
+      ]
+    },
+    {
+      "source_row": 3,
+      "cells": [
+        "Rural digitalinfrastructure(Dige-base)",
+        "Number of mobile phones per 100 rural households at the end of the year (EA)"
+      ]
+    },
+    {
+      "source_row": 7,
+      "cells": [
+        "Digital transformation of agriculture (Dige-agri)",
+        "Facility agriculture area (ha)"
+      ]
+    },
+    {
+      "source_row": 1,
+      "cells": [
+        "Rural digitalinfrastructure(Dige-base)",
+        "Number of rural broadband access households (ten thousand)"
+      ]
+    },
+    {
+      "source_row": 12,
+      "cells": [
+        "Agricultural production service informatization (Dige-serv)",
+        "Number of agricultural machinery service organization (EA)"
+      ]
+    },
+    {
+      "source_row": 0,
+      "cells": [
+        "First-level indicator",
+        "Indicator description"
+      ]
+    },
+    {
+      "source_row": 14,
+      "cells": [
+        "Agricultural production service informatization (Dige-serv)",
+        "Growth rate of fixed assets investment in agriculture, forestry, animal husbandry and fishery (RMB: ten thousand yuan)"
+      ]
+    },
+    {
+      "source_row": 6,
+      "cells": [
+        "Digital transformation of agriculture (Dige-agri)",
+        "Total power used by all kinds of agricultural machinery (ten thousand kilowatts)"
+      ]
+    },
+    {
+      "source_row": 18,
+      "cells": [
+        "Digitization of rural life(Dige-life)",
+        "E-commerce sales volume (RMB: 100 million yuan)"
+      ]
+    },
+    {
+      "source_row": 19,
+      "cells": [
+        "Digitization of rural life(Dige-life)",
+        "Digital financial inclusion index released by The Digital Finance Research Center of Peking University (index)"
+      ]
+    },
+    {
+      "source_row": 9,
+      "cells": [
+        "Digital transformation of agriculture (Dige-agri)",
+        "Added value of primary industry/ number of employees in primary industry (%)"
+      ]
+    },
+    {
+      "source_row": 11,
+      "cells": [
+        "Agricultural production service informatization (Dige-serv)",
+        "Number of personnel in agricultural machinery service organization (person)"
+      ]
+    },
+    {
+      "source_row": 2,
+      "cells": [
+        "Rural digitalinfrastructure(Dige-base)",
+        "Number of environmental and agrometeorological observation stations (EA)"
+      ]
+    },
+    {
+      "source_row": 17,
+      "cells": [
+        "Digitization of rural life(Dige-life)",
+        "Retail sales of rural consumer goods/ total retail sales of consumer goods (%)"
+      ]
+    }
+  ]
+}

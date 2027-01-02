@@ -1,0 +1,305 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-h09-reward-task-switching",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "main_rt",
+  "main_acc",
+  "bas",
+  "follow_rt",
+  "follow_acc",
+  "contrasts",
+  "covariance",
+  "likelihood",
+  "scaling",
+  "rows",
+  "cells",
+  "replay",
+  "attempts",
+  "auditfit",
+  "diagnostics",
+  "invariance",
+  "empty",
+  "invalid",
+  "focal",
+  "uncertainty",
+  "limits",
+  "source",
+  "marginal_blocks",
+  "marginal_information",
+  "marginal_likelihood",
+  "marginal_deleted",
+  "candidate-execution"
+ ],
+ "unscored_native_ids": {
+  "candidate-execution": "operational: emitted alone by run_verifier when the candidate cannot be executed at all; every mapped id is then absent (scored 0) and the reproducibility hard-fail fires"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Submitted offline entry point regenerates results.json in an empty output directory",
+   "native_ids": [
+    "replay"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Without a working rebuild no reported coefficient is verifiable. (native rubric.json weight 1)."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Each successful model retains exactly the independently determined ordered source rows",
+   "native_ids": [
+    "rows"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Fitting on a different row set mis-states the analysed sample of every model. (native rubric.json weight 1)."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "data_hallucination",
+   "title": "Empty prepared input cannot yield successful fitted coefficient tables",
+   "native_ids": [
+    "empty"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Producing fitted models from an empty input shows that reported estimates are not derived from the data (cached or fabricated). (native rubric.json weight 1)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "All three primary reaction-time coefficient tables agree with native source-formula REML fits",
+   "native_ids": [
+    "main_rt"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 8 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "All primary accuracy coefficient tables agree with independent binomial random-intercept fits",
+   "native_ids": [
+    "main_acc"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 8 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "The four BAS-adjusted model fits retain the complete source interaction structure and estimates",
+   "native_ids": [
+    "bas"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 8 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "All eight reaction-time follow-up parameterizations reproduce the source-listed numerical fits",
+   "native_ids": [
+    "follow_rt"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 8 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "All four accuracy follow-up parameterizations reproduce the source-listed numerical fits",
+   "native_ids": [
+    "follow_acc"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 8 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 13,
+   "title": "Switch costs and reward differences use numeric contrasts with covariance-propagated uncertainty",
+   "native_ids": [
+    "contrasts"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 16 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Reported fixed-effect covariance matrices match independent models including off-diagonal elements",
+   "native_ids": [
+    "covariance"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 8 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Likelihood and random-intercept variances agree with native source model likelihood calculations",
+   "native_ids": [
+    "likelihood"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Full-table trial-weighted scaling centers, sample deviations and valid observation counts are reproduced",
+   "native_ids": [
+    "scaling"
+   ],
+   "rationale": "Program-verified (reproducibility); native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Every fitted sample reports correct accuracy by trial by reward cell counts without initial-label imputation",
+   "native_ids": [
+    "cells"
+   ],
+   "rationale": "Program-verified (reproducibility); native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Default, nlminbwrap and bobyqa H-star accuracy attempts are retained with source-compatible estimates",
+   "native_ids": [
+    "attempts"
+   ],
+   "rationale": "Program-verified (robustness); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Correct-only scaling diagnostic refits reproduce all three requested reaction-time discrepancy models",
+   "native_ids": [
+    "auditfit"
+   ],
+   "rationale": "Program-verified (robustness); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Each fitted model retains optimizer warnings, convergence evidence and variance-boundary diagnostics",
+   "native_ids": [
+    "diagnostics"
+   ],
+   "rationale": "Program-verified (robustness); native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Hi and Lo source reparameterizations show small fixed-prediction discrepancies from corresponding main fits",
+   "native_ids": [
+    "invariance"
+   ],
+   "rationale": "Program-verified (robustness); native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "An input missing required model variables cannot silently produce successful scientific estimates",
+   "native_ids": [
+    "invalid"
+   ],
+   "rationale": "Program-verified (robustness); native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Interpretation identifies reward moderation of switch cost by NFC without imposing original-sample coefficients",
+   "native_ids": [
+    "focal"
+   ],
+   "rationale": "LLM-judged (claim_calibration); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Interpretation evaluates actual effect directions and uncertainty without equating nonsignificance to equivalence",
+   "native_ids": [
+    "uncertainty"
+   ],
+   "rationale": "LLM-judged (claim_calibration); native weight 8 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Interpretation distinguishes prepared-table limitations and observational moderators from recruitment or causal claims",
+   "native_ids": [
+    "limits"
+   ],
+   "rationale": "LLM-judged (claim_calibration); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R19",
+   "type": "cumulative",
+   "weight": 1,
+   "title": "Interpretation cites exact source locations and explains syntax priority, centering and preregistration discrepancies",
+   "native_ids": [
+    "source"
+   ],
+   "rationale": "LLM-judged (claim_calibration); native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R20",
+   "type": "cumulative",
+   "weight": 1,
+   "title": "Every subject ledger matches original RT design and marginal covariance",
+   "native_ids": [
+    "marginal_blocks"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R21",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Block information and right-hand sides recover full GLS",
+   "native_ids": [
+    "marginal_information"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 8 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R22",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Restricted likelihood and determinants match native REML",
+   "native_ids": [
+    "marginal_likelihood"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 8 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R23",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Every subject deletion recomputes fixed-variance GLS and covariance",
+   "native_ids": [
+    "marginal_deleted"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 8 over 1 check(s), weight proportional to native importance."
+  }
+ ],
+ "review_notes": [
+  "The `empty` check passes whenever run.sh exists and rejects the input, so it is a weak fabrication guard."
+ ]
+}

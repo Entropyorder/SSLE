@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "task_id": "ssle-a08-ricci-biography-short",
+  "layout": "continuous",
+  "pages": [
+    {
+      "page_id": "page-005",
+      "image": "page-005.png",
+      "source_page": 1
+    },
+    {
+      "page_id": "page-006",
+      "image": "page-006.png",
+      "source_page": 1
+    }
+  ],
+  "weights": {
+    "characters": 30,
+    "structure": 35,
+    "headings": 15,
+    "index": 10,
+    "markdown": 10
+  },
+  "heading_policy": "书名、卷题、篇题为heading；署名、官衔、正文、原书注释为body，排除重复版心、页码和馆藏章。",
+  "materials": {
+    "page-005.png": "5ccd435e2a8a94e4c2568c394fb6c95a3dd27990bf1b37c214a1128a04b562ca",
+    "page-006.png": "b9d7f4f1221ef00bbe11136a092d98a0189c924bc70064e84fe4628234a6dd9f"
+  },
+  "sources": [
+    {
+      "file": "page-005.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf"
+    },
+    {
+      "file": "page-006.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf"
+    }
+  ]
+}

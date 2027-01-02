@@ -1,0 +1,290 @@
+{
+  "task": "C07",
+  "files": [
+    {
+      "id": "wb_SE.SEC.ENRR.FE",
+      "filename": "wb_SE.SEC.ENRR.FE.json",
+      "upstream_url": "https://api.worldbank.org/v2/country/all/indicator/SE.SEC.ENRR.FE?date=2000:2023&format=json&per_page=20000",
+      "final_url": "https://api.worldbank.org/v2/country/all/indicator/SE.SEC.ENRR.FE?date=2000:2023&format=json&per_page=20000",
+      "bytes": 1519501,
+      "sha256": "4a2139d54806d81efe6f528afc90358f31a382317ee46b6b4bf9093c491d0fe5",
+      "retrieved_at_utc": "2026-11-17T07:20:13.695306+00:00",
+      "format": "wb",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "rows": 6384,
+      "non_null": 4492,
+      "year_min": 2000,
+      "year_max": 2023,
+      "indicator": {
+        "id": "SE.SEC.ENRR.FE",
+        "value": "School enrollment, secondary, female (% gross)"
+      },
+      "entity_count": 262,
+      "api_metadata": {
+        "page": 1,
+        "pages": 1,
+        "per_page": 20000,
+        "total": 6384,
+        "sourceid": "2",
+        "lastupdated": "2026-11-11"
+      }
+    },
+    {
+      "id": "wb_SE.SEC.ENRR.MA",
+      "filename": "wb_SE.SEC.ENRR.MA.json",
+      "upstream_url": "https://api.worldbank.org/v2/country/all/indicator/SE.SEC.ENRR.MA?date=2000:2023&format=json&per_page=20000",
+      "final_url": "https://api.worldbank.org/v2/country/all/indicator/SE.SEC.ENRR.MA?date=2000:2023&format=json&per_page=20000",
+      "bytes": 1506711,
+      "sha256": "57889ac2ec75b2d861020aecb0b9af37a5546500e80c5795dc253b2ffd9010ad",
+      "retrieved_at_utc": "2026-11-17T07:20:14.513914+00:00",
+      "format": "wb",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "rows": 6384,
+      "non_null": 4488,
+      "year_min": 2000,
+      "year_max": 2023,
+      "indicator": {
+        "id": "SE.SEC.ENRR.MA",
+        "value": "School enrollment, secondary, male (% gross)"
+      },
+      "entity_count": 262,
+      "api_metadata": {
+        "page": 1,
+        "pages": 1,
+        "per_page": 20000,
+        "total": 6384,
+        "sourceid": "2",
+        "lastupdated": "2026-11-11"
+      }
+    },
+    {
+      "id": "wb_SE.SEC.ENRR",
+      "filename": "wb_SE.SEC.ENRR.json",
+      "upstream_url": "https://api.worldbank.org/v2/country/all/indicator/SE.SEC.ENRR?format=json&date=2000:2023&per_page=20000",
+      "final_url": "https://api.worldbank.org/v2/country/all/indicator/SE.SEC.ENRR?format=json&date=2000:2023&per_page=20000",
+      "bytes": 1450092,
+      "sha256": "a2b4a9f6c2803af159484b8f0ea9a2f5fc2f0f92b15154b949555dc9f2a64861",
+      "retrieved_at_utc": "2026-11-17T07:14:48.645239+00:00",
+      "format": "wb",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "rows": 6384,
+      "non_null": 4558,
+      "year_min": 2000,
+      "year_max": 2023,
+      "indicator": {
+        "id": "SE.SEC.ENRR",
+        "value": "School enrollment, secondary (% gross)"
+      },
+      "entity_count": 262,
+      "api_metadata": {
+        "page": 1,
+        "pages": 1,
+        "per_page": 20000,
+        "total": 6384,
+        "sourceid": "2",
+        "lastupdated": "2026-11-11"
+      }
+    },
+    {
+      "id": "wb_SP.POP.TOTL",
+      "filename": "wb_SP.POP.TOTL.json",
+      "upstream_url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2000:2023&per_page=20000",
+      "final_url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2000:2023&per_page=20000",
+      "bytes": 1283983,
+      "sha256": "2db67f366bdc7b44ff482d83ae0f2fdfa47ecdf04f70f1486bf717d95d2c37cc",
+      "retrieved_at_utc": "2026-11-17T07:14:48.707218+00:00",
+      "format": "wb",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "rows": 6384,
+      "non_null": 6360,
+      "year_min": 2000,
+      "year_max": 2023,
+      "indicator": {
+        "id": "SP.POP.TOTL",
+        "value": "Population, total"
+      },
+      "entity_count": 262,
+      "api_metadata": {
+        "page": 1,
+        "pages": 1,
+        "per_page": 20000,
+        "total": 6384,
+        "sourceid": "2",
+        "lastupdated": "2026-11-11"
+      }
+    },
+    {
+      "id": "meta_SE.SEC.ENRR.FE",
+      "filename": "meta_SE.SEC.ENRR.FE.json",
+      "upstream_url": "https://api.worldbank.org/v2/indicator/SE.SEC.ENRR.FE?format=json",
+      "final_url": "https://api.worldbank.org/v2/indicator/SE.SEC.ENRR.FE?format=json",
+      "bytes": 1147,
+      "sha256": "9e5d509328f629e04f93ad3227179bb13dbf2eeb81d769470cf9b49bf1844d54",
+      "retrieved_at_utc": "2026-11-17T07:16:03.825142+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true,
+      "metadata_records": [
+        {
+          "id": "SE.SEC.ENRR.FE",
+          "name": "School enrollment, secondary, female (% gross)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Gross enrollment ratio is the ratio of total enrollment, regardless of age, to the population of the age group that officially corresponds to the level of education shown. Secondary education completes the provision of basic education that began at the primary level, and aims at laying the foundations for lifelong learning and human development, by offering more subject- or skill-oriented instruction using more specialized teachers.",
+          "sourceOrganization": "Data API, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), type: Bulk file (csv), date accessed: 2026-03-19, date published: 2026-02",
+          "topics": [
+            {
+              "id": "4",
+              "value": "Education "
+            },
+            {
+              "id": "17",
+              "value": "Gender"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meta_SE.SEC.ENRR.MA",
+      "filename": "meta_SE.SEC.ENRR.MA.json",
+      "upstream_url": "https://api.worldbank.org/v2/indicator/SE.SEC.ENRR.MA?format=json",
+      "final_url": "https://api.worldbank.org/v2/indicator/SE.SEC.ENRR.MA?format=json",
+      "bytes": 1145,
+      "sha256": "a8d0b1ff79ad1f1aecc07a4e0ff7a488e3e948098c9e152e984f28ccaedfbddb",
+      "retrieved_at_utc": "2026-11-17T07:16:03.879167+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true,
+      "metadata_records": [
+        {
+          "id": "SE.SEC.ENRR.MA",
+          "name": "School enrollment, secondary, male (% gross)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Gross enrollment ratio is the ratio of total enrollment, regardless of age, to the population of the age group that officially corresponds to the level of education shown. Secondary education completes the provision of basic education that began at the primary level, and aims at laying the foundations for lifelong learning and human development, by offering more subject- or skill-oriented instruction using more specialized teachers.",
+          "sourceOrganization": "Data API, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), type: Bulk file (csv), date accessed: 2026-03-19, date published: 2026-02",
+          "topics": [
+            {
+              "id": "4",
+              "value": "Education "
+            },
+            {
+              "id": "17",
+              "value": "Gender"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meta_SE.SEC.ENRR",
+      "filename": "meta_SE.SEC.ENRR.json",
+      "upstream_url": "https://api.worldbank.org/v2/indicator/SE.SEC.ENRR?format=json",
+      "final_url": "https://api.worldbank.org/v2/indicator/SE.SEC.ENRR?format=json",
+      "bytes": 1107,
+      "sha256": "eec553a1bd5742b286200a0a8b461f396409e1bb323ef4dcfae40e0ba012565e",
+      "retrieved_at_utc": "2026-11-17T07:16:04.779831+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true,
+      "metadata_records": [
+        {
+          "id": "SE.SEC.ENRR",
+          "name": "School enrollment, secondary (% gross)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Gross enrollment ratio is the ratio of total enrollment, regardless of age, to the population of the age group that officially corresponds to the level of education shown. Secondary education completes the provision of basic education that began at the primary level, and aims at laying the foundations for lifelong learning and human development, by offering more subject- or skill-oriented instruction using more specialized teachers.",
+          "sourceOrganization": "Data API, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), type: Bulk file (csv), date accessed: 2026-03-19, date published: 2026-02",
+          "topics": [
+            {
+              "id": "4",
+              "value": "Education "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meta_SP.POP.TOTL",
+      "filename": "meta_SP.POP.TOTL.json",
+      "upstream_url": "https://api.worldbank.org/v2/indicator/SP.POP.TOTL?format=json",
+      "final_url": "https://api.worldbank.org/v2/indicator/SP.POP.TOTL?format=json",
+      "bytes": 1099,
+      "sha256": "2f8491efc00bf2c0995112ff8e87aba69e5e9d22d0880b22f7e3a4ec757ba05c",
+      "retrieved_at_utc": "2026-11-17T07:16:05.203495+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true,
+      "metadata_records": [
+        {
+          "id": "SP.POP.TOTL",
+          "name": "Population, total",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates.",
+          "sourceOrganization": "World Population Prospects, United Nations (UN), uri: https://population.un.org/wpp/, publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), uri: https://unstats.un.org/home/nso_sites/, publisher: National Statistical Offices;\nEurostat: Demographic Statistics, Eurostat (ESTAT), uri: https://ec.europa.eu/eurostat/data/database?node_code=earn_ses_monthly, publisher: Eurostat;\nPopulation and Vital Statistics Report (various years), United Nations (UN), uri: https://unstats.un.org, publisher: UN Statistics Division",
+          "topics": [
+            {
+              "id": "19",
+              "value": "Climate Change"
+            },
+            {
+              "id": "8",
+              "value": "Health "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wb_countries",
+      "filename": "wb_countries.json",
+      "upstream_url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+      "final_url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+      "bytes": 113954,
+      "sha256": "c9acf3932785191a649cbc04c3056af4cf64a236e5c3b49d49be25ddb0440bce",
+      "retrieved_at_utc": "2026-11-17T07:14:52.760041+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true
+    }
+  ],
+  "raw_bytes_unmodified": true,
+  "acquired": true,
+  "status": "format_and_content_profile_verified_not_full_task_oracle",
+  "derivative_files": [
+    "source_manifest.json",
+    "request.json"
+  ]
+}

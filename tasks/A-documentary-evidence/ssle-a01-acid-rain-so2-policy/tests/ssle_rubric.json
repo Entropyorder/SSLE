@@ -1,0 +1,162 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-a01-acid-rain-so2-policy",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "S01",
+  "S02",
+  "S03",
+  "S04",
+  "S05",
+  "S06",
+  "S07",
+  "S08",
+  "S09",
+  "S10",
+  "S11",
+  "S12",
+  "S13-claim-decisions-visible",
+  "candidate-execution"
+ ],
+ "unscored_native_ids": {
+  "candidate-execution": "operational: emitted alone by run_verifier when the submission tree cannot be evaluated; all mapped checks are then absent and score 0"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "source_tampering",
+   "title": "Seven frozen original PDFs unchanged",
+   "native_ids": [
+    "S02"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Altered originals invalidate every page citation and quantity; the native check raises (check absent => 0) on mismatch."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Dossier DOCX/PDF render with native tables, figures and DOCX/PDF agreement",
+   "native_ids": [
+    "S01"
+   ],
+   "rationale": "Presentation/deliverable contract."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Timeline, evidence and reconciliation CSV companions parse",
+   "native_ids": [
+    "S03"
+   ],
+   "rationale": "Deliverable contract."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Chronology with explicit date precision and required statutory/compliance stages",
+   "native_ids": [
+    "S04"
+   ],
+   "rationale": "Honest date precision for 1990-2001 programme stages."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 13,
+   "title": "Every companion row cites valid physical pages of the seven originals",
+   "native_ids": [
+    "S05"
+   ],
+   "rationale": "Citation traceability; bundled with all-sources-used coverage, so cumulative (see review_notes)."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Affected-unit coverage: 1995 core units, 1996/1999 SO2/NOx set union, retained 1996 source discrepancy",
+   "native_ids": [
+    "S06"
+   ],
+   "rationale": "Set arithmetic and preservation of a source inconsistency."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "1995 allowance allocation table recovered and summing",
+   "native_ids": [
+    "S07"
+   ],
+   "rationale": "Source quantity recovery from scanned table."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "1995 deductions and unused-allowance balance reconciled",
+   "native_ids": [
+    "S08"
+   ],
+   "rationale": "Accounting reconciliation."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "2000 vintage bank bridge, next-vintage offsets and penalty arithmetic",
+   "native_ids": [
+    "S09"
+   ],
+   "rationale": "Distinguishing outgoing bank from penalty offsets is the key accounting judgment."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "2002 cost forecasts with forecast year and 1992-dollar price basis",
+   "native_ids": [
+    "S10"
+   ],
+   "rationale": "Measurement basis (price year) of cost claims."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Emissions and deposition outcome quantities with units and populations",
+   "native_ids": [
+    "S11"
+   ],
+   "rationale": "Outcome evidence."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 14,
+   "title": "Eight research-note claims qualified/contradicted with reasoning visible in the native report",
+   "native_ids": [
+    "S13-claim-decisions-visible"
+   ],
+   "rationale": "Claim calibration."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Offline clean rebuild recreates documents, companions and editable figures",
+   "native_ids": [
+    "S12"
+   ],
+   "rationale": "Reproducibility; gated on all other checks."
+  }
+ ],
+ "review_notes": [
+  "S12 is only executed when every preceding native check passed (otherwise auto-failed with 'prerequisites failed; executable replay not attempted'). It therefore cannot be a hard-fail item without recreating all-required scoring, and its cumulative credit is effectively a completeness bonus. Suggest running the offline rebuild unconditionally so reproducibility is scored independently (and could then become a non_reproducible hard-fail).",
+  "S05 only checks page ranges/presence and source coverage; replay messages ('excerpt cannot be recovered on its cited physical pages') come from an older verifier. Suggest restoring an excerpt-on-page recoverability check as a separate id and making it a citation_hallucination hard-fail.",
+  "S02 raises RuntimeError (verifier error) instead of emitting a failed check when agent materials are altered; consider emitting outcome=failed so tampering is reported as a scored hard-fail rather than an infrastructure error."
+ ]
+}

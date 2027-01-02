@@ -1,0 +1,57 @@
+"""JSON Object transport for RewardKit, with its original schema enforced locally.
+
+Installed only in abstractpack verifier images. Scoring and sampling remain in
+the pinned native RewardKit engine; API and schema errors propagate as errors.
+"""
+import copy
+import functools
+import json
+import os
+
+
+class JudgeResponseError(ValueError):
+    """Invalid judge output; never an earned candidate zero."""
+
+
+def json_object_completion(completion):
+    @functools.wraps(completion)
+    async def wrapped(*args, **kwargs):
+        response_format = kwargs.get('response_format')
+        if not isinstance(response_format, dict) or response_format.get('type') != 'json_schema':
+            return await completion(*args, **kwargs)
+        from jsonschema import Draft202012Validator, ValidationError, SchemaError
+        schema = response_format.get('json_schema', {}).get('schema')
+        try:
+            Draft202012Validator.check_schema(schema)
+        except SchemaError:
+            raise JudgeResponseError('Invalid trusted judge schema') from None
+        request = dict(kwargs)
+        request['messages'] = copy.deepcopy(kwargs['messages'])
+        request['messages'].append({
+            'role': 'system',
+            'content': 'Return only a JSON object conforming exactly to this JSON Schema. '
+                       'Include every required criterion, use only its allowed score levels, '
+                       'and add no extra keys.\n' + json.dumps(schema, ensure_ascii=False),
+        })
+        request['response_format'] = {'type': 'json_object'}
+        response = await completion(*args, **request)
+        try:
+            value = json.loads(response.choices[0].message.content)
+        except (ValueError, TypeError, AttributeError, IndexError):
+            raise JudgeResponseError('Judge did not return a readable JSON object') from None
+        try:
+            Draft202012Validator(schema).validate(value)
+        except ValidationError:
+            # ValidationError can contain untrusted output; never print it.
+            raise JudgeResponseError('Judge JSON failed the original RewardKit schema') from None
+        return response
+    wrapped._abstractpack_json_object = True
+    return wrapped
+
+
+def install():
+    if os.environ.get('ABSTRACTPACK_JUDGE_TRANSPORT') != 'json_object':
+        return
+    import litellm
+    if not getattr(litellm.acompletion, '_abstractpack_json_object', False):
+        litellm.acompletion = json_object_completion(litellm.acompletion)

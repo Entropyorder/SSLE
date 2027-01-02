@@ -1,0 +1,44 @@
+{
+  "task": "H04",
+  "files": [
+    {
+      "id": "ess12",
+      "filename": "ess12.pdf",
+      "upstream_url": "https://www.europeansocialsurvey.org/sites/default/files/2026-01/ESS12-source-questionnaire.pdf",
+      "final_url": "https://www.europeansocialsurvey.org/sites/default/files/2026-01/ESS12-source-questionnaire.pdf",
+      "bytes": 1257624,
+      "sha256": "d5f768fa3988bdf5ddc761175de7637905a916f1b94fbd9b3ae00297f6a430aa",
+      "retrieved_at_utc": "2026-11-17T07:17:47.179863+00:00",
+      "format": "pdf",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "pages": 105,
+      "text_characters": 171638,
+      "document_title": ""
+    },
+    {
+      "id": "ess12paper",
+      "filename": "ess12paper.pdf",
+      "upstream_url": "https://www.europeansocialsurvey.org/sites/default/files/2026-01/ESS12-questionnaire-paper.pdf",
+      "final_url": "https://www.europeansocialsurvey.org/sites/default/files/2026-01/ESS12-questionnaire-paper.pdf",
+      "bytes": 939746,
+      "sha256": "5eba2dd79554996dac9a13052c4bf1e80a86d70cd948b1bd3adc98202a56ae15",
+      "retrieved_at_utc": "2026-11-17T07:17:47.186336+00:00",
+      "format": "pdf",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "pages": 41,
+      "text_characters": 65643,
+      "document_title": ""
+    }
+  ],
+  "raw_bytes_unmodified": true,
+  "acquired": true,
+  "status": "format_and_content_profile_verified_not_full_task_oracle",
+  "derivative_files": [
+    "source_manifest.json",
+    "reading-index.json"
+  ]
+}

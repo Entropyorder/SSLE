@@ -1,0 +1,165 @@
+{
+  "tables": [
+    {
+      "table_id": "pone.0321663.t001",
+      "target_file": "tables/table_1.csv",
+      "rows": 21,
+      "columns": 5,
+      "parts": [
+        "table-extracts/pone.0321663.t001-0.json",
+        "table-extracts/pone.0321663.t001-1.json"
+      ]
+    },
+    {
+      "table_id": "pone.0321663.t002",
+      "target_file": "tables/table_2.csv",
+      "rows": 19,
+      "columns": 4,
+      "parts": [
+        "table-extracts/pone.0321663.t002-0.json",
+        "table-extracts/pone.0321663.t002-1.json"
+      ]
+    },
+    {
+      "table_id": "pone.0321663.t004",
+      "target_file": "tables/table_3.csv",
+      "rows": 10,
+      "columns": 3,
+      "parts": [
+        "table-extracts/pone.0321663.t004-0.json",
+        "table-extracts/pone.0321663.t004-1.json"
+      ]
+    },
+    {
+      "table_id": "pone.0321663.t003",
+      "target_file": "tables/table_4.csv",
+      "rows": 15,
+      "columns": 4,
+      "parts": [
+        "table-extracts/pone.0321663.t003-0.json",
+        "table-extracts/pone.0321663.t003-1.json"
+      ]
+    },
+    {
+      "table_id": "pone.0321663.t005",
+      "target_file": "tables/table_5.csv",
+      "rows": 37,
+      "columns": 10,
+      "parts": [
+        "table-extracts/pone.0321663.t005-0.json",
+        "table-extracts/pone.0321663.t005-1.json"
+      ]
+    },
+    {
+      "table_id": "pone.0321663.t006",
+      "target_file": "tables/table_6.csv",
+      "rows": 37,
+      "columns": 10,
+      "parts": [
+        "table-extracts/pone.0321663.t006-0.json",
+        "table-extracts/pone.0321663.t006-1.json"
+      ]
+    },
+    {
+      "table_id": "pone.0321663.t007",
+      "target_file": "tables/table_7.csv",
+      "rows": 12,
+      "columns": 7,
+      "parts": [
+        "table-extracts/pone.0321663.t007-0.json",
+        "table-extracts/pone.0321663.t007-1.json"
+      ]
+    },
+    {
+      "table_id": "pone.0321663.t008",
+      "target_file": "tables/table_8.csv",
+      "rows": 33,
+      "columns": 11,
+      "parts": [
+        "table-extracts/pone.0321663.t008-0.json",
+        "table-extracts/pone.0321663.t008-1.json"
+      ]
+    },
+    {
+      "table_id": "pone.0321663.t009",
+      "target_file": "tables/table_9.csv",
+      "rows": 33,
+      "columns": 11,
+      "parts": [
+        "table-extracts/pone.0321663.t009-0.json",
+        "table-extracts/pone.0321663.t009-1.json"
+      ]
+    },
+    {
+      "table_id": "pone.0321663.t010",
+      "target_file": "tables/table_10.csv",
+      "rows": 15,
+      "columns": 10,
+      "parts": [
+        "table-extracts/pone.0321663.t010-0.json",
+        "table-extracts/pone.0321663.t010-1.json"
+      ]
+    },
+    {
+      "table_id": "pone.0321663.t011",
+      "target_file": "tables/table_11.csv",
+      "rows": 27,
+      "columns": 9,
+      "parts": [
+        "table-extracts/pone.0321663.t011-0.json",
+        "table-extracts/pone.0321663.t011-1.json"
+      ]
+    },
+    {
+      "table_id": "pone.0321663.t012",
+      "target_file": "tables/table_12.csv",
+      "rows": 28,
+      "columns": 9,
+      "parts": [
+        "table-extracts/pone.0321663.t012-0.json",
+        "table-extracts/pone.0321663.t012-1.json"
+      ]
+    },
+    {
+      "table_id": "pone.0321663.t013",
+      "target_file": "tables/table_13.csv",
+      "rows": 26,
+      "columns": 5,
+      "parts": [
+        "table-extracts/pone.0321663.t013-0.json",
+        "table-extracts/pone.0321663.t013-1.json"
+      ]
+    },
+    {
+      "table_id": "pone.0321663.t014",
+      "target_file": "tables/table_14.csv",
+      "rows": 32,
+      "columns": 11,
+      "parts": [
+        "table-extracts/pone.0321663.t014-0.json",
+        "table-extracts/pone.0321663.t014-1.json"
+      ]
+    },
+    {
+      "table_id": "pone.0321663.t015",
+      "target_file": "tables/table_15.csv",
+      "rows": 26,
+      "columns": 11,
+      "parts": [
+        "table-extracts/pone.0321663.t015-0.json",
+        "table-extracts/pone.0321663.t015-1.json"
+      ]
+    },
+    {
+      "table_id": "pone.0321663.t016",
+      "target_file": "tables/table_16.csv",
+      "rows": 24,
+      "columns": 10,
+      "parts": [
+        "table-extracts/pone.0321663.t016-0.json",
+        "table-extracts/pone.0321663.t016-1.json"
+      ]
+    }
+  ],
+  "policy": "Reassemble paired asynchronous column extracts by source_row and column_indices, not physical file order. Strings are authoritative, including empty cells; reject missing/duplicate coordinates. Then infer multi-level merges from table_semantics and solve the coupled layout. No preassembled full matrix is supplied."
+}

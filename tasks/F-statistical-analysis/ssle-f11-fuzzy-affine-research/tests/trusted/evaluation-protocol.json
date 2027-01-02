@@ -1,0 +1,47 @@
+{
+  "rubric_version": "fuzzy-affine-research-1.0.1",
+  "visual_judge_protocol": "rendered-figure-judge-1.4.2",
+  "supporting_text_protocol": "narrative-judge-2.6.0",
+  "diagnosis_judge_protocol": "fuzzy-affine-diagnosis-judge-1.0.2",
+  "diagnosis_judge_source_sha256": "05081cffc517b4ca4d2544c81ba43e8a7cbdb365fb9f43b106098b07bda47b6d",
+  "visual_judge_source_sha256": "f5cffe6e49ad0c1a13d44becbf4f9c31a05a772ed066ca08340de2eba1fc70ff",
+  "family_source_sha256": "244b7112fa64fb5f1e1bfb9be3bea96621c078446829688686c292fc136b6d73",
+  "samples_per_assessment": 3,
+  "required_stability_repetitions": 8,
+  "visual_batch_size": 1,
+  "model_identity": "Exact platform-configured model and returned fingerprint recorded at runtime",
+  "exact_scientific_values": "Program-graded; never included as gold in visual-judge inputs",
+  "compact_visual_audit": true,
+  "visual_comparison_groups": {
+    "support": [
+      "affine_weights",
+      "bias_variance"
+    ],
+    "affine_weights": [
+      "peano_kernels",
+      "bias_variance"
+    ],
+    "peano_kernels": [
+      "affine_weights",
+      "bias_variance"
+    ],
+    "bias_variance": [
+      "peano_kernels",
+      "affine_weights",
+      "coordinate_audit"
+    ],
+    "joint_regions": [
+      "effect_map",
+      "bias_variance"
+    ],
+    "effect_map": [
+      "joint_regions",
+      "coordinate_audit"
+    ],
+    "coordinate_audit": [
+      "bias_variance",
+      "effect_map"
+    ]
+  },
+  "maximum_visual_protocol_attempts": 2
+}

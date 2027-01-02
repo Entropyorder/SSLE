@@ -1,0 +1,11 @@
+{
+  "schema": "known-gaussian-algebraic-controls-v1",
+  "role": "Known mathematical Gaussian validation cases, not observations or synthetic empirical returns",
+  "slice_lambda4": [-2, 0, 2],
+  "box": {"x_bounds": [-4, 4], "y_bounds": [-4, 4]},
+  "cases": [
+    {"id": "G1", "center": [2, 0, 0], "omega": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], "cutoff": 1, "price_scale": 1},
+    {"id": "G2", "center": [1, 3, 3], "omega": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], "cutoff": 1, "price_scale": 1},
+    {"id": "G3", "center": [2, 3, 3], "omega": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], "cutoff": 1, "price_scale": 1}
+  ]
+}

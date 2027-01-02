@@ -1,0 +1,318 @@
+{
+  "task": "C01",
+  "files": [
+    {
+      "id": "wb_SL.TLF.CACT.FE.ZS",
+      "filename": "wb_SL.TLF.CACT.FE.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2000:2023&per_page=20000",
+      "final_url": "https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2000:2023&per_page=20000",
+      "bytes": 1820264,
+      "sha256": "f14672c0341e9d970fe4ceda7cfe8848254172c7f04c27444f9247a0a1147337",
+      "retrieved_at_utc": "2026-11-17T07:13:29.920238+00:00",
+      "format": "wb",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "rows": 6384,
+      "non_null": 5636,
+      "year_min": 2000,
+      "year_max": 2023,
+      "indicator": {
+        "id": "SL.TLF.CACT.FE.ZS",
+        "value": "Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate)"
+      },
+      "entity_count": 262,
+      "api_metadata": {
+        "page": 1,
+        "pages": 1,
+        "per_page": 20000,
+        "total": 6384,
+        "sourceid": "2",
+        "lastupdated": "2026-11-11"
+      }
+    },
+    {
+      "id": "wb_SL.TLF.CACT.MA.ZS",
+      "filename": "wb_SL.TLF.CACT.MA.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.MA.ZS?date=2000:2023&format=json&per_page=20000",
+      "final_url": "https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.MA.ZS?date=2000:2023&format=json&per_page=20000",
+      "bytes": 1794787,
+      "sha256": "66ecb03d1ff4edbd8b6b21fa82f91967751c67a34aa4c7e8fc7f4a8423a997f1",
+      "retrieved_at_utc": "2026-11-17T07:20:12.065449+00:00",
+      "format": "wb",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "rows": 6384,
+      "non_null": 5636,
+      "year_min": 2000,
+      "year_max": 2023,
+      "indicator": {
+        "id": "SL.TLF.CACT.MA.ZS",
+        "value": "Labor force participation rate, male (% of male population ages 15+) (modeled ILO estimate)"
+      },
+      "entity_count": 262,
+      "api_metadata": {
+        "page": 1,
+        "pages": 1,
+        "per_page": 20000,
+        "total": 6384,
+        "sourceid": "2",
+        "lastupdated": "2026-11-11"
+      }
+    },
+    {
+      "id": "wb_SL.UEM.TOTL.FE.ZS",
+      "filename": "wb_SL.UEM.TOTL.FE.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.FE.ZS?date=2000:2023&format=json&per_page=20000",
+      "final_url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.FE.ZS?date=2000:2023&format=json&per_page=20000",
+      "bytes": 1651416,
+      "sha256": "5b06f5ac8b0ea57d116afed931ed245d52b2a2cdc7622ed3eb468ff10d769bec",
+      "retrieved_at_utc": "2026-11-17T07:20:12.066985+00:00",
+      "format": "wb",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "rows": 6384,
+      "non_null": 5636,
+      "year_min": 2000,
+      "year_max": 2023,
+      "indicator": {
+        "id": "SL.UEM.TOTL.FE.ZS",
+        "value": "Unemployment, female (% of female labor force) (modeled ILO estimate)"
+      },
+      "entity_count": 262,
+      "api_metadata": {
+        "page": 1,
+        "pages": 1,
+        "per_page": 20000,
+        "total": 6384,
+        "sourceid": "2",
+        "lastupdated": "2026-11-11"
+      }
+    },
+    {
+      "id": "wb_SL.UEM.TOTL.MA.ZS",
+      "filename": "wb_SL.UEM.TOTL.MA.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.MA.ZS?date=2000:2023&format=json&per_page=20000",
+      "final_url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.MA.ZS?date=2000:2023&format=json&per_page=20000",
+      "bytes": 1625412,
+      "sha256": "f2090ffcc2b55dab2e1619b7e07af36a247c4d51e03b026cbb371a1e75d68b1a",
+      "retrieved_at_utc": "2026-11-17T07:20:12.067700+00:00",
+      "format": "wb",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "rows": 6384,
+      "non_null": 5636,
+      "year_min": 2000,
+      "year_max": 2023,
+      "indicator": {
+        "id": "SL.UEM.TOTL.MA.ZS",
+        "value": "Unemployment, male (% of male labor force) (modeled ILO estimate)"
+      },
+      "entity_count": 262,
+      "api_metadata": {
+        "page": 1,
+        "pages": 1,
+        "per_page": 20000,
+        "total": 6384,
+        "sourceid": "2",
+        "lastupdated": "2026-11-11"
+      }
+    },
+    {
+      "id": "meta_SL.TLF.CACT.FE.ZS",
+      "filename": "meta_SL.TLF.CACT.FE.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/indicator/SL.TLF.CACT.FE.ZS?format=json",
+      "final_url": "https://api.worldbank.org/v2/indicator/SL.TLF.CACT.FE.ZS?format=json",
+      "bytes": 833,
+      "sha256": "9f57a27372d29ac71a6a810096c5b73001a8ae1090db6a2fe88f06b06d4daeec",
+      "retrieved_at_utc": "2026-11-17T07:14:53.654327+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true,
+      "metadata_records": [
+        {
+          "id": "SL.TLF.CACT.FE.ZS",
+          "name": "Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "The labor force participation rate is the labor force as a percent of the population ages 15 and older. The labor force is the sum of all persons of working age who are employed and those who are unemployed.",
+          "sourceOrganization": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO), uri: https://ilostat.ilo.org/data/bulk/, publisher: ILOSTAT, type: external database, date accessed: January 17, 2026",
+          "topics": [
+            {
+              "id": "10",
+              "value": "Social Protection & Labor"
+            },
+            {
+              "id": "17",
+              "value": "Gender"
+            },
+            {
+              "id": "15",
+              "value": "Social Development "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meta_SL.TLF.CACT.MA.ZS",
+      "filename": "meta_SL.TLF.CACT.MA.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/indicator/SL.TLF.CACT.MA.ZS?format=json",
+      "final_url": "https://api.worldbank.org/v2/indicator/SL.TLF.CACT.MA.ZS?format=json",
+      "bytes": 831,
+      "sha256": "db4f31a6cdd38110d625e9a6f2194908c30a988385c1a549336503fdc44f6e1c",
+      "retrieved_at_utc": "2026-11-17T07:14:54.383853+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true,
+      "metadata_records": [
+        {
+          "id": "SL.TLF.CACT.MA.ZS",
+          "name": "Labor force participation rate, male (% of male population ages 15+) (modeled ILO estimate)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Labor force participation rate is the proportion of the population ages 15 and older that is economically active: all people who supply labor for the production of goods and services during a specified period.",
+          "sourceOrganization": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO), uri: https://ilostat.ilo.org/data/bulk/, publisher: ILOSTAT, type: external database, date accessed: January 17, 2026",
+          "topics": [
+            {
+              "id": "10",
+              "value": "Social Protection & Labor"
+            },
+            {
+              "id": "17",
+              "value": "Gender"
+            },
+            {
+              "id": "15",
+              "value": "Social Development "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meta_SL.UEM.TOTL.FE.ZS",
+      "filename": "meta_SL.UEM.TOTL.FE.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/indicator/SL.UEM.TOTL.FE.ZS?format=json&per_page=1000",
+      "final_url": "https://api.worldbank.org/v2/indicator/SL.UEM.TOTL.FE.ZS?format=json&per_page=1000",
+      "bytes": 748,
+      "sha256": "e795fca6f142bcf6c2c22ad1bfdb8b1a7f84ff306326c6d19847b3909a89e8ff",
+      "retrieved_at_utc": "2026-11-17T07:20:14.872686+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true,
+      "metadata_records": [
+        {
+          "id": "SL.UEM.TOTL.FE.ZS",
+          "name": "Unemployment, female (% of female labor force) (modeled ILO estimate)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Unemployment refers to the share of the labor force that is without work but available for and seeking employment.",
+          "sourceOrganization": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO), uri: https://ilostat.ilo.org/data/bulk/, publisher: ILOSTAT, type: external database, date accessed: January 17, 2026",
+          "topics": [
+            {
+              "id": "4",
+              "value": "Education "
+            },
+            {
+              "id": "10",
+              "value": "Social Protection & Labor"
+            },
+            {
+              "id": "17",
+              "value": "Gender"
+            },
+            {
+              "id": "15",
+              "value": "Social Development "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meta_SL.UEM.TOTL.MA.ZS",
+      "filename": "meta_SL.UEM.TOTL.MA.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/indicator/SL.UEM.TOTL.MA.ZS?format=json",
+      "final_url": "https://api.worldbank.org/v2/indicator/SL.UEM.TOTL.MA.ZS?format=json",
+      "bytes": 742,
+      "sha256": "273a6babeffb9b7a86b2e76c0327834958616367629aa834184ee35ff2b05261",
+      "retrieved_at_utc": "2026-11-17T07:15:03.250619+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true,
+      "metadata_records": [
+        {
+          "id": "SL.UEM.TOTL.MA.ZS",
+          "name": "Unemployment, male (% of male labor force) (modeled ILO estimate)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Unemployment refers to the share of the labor force that is without work but available for and seeking employment.",
+          "sourceOrganization": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO), uri: https://ilostat.ilo.org/data/bulk/, publisher: ILOSTAT, type: external database, date accessed: January 17, 2026",
+          "topics": [
+            {
+              "id": "4",
+              "value": "Education "
+            },
+            {
+              "id": "10",
+              "value": "Social Protection & Labor"
+            },
+            {
+              "id": "17",
+              "value": "Gender"
+            },
+            {
+              "id": "15",
+              "value": "Social Development "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wb_countries",
+      "filename": "wb_countries.json",
+      "upstream_url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+      "final_url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+      "bytes": 113954,
+      "sha256": "c9acf3932785191a649cbc04c3056af4cf64a236e5c3b49d49be25ddb0440bce",
+      "retrieved_at_utc": "2026-11-17T07:14:52.760041+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true
+    }
+  ],
+  "raw_bytes_unmodified": true,
+  "acquired": true,
+  "status": "format_and_content_profile_verified_not_full_task_oracle",
+  "derivative_files": [
+    "source_manifest.json",
+    "request.json"
+  ]
+}

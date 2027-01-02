@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Harbor15 trusted task_checks.evaluate context (controller produced, never candidate status)",
+  "type": "object",
+  "required": ["extracted", "trusted_inputs", "replay_result"],
+  "additionalProperties": false,
+  "properties": {
+    "extracted": {
+      "type": "object",
+      "required": ["files", "documents", "notebooks", "workbooks", "source_text", "all_text"],
+      "properties": {
+        "files": {"type": "array", "items": {"type": "string"}},
+        "documents": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": ["text", "tables", "equation_count", "figure_count"],
+            "properties": {
+              "text": {"type": "string"},
+              "tables": {"type": "array", "items": {"type": "array", "items": {"type": "array"}}},
+              "equation_count": {"type": "integer", "minimum": 0},
+              "figure_count": {"type": "integer", "minimum": 0},
+              "page_count": {"type": "integer", "minimum": 1}
+            }
+          }
+        },
+        "notebooks": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": ["markdown", "code", "outputs_text", "executed_cells", "error_outputs"],
+            "properties": {
+              "markdown": {"type": "string"}, "code": {"type": "string"},
+              "outputs_text": {"type": "string"},
+              "output_tables": {"type": "array", "items": {"type": "array", "items": {"type": "array", "items": {"type": "string"}}}},
+              "executed_cells": {"type": "integer", "minimum": 0},
+              "error_outputs": {"type": "array", "items": {"type": "string"}}
+            }
+          }
+        },
+        "workbooks": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object", "required": ["sheets", "value_matrices"],
+            "properties": {
+              "sheets": {"type": "array", "items": {"type": "string"}},
+              "value_matrices": {"type": "object", "additionalProperties": {"type": "array", "items": {"type": "array"}}}
+            }
+          }
+        },
+        "source_text": {"type": "object", "additionalProperties": {"type": "string"}},
+        "all_text": {"type": "string"}
+      }
+    },
+    "trusted_inputs": {
+      "type": "object", "required": ["root", "files", "task_id"],
+      "properties": {
+        "root": {"type": "string"},
+        "task_id": {"type": "string", "pattern": "^causal_(0[1-9]|1[0-5])$"},
+        "files": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object", "required": ["sha256", "bytes"],
+            "properties": {"sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}, "bytes": {"type": "integer", "minimum": 0}}
+          }
+        }
+      }
+    },
+    "replay_result": {
+      "type": "object",
+      "required": ["attempted", "exit_code", "success", "output_files", "stdout_tail", "stderr_tail", "numeric_consistency", "error"],
+      "properties": {
+        "attempted": {"type": "boolean"}, "exit_code": {"type": ["integer", "null"]}, "success": {"type": "boolean"},
+        "output_files": {"type": "array", "items": {"type": "string"}},
+        "stdout_tail": {"type": "string"}, "stderr_tail": {"type": "string"},
+        "numeric_consistency": {"type": "object"}, "error": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

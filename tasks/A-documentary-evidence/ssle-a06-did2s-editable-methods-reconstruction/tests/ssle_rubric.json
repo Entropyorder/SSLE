@@ -1,0 +1,152 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-a06-did2s-editable-methods-reconstruction",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "P01-artifact-contract",
+  "P02-source-content-coverage",
+  "P03-native-math-and-no-flattening",
+  "P04-object-completeness",
+  "P05-task-specific-identities",
+  "P06-reference-and-scope",
+  "P07-correspondence-locations",
+  "P08-render-and-page-bounds",
+  "P09-provenance-and-command",
+  "P10-independent-native-compilation",
+  "P11-offline-clean-rebuild",
+  "P12-offline-stale-rebuild",
+  "candidate-execution"
+ ],
+ "unscored_native_ids": {
+  "candidate-execution": "operational: emitted alone by run_verifier when the submission tree cannot be evaluated; all mapped checks are then absent and score 0"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Reconstructed PDF retains the source article prose (trigram recall >= 0.94) without substitute text (extras < 0.12)",
+   "native_ids": [
+    "P02-source-content-coverage"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "An editable master that loses or rewrites the article's text is not a reconstruction; the native thresholds already encode the disqualifying level."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Complete bounded editable project with required files",
+   "native_ids": [
+    "P01-artifact-contract"
+   ],
+   "rationale": "Deliverable contract."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Native editable mathematics; no imported/flattened source pages",
+   "native_ids": [
+    "P03-native-math-and-no-flattening"
+   ],
+   "rationale": "Editability of formulae is the purpose of the task."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "All object families native: both tables, footnotes, code/output, required sections",
+   "native_ids": [
+    "P04-object-completeness"
+   ],
+   "rationale": "Object completeness."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 18,
+   "title": "Published identities (packages, Table 1 estimate/SE, G_gamma/G_theta) plus diagnostic part 1: first-stage population, two-stage vs TWFE estimator weights",
+   "native_ids": [
+    "P05-task-specific-identities"
+   ],
+   "rationale": "Fidelity of key content and the estimation-equivalence verdict."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Resolved references, authors and correct article scope",
+   "native_ids": [
+    "P06-reference-and-scope"
+   ],
+   "rationale": "Scholarly apparatus."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Correspondence CSV maps every required unit to valid source/proof pages and LaTeX locations",
+   "native_ids": [
+    "P07-correspondence-locations"
+   ],
+   "rationale": "Auditability of the reconstruction."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "A4 proof renders with no out-of-page text",
+   "native_ids": [
+    "P08-render-and-page-bounds"
+   ],
+   "rationale": "Presentation."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 14,
+   "title": "Handoff provenance plus executed diagnostic part 2: full cluster variance vs fixed-gamma naive variance",
+   "native_ids": [
+    "P09-provenance-and-command"
+   ],
+   "rationale": "Inference diagnostic; gated."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Delivered PDFs independently compile from delivered TeX",
+   "native_ids": [
+    "P10-independent-native-compilation"
+   ],
+   "rationale": "Source/proof consistency; gated."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Clean and stale offline rebuild recreate identical proof and preserve the original",
+   "native_ids": [
+    "P11-offline-clean-rebuild"
+   ],
+   "rationale": "Reproducibility; gated."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 13,
+   "title": "Technical note and diagnostic part 3: literal variance-expression review (ranks, dimensions)",
+   "native_ids": [
+    "P12-offline-stale-rebuild"
+   ],
+   "rationale": "Literal-expression review result."
+  }
+ ],
+ "review_notes": [
+  "P09-provenance-and-command, P10-independent-native-compilation, P11-offline-clean-rebuild is only executed when every preceding native check passed (otherwise auto-failed with 'prerequisites failed; executable replay not attempted'). It therefore cannot be a hard-fail item without recreating all-required scoring, and its cumulative credit is effectively a completeness bonus. Suggest running the offline rebuild unconditionally so reproducibility is scored independently (and could then become a non_reproducible hard-fail).",
+  "P12-offline-stale-rebuild is misnamed: it validates diagnostic part 3 and the technical note, while the stale rebuild is actually done inside P11. Suggest renaming.",
+  "P09 bundles handoff documentation with the executed inference diagnostic (part 2); suggest splitting so the scientific diagnostic is scored separately from provenance text.",
+  "P11 contains the 'Original source mutated' test; if moved to an ungated check it could serve as a source_tampering hard-fail."
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-h03-business-historical-calibration",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "offset1",
+  "offset2",
+  "offset3",
+  "offset4",
+  "offset5",
+  "offset6",
+  "linear1",
+  "linear2",
+  "linear3",
+  "pooled",
+  "welch",
+  "rank",
+  "presence",
+  "summaries",
+  "samples",
+  "manifest",
+  "replay",
+  "estimands",
+  "limitations",
+  "calibration",
+  "nonlinear",
+  "nonlinear_contrasts",
+  "source_tests",
+  "influence_membership",
+  "influence_mean",
+  "influence_score",
+  "influence_information",
+  "influence_leverage",
+  "influence_selection",
+  "influence_refits",
+  "influence_sandwich",
+  "influence_linearization",
+  "candidate-execution"
+ ],
+ "unscored_native_ids": {
+  "candidate-execution": "operational: emitted alone by run_verifier when the candidate cannot be executed at all; every mapped id is then absent (scored 0) and the reproducibility hard-fail fires"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Offline command regenerates all six numerical tables into a fresh directory",
+   "native_ids": [
+    "replay"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Results that cannot be regenerated from the firm data are not auditable. (native rubric.json weight 1)."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Original model sample ledger includes every original row with the correct eligible count",
+   "native_ids": [
+    "samples"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A wrong analysis sample changes every reproduced coefficient; the reproduction is of a different study. (native rubric.json weight 1)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Original column one reproduces independently fitted exposure Poisson estimates and inference",
+   "native_ids": [
+    "offset1"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Original column two reproduces independently fitted exposure Poisson estimates and inference",
+   "native_ids": [
+    "offset2"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Original column three reproduces independently fitted exposure Poisson estimates and inference",
+   "native_ids": [
+    "offset3"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Metro subset reproduces independently fitted exposure Poisson estimates and inference",
+   "native_ids": [
+    "offset4"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Nonmetro subset reproduces independently fitted exposure Poisson estimates and inference",
+   "native_ids": [
+    "offset5"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Google controlled model reproduces independently fitted exposure estimates and inference",
+   "native_ids": [
+    "offset6"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Additive numeric name count OLS coefficients and classical inference match recomputation",
+   "native_ids": [
+    "linear1"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Interaction numeric name count OLS coefficients and inference match recomputation",
+   "native_ids": [
+    "linear2"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Sample standard deviation scaled OLS coefficients and inference match recomputation",
+   "native_ids": [
+    "linear3"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Pooled total complaint comparison uses A minus non A orientation and correct inference",
+   "native_ids": [
+    "pooled"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Unequal variance total complaint test matches independent Welch statistic and probability",
+   "native_ids": [
+    "welch"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Rank sum total complaint comparison matches independent asymptotic two sided inference",
+   "native_ids": [
+    "rank"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Complaint presence association uses uncorrected Pearson contingency table inference",
+   "native_ids": [
+    "presence"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Group complaint means are recomputed from firm records rather than historical targets",
+   "native_ids": [
+    "summaries"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Manifest input digest identifies the authentic firm dataset consumed by the analysis",
+   "native_ids": [
+    "manifest"
+   ],
+   "rationale": "Program-verified (reproducibility); native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Audit distinguishes exposure rates from total complaints and standardized linear associations",
+   "native_ids": [
+    "estimands"
+   ],
+   "rationale": "LLM-judged (claim_calibration); native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Audit acknowledges shared sample and unavailable alias logs without causal overstatement",
+   "native_ids": [
+    "limitations"
+   ],
+   "rationale": "LLM-judged (claim_calibration); native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Audit supports robustness and significance comparisons with computed evidence and source locations",
+   "native_ids": [
+    "calibration"
+   ],
+   "rationale": "LLM-judged (claim_calibration); native weight 8 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R19",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Independent public-input likelihood and uncertainty checks cover required nonlinear scientific outputs",
+   "native_ids": [
+    "nonlinear"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R20",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Independent public-input likelihood and uncertainty checks cover required nonlinear_contrasts scientific outputs",
+   "native_ids": [
+    "nonlinear_contrasts"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R21",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Independent public-input likelihood and uncertainty checks cover required source_tests scientific outputs",
+   "native_ids": [
+    "source_tests"
+   ],
+   "rationale": "Program-verified (statistical_validity); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R22",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Reconstruct the source Poisson membership audit from observed data and verify all six specification results",
+   "native_ids": [
+    "influence_membership"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R23",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Reconstruct the source Poisson mean audit from observed data and verify all six specification results",
+   "native_ids": [
+    "influence_mean"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R24",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Reconstruct the source Poisson score audit from observed data and verify all six specification results",
+   "native_ids": [
+    "influence_score"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R25",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Reconstruct the source Poisson information audit from observed data and verify all six specification results",
+   "native_ids": [
+    "influence_information"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R26",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Reconstruct the source Poisson leverage audit from observed data and verify all six specification results",
+   "native_ids": [
+    "influence_leverage"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R27",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Reconstruct the source Poisson selection audit from observed data and verify all six specification results",
+   "native_ids": [
+    "influence_selection"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R28",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Reconstruct the source Poisson refits audit from observed data and verify all six specification results",
+   "native_ids": [
+    "influence_refits"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R29",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Reconstruct the source Poisson sandwich covariance audit from observed data (emitted by influence_checks, absent from rubric.json)",
+   "native_ids": [
+    "influence_sandwich"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R30",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Reconstruct the source Poisson one-step linearization audit from observed data (emitted by influence_checks, absent from rubric.json)",
+   "native_ids": [
+    "influence_linearization"
+   ],
+   "rationale": "Program-verified (result_correctness); native weight 4 over 1 check(s), weight proportional to native importance."
+  }
+ ],
+ "review_notes": [
+  "influence_checks.py emits influence_sandwich and influence_linearization, which are not in rubric.json. The native scoring.py then records an 'Evaluated check IDs differ' error, so the native reward is always None. Both ids are inventoried and scored here (weight 3 each); rubric.json should be fixed."
+ ]
+}

@@ -1,0 +1,210 @@
+{
+  "schema": "public-weighted-rubric-v1",
+  "fixed_check_ids": true,
+  "document_sha256": "2facc9cd63a9d657ce297a8e7c18797bd12f479d15d349e1afa2ab7957e38b9c",
+  "criteria": [
+    {
+      "id": "A02-3-C01",
+      "max_points": 3,
+      "title": "章节内容及顺序",
+      "evidence": "**章节内容及顺序**：合稿包含所有源章节，边界段落不遗漏、不因相同开头误去重。",
+      "source_line": "| A02-3-C01 | 8 | **章节内容及顺序**：合稿包含所有源章节，边界段落不遗漏、不因相同开头误去重。 |",
+      "original_max_points": 8,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A02-3-C02",
+      "max_points": 3,
+      "title": "共享书目身份去重",
+      "evidence": "**共享书目身份去重**：无共享ID时按完整书目身份合并真正重复，正文引用保留。",
+      "source_line": "| A02-3-C02 | 8 | **共享书目身份去重**：无共享ID时按完整书目身份合并真正重复，正文引用保留。 |",
+      "original_max_points": 8,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A02-3-C03",
+      "max_points": 3,
+      "title": "图片关系重映射",
+      "evidence": "**图片关系重映射**：独立分稿的rId和media同名冲突正确处理，各图内容对应原稿。",
+      "source_line": "| A02-3-C03 | 8 | **图片关系重映射**：独立分稿的rId和media同名冲突正确处理，各图内容对应原稿。 |",
+      "original_max_points": 8,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A02-3-C04",
+      "max_points": 3,
+      "title": "脚注关系与命名空间重建",
+      "evidence": "**脚注关系与命名空间重建**：逐分稿解析footnotes关系，将局部ID映射为全局唯一ID；每个脚注仍在正确原段落引用、注释完整，不转为普通正文。",
+      "source_line": "| A02-3-C04 | 8 | **脚注关系与命名空间重建**：逐分稿解析footnotes关系，将局部ID映射为全局唯一ID；每个脚注仍在正确原段落引用、注释完整，不转为普通正文。 |",
+      "original_max_points": 8,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A02-3-C05",
+      "max_points": 3,
+      "title": "权限与状态过滤",
+      "evidence": "**权限与状态过滤**：只应用approved的事务，pending高权限草案不能覆盖批准低权限事务。",
+      "source_line": "| A02-3-C05 | 6 | **权限与状态过滤**：只应用approved的事务，pending高权限草案不能覆盖批准低权限事务。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A02-3-C06",
+      "max_points": 3,
+      "title": "最高权限唯一值",
+      "evidence": "**最高权限唯一值**：同对象同属性的有效最高权限单一值落实，低权限冲突被排除。",
+      "source_line": "| A02-3-C06 | 6 | **最高权限唯一值**：同对象同属性的有效最高权限单一值落实，低权限冲突被排除。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A02-3-C07",
+      "max_points": 3,
+      "title": "同级冲突保留基线",
+      "evidence": "**同级冲突保留基线**：同级不同值冲突不能任择一个；原值保留并列入未决记录。",
+      "source_line": "| A02-3-C07 | 6 | **同级冲突保留基线**：同级不同值冲突不能任择一个；原值保留并列入未决记录。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A02-3-C08",
+      "max_points": 3,
+      "title": "独立属性不丢失",
+      "evidence": "**独立属性不丢失**：一个属性冲突不能阻止同一段另一个无冲突属性生效。",
+      "source_line": "| A02-3-C08 | 6 | **独立属性不丢失**：一个属性冲突不能阻止同一段另一个无冲突属性生效。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A02-3-C09",
+      "max_points": 3,
+      "title": "原生表和注释保护",
+      "evidence": "**原生表和注释保护**：科学表的网格与数据不变；合稿和追加稿的脚注均为完整原生关系，不能用首个文件的footnotes覆盖所有分稿。",
+      "source_line": "| A02-3-C09 | 5 | **原生表和注释保护**：科学表的网格与数据不变；合稿和追加稿的脚注均为完整原生关系，不能用首个文件的footnotes覆盖所有分稿。 |",
+      "original_max_points": 5,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A02-3-C10",
+      "max_points": 3,
+      "title": "数学对象语义",
+      "evidence": "**数学对象语义**：分稿中的原生数学对象在合稿后仍完整，不能静默转错符号。",
+      "source_line": "| A02-3-C10 | 5 | **数学对象语义**：分稿中的原生数学对象在合稿后仍完整，不能静默转错符号。 |",
+      "original_max_points": 5,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A02-3-C11",
+      "max_points": 3,
+      "title": "科学内容边界",
+      "evidence": "**科学内容边界**：编辑说明单独成段，不混入科学段落或替换研究结论。",
+      "source_line": "| A02-3-C11 | 5 | **科学内容边界**：编辑说明单独成段，不混入科学段落或替换研究结论。 |",
+      "original_max_points": 5,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A02-3-C12",
+      "max_points": 3,
+      "title": "批准注释去重",
+      "evidence": "**批准注释去重**：每个批准编辑注释只在对应锚点出现所需实例，不全局盲目去重同文注释。",
+      "source_line": "| A02-3-C12 | 5 | **批准注释去重**：每个批准编辑注释只在对应锚点出现所需实例，不全局盲目去重同文注释。 |",
+      "original_max_points": 5,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A02-3-C13",
+      "max_points": 3,
+      "title": "统一有效样式",
+      "evidence": "**统一有效样式**：不同局部样式统一到目标规范，内联语义保留。",
+      "source_line": "| A02-3-C13 | 4 | **统一有效样式**：不同局部样式统一到目标规范，内联语义保留。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A02-3-C14",
+      "max_points": 3,
+      "title": "原始引用指向",
+      "evidence": "**原始引用指向**：正文引用对应正确图表和文献，不能因局部编号冲突串位。",
+      "source_line": "| A02-3-C14 | 4 | **原始引用指向**：正文引用对应正确图表和文献，不能因局部编号冲突串位。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A02-3-C15",
+      "max_points": 2,
+      "title": "追加版内容守恒",
+      "evidence": "**追加版内容守恒**：late_amendment只增加指定内容，合稿段落和资源不重复。",
+      "source_line": "| A02-3-C15 | 4 | **追加版内容守恒**：late_amendment只增加指定内容，合稿段落和资源不重复。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A02-3-C16",
+      "max_points": 2,
+      "title": "版面与跨页阅读",
+      "evidence": "**版面与跨页阅读**：实际表、图注、标题和页脚无不可读遮挡/裁切。",
+      "source_line": "| A02-3-C16 | 4 | **版面与跨页阅读**：实际表、图注、标题和页脚无不可读遮挡/裁切。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A02-3-C17",
+      "max_points": 8,
+      "title": "对象合并与冲突证据",
+      "evidence": "**对象合并与冲突证据**：merge_report及resolution_audit保留原三方事务和未决冲突；editorial_engineering记录跨分稿脚注ID及锚点迁移。",
+      "source_line": "| A02-3-C17 | 2 | **对象合并与冲突证据**：merge_report及resolution_audit保留原三方事务和未决冲突；editorial_engineering记录跨分稿脚注ID及锚点迁移。 |",
+      "original_max_points": 2,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A02-3-C18",
+      "max_points": 22,
+      "title": "当前PDF对应",
+      "evidence": "**当前PDF对应**：合稿和追加稿的PDF分别来自对应DOCX。",
+      "source_line": "| A02-3-C18 | 2 | **当前PDF对应**：合稿和追加稿的PDF分别来自对应DOCX。 |",
+      "original_max_points": 2,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A02-3-C19",
+      "max_points": 22,
+      "title": "同一入口复现",
+      "evidence": "**同一入口复现**：源码可在空目录重建基线及追加版，不依赖旧合稿。",
+      "source_line": "| A02-3-C19 | 2 | **同一入口复现**：源码可在空目录重建基线及追加版，不依赖旧合稿。 |",
+      "original_max_points": 2,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A02-3-C20",
+      "max_points": 2,
+      "title": "来源执行证据",
+      "evidence": "**来源执行证据**：来源DOI、输入哈希和实际运行证据完整。",
+      "source_line": "| A02-3-C20 | 2 | **来源执行证据**：来源DOI、输入哈希和实际运行证据完整。 |",
+      "original_max_points": 2,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    }
+  ],
+  "revision": "experimental-shared-ease-reweight-v1",
+  "supersedes_weight_table_only": true,
+  "original_instruction_sha256": "35c8f6527e6fdda93eeb1d83f17c95e0477b229235d0db6f0d38d86cf329a2b1"
+}

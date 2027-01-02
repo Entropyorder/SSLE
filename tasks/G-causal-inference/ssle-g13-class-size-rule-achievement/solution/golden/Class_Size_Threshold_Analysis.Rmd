@@ -1,0 +1,531 @@
+---
+title: "Class-Size Rules and Achievement: A Local Threshold Analysis"
+lang: en-US
+output:
+  html_document:
+    self_contained: true
+    theme: null
+    mathjax: null
+    pandoc_args: ["--mathml"]
+params:
+  input_dir: "../Workspace"
+  output_dir: "."
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo=FALSE, message=FALSE, warning=FALSE, fig.width=10, fig.height=7)
+stopifnot(requireNamespace('openxlsx', quietly=TRUE))
+# Use readable display headers for generated table columns.
+display_table <- function(d) {
+  nm <- gsub('_', ' ', names(d), fixed=TRUE)
+  nm[nm=='Grade 5 minus 4 IV'] <- 'G5 − G4 IV'
+  nm[nm=='First stage F'] <- 'First-stage F'
+  names(d) <- nm
+  d
+}
+in_dir <- normalizePath(params$input_dir, mustWork=TRUE)
+out_dir <- normalizePath(params$output_dir, mustWork=FALSE)
+dir.create(out_dir, recursive=TRUE, showWarnings=FALSE)
+```
+
+<style>
+@page { size: A4; margin: 24mm; @bottom-center { content: counter(page); font: 10pt "Liberation Serif", serif; } }
+body { max-width: 170mm; margin: auto; color: #000; background: white;
+ font: 11pt/1.5 "Liberation Serif", serif; text-align: justify; }
+h1.title { font: bold 18pt/1.4 "Liberation Serif", serif; text-align: center; margin: 0 0 18pt; }
+h2 { font: bold 13pt/1.4 "Liberation Serif", serif; margin: 15pt 0 8pt; break-after: avoid; }
+p { text-indent: 2em; orphans: 3; widows: 3; margin: 6pt 0; }
+math { font-family: "STIX Math", "STIX Math", math; }
+math[display="block"] { margin: 12pt auto; break-inside: avoid; }
+table { border-collapse: collapse; width: 100%; margin: 10pt 0; font-size: 9.5pt; line-height: 1.25; break-inside: avoid; }
+table.long-table { break-inside: auto; }
+caption { break-after: avoid; }
+tr { break-inside: avoid; }
+thead { border-top: 1.1pt solid black; border-bottom: .6pt solid black; display: table-header-group; break-after: avoid; }
+tbody { border-bottom: 1.1pt solid black; }
+th, td { padding: 4pt; border: 0; }
+pre { white-space: pre-wrap; font-size: 9pt; }
+@media print { body { max-width: none; } a { color: black; text-decoration: none; } }
+</style>
+
+## Rebuilding the workbook
+
+Use R 4.3 or later with base/recommended libraries and installed `rmarkdown`,
+`knitr`, `openxlsx`, `jsonlite`, `Rcpp` and their dependencies. The render uses
+native Pandoc (MathML), the Cairo PNG device, and Liberation Serif and STIX Math.
+With this source in `/app/output` and the two CSV inputs in `/app/workspace`, run:
+
+```sh
+Rscript --vanilla -e 'rmarkdown::render("/app/output/Class_Size_Threshold_Analysis.Rmd", params=list(input_dir="/app/workspace",output_dir="/app/output"), output_file="analysis.html", output_dir=tempdir(), intermediates_dir=tempdir(), knit_root_dir=tempdir(), quiet=TRUE)'
+```
+
+Use absolute paths for another input or output location. This command rebuilds
+`Class_Size_Threshold_Results.xlsx`; intermediate plots and HTML are not deliverables.
+
+## 1. Research population and counterfactual
+
+The research population comprises fourth- and fifth-grade classes in 1991; the primary analysis concerns fifth-grade mean reading and mathematics scores.
+September grade enrollment $e$ determines rule-predicted class size, actual spring class size $D$ is a continuous treatment, and the June class mean score $Y$ is the outcome.
+The rule allowing 40 pupils per class implies
+
+$$ f(e)=\frac{e}{\lfloor(e-1)/40\rfloor+1}. $$
+
+Enrollments of exactly 40, 80, and 120 still produce one, two, and three classes, respectively; crossing an integer boundary adds one class.
+The counterfactual comparison is between different rule-induced class-size states for comparable school grades near the same threshold.
+Let the cutoff be $k\in\{40,80,120\}$, with $r=e-k-0.5$ and $Z=1(e>k)$.
+The main window contains five integer enrollment values on each side, $k-4,\ldots,k+5$, with equal weight for every class.
+The window and trends are fixed before estimation. Limited sensitivity checks use four or six integer values per side, a common slope, and adjustment for student disadvantage.
+
+Identification assumes smooth potential achievement, student composition, and other resources around the enrollment boundary, with no precise enrollment manipulation; the rule affects achievement through actual class size, rule-induced class-size changes satisfy local monotonicity, and class exposure has a stable definition.
+Enrollment is discrete, so identification relies on an approximation that linearly extrapolates from the two sides of the window to the half-integer boundary.
+For multiple cutoffs, the model includes cutoff intercepts and cutoff-specific slopes on each side, retaining a common jump coefficient.
+
+$$ D=X\gamma_D+\pi Z+v,\qquad Y=X\gamma_Y+\rho Z+u,\qquad \beta=\rho/\pi. $$
+
+$X$ contains an intercept, $r$, and $Zr$ for each cutoff. $\beta$ is the local IV response of the class mean score to one additional pupil in rule-induced spring class size, measured in score points per pupil.
+It is a weighted marginal response to continuous exposure. With heterogeneous cutoff effects, let $\widetilde Z_k$ be the instrument residualized against that cutoff's two-sided trends, and let
+$\lambda_k=\sum\widetilde Z_k^2/\sum_{j}\sum\widetilde Z_j^2$. Then
+
+$$ \pi=\sum_k\lambda_k\pi_k,\quad\rho=\sum_k\lambda_k\rho_k,\quad
+\beta=\sum_k\omega_k\beta_k,\quad\omega_k=\lambda_k\pi_k/\pi. $$
+
+The workbook reports the realized weights and cutoff-specific estimates, making the pooled target explicit. Within each subject, the first stage, reduced form, and IV always use the same classes.
+
+## 2. Inputs and sample
+
+```{r inputs}
+read_grade <- function(g) {
+  d <- read.csv(file.path(in_dir, paste0('final',g,'.csv')), check.names=FALSE)
+  needed <- c('schlcode','classid','c_size','classize','avgverb','avgmath',
+              'verbsize','mathsize','c_leom','c_pik','tipuach','impute')
+  stopifnot(identical(names(d),needed), !anyDuplicated(d[c('schlcode','classid')]),
+            all(is.finite(d$c_size)), all(d$c_size==round(d$c_size)))
+  for (s in c('avgverb','avgmath')) d[[s]][d[[s]]>100 & !is.na(d[[s]])] <-
+    d[[s]][d[[s]]>100 & !is.na(d[[s]])]-100
+  d$avgverb[is.na(d$verbsize) | d$verbsize<=0] <- NA_real_
+  d$avgmath[is.na(d$mathsize) | d$mathsize<=0] <- NA_real_
+  d$grade <- g
+  d$predicted <- d$c_size/(floor((d$c_size-1)/40)+1)
+  stopifnot(all(vapply(split(d$c_size,d$schlcode),function(x)length(unique(x))==1,logical(1))))
+  d
+}
+raw <- list(`5`=read_grade(5),`4`=read_grade(4))
+base <- lapply(raw,function(d) subset(d,classize>1 & classize<45 & c_size>5 & c_leom==1 & c_pik<3))
+local_data <- function(g=5,h=5,subject=NULL,cutoffs=c(40,80,120),no_impute=FALSE,test_bound=FALSE) {
+  d <- base[[as.character(g)]]
+  distance <- abs(outer(d$c_size,cutoffs+0.5,'-'))
+  idx <- max.col(-distance,ties.method='first')
+  d$cutoff <- cutoffs[idx];d$r <- d$c_size-d$cutoff-0.5
+  d <- d[abs(d$r)<h,,drop=FALSE]
+  d$Z <- as.numeric(d$r>0)
+  if (!is.null(subject)) {
+    d <- d[is.finite(d[[subject]]),,drop=FALSE]
+    if (test_bound) {
+      nt <- if(subject=='avgverb') 'verbsize' else 'mathsize'
+      d <- d[d[[nt]]<=d$classize,,drop=FALSE]
+    }
+  }
+  if (no_impute) d <- d[d$impute==0,,drop=FALSE]
+  d
+}
+stopifnot(identical(40/(floor((40-1)/40)+1),40),
+          41/(floor((41-1)/40)+1)==20.5,
+          81/(floor((81-1)/40)+1)==27,
+          121/(floor((121-1)/40)+1)==30.25)
+```
+
+For the special score codes above 100, subtract 100 first. If the corresponding number tested is zero or missing, that subject's score is set to missing.
+School-type and class-size restrictions are applied before the local window; valid scores are retained separately for the two subjects.
+Existing imputations use school-grade total test scores, numbers tested, and records for other classes. The main analysis retains them, while the robustness sheet separately excludes every flagged imputation.
+Numbers tested and spring class size differ in timing and administrative definition. Observed ratios, including those above one, are retained, with an additional check on the bounded sample.
+
+## 3. School-clustered inference and weak-instrument-robust confidence sets
+
+All covariance estimates cluster by school, with the correction $G/(G-1)\,(n-1)/(n-p)$ and the critical value $t_{G-1}$.
+The joint reduced-form covariance is computed directly below, so the correlation between the first stage and reduced form enters the IV interval.
+For the hypothesis $\beta=b$, a school-clustered t test of the instrument coefficient in $Y-bD$ is inverted to obtain a 95% Anderson–Rubin-type set:
+
+$$ (\widehat\rho-b\widehat\pi)^2\le t_{G-1,.975}^2
+ (V_{YY}-2bV_{YD}+b^2 V_{DD}). $$
+
+The quadratic inequality is solved analytically, preserving unbounded sets, two rays, or the entire real line as appropriate. A clustered t approximation is used with finitely many schools.
+
+```{r estimators}
+make_X <- function(d, common=FALSE,pd_adjust=FALSE) {
+  k <- sort(unique(d$cutoff));X <- NULL
+  for (a in k) {
+    q <- as.numeric(d$cutoff==a)
+    X <- cbind(X,q,q*d$r)
+    if(!common) X <- cbind(X,q*d$r*d$Z)
+  }
+  if(pd_adjust) X <- cbind(X,d$tipuach-mean(d$tipuach))
+  X
+}
+# X does not contain Z. All estimates in a call share rows, X and weights.
+joint <- function(d,y,common=FALSE,pd_adjust=FALSE) {
+  X <- make_X(d,common,pd_adjust); A <- cbind(X,d$Z)
+  stopifnot(qr(A)$rank==ncol(A))
+  B <- solve(crossprod(A)); W <- cbind(d$classize,d[[y]])
+  coef <- B%*%crossprod(A,W); E <- W-A%*%coef
+  j <- ncol(A); score <- as.vector(A%*%B[,j]) * E
+  sg <- rowsum(score,d$schlcode,reorder=FALSE)
+  n <- nrow(d);G <- length(unique(d$schlcode));p <- ncol(A)
+  V <- crossprod(sg)*G/(G-1)*(n-1)/(n-p)
+  pi <- coef[j,1];rho <- coef[j,2]; beta <- rho/pi
+  se <- sqrt((V[2,2]-2*beta*V[1,2]+beta^2*V[1,1])/pi^2)
+  cv <- qt(.975,G-1)
+  zres <- as.vector(qr.resid(qr(X),d$Z))
+  list(d=d,pi=pi,rho=rho,beta=beta,se=se,V=V,cv=cv,n=n,G=G,
+       p=p,zres=zres,F=pi^2/V[1,1],p_ar0=2*pt(-abs(rho/sqrt(V[2,2])),G-1))
+}
+num <- function(x,digits=3)formatC(x,format='f',digits=digits)
+ar_set <- function(o) {
+  a <- o$pi^2-o$cv^2*o$V[1,1]
+  b <- -2*o$rho*o$pi+2*o$cv^2*o$V[1,2]
+  c <- o$rho^2-o$cv^2*o$V[2,2]
+  disc <- b*b-4*a*c
+  if (abs(a)<1e-12) {
+    if(abs(b)<1e-12)return(if(c<=0)'All real numbers' else 'Empty set')
+    v <- -c/b
+    return(if(b>0)paste0('(-∞, ',num(v),']') else paste0('[',num(v),', +∞)'))
+  }
+  if(disc<0) return(if(a<0)'All real numbers' else 'Empty set')
+  roots <- sort(c((-b-sqrt(disc))/(2*a),(-b+sqrt(disc))/(2*a)))
+  if(a>0)paste0('[',num(roots[1]),', ',num(roots[2]),']') else
+    paste0('(-∞, ',num(roots[1]),'] ∪ [',num(roots[2]),', +∞)')
+}
+subjects <- c('Reading'='avgverb','Mathematics'='avgmath')
+main <- lapply(subjects,function(y)joint(local_data(subject=y),y))
+main_table <- do.call(rbind,lapply(names(main),function(s) {
+ o <- main[[s]];se1<-sqrt(o$V[1,1]);se2<-sqrt(o$V[2,2])
+ data.frame(Subject=s,Measure=c('First stage: pupils','Reduced form: points','Local IV: points/pupil'),
+   Estimate=c(o$pi,o$rho,o$beta),Cluster_SE=c(se1,se2,o$se),
+   Lower=c(o$pi-o$cv*se1,o$rho-o$cv*se2,o$beta-o$cv*o$se),
+   Upper=c(o$pi+o$cv*se1,o$rho+o$cv*se2,o$beta+o$cv*o$se),
+   Classes=o$n,Schools=o$G,check.names=FALSE)
+}))
+ar_table <- do.call(rbind,lapply(names(main),function(s){o<-main[[s]];
+ data.frame(Subject=s,First_stage_F=o$F,`95% AR set (points/pupil)`=ar_set(o),
+            `AR p (zero effect)`=o$p_ar0,check.names=FALSE)}))
+knitr::kable(display_table(main_table), digits=3, row.names=FALSE, caption='Table 1. Fifth-grade main estimates (95% intervals)')
+knitr::kable(display_table(ar_table), digits=3, row.names=FALSE, caption='Table 2. First stage and weak-instrument-robust confidence sets')
+```
+
+## 4. Cutoff-specific estimates, pooled weights, and limited sensitivity
+
+```{r robustness}
+weight_table <- do.call(rbind,lapply(names(main),function(s) {
+ o <- main[[s]];d<-o$d;den<-sum(o$zres^2)
+ do.call(rbind,lapply(c(40,80,120),function(k) {
+   a<-joint(d[d$cutoff==k,],subjects[[s]])
+   lam<-sum(o$zres[d$cutoff==k]^2)/den
+   data.frame(Subject=s,Cutoff=k,`Instrument weight λ`=lam,First_Stage=a$pi,
+    `IV weight ω`=lam*a$pi/o$pi,`Cutoff IV`=a$beta,
+    `95% AR set`=ar_set(a),Schools=a$G,check.names=FALSE)
+ }))
+}))
+for(s in names(main)) {
+ t<-weight_table[weight_table$Subject==s,]
+ stopifnot(abs(sum(t[['Instrument weight λ']])-1)<1e-10,
+           abs(sum(t[['IV weight ω']])-1)<1e-10,
+           abs(sum(t[['IV weight ω']]*t[['Cutoff IV']])-main[[s]]$beta)<1e-8)
+}
+variants <- list(
+ list(label='4 values/side; separate slopes',h=4,g=5),
+ list(label='6 values/side; separate slopes',h=6,g=5),
+ list(label='5 values/side; common slope',h=5,g=5,common=TRUE),
+ list(label='5 values/side; composition adjustment',h=5,g=5,pd_adjust=TRUE),
+ list(label='5 values/side; no imputations',h=5,g=5,no_impute=TRUE),
+ list(label='5 values/side; tested ≤ class size',h=5,g=5,test_bound=TRUE),
+ list(label='Grade 4; 5 values/side',h=5,g=4))
+rob_objects<-list();rob_rows<-list()
+for(v in variants) for(s in names(subjects)) {
+ y<-subjects[[s]]
+ d<-local_data(g=v$g,h=v$h,subject=y,no_impute=isTRUE(v$no_impute),test_bound=isTRUE(v$test_bound))
+ o<-joint(d,y,common=isTRUE(v$common),pd_adjust=isTRUE(v$pd_adjust))
+ rob_objects[[paste(v$label,s)]]<-o
+ rob_rows[[length(rob_rows)+1]]<-data.frame(Specification=v$label,Subject=s,IV=o$beta,
+   Lower=o$beta-o$cv*o$se,Upper=o$beta+o$cv*o$se,First_stage_F=o$F,
+   `95% AR set`=ar_set(o),Schools=o$G,check.names=FALSE)
+}
+rob_table<-do.call(rbind,rob_rows)
+knitr::kable(display_table(weight_table), digits=3, row.names=FALSE, caption='Table 3. Cutoff estimates and pooled weights')
+knitr::kable(display_table(rob_table), digits=3, row.names=FALSE, table.attr='class="long-table"', caption='Table 4. Limited specifications and fourth-grade check')
+```
+
+Fourth grade is checked separately using the same model. Within-school correlation across grades is retained in a joint interaction test:
+all controls and instruments are interacted with grade, and schools are the clusters for testing the difference between the two grades' IV coefficients.
+
+```{r grade-comparison}
+grade_diff <- function(y) {
+ d5<-local_data(5,subject=y);d4<-local_data(4,subject=y)
+ X5<-make_X(d5);X4<-make_X(d4)
+ A5<-cbind(X5,d5$Z);A4<-cbind(X4,d4$Z)
+ A<-rbind(cbind(A5,matrix(0,nrow(A5),ncol(A4))),
+          cbind(matrix(0,nrow(A4),ncol(A5)),A4))
+ W<-rbind(cbind(d5$classize,d5[[y]]),cbind(d4$classize,d4[[y]]))
+ B<-solve(crossprod(A)); cf<-B%*%crossprod(A,W);E<-W-A%*%cf
+ j5<-ncol(A5);j4<-ncol(A);schools<-c(d5$schlcode,d4$schlcode)
+ b5<-cf[j5,2]/cf[j5,1];b4<-cf[j4,2]/cf[j4,1]
+ influence <- (A%*%B[,j5])*(E[,2]-b5*E[,1])/cf[j5,1]-
+              (A%*%B[,j4])*(E[,2]-b4*E[,1])/cf[j4,1]
+ sg<-rowsum(influence,schools,reorder=FALSE);n<-nrow(A);G<-length(unique(schools))
+ se<-sqrt(sum(sg^2)*G/(G-1)*(n-1)/(n-ncol(A)));cv<-qt(.975,G-1)
+ data.frame(Subject=names(subjects)[subjects==y],`Grade_5_minus_4_IV`=b5-b4,
+   Cluster_SE=se,Lower=b5-b4-cv*se,Upper=b5-b4+cv*se,
+   p_value=2*pt(-abs((b5-b4)/se),G-1),Joint_Schools=G,check.names=FALSE)
+}
+diff_table<-do.call(rbind,lapply(subjects,grade_diff))
+knitr::kable(display_table(diff_table), digits=3, row.names=FALSE, caption='Table 5. Fifth- versus fourth-grade IV differences')
+```
+
+## 5. Enrollment support, student composition, and test participation
+
+```{r diagnostics}
+flow <- do.call(rbind,lapply(c(5,4),function(g) {
+ a<-raw[[as.character(g)]]; b<-base[[as.character(g)]];d<-local_data(g)
+ data.frame(Grade=g,Input_Classes=nrow(a),After_Restrictions=nrow(b),Window_Classes=nrow(d),
+   Window_Schools=length(unique(d$schlcode)),Valid_Reading=sum(is.finite(d$avgverb)),
+   Valid_Math=sum(is.finite(d$avgmath)),Imputed_Classes=sum(d$impute==1),check.names=FALSE)
+}))
+support <- do.call(rbind,lapply(c(5,4),function(g) {
+ d<-local_data(g);u<-d[!duplicated(d$schlcode),]
+ do.call(rbind,lapply(c(40,80,120),function(k)do.call(rbind,lapply(0:1,function(z){
+   a<-u[u$cutoff==k & u$Z==z,];b<-d[d$cutoff==k & d$Z==z,]
+   data.frame(Grade=g,Cutoff=k,Side=if(z==0)'Left' else 'Right',Schools=nrow(a),Classes=nrow(b),
+    Integer_Support=length(unique(a$c_size)),Min_Enrollment=min(a$c_size),Max_Enrollment=max(a$c_size),check.names=FALSE)
+ }))))
+}))
+counts<-do.call(rbind,lapply(c(5,4),function(g) {
+ d<-local_data(g);u<-d[!duplicated(d$schlcode),]
+ do.call(rbind,lapply(c(40,80,120),function(k)do.call(rbind,lapply((k-4):(k+5),function(e){
+  data.frame(Grade=g,Cutoff=k,Enrollment=e,Schools=sum(u$c_size==e),Classes=sum(d$c_size==e),check.names=FALSE)
+ }))))
+}))
+diag_rows<-list()
+for(g in c(5,4)) {
+ d<-local_data(g)
+ # School-level balance uses exactly one school-grade row.
+ school<-d[!duplicated(d$schlcode),]
+ tests<-list('School disadvantage share (pp)'=list(d=school,y=school$tipuach),
+  'Class imputation flag'=list(d=d,y=d$impute),
+  'Reading tested / spring class size'=list(d=d,y=d$verbsize/d$classize),
+  'Math tested / spring class size'=list(d=d,y=d$mathsize/d$classize))
+ for(nm in names(tests)) {
+  a<-tests[[nm]]$d;a$diagnostic<-tests[[nm]]$y
+  a<-a[is.finite(a$diagnostic),]
+  o<-joint(a,'diagnostic');se<-sqrt(o$V[2,2])
+  diag_rows[[length(diag_rows)+1]]<-data.frame(Grade=g,Measure=nm,Jump=o$rho,
+    Lower=o$rho-o$cv*se,Upper=o$rho+o$cv*se,
+    p_value=2*pt(-abs(o$rho/se),o$G-1),Schools=o$G,check.names=FALSE)
+ }
+}
+diag_table<-do.call(rbind,diag_rows)
+knitr::kable(display_table(flow), row.names=FALSE, caption='Table 6. Sample flow')
+knitr::kable(display_table(support), row.names=FALSE, caption='Table 7. Independent schools on each side of the cutoff')
+knitr::kable(display_table(diag_table), digits=3, row.names=FALSE, caption='Table 8. Student and observation composition diagnostics')
+```
+
+The enrollment distribution counts each school once per grade; integer support is accompanied by class counts.
+The disadvantaged-student share is a school-level variable measured in percentage points; jumps in the tested-to-class-size ratios and imputation flag describe the composition of observations in the window.
+
+## 6. Figures and workbook generation
+
+Figures plot equally weighted class means at every integer enrollment value, overlaid with the main model's linear fit on each side;
+rule-predicted class size is dashed. All figures and tables use the same subject-specific valid sample.
+
+```{r figures-workbook, results='hide'}
+library(openxlsx)
+wb<-createWorkbook(creator='Research team')
+basefont<-'Liberation Serif'
+modifyBaseFont(wb,fontSize=11,fontName=basefont)
+heading<-createStyle(fontName='Liberation Serif',fontSize=18,textDecoration='bold',fontColour='#000000',wrapText=TRUE,halign='center',valign='center')
+subhead<-createStyle(fontName='Liberation Serif',fontSize=10.5,textDecoration='bold',border=c('top','bottom'),borderColour='#000000',wrapText=TRUE,valign='center',halign='center')
+body<-createStyle(fontName=basefont,fontSize=11,wrapText=TRUE,valign='center',halign='center')
+paragraph<-createStyle(fontName=basefont,fontSize=10.5,wrapText=TRUE,valign='center',halign='left')
+number<-createStyle(fontName='Liberation Serif',fontSize=11,numFmt='0.000',valign='center',halign='right')
+setPrintArea<-function(wb,sheet,cols,rows) {
+  wb$createNamedRegion(ref1=paste0('$',int2col(min(cols)),'$',min(rows)),
+    ref2=paste0('$',int2col(max(cols)),'$',max(rows)),name='_xlnm.Print_Area',
+    sheet=sheet,localSheetId=match(sheet,names(wb))-1L)
+}
+new_sheet<-function(name,title,widths=c(16,24,15,15,15,15,15,15)) {
+ addWorksheet(wb,name,gridLines=FALSE,
+   header=NULL,evenHeader=NULL,firstHeader=NULL,
+   footer=c('', '&P', ''),evenFooter=c('', '&P', ''),firstFooter=c('', '&P', ''))
+ setColWidths(wb,name,cols=seq_along(widths),widths=widths*0.88)
+ writeData(wb,name,title,startRow=1,colNames=FALSE)
+ mergeCells(wb,name,cols=seq_along(widths),rows=1)
+ addStyle(wb,name,heading,rows=1,cols=1)
+ setRowHeights(wb,name,rows=2:40,heights=4)
+ setRowHeights(wb,name,1,32)
+ pageSetup(wb,name,orientation='landscape',paperSize=9,fitToWidth=1,fitToHeight=1,
+           left=.75,right=.75,top=.55,bottom=.55,header=0,footer=.25,printTitleRows=4)
+ freezePane(wb,name,firstActiveRow=4)
+}
+write_table<-function(sheet,d,row=4,height=32) {
+ printed <- display_table(d)
+ for(nm in c('Integer Support','Min Enrollment','Max Enrollment')) names(printed)[names(printed)==nm] <- sub(' ', '\n', nm, fixed=TRUE)
+ writeData(wb,sheet,printed,startRow=row,headerStyle=subhead,keepNA=FALSE)
+ addStyle(wb,sheet,body,rows=(row+1):(row+nrow(d)),cols=seq_len(ncol(d)),gridExpand=TRUE,stack=TRUE)
+ numcols<-which(vapply(d,is.numeric,logical(1)))
+ if(length(numcols))addStyle(wb,sheet,number,rows=(row+1):(row+nrow(d)),cols=numcols,gridExpand=TRUE,stack=TRUE)
+ # Counts and cutoff columns are integer-valued; retain legibility.
+ intcols<-which(names(d)%in%c('Grade','Cutoff','Enrollment','Classes','Schools','Window_Schools','Joint_Schools','Input_Classes','After_Restrictions','Window_Classes','Valid_Reading','Valid_Math','Imputed_Classes','Integer_Support','Min_Enrollment','Max_Enrollment'))
+ intcols<-union(intcols,which(vapply(d,function(x)is.numeric(x) && all(is.na(x) | x==round(x)),logical(1))))
+ if(length(intcols))addStyle(wb,sheet,createStyle(fontName='Liberation Serif',fontSize=11,numFmt='0',halign='right'),rows=(row+1):(row+nrow(d)),cols=intcols,gridExpand=TRUE,stack=TRUE)
+ addStyle(wb,sheet,createStyle(border='bottom',borderColour='#000000'),rows=row+nrow(d),cols=seq_len(ncol(d)),gridExpand=TRUE,stack=TRUE)
+ # Compact rows avoid shrinking English print text; scientific cells do not move.
+ h <- if(sheet=='Integer Frequencies') 14.5 else if(sheet=='Enrollment Support' && row==10) 16 else if(sheet=='Limited Robustness' && row==4) 26 else if(sheet=='Main Estimates' && row==13) 24 else if(sheet=='Estimand and Weights') 24 else 20
+ setRowHeights(wb,sheet,rows=(row+1):(row+nrow(d)),heights=h)
+  setRowHeights(wb,sheet,rows=row,heights=30)
+ invisible(row+nrow(d)+2)
+}
+text_line<-function(sheet,row,text,height=42,ncols=8) {
+ writeData(wb,sheet,text,startRow=row,colNames=FALSE)
+ mergeCells(wb,sheet,cols=seq_len(ncols),rows=row)
+ addStyle(wb,sheet,paragraph,rows=row,cols=1)
+ # Captions and prose retain content while using compact, readable English spacing.
+ height <- if(height<=24) 20 else max(30,ceiling(nchar(text)/135)*13+4)
+ setRowHeights(wb,sheet,row,height)
+}
+
+new_sheet('Overview','Class-Size Rules and Fifth-Grade Achievement: Local Causal Evidence')
+text_line('Overview',4,sprintf('Assessment | Main-window reduced-form p-values are %s for reading and %s for mathematics. Both AR effect sets include zero; limited-specification estimates change sign. Fourth-grade point estimates are negative; grade-difference tests appear below.',num(main[[1]]$p_ar0),num(main[[2]]$p_ar0)),48)
+text_line('Overview',3,'Research question | Near September enrollments of 40, 80, and 120, how do rule-induced changes in actual spring class size affect June class mean reading and mathematics scores?',42)
+for(i in seq_along(main)) {
+ s<-names(main)[i];o<-main[[i]]
+ txt<-sprintf('%s | Per additional pupil, local IV = %s score points; school-clustered 95%% Wald interval [%s, %s], 95%% AR set %s. First stage = %s pupils, F = %s; reduced form = %s points.',
+ s,num(o$beta),num(o$beta-o$cv*o$se),num(o$beta+o$cv*o$se),ar_set(o),num(o$pi),num(o$F,2),num(o$rho))
+ text_line('Overview',4+i,txt,60)
+}
+text_line('Overview',8,'Specification | Five integer enrollments per side; boundaries at 40.5, 80.5, and 120.5; cutoff intercepts and cutoff-specific two-sided linear trends; equal class weights and school clustering. First stage, reduced form, and IV share the same valid sample within each subject.',48)
+text_line('Overview',10,'Estimand | Local response to rule-induced continuous class size, in points per pupil. Pooling weights use detrended instrument variance and first stages; see Estimand and Weights for realized weights.',42)
+text_line('Overview',12,'Identification | Smooth potential achievement and other resources in the window; no precise enrollment manipulation; no direct rule effect; locally monotone class-size changes; stable class exposure. Two-sided linear extrapolation is used on finite integer support.',48)
+for(i in 1:2) {
+ s<-names(main)[i]; rr<-rob_table[rob_table$Subject==s & !grepl('Grade 4',rob_table$Specification),]
+ dr<-diff_table[diff_table$Subject==s,]
+ text_line('Overview',14+i,sprintf('%s check | Fifth-grade IV estimates across limited specifications range from %s to %s. Grade 5 minus grade 4 IV difference = %s; school-clustered 95%% interval [%s, %s], p = %s.',s,num(min(rr$IV)),num(max(rr$IV)),num(dr[['Grade_5_minus_4_IV']]),num(dr$Lower),num(dr$Upper),num(dr$p_value)),48)
+}
+text_line('Overview',18,'Reading guide | Main Estimates → Estimand and Weights → Enrollment Support and both grades’ plots → Limited Robustness → Diagnostics. Results and intervals come directly from this calculation; the Rmd contains the estimand derivation and complete executable workflow.',42)
+setPrintArea(wb,'Overview',cols=1:8,rows=1:18)
+
+new_sheet('Main Estimates','Fifth-Grade Main Estimates: Three Stages on the Same Subject Sample')
+text_line('Main Estimates',3,'Table 1. Fifth-grade main estimates',24)
+write_table('Main Estimates',main_table,4,40)
+text_line('Main Estimates',12,'Table 2. First-stage strength and weak-instrument-robust sets',24)
+write_table('Main Estimates',ar_table,13,44)
+text_line('Main Estimates',18,'Note: Direction | Z = 1 above the cutoff. First stage and reduced form are trend-adjusted right-minus-left jumps. IV is the reduced form divided by the first stage; when class size falls, a negative IV corresponds to higher achievement.',45)
+text_line('Main Estimates',20,'Note: Intervals | Tables show 95% school-clustered t-Wald intervals. AR sets invert clustered t tests for Y−bD, retaining unbounded or disconnected forms under weak first stages. First-stage F is the squared clustered t for the single instrument.',45)
+setPrintArea(wb,'Main Estimates',cols=1:8,rows=1:20)
+
+new_sheet('Estimand and Weights','How Three Cutoffs Form the Local IV Estimand',c(14,8,19,16,16,17,36,13))
+text_line('Estimand and Weights',3,'Table 3. Cutoff-specific estimates and pooled weights',24)
+write_table('Estimand and Weights',weight_table,4,42)
+text_line('Estimand and Weights',12,'Note: λ is each cutoff’s share of the instrument sum of squares after removing its intercept and two-sided trends. ω = λ × cutoff first stage / pooled first stage. The main pooled IV equals the ω-weighted sum of cutoff IV estimates.',48)
+text_line('Estimand and Weights',14,'Note: Equal class weights include multiple classes from the same school in the estimand; dependence is handled by school clustering. Under locally monotone responses, continuous class size yields weights on marginal causal responses. Cutoff-specific AR sets show the precision of the evidence.',48)
+setPrintArea(wb,'Estimand and Weights',cols=1:8,rows=1:14)
+
+new_sheet('Enrollment Support','Sample Flow and Independent Schools on Each Side')
+text_line('Enrollment Support',3,'Table 4. Sample flow (classes and schools)',24)
+write_table('Enrollment Support',flow,4,32)
+text_line('Enrollment Support',9,'Table 5. Independent schools on each side',24)
+write_table('Enrollment Support',support,10,28)
+text_line('Enrollment Support',25,'Note: Schools are deduplicated by schlcode, separately by grade. Left-side enrollment is k−4 through k; right-side enrollment is k+1 through k+5. School frequencies for all 30 integer enrollments appear in School Frequencies and Integer Frequencies.',42)
+setPrintArea(wb,'Enrollment Support',cols=1:8,rows=1:25)
+
+# A compact frequency table with each grade occupying one block.
+c5<-counts[counts$Grade==5,c('Cutoff','Enrollment','Schools','Classes')]
+c4<-counts[counts$Grade==4,c('Cutoff','Enrollment','Schools','Classes')]
+freq<-cbind(c5,c4);names(freq)<-c('G5 cutoff','G5 enrollment','G5 schools','G5 classes','G4 cutoff','G4 enrollment','G4 schools','G4 classes')
+new_sheet('Integer Frequencies','Frequencies at Each Integer Enrollment: Schools Counted Once',rep(16,8))
+text_line('Integer Frequencies',3,'Table 6. School and class frequencies at each integer enrollment',24)
+write_table('Integer Frequencies',freq,4,17)
+setPrintArea(wb,'Integer Frequencies',cols=1:8,rows=1:34)
+
+new_sheet('Limited Robustness','Prespecified Window, Trend, and Sample Checks',c(30,14,13,13,13,15,33,13))
+text_line('Limited Robustness',3,'Table 7. Limited specifications and fourth-grade check (IV: points/pupil)',24)
+write_table('Limited Robustness',rob_table,4,27)
+text_line('Limited Robustness',20,'Table 8. Grade 5 minus grade 4 IV differences (points/pupil)',24)
+write_table('Limited Robustness',diff_table,21,32)
+text_line('Limited Robustness',26,'Note: Each of the first six checks changes only the indicated setting; main results retain separate slopes and equal class weights. Grade 4 is estimated separately with the same window and inference. Grade differences use a joint grade-interacted model, retaining within-school cross-grade dependence.',46)
+text_line('Limited Robustness',28,'Note: Each row retains its Wald interval and AR set. Excluding imputations and bounding numbers tested check observation composition; grade differences use joint delta-method inference for the two IV estimates.',36)
+setPrintArea(wb,'Limited Robustness',cols=1:8,rows=1:28)
+# Keep the full sensitivity table on its own readable landscape page.
+pageSetup(wb,'Limited Robustness',fitToWidth=1,fitToHeight=0,printTitleRows=1)
+pageBreak(wb,'Limited Robustness',i=19,type='row')
+
+new_sheet('Diagnostics','School Student Composition and Class Observation Composition',c(9,36,16,16,16,13,14,14))
+text_line('Diagnostics',3,'Table 9. Cutoff jumps in student and observation composition',24)
+write_table('Diagnostics',diag_table,4,35)
+text_line('Diagnostics',15,'Note: Disadvantage share is estimated with one row per school-grade, in percentage points. Imputation flags and tested-to-class-size ratios use class-level rows. All tests cluster by school and use the main window with two-sided trends.',48)
+for(i in 1:2) {
+ g<-c(5,4)[i];d<-local_data(g)
+ text_line('Diagnostics',16+i,sprintf('Grade %s local window | Numbers tested exceed spring class size: reading, %s classes; mathematics, %s. Missing numbers tested: reading, %s classes; mathematics, %s. No valid mathematics test: %s classes.',g,sum(d$verbsize>d$classize,na.rm=TRUE),sum(d$mathsize>d$classize,na.rm=TRUE),sum(is.na(d$verbsize)),sum(is.na(d$mathsize)),sum(!is.na(d$mathsize)&d$mathsize<=0)),44)
+}
+text_line('Diagnostics',20,'Note: Enrollment distributions are examined using school frequencies and integer support. Composition jumps assess local smoothness. Test ratios and imputation flags diagnose the score-observation mechanism and are not post-treatment controls in the main model.',45)
+setPrintArea(wb,'Diagnostics',cols=1:8,rows=1:20)
+
+# Embedded black-and-white plots; temporary bitmaps are removed after XLSX write.
+figdir<-tempfile('local-figures-');dir.create(figdir)
+figs<-character()
+for(g in c(5,4)) {
+ fn<-file.path(figdir,paste0('grade',g,'.png'));figs<-c(figs,fn)
+ png(fn,width=3000,height=1850,res=300,type=if(capabilities('aqua'))'quartz' else 'cairo')
+ par(mfrow=c(3,3),mar=c(4.0,4.6,2.2,.7),mgp=c(2.7,.7,0),cex=.90,family='Liberation Serif',las=1)
+ for(y in c('classize','avgverb','avgmath')) for(k in c(40,80,120)) {
+   subj<-if(y=='classize')'avgverb' else y
+   d<-local_data(g,subject=subj)
+   response<-if(y=='classize')d$classize else d[[y]]
+   d$resp<-response
+   fit<-lm.fit(cbind(make_X(d),d$Z),response)
+   a<-d[d$cutoff==k,];agg<-aggregate(a$resp,list(e=a$c_size),mean)
+   yr<-range(agg$x,na.rm=TRUE)
+   if(y=='classize')yr<-range(c(yr,20,40))
+   plot(agg$e,agg$x,pch=16,xlab='September enrollment (pupils)',ylab=if(y=='classize')'Spring class size (pupils)' else if(y=='avgverb')'Mean reading score (points)' else 'Mean math score (points)',
+        main=paste0('Cutoff ',k,' pupils'),ylim=yr,cex=.8)
+   abline(v=k+.5,lty=3,col='gray45')
+   pred<-as.vector(cbind(make_X(d),d$Z)%*%fit$coefficients)
+   for(z in 0:1){ix<-which(d$cutoff==k & d$Z==z);ord<-order(d$c_size[ix]);
+      lines(d$c_size[ix][ord],pred[ix][ord],lwd=1.4)}
+   if(y=='classize')for(z in 0:1){a2<-a[a$Z==z,];a2<-a2[order(a2$c_size),];lines(a2$c_size,a2$predicted,lty=2,lwd=1.1)}
+ }
+ dev.off()
+ sh<-paste0('Grade ',g,' Plots')
+ new_sheet(sh,paste0('Grade ',g,': Local Class-Size and Achievement Plots'),rep(19,8))
+ insertImage(wb,sh,fn,startRow=3,startCol=1,width=9.5,height=9.5*1850/3000,units='in')
+ setRowHeights(wb,sh,3:35,13)
+ text_line(sh,37,paste0('Figure ',if(g==5)1 else 2,'. Local class-size and achievement relationships, grade ',g),22)
+ text_line(sh,38,'Note: Columns: cutoffs 40, 80, 120. Rows: spring class size, reading, mathematics. Points are class means at integer enrollment; solid lines are main-model fits on each side; dashed class-size lines are rule predictions. Class-size plots use valid reading observations; each score plot uses its subject’s valid sample.',44)
+ setPrintArea(wb,sh,cols=1:8,rows=1:38)
+}
+# Separate school-frequency image to preserve the sampling unit in support checks.
+fn<-file.path(figdir,'school-support.png');figs<-c(figs,fn)
+png(fn,width=3000,height=1625,res=300,type=if(capabilities('aqua'))'quartz' else 'cairo')
+par(mfrow=c(2,3),mar=c(4.0,4.6,2.5,.5),mgp=c(2.7,.7,0),family='Liberation Serif',cex=.95,las=1)
+for(g in c(5,4)) for(k in c(40,80,120)) {
+ a<-counts[counts$Grade==g & counts$Cutoff==k,]
+ plot(a$Enrollment,a$Schools,type='h',lwd=4,xlab='September enrollment (pupils)',ylab='Independent schools',main=paste0('Grade ',g,' | cutoff ',k),ylim=c(0,max(a$Schools)+1));abline(v=k+.5,lty=3)
+}
+dev.off()
+sh<-'School Frequencies';new_sheet(sh,'Enrollment Distribution: Independent Schools, Not Repeated Classes',rep(19,8))
+insertImage(wb,sh,fn,startRow=4,startCol=1,width=9.5,height=9.5*1625/3000,units='in')
+setRowHeights(wb,sh,3:28,15)
+text_line(sh,30,'Figure 3. Independent-school enrollment frequencies near cutoffs',24)
+text_line(sh,31,'Note: Each school is counted once within each grade; every panel shows all 10 integer enrollments. Class counts change with class splitting itself; use this figure and Integer Frequencies to diagnose the school enrollment distribution.',45)
+setPrintArea(wb,sh,cols=1:8,rows=1:31)
+
+# Keep only worksheet relationships whose target assets are present.
+for(i in seq_along(wb$worksheets_rels)) {
+  rel<-wb$worksheets_rels[[i]]
+  rel<-rel[!grepl('/vmlDrawing"',rel,fixed=TRUE)]
+  if(!length(wb$drawings[[i]])) rel<-rel[!grepl('/drawing"',rel,fixed=TRUE)]
+  wb$worksheets_rels[[i]]<-rel
+}
+saveWorkbook(wb,file.path(out_dir,'Class_Size_Threshold_Results.xlsx'),overwrite=TRUE)
+unlink(figdir,recursive=TRUE)
+cat('Workbook generated: ',file.path(out_dir,'Class_Size_Threshold_Results.xlsx'),'\n')
+```
+
+The same computed objects supply the main numerical results to the workbook; fourth-grade and limited-specification results use the same estimator.
+AR confidence sets in the workbook retain their actual shape under weak first stages. Every table and figure is generated from the input observations.

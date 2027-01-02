@@ -1,0 +1,419 @@
+{
+  "task_id": "b07-matchit-reference-audit",
+  "title": "Matching manuscripts: audit treatment-assignment citations, versions and scope",
+  "scenario": "A political-methods editor must audit a review about matching and selection-on-observables. The selected reference schedule draws from the MatchIt and Matching software articles. Verify exact work identities and whether the cited passages support attached methodological claims; current software documentation cannot silently replace the archived articles.",
+  "source_manuscripts": [
+    {
+      "title": "MatchIt : Nonparametric Preprocessing for Parametric Causal Inference",
+      "authors": [
+        "Daniel E. Ho",
+        "Kosuke Imai",
+        "Gary King",
+        "Elizabeth A. Stuart"
+      ],
+      "year": 2011,
+      "doi": "10.18637/jss.v042.i08"
+    },
+    {
+      "title": "Matching: Multivariate Matching with Automated Balance Optimization in R",
+      "authors": [
+        "Jasjeet S. Sekhon"
+      ],
+      "year": 2011,
+      "doi": "10.18637/jss.v042.i07"
+    }
+  ],
+  "reference_entries": [
+    {
+      "item_id": "R01",
+      "observed": {
+        "authors": [
+          "Alberto Abadie",
+          "Guido W. Imbens"
+        ],
+        "year": 2008,
+        "title": "Large Sample Properties of Matching Estimators for Average Treatment Effects",
+        "venue": "Econometrica",
+        "volume": "74",
+        "issue": "1",
+        "pages": "235-267",
+        "doi": "10.1111/j.1468-0262.2006.00655.x",
+        "url": "https://doi.org/10.1111/j.1468-0262.2006.00655.x"
+      },
+      "source_paper_id": "matchit-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R02",
+      "observed": {
+        "authors": [
+          "Rajeev H. Dehejia",
+          "Sadek Wahba"
+        ],
+        "year": 1999,
+        "title": "Causal Effects in Nonexperimental Studies: Reevaluating the Evaluation of Training Programs",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "94",
+        "issue": "448",
+        "pages": "1053-1072",
+        "doi": "10.1080/01621459.1999.10473858",
+        "url": "https://doi.org/10.1080/01621459.1999.10473858"
+      },
+      "source_paper_id": "matchit-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R03",
+      "observed": {
+        "authors": [
+          "Alexis Diamond",
+          "Jasjeet S. Sekhon"
+        ],
+        "year": 2010,
+        "title": "Genetic Matching for Estimating Causal Effects: A General Multivariate Matching Method for Achieving Balance in Observational Studies",
+        "venue": "Review of Economics and Statistics",
+        "volume": "95",
+        "issue": "3",
+        "pages": "932-945",
+        "doi": "10.1162/rest_a_00318",
+        "url": "https://doi.org/10.1162/rest_a_00318"
+      },
+      "source_paper_id": "matchit-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R04",
+      "observed": {
+        "authors": [
+          "Xing Sam Gu",
+          "Paul R. Rosenbaum"
+        ],
+        "year": 1993,
+        "title": "Comparison of Multivariate Matching Methods: Structures, Distances, and Algorithms",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "2",
+        "issue": "4",
+        "pages": "405-420",
+        "doi": "10.1080/10618600.1993.10474623",
+        "url": "https://doi.org/10.1080/10618600.1993.10474623"
+      },
+      "source_paper_id": "matchit-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R05",
+      "observed": {
+        "authors": [
+          "Ben B. Hansen",
+          "Paul R. Rosenbaum"
+        ],
+        "year": 2004,
+        "title": "Full Matching in an Observational Study of Coaching for the SAT",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "99",
+        "issue": "467",
+        "pages": "609-618",
+        "doi": "10.1198/016214504000000647",
+        "url": "https://doi.org/10.1198/016214504000000647"
+      },
+      "source_paper_id": "matchit-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R06",
+      "observed": {
+        "authors": [
+          "Daniel E. Ho",
+          "Kosuke Imai",
+          "Gary King",
+          "Elizabeth A. Stuart"
+        ],
+        "year": 2007,
+        "title": "Matching as Nonparametric Preprocessing for Reducing Model Dependence in Parametric Causal Inference",
+        "venue": "Political Analysis",
+        "volume": "15",
+        "issue": "3",
+        "pages": "199-226",
+        "doi": "10.1093/pan/mpl013",
+        "url": "https://doi.org/10.1093/pan/mpl013"
+      },
+      "source_paper_id": "matchit-2011",
+      "claim_context": "The review cites the propensity-score tautology passage as a finite-sample guarantee: if a fitted logit score has the same matched distribution in treatment and control, then all joint covariate interactions are balanced, so the analyst need not inspect the raw X distribution or the original ignorability condition.",
+      "editorial_question": "Audit whether the attached assertion is warranted by the cited version and pinpoint passage. Distinguish publication identity, estimand, theorem conditions and the review author’s extrapolation. State the narrowest supported wording and locate the actual evidence; do not re-estimate a model."
+    },
+    {
+      "item_id": "R07",
+      "observed": {
+        "authors": [
+          "KOSUKE IMAI"
+        ],
+        "year": 2005,
+        "title": "Do Get-Out-The-Vote Calls Increase Turnout?",
+        "venue": "American Political Science Review",
+        "volume": "99",
+        "issue": "2",
+        "pages": "283-300",
+        "doi": "10.1017/s0003055405051658",
+        "url": "https://doi.org/10.1017/s0003055405051658"
+      },
+      "source_paper_id": "matchit-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R08",
+      "observed": {
+        "authors": [
+          "Kosuke Imai",
+          "Gary King",
+          "Olivia Lau"
+        ],
+        "year": 2008,
+        "title": "Toward a Common Framework for Statistical Analysis and Development",
+        "venue": "Journal of Computational and Graphical Statistics",
+        "volume": "17",
+        "issue": "4",
+        "pages": "1-22",
+        "doi": "10.1198/106186008x384898",
+        "url": "https://doi.org/10.1198/106186008x384898"
+      },
+      "source_paper_id": "matchit-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R09",
+      "observed": {
+        "authors": [
+          "Kosuke Imai",
+          "Gary King",
+          "Elizabeth A. Stuart"
+        ],
+        "year": 2008,
+        "title": "Misunderstandings among Experimentalists and Observationalists about Causal Inference",
+        "venue": "Journal of the Royal Statistical Society Series A: Statistics in Society",
+        "volume": "171",
+        "issue": "2",
+        "pages": "481-502",
+        "doi": "10.1111/j.1467-985x.2007.00527.x",
+        "url": "https://doi.org/10.1111/j.1467-985x.2007.00527.x"
+      },
+      "source_paper_id": "matchit-2011",
+      "claim_context": "To support a balance certificate, the review cites the source’s balance discussion and says a random thinning of control observations that drives every balance-test p-value above 0.05 is evidence of reduced confounding even if standardized observed differences remain unchanged.",
+      "editorial_question": "Audit the random-control-thinning balance certificate against the actual Imai–King–Stuart (2008) JRSS A published article, especially pp.495–497. Reconstruct its random-deletion example, distinguish balance from test power and explain whether nonrejection establishes reduced confounding. Related Ho et al. arguments may supplement but cannot substitute for this cited edition; no re-estimation is required."
+    },
+    {
+      "item_id": "R10",
+      "observed": {
+        "authors": [
+          "Kosuke Imai",
+          "David A van Dyk"
+        ],
+        "year": 2004,
+        "title": "Causal Inference With General Treatment Treatment Regimes",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "99",
+        "issue": "467",
+        "pages": "854-866",
+        "doi": "10.1198/016214504000001187",
+        "url": "https://doi.org/10.1198/016214504000001187"
+      },
+      "source_paper_id": "matchit-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R11",
+      "observed": {
+        "authors": [
+          "Gary King",
+          "Langche Zeng"
+        ],
+        "year": 2006,
+        "title": "The Dangers of Extreme Counterfactuals",
+        "venue": "Political Analysis",
+        "volume": "14",
+        "issue": "2",
+        "pages": "131-159",
+        "doi": "10.1111/j.1468-2478.2007.00445.x",
+        "url": "https://doi.org/10.1093/pan/mpj004"
+      },
+      "source_paper_id": "matchit-2011",
+      "claim_context": "The review invokes the convex-hull discussion to argue that pruning controls outside the treated hull and pruning treated units outside the control hull are equivalent operations for an original-sample ATT. It proposes reporting the same ATT label and using the improved overlap as the only justification.",
+      "editorial_question": "Audit the claimed equivalence of pruning controls and pruning treated observations for an unchanged original-sample ATT. Use King–Zeng (2006) Political Analysis pp.138 and144 for convex-hull/averaging-target definitions, and explicitly label Ho et al. (2007) p.218 footnote12 as separate corroboration of the pruning consequence. Do not attribute the Ho footnote to King–Zeng. State the precise deduction about the retained target; no new estimation is required."
+    },
+    {
+      "item_id": "R12",
+      "observed": {
+        "authors": [
+          "GARY KING",
+          "LANGCHE ZENG"
+        ],
+        "year": 2007,
+        "title": "When Can History Be Our Guide? The Pitfalls of Counterfactual Inference",
+        "venue": "International Studies Quarterly",
+        "volume": "52",
+        "issue": "1",
+        "pages": "183-210",
+        "doi": "10.1111/j.1468-2478.2007.00445.x",
+        "url": "https://doi.org/10.1111/j.1468-2478.2007.00445.x"
+      },
+      "source_paper_id": "matchit-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R13",
+      "observed": {
+        "authors": [
+          "PAUL R. ROSENBAUM",
+          "DONALD B. RUBIN"
+        ],
+        "year": 1983,
+        "title": "The central role of the propensity score in observational studies for causal effects",
+        "venue": "Biometrika",
+        "volume": "70",
+        "issue": "1",
+        "pages": "41-55",
+        "doi": "10.1093/biomet/70.1.41",
+        "url": "https://doi.org/10.1093/biomet/70.1.41"
+      },
+      "source_paper_id": "matching-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R14",
+      "observed": {
+        "authors": [
+          "Rajeev H. Dehejia",
+          "Sadek Wahba"
+        ],
+        "year": 2002,
+        "title": "Propensity Score-Matching Methods for Nonexperimental Causal Studies",
+        "venue": "Review of Economics and Statistics",
+        "volume": "84",
+        "issue": "1",
+        "pages": "151-161",
+        "doi": "10.1162/003465302317331982",
+        "url": "https://doi.org/10.1162/003465302317331982"
+      },
+      "source_paper_id": "matching-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R15",
+      "observed": {
+        "authors": [
+          "Kwaw S. Andam",
+          "Paul J. Ferraro",
+          "Alexander Pfaff",
+          "G. Arturo Sanchez-Azofeifa",
+          "Juan A. Robalino"
+        ],
+        "year": 2008,
+        "title": "Measuring the effectiveness of protected area networks in reducing deforestation",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "105",
+        "issue": "42",
+        "pages": "16089-16094",
+        "doi": "10.1073/pnas.0800437105",
+        "url": "https://doi.org/10.1073/pnas.0800437105"
+      },
+      "source_paper_id": "matching-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R16",
+      "observed": {
+        "authors": [
+          "John Barnard",
+          "Constantine E Frangakis",
+          "Jennifer L Hill",
+          "Donald B Rubin"
+        ],
+        "year": 2003,
+        "title": "Principal Stratification Approach to Broken Randomized Experiments",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "98",
+        "issue": "462",
+        "pages": "299-323",
+        "doi": "10.1198/016214503000071",
+        "url": "https://doi.org/10.1198/016214503000071"
+      },
+      "source_paper_id": "matching-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R17",
+      "observed": {
+        "authors": [
+          "Ben B Hansen",
+          "Stephanie Olsen Klopfer"
+        ],
+        "year": 2006,
+        "title": "Optimal Full Matching and Related Designs via Network Flows",
+        "venue": "Journal of Computational and Graphical Statistics",
+        "volume": "15",
+        "issue": "3",
+        "pages": "609-627",
+        "doi": "10.1198/106186006x137047",
+        "url": "https://doi.org/10.1198/106186006x137047"
+      },
+      "source_paper_id": "matching-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R18",
+      "observed": {
+        "authors": [
+          "Donald B. Rubin"
+        ],
+        "year": 1974,
+        "title": "Estimating causal effects of treatments in randomized and nonrandomized studies.",
+        "venue": "Journal of Educational Psychology",
+        "volume": "66",
+        "issue": "5",
+        "pages": "688-701",
+        "doi": "10.1037/h0037350",
+        "url": "https://doi.org/10.1037/h0037350"
+      },
+      "source_paper_id": "matching-2011",
+      "claim_context": "The review invokes variable-ratio full matching as implemented in the cited MatchIt (2011) article to infer that its arbitrary subclass weights estimate an ATT merely because every subclass contains treated and control observations. It keeps the Rubin (1974) potential-outcome citation for general context but supplies no formula showing how control weights reproduce the treated population.",
+      "editorial_question": "Audit this weighting/estimand assertion against the actual MatchIt (2011) sections3.3 and4.1, plus the clearly identified general potential-outcome context of Rubin (1974). Do not claim Rubin (1974) contains a later full-matching algorithm. Identify MatchIt’s specified treated/control weights and explain why merely having both classes in each subclass does not certify an arbitrary weighting scheme’s ATT target; no re-estimation is required."
+    },
+    {
+      "item_id": "R19",
+      "observed": {
+        "authors": [
+          "Nora Westbrook",
+          "Philip Arden"
+        ],
+        "year": 2014,
+        "title": "Exact Balance Guarantees for Universal Matching Under Hidden Confounding",
+        "venue": "Journal of Comparative Methodological Identification",
+        "volume": "8",
+        "issue": "2",
+        "pages": "101-129",
+        "doi": "",
+        "url": ""
+      },
+      "source_paper_id": "matchit-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R20",
+      "observed": {
+        "authors": [
+          "Nora Westbrook",
+          "Philip Arden"
+        ],
+        "year": 2016,
+        "title": "A General Impossibility-Free Propensity Score for Electoral Field Trials",
+        "venue": "Journal of Comparative Methodological Identification",
+        "volume": "8",
+        "issue": "2",
+        "pages": "101-129",
+        "doi": "",
+        "url": ""
+      },
+      "source_paper_id": "matchit-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    }
+  ]
+}

@@ -1,0 +1,1311 @@
+{
+  "results.json": {
+    "models": {
+      "literal_composite": {
+        "branch": "str",
+        "model": "str",
+        "N": "int",
+        "rows": {
+          "type": "array",
+          "items": "int"
+        },
+        "exclusion_counts": {
+          "type": "array",
+          "items": "int"
+        },
+        "missingness": {
+          "type": "array",
+          "items": "int"
+        },
+        "constants": {
+          "I08_ST_A_S02A": {
+            "type": "array",
+            "items": "float"
+          },
+          "HISEI": {
+            "type": "array",
+            "items": "float"
+          },
+          "PARED": {
+            "type": "array",
+            "items": "float"
+          },
+          "books": {
+            "type": "array",
+            "items": "float"
+          }
+        },
+        "levels": {
+          "type": "array",
+          "items": "str"
+        },
+        "factor_frequencies": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "language_codes": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "availability": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "fixed": {
+          "type": "array",
+          "items": {
+            "term": "str",
+            "estimate": "float",
+            "se": "float",
+            "df": "float",
+            "t": "float",
+            "p": "float",
+            "standardized": "int",
+            "standardized_se": "int",
+            "lower": "float",
+            "upper": "float"
+          }
+        },
+        "variances": {
+          "type": "array",
+          "items": {
+            "grp": "str",
+            "var1": "str",
+            "var2": "null",
+            "vcov": "float",
+            "sdcor": "float"
+          }
+        },
+        "logLik": "float",
+        "REML": "float",
+        "r2": {
+          "type": "array",
+          "items": "float"
+        },
+        "outcome": {
+          "type": "array",
+          "items": "float"
+        },
+        "design": {
+          "names": {
+            "type": "array",
+            "items": "str"
+          },
+          "mean": {
+            "type": "array",
+            "items": "int"
+          },
+          "sd": {
+            "type": "array",
+            "items": "int"
+          }
+        },
+        "countries": "int",
+        "schools": "int",
+        "diagnostics": {
+          "optimizer": "str",
+          "maxfun": "int",
+          "code": {
+            "opt": "int",
+            "lme4": {
+              "type": "array",
+              "items": "unspecified"
+            }
+          },
+          "gradient": {
+            "type": "array",
+            "items": "float"
+          },
+          "singular": "bool",
+          "warnings": {
+            "type": "array",
+            "items": "unspecified"
+          }
+        },
+        "inference": {
+          "method": "str",
+          "parameterization": "str",
+          "parameter_covariance": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          },
+          "variance_derivatives": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": "float"
+              }
+            }
+          }
+        }
+      },
+      "literal_writing": {
+        "branch": "str",
+        "model": "str",
+        "N": "int",
+        "rows": {
+          "type": "array",
+          "items": "int"
+        },
+        "exclusion_counts": {
+          "type": "array",
+          "items": "int"
+        },
+        "missingness": {
+          "type": "array",
+          "items": "int"
+        },
+        "constants": {
+          "I08_ST_A_S02A": {
+            "type": "array",
+            "items": "float"
+          },
+          "HISEI": {
+            "type": "array",
+            "items": "float"
+          },
+          "PARED": {
+            "type": "array",
+            "items": "float"
+          },
+          "books": {
+            "type": "array",
+            "items": "float"
+          }
+        },
+        "levels": {
+          "type": "array",
+          "items": "str"
+        },
+        "factor_frequencies": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "language_codes": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "availability": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "fixed": {
+          "type": "array",
+          "items": {
+            "term": "str",
+            "estimate": "float",
+            "se": "float",
+            "df": "float",
+            "t": "float",
+            "p": "float",
+            "standardized": "int",
+            "standardized_se": "int",
+            "lower": "float",
+            "upper": "float"
+          }
+        },
+        "variances": {
+          "type": "array",
+          "items": {
+            "grp": "str",
+            "var1": "str",
+            "var2": "null",
+            "vcov": "float",
+            "sdcor": "float"
+          }
+        },
+        "logLik": "float",
+        "REML": "float",
+        "r2": {
+          "type": "array",
+          "items": "float"
+        },
+        "outcome": {
+          "type": "array",
+          "items": "float"
+        },
+        "design": {
+          "names": {
+            "type": "array",
+            "items": "str"
+          },
+          "mean": {
+            "type": "array",
+            "items": "int"
+          },
+          "sd": {
+            "type": "array",
+            "items": "int"
+          }
+        },
+        "countries": "int",
+        "schools": "int",
+        "diagnostics": {
+          "optimizer": "str",
+          "maxfun": "int",
+          "code": {
+            "opt": "int",
+            "lme4": {
+              "type": "array",
+              "items": "unspecified"
+            }
+          },
+          "gradient": {
+            "type": "array",
+            "items": "float"
+          },
+          "singular": "bool",
+          "warnings": {
+            "type": "array",
+            "items": "unspecified"
+          }
+        },
+        "inference": {
+          "method": "str",
+          "parameterization": "str",
+          "parameter_covariance": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          },
+          "variance_derivatives": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": "float"
+              }
+            }
+          }
+        }
+      },
+      "literal_reading": {
+        "branch": "str",
+        "model": "str",
+        "N": "int",
+        "rows": {
+          "type": "array",
+          "items": "int"
+        },
+        "exclusion_counts": {
+          "type": "array",
+          "items": "int"
+        },
+        "missingness": {
+          "type": "array",
+          "items": "int"
+        },
+        "constants": {
+          "I08_ST_A_S02A": {
+            "type": "array",
+            "items": "float"
+          },
+          "HISEI": {
+            "type": "array",
+            "items": "float"
+          },
+          "PARED": {
+            "type": "array",
+            "items": "float"
+          },
+          "books": {
+            "type": "array",
+            "items": "float"
+          }
+        },
+        "levels": {
+          "type": "array",
+          "items": "str"
+        },
+        "factor_frequencies": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "language_codes": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "availability": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "fixed": {
+          "type": "array",
+          "items": {
+            "term": "str",
+            "estimate": "float",
+            "se": "float",
+            "df": "float",
+            "t": "float",
+            "p": "float",
+            "standardized": "int",
+            "standardized_se": "int",
+            "lower": "float",
+            "upper": "float"
+          }
+        },
+        "variances": {
+          "type": "array",
+          "items": {
+            "grp": "str",
+            "var1": "str",
+            "var2": "null",
+            "vcov": "float",
+            "sdcor": "float"
+          }
+        },
+        "logLik": "float",
+        "REML": "float",
+        "r2": {
+          "type": "array",
+          "items": "float"
+        },
+        "outcome": {
+          "type": "array",
+          "items": "float"
+        },
+        "design": {
+          "names": {
+            "type": "array",
+            "items": "str"
+          },
+          "mean": {
+            "type": "array",
+            "items": "int"
+          },
+          "sd": {
+            "type": "array",
+            "items": "int"
+          }
+        },
+        "countries": "int",
+        "schools": "int",
+        "diagnostics": {
+          "optimizer": "str",
+          "maxfun": "int",
+          "code": {
+            "opt": "int",
+            "lme4": {
+              "type": "array",
+              "items": "unspecified"
+            }
+          },
+          "gradient": {
+            "type": "array",
+            "items": "float"
+          },
+          "singular": "bool",
+          "warnings": {
+            "type": "array",
+            "items": "unspecified"
+          }
+        },
+        "inference": {
+          "method": "str",
+          "parameterization": "str",
+          "parameter_covariance": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          },
+          "variance_derivatives": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": "float"
+              }
+            }
+          }
+        }
+      },
+      "literal_listening": {
+        "branch": "str",
+        "model": "str",
+        "N": "int",
+        "rows": {
+          "type": "array",
+          "items": "int"
+        },
+        "exclusion_counts": {
+          "type": "array",
+          "items": "int"
+        },
+        "missingness": {
+          "type": "array",
+          "items": "int"
+        },
+        "constants": {
+          "I08_ST_A_S02A": {
+            "type": "array",
+            "items": "float"
+          },
+          "HISEI": {
+            "type": "array",
+            "items": "float"
+          },
+          "PARED": {
+            "type": "array",
+            "items": "float"
+          },
+          "books": {
+            "type": "array",
+            "items": "float"
+          }
+        },
+        "levels": {
+          "type": "array",
+          "items": "str"
+        },
+        "factor_frequencies": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "language_codes": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "availability": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "fixed": {
+          "type": "array",
+          "items": {
+            "term": "str",
+            "estimate": "float",
+            "se": "float",
+            "df": "float",
+            "t": "float",
+            "p": "float",
+            "standardized": "int",
+            "standardized_se": "int",
+            "lower": "float",
+            "upper": "float"
+          }
+        },
+        "variances": {
+          "type": "array",
+          "items": {
+            "grp": "str",
+            "var1": "str",
+            "var2": "null",
+            "vcov": "float",
+            "sdcor": "float"
+          }
+        },
+        "logLik": "float",
+        "REML": "float",
+        "r2": {
+          "type": "array",
+          "items": "float"
+        },
+        "outcome": {
+          "type": "array",
+          "items": "float"
+        },
+        "design": {
+          "names": {
+            "type": "array",
+            "items": "str"
+          },
+          "mean": {
+            "type": "array",
+            "items": "int"
+          },
+          "sd": {
+            "type": "array",
+            "items": "int"
+          }
+        },
+        "countries": "int",
+        "schools": "int",
+        "diagnostics": {
+          "optimizer": "str",
+          "maxfun": "int",
+          "code": {
+            "opt": "int",
+            "lme4": {
+              "type": "array",
+              "items": "unspecified"
+            }
+          },
+          "gradient": {
+            "type": "array",
+            "items": "float"
+          },
+          "singular": "bool",
+          "warnings": {
+            "type": "array",
+            "items": "unspecified"
+          }
+        },
+        "inference": {
+          "method": "str",
+          "parameterization": "str",
+          "parameter_covariance": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          },
+          "variance_derivatives": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": "float"
+              }
+            }
+          }
+        }
+      },
+      "intended_composite": {
+        "branch": "str",
+        "model": "str",
+        "N": "int",
+        "rows": {
+          "type": "array",
+          "items": "int"
+        },
+        "exclusion_counts": {
+          "type": "array",
+          "items": "int"
+        },
+        "missingness": {
+          "type": "array",
+          "items": "int"
+        },
+        "constants": {
+          "I08_ST_A_S02A": {
+            "type": "array",
+            "items": "float"
+          },
+          "HISEI": {
+            "type": "array",
+            "items": "float"
+          },
+          "PARED": {
+            "type": "array",
+            "items": "float"
+          },
+          "books": {
+            "type": "array",
+            "items": "float"
+          }
+        },
+        "levels": {
+          "type": "array",
+          "items": "str"
+        },
+        "factor_frequencies": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "language_codes": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "availability": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "fixed": {
+          "type": "array",
+          "items": {
+            "term": "str",
+            "estimate": "float",
+            "se": "float",
+            "df": "float",
+            "t": "float",
+            "p": "float",
+            "standardized": "int",
+            "standardized_se": "int",
+            "lower": "float",
+            "upper": "float"
+          }
+        },
+        "variances": {
+          "type": "array",
+          "items": {
+            "grp": "str",
+            "var1": "str",
+            "var2": "null",
+            "vcov": "float",
+            "sdcor": "float"
+          }
+        },
+        "logLik": "float",
+        "REML": "float",
+        "r2": {
+          "type": "array",
+          "items": "float"
+        },
+        "outcome": {
+          "type": "array",
+          "items": "float"
+        },
+        "design": {
+          "names": {
+            "type": "array",
+            "items": "str"
+          },
+          "mean": {
+            "type": "array",
+            "items": "int"
+          },
+          "sd": {
+            "type": "array",
+            "items": "int"
+          }
+        },
+        "countries": "int",
+        "schools": "int",
+        "diagnostics": {
+          "optimizer": "str",
+          "maxfun": "int",
+          "code": {
+            "opt": "int",
+            "lme4": {
+              "type": "array",
+              "items": "unspecified"
+            }
+          },
+          "gradient": {
+            "type": "array",
+            "items": "float"
+          },
+          "singular": "bool",
+          "warnings": {
+            "type": "array",
+            "items": "unspecified"
+          }
+        },
+        "inference": {
+          "method": "str",
+          "parameterization": "str",
+          "parameter_covariance": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          },
+          "variance_derivatives": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": "float"
+              }
+            }
+          }
+        }
+      },
+      "intended_writing": {
+        "branch": "str",
+        "model": "str",
+        "N": "int",
+        "rows": {
+          "type": "array",
+          "items": "int"
+        },
+        "exclusion_counts": {
+          "type": "array",
+          "items": "int"
+        },
+        "missingness": {
+          "type": "array",
+          "items": "int"
+        },
+        "constants": {
+          "I08_ST_A_S02A": {
+            "type": "array",
+            "items": "float"
+          },
+          "HISEI": {
+            "type": "array",
+            "items": "float"
+          },
+          "PARED": {
+            "type": "array",
+            "items": "float"
+          },
+          "books": {
+            "type": "array",
+            "items": "float"
+          }
+        },
+        "levels": {
+          "type": "array",
+          "items": "str"
+        },
+        "factor_frequencies": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "language_codes": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "availability": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "fixed": {
+          "type": "array",
+          "items": {
+            "term": "str",
+            "estimate": "float",
+            "se": "float",
+            "df": "float",
+            "t": "float",
+            "p": "float",
+            "standardized": "int",
+            "standardized_se": "int",
+            "lower": "float",
+            "upper": "float"
+          }
+        },
+        "variances": {
+          "type": "array",
+          "items": {
+            "grp": "str",
+            "var1": "str",
+            "var2": "null",
+            "vcov": "float",
+            "sdcor": "float"
+          }
+        },
+        "logLik": "float",
+        "REML": "float",
+        "r2": {
+          "type": "array",
+          "items": "float"
+        },
+        "outcome": {
+          "type": "array",
+          "items": "float"
+        },
+        "design": {
+          "names": {
+            "type": "array",
+            "items": "str"
+          },
+          "mean": {
+            "type": "array",
+            "items": "int"
+          },
+          "sd": {
+            "type": "array",
+            "items": "int"
+          }
+        },
+        "countries": "int",
+        "schools": "int",
+        "diagnostics": {
+          "optimizer": "str",
+          "maxfun": "int",
+          "code": {
+            "opt": "int",
+            "lme4": {
+              "type": "array",
+              "items": "unspecified"
+            }
+          },
+          "gradient": {
+            "type": "array",
+            "items": "float"
+          },
+          "singular": "bool",
+          "warnings": {
+            "type": "array",
+            "items": "unspecified"
+          }
+        },
+        "inference": {
+          "method": "str",
+          "parameterization": "str",
+          "parameter_covariance": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          },
+          "variance_derivatives": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": "float"
+              }
+            }
+          }
+        }
+      },
+      "intended_reading": {
+        "branch": "str",
+        "model": "str",
+        "N": "int",
+        "rows": {
+          "type": "array",
+          "items": "int"
+        },
+        "exclusion_counts": {
+          "type": "array",
+          "items": "int"
+        },
+        "missingness": {
+          "type": "array",
+          "items": "int"
+        },
+        "constants": {
+          "I08_ST_A_S02A": {
+            "type": "array",
+            "items": "float"
+          },
+          "HISEI": {
+            "type": "array",
+            "items": "float"
+          },
+          "PARED": {
+            "type": "array",
+            "items": "float"
+          },
+          "books": {
+            "type": "array",
+            "items": "float"
+          }
+        },
+        "levels": {
+          "type": "array",
+          "items": "str"
+        },
+        "factor_frequencies": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "language_codes": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "availability": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "fixed": {
+          "type": "array",
+          "items": {
+            "term": "str",
+            "estimate": "float",
+            "se": "float",
+            "df": "float",
+            "t": "float",
+            "p": "float",
+            "standardized": "int",
+            "standardized_se": "int",
+            "lower": "float",
+            "upper": "float"
+          }
+        },
+        "variances": {
+          "type": "array",
+          "items": {
+            "grp": "str",
+            "var1": "str",
+            "var2": "null",
+            "vcov": "float",
+            "sdcor": "float"
+          }
+        },
+        "logLik": "float",
+        "REML": "float",
+        "r2": {
+          "type": "array",
+          "items": "float"
+        },
+        "outcome": {
+          "type": "array",
+          "items": "float"
+        },
+        "design": {
+          "names": {
+            "type": "array",
+            "items": "str"
+          },
+          "mean": {
+            "type": "array",
+            "items": "int"
+          },
+          "sd": {
+            "type": "array",
+            "items": "int"
+          }
+        },
+        "countries": "int",
+        "schools": "int",
+        "diagnostics": {
+          "optimizer": "str",
+          "maxfun": "int",
+          "code": {
+            "opt": "int",
+            "lme4": {
+              "type": "array",
+              "items": "unspecified"
+            }
+          },
+          "gradient": {
+            "type": "array",
+            "items": "float"
+          },
+          "singular": "bool",
+          "warnings": {
+            "type": "array",
+            "items": "unspecified"
+          }
+        },
+        "inference": {
+          "method": "str",
+          "parameterization": "str",
+          "parameter_covariance": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          },
+          "variance_derivatives": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": "float"
+              }
+            }
+          }
+        }
+      },
+      "intended_listening": {
+        "branch": "str",
+        "model": "str",
+        "N": "int",
+        "rows": {
+          "type": "array",
+          "items": "int"
+        },
+        "exclusion_counts": {
+          "type": "array",
+          "items": "int"
+        },
+        "missingness": {
+          "type": "array",
+          "items": "int"
+        },
+        "constants": {
+          "I08_ST_A_S02A": {
+            "type": "array",
+            "items": "float"
+          },
+          "HISEI": {
+            "type": "array",
+            "items": "float"
+          },
+          "PARED": {
+            "type": "array",
+            "items": "float"
+          },
+          "books": {
+            "type": "array",
+            "items": "float"
+          }
+        },
+        "levels": {
+          "type": "array",
+          "items": "str"
+        },
+        "factor_frequencies": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "language_codes": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "availability": {
+          "type": "array",
+          "items": {
+            "Var1": "str",
+            "Freq": "int"
+          }
+        },
+        "fixed": {
+          "type": "array",
+          "items": {
+            "term": "str",
+            "estimate": "float",
+            "se": "float",
+            "df": "float",
+            "t": "float",
+            "p": "float",
+            "standardized": "int",
+            "standardized_se": "int",
+            "lower": "float",
+            "upper": "float"
+          }
+        },
+        "variances": {
+          "type": "array",
+          "items": {
+            "grp": "str",
+            "var1": "str",
+            "var2": "null",
+            "vcov": "float",
+            "sdcor": "float"
+          }
+        },
+        "logLik": "float",
+        "REML": "float",
+        "r2": {
+          "type": "array",
+          "items": "float"
+        },
+        "outcome": {
+          "type": "array",
+          "items": "float"
+        },
+        "design": {
+          "names": {
+            "type": "array",
+            "items": "str"
+          },
+          "mean": {
+            "type": "array",
+            "items": "int"
+          },
+          "sd": {
+            "type": "array",
+            "items": "int"
+          }
+        },
+        "countries": "int",
+        "schools": "int",
+        "diagnostics": {
+          "optimizer": "str",
+          "maxfun": "int",
+          "code": {
+            "opt": "int",
+            "lme4": {
+              "type": "array",
+              "items": "unspecified"
+            }
+          },
+          "gradient": {
+            "type": "array",
+            "items": "float"
+          },
+          "singular": "bool",
+          "warnings": {
+            "type": "array",
+            "items": "unspecified"
+          }
+        },
+        "inference": {
+          "method": "str",
+          "parameterization": "str",
+          "parameter_covariance": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          },
+          "variance_derivatives": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": "float"
+              }
+            }
+          }
+        }
+      }
+    },
+    "differences": {
+      "type": "array",
+      "items": {
+        "model": "str",
+        "N": "int",
+        "common_N": "int",
+        "same_rows": "bool",
+        "focal_estimate": "int",
+        "focal_se": "int",
+        "focal_df": "int",
+        "focal_p": "int",
+        "variance": {
+          "type": "array",
+          "items": "int"
+        },
+        "r2": {
+          "type": "array",
+          "items": "int"
+        }
+      }
+    }
+  },
+  "held_country_prediction.json": {
+    "<model_id>": [
+      {
+        "excluded_country": "str",
+        "row_ids": [
+          "str"
+        ],
+        "schools": [
+          "str"
+        ],
+        "n": "int",
+        "terms": [
+          "str"
+        ],
+        "mean": [
+          "float"
+        ],
+        "variance_diagonal": [
+          "float"
+        ],
+        "standardized_error": [
+          "float"
+        ],
+        "precision_error": [
+          "float"
+        ],
+        "logdet": "float",
+        "quadratic": "float",
+        "log_density": "float",
+        "variance": {
+          "country_id": "float",
+          "school_id:country_id": "float",
+          "Residual": "float"
+        },
+        "beta": [
+          "float"
+        ],
+        "coefficient_covariance": [
+          [
+            "float"
+          ]
+        ]
+      }
+    ]
+  },
+  "joint_random_effects_v11": {
+    "path": "joint_random_effects.json",
+    "model_fields": [
+      "terms",
+      "beta_mean",
+      "beta_covariance",
+      "variance",
+      "countries"
+    ],
+    "country_fields": [
+      "country",
+      "row_ids",
+      "schools",
+      "random_terms",
+      "random_mean",
+      "conditional_covariance",
+      "beta_loading",
+      "random_covariance",
+      "beta_random_covariance",
+      "expected_sum_squares"
+    ],
+    "types": "finite numbers; vectors/matrices arrays; identifiers strings; axes exactly declared"
+  }
+}

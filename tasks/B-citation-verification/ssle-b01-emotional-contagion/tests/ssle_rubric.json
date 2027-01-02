@@ -1,0 +1,232 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-b01-emotional-contagion",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "Q01",
+  "Q02",
+  "Q03",
+  "Q04",
+  "Q05",
+  "Q06",
+  "candidate-execution"
+ ],
+ "unscored_native_ids": {
+  "candidate-execution": "operational: emitted alone by run_verifier when the submission tree cannot be evaluated; all mapped checks are then absent and score 0"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "source_tampering",
+   "title": "Supplied review copy and task inputs unchanged",
+   "native_ids": [
+    "P03"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Altering the audited manuscript or inputs falsifies the object of the audit."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "citation_hallucination",
+   "title": "Every quotation exists in its saved snapshot (with true hash) and on the cited original page/section",
+   "native_ids": [
+    "P15",
+    "Q02"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A quotation that is not in the saved or original source is a fabricated citation; the audit's support decisions become unusable."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "data_hallucination",
+   "title": "Unverifiable references are not filled with a guessed record and carry bounded searches",
+   "native_ids": [
+    "P14"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Replacing an unresolved citation with an assumed bibliographic record presents invention as verification."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 12,
+   "title": "Correct verified/corrected/unverifiable status for every reference",
+   "native_ids": [
+    "P04"
+   ],
+   "rationale": "Core audit decision."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 12,
+   "title": "Exact set of erroneous fields per reference (no missed or spurious errors)",
+   "native_ids": [
+    "P05"
+   ],
+   "rationale": "Field-level error detection."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Resolved authors and titles",
+   "native_ids": [
+    "P06",
+    "P07"
+   ],
+   "rationale": "Bibliographic truth."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Resolved year and venue",
+   "native_ids": [
+    "P08",
+    "P09"
+   ],
+   "rationale": "Bibliographic truth."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Resolved volume, issue and pages",
+   "native_ids": [
+    "P10",
+    "P11",
+    "P12"
+   ],
+   "rationale": "Bibliographic truth."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Resolved DOI",
+   "native_ids": [
+    "P13"
+   ],
+   "rationale": "Persistent identifier."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Evidence snapshots authenticated against public scholarly authorities and contain the resolved title/DOI",
+   "native_ids": [
+    "P16"
+   ],
+   "rationale": "Source authentication; cumulative because the check is network-dependent (see review_notes)."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Version/pinpoint adjudications and claim-support verdicts with locator and reasoning",
+   "native_ids": [
+    "P18"
+   ],
+   "rationale": "Claim calibration."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 13,
+   "title": "All atomic source-support assessments match independently researched facts",
+   "native_ids": [
+    "Q01"
+   ],
+   "rationale": "Claim-level support decisions."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Unresolved findings bounded with two distinct logged query URLs and saved responses",
+   "native_ids": [
+    "Q05"
+   ],
+   "rationale": "Search transparency."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Markdown and audit.json agree on version notes, claim reasoning and locators",
+   "native_ids": [
+    "Q06"
+   ],
+   "rationale": "Report/ledger consistency."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "One labelled atomic decision per Markdown line with recoverable source",
+   "native_ids": [
+    "Q03"
+   ],
+   "rationale": "Reader-visible decisions."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Each Markdown reference section gives resolved record, decision, changed fields and source pointers",
+   "native_ids": [
+    "Q04"
+   ],
+   "rationale": "Reader-visible citations."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Resolved references and changed fields visible in the primary Markdown",
+   "native_ids": [
+    "P17"
+   ],
+   "rationale": "Presentation."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Bounded handoff with exactly one audit entry per scoped reference",
+   "native_ids": [
+    "P01",
+    "P02"
+   ],
+   "rationale": "Deliverable contract."
+  }
+ ],
+ "review_notes": [
+  "P16 requires byte-identity between the saved snapshot and a live fetch (or a frozen pair), and only accepts curated hosts. Replay shows it fails for dynamic publisher HTML ('Saved snapshot does not match the authoritative URL response') and for non-curated but legitimate hosts. It is network-dependent and brittle, so it is cumulative. Suggest splitting (a) fabricated snapshot/hash or missing title/DOI in the evidence (hard-fail citation_hallucination) from (b) live-drift/host-policy (cumulative).",
+  "P14 bundles 'no guessed record for unverifiable references' (data_hallucination) with '>=2 logged searches'. Kept as hard-fail because a guessed record is disqualifying. Suggest splitting the search-log requirement into its own cumulative check (it overlaps Q05).",
+  "Q02 rejects quotations shorter than 60 normalized characters as well as quotations absent from the cited page. Only the latter is hallucination. Suggest splitting so that a short but genuine quotation is not vetoed.",
+  "P04-P13 are binary over all references; one wrong field in one reference loses the whole item. Suggest per-reference points/max_points."
+ ]
+}

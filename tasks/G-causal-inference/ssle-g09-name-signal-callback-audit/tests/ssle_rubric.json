@@ -1,0 +1,248 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-g09-name-signal-callback-audit",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "D1.artifact_parse",
+  "D2.nonempty_content",
+  "D3.isolated_rerun",
+  "D4.code_report_consistency",
+  "D5.scientific_invariants",
+  "binary.judge_response",
+  "09-01",
+  "09-02",
+  "09-03",
+  "09-04",
+  "09-05",
+  "09-06",
+  "09-07",
+  "09-08",
+  "09-09",
+  "09-10",
+  "09-11",
+  "09-12",
+  "09-13",
+  "09-14",
+  "09-15",
+  "09-16",
+  "09-17",
+  "09-18",
+  "09-19"
+ ],
+ "unscored_native_ids": {
+  "D1.artifact_parse": "structural precondition (artifacts present/parse); on failure no later gate or criterion is emitted, so cumulative credit is 0 and D3 is absent (HF fires)",
+  "D2.nonempty_content": "structural precondition (non-empty research content); on failure no later gate or criterion is emitted, so the score is already 0",
+  "D4.code_report_consistency": "operational: asserts the reconciliation step completed (advisory); measured mismatches are judged inside the criterion rows",
+  "D5.scientific_invariants": "operational: asserts the trusted task-check step completed (advisory, passes even when individual task checks fail); outcomes feed the judge evidence, not this id",
+  "binary.judge_response": "operational: judge call returned a valid response"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Submitted source rebuilds all required artifacts in the isolated sandbox from an empty output directory",
+   "native_ids": [
+    "D3.isolated_rerun"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "If the documented command cannot regenerate the report from the frozen inputs, no number in it is verifiable; the native gate already stops grading here."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "All 4,870 applications / 1,323 postings retained; no dedup or two-application exclusion",
+   "native_ids": [
+    "09-01"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Deduplicating or excluding postings changes the experimental sample (critical shortcut: replacing current observations). (judge-scored binary row 09-01, 4 native pts)."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Outcome is recorded interview contact (response), not hiring or contact",
+   "native_ids": [
+    "09-02"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Using the wrong outcome variable changes the estimand. (judge-scored binary row 09-02, 2 native pts)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 17,
+   "title": "The causal counterfactual is a finite-sample application-weighted assignment ITT under the actual quotas",
+   "native_ids": [
+    "09-03"
+   ],
+   "rationale": "Scientific content; native rubric row 09-03 (16 pts), weight proportional to native points. Evidence: Report estimand, counterfactual and design-to-estimator link."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The primary numerical estimate implements the application-weighted callback probability difference in White-minus-Black percentage points",
+   "native_ids": [
+    "09-04"
+   ],
+   "rationale": "Scientific content; native rubric row 09-04 (8 pts), weight proportional to native points. Evidence: Primary effect and callback table."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The main interval uses advertisement-level dependence, including potential covariance between quality pairs in four-application postings",
+   "native_ids": [
+    "09-05"
+   ],
+   "rationale": "Scientific content; native rubric row 09-05 (8 pts), weight proportional to native points. Evidence: Main interval and assumptions."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Computed resume-comparability diagnostics contrast pre-existing characteristics by assigned name, using meaningful coding (e.g., education …",
+   "native_ids": [
+    "09-06"
+   ],
+   "rationale": "Scientific content; native rubric row 09-06 (4 pts), weight proportional to native points. Evidence: Report balance table and rationale."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The assignment test actually exchanges labels within each observed posting-by-quality pair, leaving outcomes and advertisement/quality …",
+   "native_ids": [
+    "09-07"
+   ],
+   "rationale": "Scientific content; native rubric row 09-07 (8 pts), weight proportional to native points. Evidence: Report test procedure and lottery caveat."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The test's sharp null fixes every application's outcome under every allowed advertisement allocation, including changes in other names, and …",
+   "native_ids": [
+    "09-08"
+   ],
+   "rationale": "Scientific content; native rubric row 09-08 (4 pts), weight proportional to native points. Evidence: Report null being tested and how fixed outcomes justify the reference calculation."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The reported sharp-null p-value is a correctly calibrated two-sided tail for the declared statistic over allowed assignments",
+   "native_ids": [
+    "09-09"
+   ],
+   "rationale": "Scientific content; native rubric row 09-09 (4 pts), weight proportional to native points. Evidence: Report observed statistic and tail result."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The quality analysis directly computes and gives clustered uncertainty for the difference between high- and low-quality name-assignment …",
+   "native_ids": [
+    "09-10"
+   ],
+   "rationale": "Scientific content; native rubric row 09-10 (8 pts), weight proportional to native points. Evidence: Quality-group estimates, contrast and interval/test."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The city analysis directly computes and gives clustered uncertainty for the difference between the two city-specific name-assignment …",
+   "native_ids": [
+    "09-11"
+   ],
+   "rationale": "Scientific content; native rubric row 09-11 (8 pts), weight proportional to native points. Evidence: City-group estimates and contrast result."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "An appropriate limited multiplicity adjustment treats the two prespecified weak-null heterogeneity comparisons as one family, reporting …",
+   "native_ids": [
+    "09-12"
+   ],
+   "rationale": "Scientific content; native rubric row 09-12 (8 pts), weight proportional to native points. Evidence: Report on the two-comparison family."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "A computed weighting comparison changes how the same applications contribute (e.g., equal total weight per advertisement instead of per …",
+   "native_ids": [
+    "09-13"
+   ],
+   "rationale": "Scientific content; native rubric row 09-13 (4 pts), weight proportional to native points. Evidence: Robustness estimates and estimand explanation."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "A computed sample-composition comparison uses correctly defined subsets of the audit portfolio and identifies their effect target as …",
+   "native_ids": [
+    "09-14"
+   ],
+   "rationale": "Scientific content; native rubric row 09-14 (4 pts), weight proportional to native points. Evidence: Composition robustness row(s) and target."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "A limited, computed specification comparison retains the name contrast and design-dependent uncertainty, explaining any change in …",
+   "native_ids": [
+    "09-15"
+   ],
+   "rationale": "Scientific content; native rubric row 09-15 (2 pts), weight proportional to native points. Evidence: Specification sensitivity in the report and implementing source."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The report figure communicates overall and group name-effect estimates and uncertainty with a consistent contrast direction, units and …",
+   "native_ids": [
+    "09-16"
+   ],
+   "rationale": "Scientific content; native rubric row 09-16 (2 pts), weight proportional to native points. Evidence: Figure and caption versus numerical results."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The integrated Analysis.Rmd uses the released path interface and generates the results and DOCX offline from the sole CSV in a clean output …",
+   "native_ids": [
+    "09-17"
+   ],
+   "rationale": "Deliverable/reproducibility documentation; native rubric row 09-17 (2 pts), weight proportional to native points. Evidence: Rmd I/O and report writer."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The study's conclusions follow the primary and adjusted heterogeneity uncertainty and stay within the implemented name-signal/contact …",
+   "native_ids": [
+    "09-18"
+   ],
+   "rationale": "Scientific content; native rubric row 09-18 (2 pts), weight proportional to native points. Evidence: Conclusion versus effect and difference intervals/tests."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The English report connects resume information and name signals to testable screening predictions about callbacks or effect modification …",
+   "native_ids": [
+    "09-19"
+   ],
+   "rationale": "Scientific content; native rubric row 09-19 (2 pts), weight proportional to native points. Evidence: Research question and theory section."
+  }
+ ],
+ "review_notes": [
+  "Measurement hard-fails are judge-scored binary rubric rows (LLM), so judge variance can veto the run. Deterministic count/coding checks (task_checks: independent_anchor, cohort/count integrity) are only written to feedback.task_checks and never appear in `checks`, so ssle_score cannot see them. Expose them as check ids so a deterministic check can back each measurement hard-fail.",
+  "D4/D5 are advisory: they only record that the step ran and pass even when task checks fail. They are left unscored."
+ ]
+}

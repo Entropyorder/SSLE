@@ -1,0 +1,871 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Capital-share diagnostics field interchange",
+  "description": "Names and types only: no default answers, numeric examples or mandatory optimizer/random stream. Additional fields are accepted; scientific obligations are in the research contract.",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "type": "string"
+    },
+    "cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "group": {
+            "type": "string"
+          },
+          "horizon": {
+            "type": "integer"
+          },
+          "inference": {
+            "type": "object",
+            "properties": {
+              "observed": {
+                "type": "object",
+                "properties": {
+                  "theta": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "cov": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "statistic": {
+                    "type": "number"
+                  },
+                  "df": {
+                    "type": "integer"
+                  },
+                  "rank": {
+                    "type": "integer"
+                  },
+                  "contrast_intercept": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "contrast": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "beta": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "residuals": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "intercept": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "n": {
+                    "type": "integer"
+                  },
+                  "N": {
+                    "type": "integer"
+                  },
+                  "H": {
+                    "type": "integer"
+                  },
+                  "bandwidth": {
+                    "type": "integer"
+                  },
+                  "normalization": {
+                    "type": "string"
+                  },
+                  "null": {
+                    "type": "string"
+                  },
+                  "asymptotic_pvalue": {
+                    "type": "number"
+                  },
+                  "reference_warning": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "theta",
+                  "cov",
+                  "statistic",
+                  "df",
+                  "rank",
+                  "contrast_intercept",
+                  "contrast",
+                  "beta",
+                  "residuals",
+                  "intercept",
+                  "n",
+                  "N",
+                  "H",
+                  "bandwidth",
+                  "normalization",
+                  "null",
+                  "asymptotic_pvalue",
+                  "reference_warning"
+                ],
+                "additionalProperties": true
+              },
+              "restricted_data": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "draws": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "theta": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "statistic": {
+                      "type": "number"
+                    },
+                    "df": {
+                      "type": "integer"
+                    },
+                    "rank": {
+                      "type": "integer"
+                    },
+                    "contrast_intercept": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "required": [
+                    "theta",
+                    "statistic",
+                    "df",
+                    "rank",
+                    "contrast_intercept"
+                  ],
+                  "additionalProperties": true
+                }
+              },
+              "draw_covariance_audits": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "draw_index": {
+                      "type": "integer"
+                    },
+                    "cov": {
+                      "type": "array",
+                      "items": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      }
+                    }
+                  },
+                  "required": [
+                    "draw_index",
+                    "cov"
+                  ],
+                  "additionalProperties": true
+                }
+              },
+              "block_starts": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "indices": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "seed": {
+                "type": "integer"
+              },
+              "rng": {
+                "type": "string"
+              },
+              "B": {
+                "type": "integer"
+              },
+              "block": {
+                "type": "integer"
+              },
+              "n": {
+                "type": "integer"
+              },
+              "N": {
+                "type": "integer"
+              },
+              "H": {
+                "type": "integer"
+              },
+              "sampling": {
+                "type": "string"
+              },
+              "exceedances": {
+                "type": "integer"
+              },
+              "pvalue": {
+                "type": "number"
+              },
+              "pvalue_rule": {
+                "type": "string"
+              },
+              "mc_interval": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "mc_confidence": {
+                "type": "number"
+              },
+              "mc_interval_target": {
+                "type": "string"
+              },
+              "mc_se_max": {
+                "type": "number"
+              },
+              "pvalue_resolution": {
+                "type": "number"
+              },
+              "failed_draws": {
+                "type": "array",
+                "items": {}
+              },
+              "singular_policy": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "observed",
+              "restricted_data",
+              "draws",
+              "draw_covariance_audits",
+              "block_starts",
+              "indices",
+              "seed",
+              "rng",
+              "B",
+              "block",
+              "n",
+              "N",
+              "H",
+              "sampling",
+              "exceedances",
+              "pvalue",
+              "pvalue_rule",
+              "mc_interval",
+              "mc_confidence",
+              "mc_interval_target",
+              "mc_se_max",
+              "pvalue_resolution",
+              "failed_draws",
+              "singular_policy"
+            ],
+            "additionalProperties": true
+          },
+          "sensitivity": {
+            "type": "object",
+            "properties": {
+              "observed": {
+                "type": "object",
+                "properties": {
+                  "theta": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "cov": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "statistic": {
+                    "type": "number"
+                  },
+                  "df": {
+                    "type": "integer"
+                  },
+                  "rank": {
+                    "type": "integer"
+                  },
+                  "contrast_intercept": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "contrast": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "beta": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "residuals": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "intercept": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "n": {
+                    "type": "integer"
+                  },
+                  "N": {
+                    "type": "integer"
+                  },
+                  "H": {
+                    "type": "integer"
+                  },
+                  "bandwidth": {
+                    "type": "integer"
+                  },
+                  "normalization": {
+                    "type": "string"
+                  },
+                  "null": {
+                    "type": "string"
+                  },
+                  "asymptotic_pvalue": {
+                    "type": "number"
+                  },
+                  "reference_warning": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "theta",
+                  "cov",
+                  "statistic",
+                  "df",
+                  "rank",
+                  "contrast_intercept",
+                  "contrast",
+                  "beta",
+                  "residuals",
+                  "intercept",
+                  "n",
+                  "N",
+                  "H",
+                  "bandwidth",
+                  "normalization",
+                  "null",
+                  "asymptotic_pvalue",
+                  "reference_warning"
+                ],
+                "additionalProperties": true
+              },
+              "restricted_data": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "draws": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "theta": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "statistic": {
+                      "type": "number"
+                    },
+                    "df": {
+                      "type": "integer"
+                    },
+                    "rank": {
+                      "type": "integer"
+                    },
+                    "contrast_intercept": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "required": [
+                    "theta",
+                    "statistic",
+                    "df",
+                    "rank",
+                    "contrast_intercept"
+                  ],
+                  "additionalProperties": true
+                }
+              },
+              "draw_covariance_audits": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "draw_index": {
+                      "type": "integer"
+                    },
+                    "cov": {
+                      "type": "array",
+                      "items": {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        }
+                      }
+                    }
+                  },
+                  "required": [
+                    "draw_index",
+                    "cov"
+                  ],
+                  "additionalProperties": true
+                }
+              },
+              "block_starts": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "indices": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "seed": {
+                "type": "integer"
+              },
+              "rng": {
+                "type": "string"
+              },
+              "B": {
+                "type": "integer"
+              },
+              "block": {
+                "type": "integer"
+              },
+              "n": {
+                "type": "integer"
+              },
+              "N": {
+                "type": "integer"
+              },
+              "H": {
+                "type": "integer"
+              },
+              "sampling": {
+                "type": "string"
+              },
+              "exceedances": {
+                "type": "integer"
+              },
+              "pvalue": {
+                "type": "number"
+              },
+              "pvalue_rule": {
+                "type": "string"
+              },
+              "mc_interval": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "mc_confidence": {
+                "type": "number"
+              },
+              "mc_interval_target": {
+                "type": "string"
+              },
+              "mc_se_max": {
+                "type": "number"
+              },
+              "pvalue_resolution": {
+                "type": "number"
+              },
+              "failed_draws": {
+                "type": "array",
+                "items": {}
+              },
+              "singular_policy": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "observed",
+              "restricted_data",
+              "draws",
+              "draw_covariance_audits",
+              "block_starts",
+              "indices",
+              "seed",
+              "rng",
+              "B",
+              "block",
+              "n",
+              "N",
+              "H",
+              "sampling",
+              "exceedances",
+              "pvalue",
+              "pvalue_rule",
+              "mc_interval",
+              "mc_confidence",
+              "mc_interval_target",
+              "mc_se_max",
+              "pvalue_resolution",
+              "failed_draws",
+              "singular_policy"
+            ],
+            "additionalProperties": true
+          },
+          "calibration": {
+            "type": "object",
+            "properties": {
+              "n": {
+                "type": "integer"
+              },
+              "N": {
+                "type": "integer"
+              },
+              "H": {
+                "type": "integer"
+              },
+              "seed": {
+                "type": "integer"
+              },
+              "R": {
+                "type": "integer"
+              },
+              "B": {
+                "type": "integer"
+              },
+              "alpha": {
+                "type": "number"
+              },
+              "common_betas": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "blocks": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              },
+              "mc_confidence": {
+                "type": "number"
+              },
+              "cases": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "scenario": {
+                      "type": "string"
+                    },
+                    "common_beta": {
+                      "type": "number"
+                    },
+                    "block": {
+                      "type": "integer"
+                    },
+                    "population_beta": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "population_contrast": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "contrast_norm": {
+                      "type": "number"
+                    },
+                    "data_seeds": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "bootstrap_seeds": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "observed_statistics": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      }
+                    },
+                    "asymptotic": {
+                      "type": "object",
+                      "properties": {
+                        "rejection_count": {
+                          "type": "integer"
+                        },
+                        "rate": {
+                          "type": "number"
+                        },
+                        "mc_interval": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "mc_se": {
+                          "type": "number"
+                        },
+                        "mc_se_max": {
+                          "type": "number"
+                        },
+                        "mc_se_at_nominal": {
+                          "type": "number"
+                        },
+                        "pvalues": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "rejection_count",
+                        "rate",
+                        "mc_interval",
+                        "mc_se",
+                        "mc_se_max",
+                        "mc_se_at_nominal",
+                        "pvalues"
+                      ],
+                      "additionalProperties": true
+                    },
+                    "bootstrap": {
+                      "type": "object",
+                      "properties": {
+                        "rejection_count": {
+                          "type": "integer"
+                        },
+                        "rate": {
+                          "type": "number"
+                        },
+                        "mc_interval": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        },
+                        "mc_se": {
+                          "type": "number"
+                        },
+                        "mc_se_max": {
+                          "type": "number"
+                        },
+                        "mc_se_at_nominal": {
+                          "type": "number"
+                        },
+                        "pvalues": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "required": [
+                        "rejection_count",
+                        "rate",
+                        "mc_interval",
+                        "mc_se",
+                        "mc_se_max",
+                        "mc_se_at_nominal",
+                        "pvalues"
+                      ],
+                      "additionalProperties": true
+                    }
+                  },
+                  "required": [
+                    "scenario",
+                    "common_beta",
+                    "block",
+                    "population_beta",
+                    "population_contrast",
+                    "contrast_norm",
+                    "data_seeds",
+                    "bootstrap_seeds",
+                    "observed_statistics",
+                    "asymptotic",
+                    "bootstrap"
+                  ],
+                  "additionalProperties": true
+                }
+              },
+              "mechanism": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "primitive_compounding_validated": {
+                    "type": "boolean"
+                  },
+                  "rho": {
+                    "type": "number"
+                  },
+                  "provenance": {
+                    "type": "string"
+                  },
+                  "population_target_proof": {
+                    "type": "string"
+                  },
+                  "error_covariance": {
+                    "type": "string"
+                  },
+                  "noncommon_direction": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "noncommon_norm": {
+                    "type": "number"
+                  },
+                  "rng": {
+                    "type": "string"
+                  },
+                  "singular_policy": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "name",
+                  "primitive_compounding_validated",
+                  "rho",
+                  "provenance",
+                  "population_target_proof",
+                  "error_covariance",
+                  "noncommon_direction",
+                  "noncommon_norm",
+                  "rng",
+                  "singular_policy"
+                ],
+                "additionalProperties": true
+              }
+            },
+            "required": [
+              "n",
+              "N",
+              "H",
+              "seed",
+              "R",
+              "B",
+              "alpha",
+              "common_betas",
+              "blocks",
+              "mc_confidence",
+              "cases",
+              "mechanism"
+            ],
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "group",
+          "horizon",
+          "inference",
+          "sensitivity",
+          "calibration"
+        ],
+        "additionalProperties": true
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "cases"
+  ],
+  "additionalProperties": true
+}

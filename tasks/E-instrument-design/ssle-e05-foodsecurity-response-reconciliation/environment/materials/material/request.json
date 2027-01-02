@@ -1,0 +1,11 @@
+{
+  "id": "H15",
+  "scope": "2017—March 2020公开组合数据；问卷附件为2017—2018正式版本，须用组合发布说明识别适用差异，不能默认全周期文本一致。",
+  "research_context": "将真实FSQ问卷、访员手册及P_FSQ公开回答联读，制作问卷修订包并用实际记录证明哪些空值来自资格/跳转。不能自己生成受访者回答来演示成功。",
+  "authorship": "Research assignment composed for this benchmark; official observations and questionnaires are not synthetic. This is not a claim of an actual client commission.",
+  "data_generation_forbidden": true,
+  "analysis_data_available": true,
+  "extension": "新增3题测量获取食物渠道中断、替代采购方式和配送可及性；与原食物不安全程度分开。",
+  "main_workbook": "food_security_item_audit.xlsx",
+  "external_network_at_solve_time": false
+}

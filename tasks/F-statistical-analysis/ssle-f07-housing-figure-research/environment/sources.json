@@ -1,0 +1,23 @@
+{
+  "task": "ssle-f07-housing-figure-research",
+  "files": [
+    {
+      "kind": "render_png",
+      "name": "anchor-figure24-page29.png",
+      "source": {
+        "urls": [
+          "https://www.jchs.harvard.edu/sites/default/files/reports/files/Harvard_JCHS_Americas_Rental_Housing_2026.pdf",
+          "https://web.archive.org/web/20261220235034/https://www.jchs.harvard.edu/sites/default/files/reports/files/Harvard_JCHS_Americas_Rental_Housing_2026.pdf"
+        ],
+        "bytes": 12984440,
+        "sha256": "1ef9277ca9a3b635728dfcf7c37c663b43009bf08be32ad651c19e4d9886aace"
+      },
+      "page": 31,
+      "scale_to_y": 1600,
+      "expected_size": [1237, 1600],
+      "bytes": 344886,
+      "sha256": "6cb73b4d7fce40c8afc3d4f5f1f97ad317d12f5435b810889b945b7a4755f825",
+      "note": "Figure 24 at printed page 29 is PDF page 31. The direct JCHS host returns a Cloudflare 403 challenge from build networks; the pinned Wayback replay of the official URL returns the exact original PDF bytes. The anchor PNG reproduces the original SHA-256 byte-for-byte."
+    }
+  ]
+}

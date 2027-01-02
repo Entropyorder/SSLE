@@ -1,0 +1,150 @@
+{
+  "assessment_values": [
+    "supported",
+    "not-established"
+  ],
+  "meaning": "Assess what the specified retrieved passages establish, not whether a proposition might be true under some other unexamined source. not-established includes contradicted, unidentified, or requiring additional assumptions.",
+  "items": [
+    {
+      "id": "R06-A1",
+      "item_id": "R06",
+      "proposition": "The factor normalization uniquely identifies the substantive ideological meaning and sign of every estimated factor.",
+      "source_ranges": [
+        {
+          "source_url": "https://users.ssc.wisc.edu/~bhansen/718/Bai2003.pdf",
+          "physical_page": 28
+        }
+      ]
+    },
+    {
+      "id": "R06-A2",
+      "item_id": "R06",
+      "proposition": "Factors/loadings retain transformations or sign indeterminacy while the common component can remain the same.",
+      "source_ranges": [
+        {
+          "source_url": "https://users.ssc.wisc.edu/~bhansen/718/Bai2003.pdf",
+          "physical_page": 11
+        }
+      ]
+    },
+    {
+      "id": "R07-A1",
+      "item_id": "R07",
+      "proposition": "Bai slope-estimator root-NT consistency by itself establishes a centered Gaussian GSC ATT interval with T0 fixed at six.",
+      "source_ranges": [
+        {
+          "source_url": "https://pages.stern.nyu.edu/~wgreene/Econometrics/InteractiveFEM-Bai-2009.pdf",
+          "physical_page": 16
+        }
+      ]
+    },
+    {
+      "id": "R07-A2",
+      "item_id": "R07",
+      "proposition": "Xu's stated consistency requires growth in both Nco and T0, with the treated count taken as given.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S1047198716000024",
+          "physical_page": 7
+        }
+      ]
+    },
+    {
+      "id": "R07-A3",
+      "item_id": "R07",
+      "proposition": "The cited GSC discussion supplies an analytical asymptotic ATT distribution rather than leaving it for future work and using bootstrap inference.",
+      "source_ranges": [
+        {
+          "source_url": "https://pages.stern.nyu.edu/~wgreene/Econometrics/InteractiveFEM-Bai-2009.pdf",
+          "physical_page": 16
+        },
+        {
+          "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S1047198716000024",
+          "physical_page": 7
+        },
+        {
+          "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S1047198716000024",
+          "physical_page": 8
+        }
+      ]
+    },
+    {
+      "id": "R08-A1",
+      "item_id": "R08",
+      "proposition": "The residual-series resampling preserves within-unit serially correlated outcome shocks.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S1047198716000024",
+          "physical_page": 8
+        }
+      ]
+    },
+    {
+      "id": "R08-A2",
+      "item_id": "R08",
+      "proposition": "That conditional reported interval also incorporates variation in treatment effects across sampled states for a policy-population ATT.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S1047198716000024",
+          "physical_page": 5
+        }
+      ]
+    },
+    {
+      "id": "R10-A1",
+      "item_id": "R10",
+      "proposition": "Leave-one-control-out prediction-error calibration removes the need for cross-sectional homoscedasticity when transporting to treated units.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S1047198716000024",
+          "physical_page": 6
+        },
+        {
+          "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S1047198716000024",
+          "physical_page": 9
+        }
+      ]
+    },
+    {
+      "id": "R10-A2",
+      "item_id": "R10",
+      "proposition": "Time heteroskedasticity and cross-sectional homoscedasticity are distinct dimensions in the stated conditions.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S1047198716000024",
+          "physical_page": 6
+        },
+        {
+          "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S1047198716000024",
+          "physical_page": 9
+        }
+      ]
+    },
+    {
+      "id": "R18-A1",
+      "item_id": "R18",
+      "proposition": "The cited dynamic extension permits lagged outcomes together with serially correlated idiosyncratic errors merely because factors are included.",
+      "source_ranges": [
+        {
+          "source_url": "https://pages.stern.nyu.edu/~wgreene/Econometrics/InteractiveFEM-Bai-2009.pdf",
+          "physical_page": 15
+        },
+        {
+          "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S1047198716000024",
+          "physical_page": 6
+        }
+      ]
+    },
+    {
+      "id": "R18-A2",
+      "item_id": "R18",
+      "proposition": "The cited passages condition the lagged-dependent-variable accommodation on absence of serial correlation in idiosyncratic errors.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S1047198716000024",
+          "physical_page": 6
+        }
+      ]
+    }
+  ]
+}

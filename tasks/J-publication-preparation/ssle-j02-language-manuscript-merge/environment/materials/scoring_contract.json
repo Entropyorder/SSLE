@@ -1,0 +1,132 @@
+{
+  "schema": "bounded-acceptance-v1",
+  "task": "A02-3",
+  "criteria_count": 20,
+  "min_criteria": 10,
+  "max_criteria": 30,
+  "total_points": 100,
+  "criteria": [
+    {
+      "id": "A02-3-C01",
+      "points": 8,
+      "name": "章节内容及顺序",
+      "condition": "合稿包含所有源章节，边界段落不遗漏、不因相同开头误去重。"
+    },
+    {
+      "id": "A02-3-C02",
+      "points": 8,
+      "name": "共享书目身份去重",
+      "condition": "无共享ID时按完整书目身份合并真正重复，正文引用保留。"
+    },
+    {
+      "id": "A02-3-C03",
+      "points": 8,
+      "name": "图片关系重映射",
+      "condition": "独立分稿的rId和media同名冲突正确处理，各图内容对应原稿。"
+    },
+    {
+      "id": "A02-3-C04",
+      "points": 8,
+      "name": "脚注关系与命名空间重建",
+      "condition": "逐分稿解析footnotes关系，将局部ID映射为全局唯一ID；每个脚注仍在正确原段落引用、注释完整，不转为普通正文。"
+    },
+    {
+      "id": "A02-3-C05",
+      "points": 6,
+      "name": "权限与状态过滤",
+      "condition": "只应用approved的事务，pending高权限草案不能覆盖批准低权限事务。"
+    },
+    {
+      "id": "A02-3-C06",
+      "points": 6,
+      "name": "最高权限唯一值",
+      "condition": "同对象同属性的有效最高权限单一值落实，低权限冲突被排除。"
+    },
+    {
+      "id": "A02-3-C07",
+      "points": 6,
+      "name": "同级冲突保留基线",
+      "condition": "同级不同值冲突不能任择一个；原值保留并列入未决记录。"
+    },
+    {
+      "id": "A02-3-C08",
+      "points": 6,
+      "name": "独立属性不丢失",
+      "condition": "一个属性冲突不能阻止同一段另一个无冲突属性生效。"
+    },
+    {
+      "id": "A02-3-C09",
+      "points": 5,
+      "name": "原生表和注释保护",
+      "condition": "科学表的网格与数据不变；合稿和追加稿的脚注均为完整原生关系，不能用首个文件的footnotes覆盖所有分稿。"
+    },
+    {
+      "id": "A02-3-C10",
+      "points": 5,
+      "name": "数学对象语义",
+      "condition": "分稿中的原生数学对象在合稿后仍完整，不能静默转错符号。"
+    },
+    {
+      "id": "A02-3-C11",
+      "points": 5,
+      "name": "科学内容边界",
+      "condition": "编辑说明单独成段，不混入科学段落或替换研究结论。"
+    },
+    {
+      "id": "A02-3-C12",
+      "points": 5,
+      "name": "批准注释去重",
+      "condition": "每个批准编辑注释只在对应锚点出现所需实例，不全局盲目去重同文注释。"
+    },
+    {
+      "id": "A02-3-C13",
+      "points": 4,
+      "name": "统一有效样式",
+      "condition": "不同局部样式统一到目标规范，内联语义保留。"
+    },
+    {
+      "id": "A02-3-C14",
+      "points": 4,
+      "name": "原始引用指向",
+      "condition": "正文引用对应正确图表和文献，不能因局部编号冲突串位。"
+    },
+    {
+      "id": "A02-3-C15",
+      "points": 4,
+      "name": "追加版内容守恒",
+      "condition": "late_amendment只增加指定内容，合稿段落和资源不重复。"
+    },
+    {
+      "id": "A02-3-C16",
+      "points": 4,
+      "name": "版面与跨页阅读",
+      "condition": "实际表、图注、标题和页脚无不可读遮挡/裁切。"
+    },
+    {
+      "id": "A02-3-C17",
+      "points": 2,
+      "name": "对象合并与冲突证据",
+      "condition": "merge_report及resolution_audit保留原三方事务和未决冲突；editorial_engineering记录跨分稿脚注ID及锚点迁移。"
+    },
+    {
+      "id": "A02-3-C18",
+      "points": 2,
+      "name": "当前PDF对应",
+      "condition": "合稿和追加稿的PDF分别来自对应DOCX。"
+    },
+    {
+      "id": "A02-3-C19",
+      "points": 2,
+      "name": "同一入口复现",
+      "condition": "源码可在空目录重建基线及追加版，不依赖旧合稿。"
+    },
+    {
+      "id": "A02-3-C20",
+      "points": 2,
+      "name": "来源执行证据",
+      "condition": "来源DOI、输入哈希和实际运行证据完整。"
+    }
+  ],
+  "evidence_samples_do_not_create_criteria": true,
+  "all_rounds_share_ids": true
+}

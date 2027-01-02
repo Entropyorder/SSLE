@@ -1,0 +1,210 @@
+{
+  "schema": "public-weighted-rubric-v1",
+  "fixed_check_ids": true,
+  "document_sha256": "90dda0731db2c2cd53c2255b6d1ed4fa4ecee94edb9be535d19a85578e945792",
+  "criteria": [
+    {
+      "id": "A07-2-C01",
+      "max_points": 5,
+      "title": "混合书目库的单射匹配",
+      "evidence": "**混合书目库的单射匹配**：按公开NFKC/casefold/空白规范化合并等价抓取，再求覆盖每条原稿引文的唯一身份单射；允许候选闲置。",
+      "source_line": "| A07-2-C01 | 8 | **混合书目库的单射匹配**：按公开NFKC/casefold/空白规范化合并等价抓取，再求覆盖每条原稿引文的唯一身份单射；允许候选闲置。 |",
+      "original_max_points": 8,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A07-2-C02",
+      "max_points": 5,
+      "title": "局部歧义与未引用项区分",
+      "evidence": "**局部歧义与未引用项区分**：用全局唯一性解决原稿片段歧义，不通过把其他论文的全部记录纳入文章消除歧义。",
+      "source_line": "| A07-2-C02 | 8 | **局部歧义与未引用项区分**：用全局唯一性解决原稿片段歧义，不通过把其他论文的全部记录纳入文章消除歧义。 |",
+      "original_max_points": 8,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A07-2-C03",
+      "max_points": 15,
+      "title": "书目字段保真",
+      "evidence": "**书目字段保真**：作者、年份、标题、DOI等来自实际记录，不能混合两条相似文献。",
+      "source_line": "| A07-2-C03 | 8 | **书目字段保真**：作者、年份、标题、DOI等来自实际记录，不能混合两条相似文献。 |",
+      "original_max_points": 8,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A07-2-C04",
+      "max_points": 2,
+      "title": "原编号与正文引用",
+      "evidence": "**原编号与正文引用**：匹配后保留原编号对应，不能按候选库排序重排列表。",
+      "source_line": "| A07-2-C04 | 8 | **原编号与正文引用**：匹配后保留原编号对应，不能按候选库排序重排列表。 |",
+      "original_max_points": 8,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A07-2-C05",
+      "max_points": 2,
+      "title": "原稿覆盖和身份去重",
+      "evidence": "**原稿覆盖和身份去重**：每条原稿文献获得不同身份；重复抓取不是另一篇文献，未引用候选不增加文章书目。",
+      "source_line": "| A07-2-C05 | 6 | **原稿覆盖和身份去重**：每条原稿文献获得不同身份；重复抓取不是另一篇文献，未引用候选不增加文章书目。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A07-2-C06",
+      "max_points": 2,
+      "title": "未损坏条目保留",
+      "evidence": "**未损坏条目保留**：完整引文保留而不是被模糊算法误配。",
+      "source_line": "| A07-2-C06 | 6 | **未损坏条目保留**：完整引文保留而不是被模糊算法误配。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A07-2-C07",
+      "max_points": 5,
+      "title": "歧义失败边界",
+      "evidence": "**歧义失败边界**：若给定数据不能唯一分配，应记录未决而不是猜测；不得声称无证据字段已补全。",
+      "source_line": "| A07-2-C07 | 6 | **歧义失败边界**：若给定数据不能唯一分配，应记录未决而不是猜测；不得声称无证据字段已补全。 |",
+      "original_max_points": 6,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A07-2-C08",
+      "max_points": 2,
+      "title": "未提供字段不编造",
+      "evidence": "**未提供字段不编造**：源记录没有的信息保持缺失或声明，不能自行联网或造DOI。",
+      "source_line": "| A07-2-C08 | 6 | **未提供字段不编造**：源记录没有的信息保持缺失或声明，不能自行联网或造DOI。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A07-2-C09",
+      "max_points": 2,
+      "title": "正文保真",
+      "evidence": "**正文保真**：文献修复不改变正文和研究解释。",
+      "source_line": "| A07-2-C09 | 5 | **正文保真**：文献修复不改变正文和研究解释。 |",
+      "original_max_points": 5,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A07-2-C10",
+      "max_points": 2,
+      "title": "原表/图保真",
+      "evidence": "**原表/图保真**：各表、图片身份和图注保持。",
+      "source_line": "| A07-2-C10 | 5 | **原表/图保真**：各表、图片身份和图注保持。 |",
+      "original_max_points": 5,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A07-2-C11",
+      "max_points": 2,
+      "title": "原数学保真",
+      "evidence": "**原数学保真**：修复文献不抹掉同段上下标/公式。",
+      "source_line": "| A07-2-C11 | 5 | **原数学保真**：修复文献不抹掉同段上下标/公式。 |",
+      "original_max_points": 5,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A07-2-C12",
+      "max_points": 2,
+      "title": "原生文献样式",
+      "evidence": "**原生文献样式**：文献保持可编辑条目，悬挂缩进等格式生效。",
+      "source_line": "| A07-2-C12 | 5 | **原生文献样式**：文献保持可编辑条目，悬挂缩进等格式生效。 |",
+      "original_max_points": 5,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A07-2-C13",
+      "max_points": 2,
+      "title": "引文字符处理",
+      "evidence": "**引文字符处理**：标点/Unicode规范化只用于匹配，不擅自改写原出版文字。",
+      "source_line": "| A07-2-C13 | 4 | **引文字符处理**：标点/Unicode规范化只用于匹配，不擅自改写原出版文字。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A07-2-C14",
+      "max_points": 2,
+      "title": "长条目版面",
+      "evidence": "**长条目版面**：长URL/DOI和作者列表可读、不裁切、不删字段。",
+      "source_line": "| A07-2-C14 | 4 | **长条目版面**：长URL/DOI和作者列表可读、不裁切、不删字段。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A07-2-C15",
+      "max_points": 5,
+      "title": "增量版稳定",
+      "evidence": "**增量版稳定**：加入前置内容后引用身份和编号不变。",
+      "source_line": "| A07-2-C15 | 4 | **增量版稳定**：加入前置内容后引用身份和编号不变。 |",
+      "original_max_points": 4,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A07-2-C16",
+      "max_points": 9,
+      "title": "排除证据可复算",
+      "evidence": "**排除证据可复算**：audit记录候选身份、重复捕获分组、未采用身份与最终匹配；不把记录数量等于条目数作为成功条件。",
+      "source_line": "| A07-2-C16 | 4 | **排除证据可复算**：audit记录候选身份、重复捕获分组、未采用身份与最终匹配；不把记录数量等于条目数作为成功条件。 |",
+      "original_max_points": 4,
+      "raw_priority": 5,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A07-2-C17",
+      "max_points": 15,
+      "title": "日志不伪造",
+      "evidence": "**日志不伪造**：repair_log前后值与实际文档一致。",
+      "source_line": "| A07-2-C17 | 2 | **日志不伪造**：repair_log前后值与实际文档一致。 |",
+      "original_max_points": 2,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A07-2-C18",
+      "max_points": 2,
+      "title": "PDF与Word一致",
+      "evidence": "**PDF与Word一致**：实际导出文献与所交源稿一致。",
+      "source_line": "| A07-2-C18 | 2 | **PDF与Word一致**：实际导出文献与所交源稿一致。 |",
+      "original_max_points": 2,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A07-2-C19",
+      "max_points": 14,
+      "title": "离线可运行",
+      "evidence": "**离线可运行**：完整源码仅依公开残留线索和真实候选记录复跑。",
+      "source_line": "| A07-2-C19 | 2 | **离线可运行**：完整源码仅依公开残留线索和真实候选记录复跑。 |",
+      "original_max_points": 2,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A07-2-C20",
+      "max_points": 5,
+      "title": "来源和哈希",
+      "evidence": "**来源和哈希**：来源标识、输入输出哈希及真实执行清单保留。",
+      "source_line": "| A07-2-C20 | 2 | **来源和哈希**：来源标识、输入输出哈希及真实执行清单保留。 |",
+      "original_max_points": 2,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    }
+  ],
+  "revision": "experimental-shared-ease-reweight-v1",
+  "supersedes_weight_table_only": true,
+  "original_instruction_sha256": "ecdf0519ec4aca7f942419a73e0b13d6c96c25cb864c7451a29ed98cca2faf12"
+}

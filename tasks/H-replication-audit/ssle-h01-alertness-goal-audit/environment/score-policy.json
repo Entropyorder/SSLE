@@ -1,0 +1,146 @@
+{
+  "version": "alertness-existing-scope-importance-v13",
+  "checks": [
+    {
+      "id": "events",
+      "description": "Raw event records preserve original workbook coordinates and values for independent authentic fixtures.",
+      "weight": 2
+    },
+    {
+      "id": "targets",
+      "description": "All target events in authentic fixture workbooks occur exactly once in reconstructed trial records.",
+      "weight": 2
+    },
+    {
+      "id": "feedback",
+      "description": "Correctness in authentic fixtures is recovered from linked feedback rather than target-local event fields.",
+      "weight": 2
+    },
+    {
+      "id": "cue",
+      "description": "Cue assignment and nominal duration derive from linked event codes rather than recorded timing values.",
+      "weight": 2
+    },
+    {
+      "id": "pool",
+      "description": "Pooled binomial cells retain integer successes and denominators from both eligible participant sessions.",
+      "weight": 2
+    },
+    {
+      "id": "model",
+      "description": "Predicted curves and likelihoods obey the piecewise source equation with exact binomial endpoints.",
+      "weight": 4
+    },
+    {
+      "id": "starts",
+      "description": "Every participant-condition-domain fit records all twenty-seven prescribed Cartesian initialization points.",
+      "weight": 2
+    },
+    {
+      "id": "best",
+      "description": "Selected parameters represent the earliest start among likelihood ties under the declared tolerance.",
+      "weight": 2
+    },
+    {
+      "id": "correlation",
+      "description": "Variance explained is unweighted squared Pearson correlation across eight observed duration proportions.",
+      "weight": 2
+    },
+    {
+      "id": "inference",
+      "description": "Paired statistics use Cue-minus-NoCue differences with independently recomputed sample standard errors.",
+      "weight": 4
+    },
+    {
+      "id": "invocation",
+      "description": "Port invocation evidence retains an actual executable command and diagnostic exit status with stderr.",
+      "weight": 2
+    },
+    {
+      "id": "normal_cli",
+      "description": "The delivered command reconstructs authentic workbooks when replayed on alternate public input directories.",
+      "weight": 2
+    },
+    {
+      "id": "empty_cli",
+      "description": "Empty existing input directories produce valid header-only data tables and explicit undefined inference.",
+      "weight": 2
+    },
+    {
+      "id": "invalid_cli",
+      "description": "A nonexistent input directory is rejected by the candidate rather than silently yielding scientific results.",
+      "weight": 2
+    },
+    {
+      "id": "cohort",
+      "description": "Operational membership requires two complete resolved sessions without duplicate-session ambiguity.",
+      "weight": 2
+    },
+    {
+      "id": "domains",
+      "description": "Historical and nonnegative audit fits respect their distinct physical domains without invalid predictions.",
+      "weight": 2
+    },
+    {
+      "id": "comparison",
+      "description": "Controlled port comparisons use the same corrected cell inputs and disclose objective-specific parameter differences.",
+      "weight": 2
+    },
+    {
+      "id": "identification_report",
+      "description": "The delivered report explains threshold-guess nonidentification and qualifies negative-threshold exclusions.",
+      "weight": 1
+    },
+    {
+      "id": "cohort_report",
+      "description": "The report separates available-data inference from unresolved historical exclusions and missing health metadata.",
+      "weight": 1
+    },
+    {
+      "id": "audit_report",
+      "description": "The report distinguishes unchanged port execution failures from added controlled numerical comparisons.",
+      "weight": 1
+    },
+    {
+      "id": "profile_values",
+      "description": "Verify fixed-profile likelihoods and all free-threshold convex regime objectives from reconstructed binomial cells.",
+      "weight": 16
+    },
+    {
+      "id": "profile_stationarity",
+      "description": "Verify fixed-profile derivative conditions and every free-threshold regime primal-dual global optimum certificate.",
+      "weight": 8
+    },
+    {
+      "id": "profile_global",
+      "description": "Verify fixed-profile optima and the globally selected threshold-regime winner and original multistart optimality gap.",
+      "weight": 8
+    },
+    {
+      "id": "profile_transport",
+      "description": "Verify the threshold and guess fixed-profile transport audit against independently reconstructed binomial likelihood.",
+      "weight": 8
+    },
+    {
+      "id": "information_probability",
+      "description": "Independently verify nonlinear-model probability evidence and the distinction between identifiable curve and threshold coordinates.",
+      "weight": 8
+    },
+    {
+      "id": "information_jacobian",
+      "description": "Independently verify nonlinear-model jacobian evidence and the distinction between identifiable curve and threshold coordinates.",
+      "weight": 8
+    },
+    {
+      "id": "information_information",
+      "description": "Independently verify nonlinear-model information evidence and the distinction between identifiable curve and threshold coordinates.",
+      "weight": 8
+    },
+    {
+      "id": "information_ridge",
+      "description": "Independently verify nonlinear-model ridge evidence and the distinction between identifiable curve and threshold coordinates.",
+      "weight": 8
+    }
+  ],
+  "total_weight": 113
+}

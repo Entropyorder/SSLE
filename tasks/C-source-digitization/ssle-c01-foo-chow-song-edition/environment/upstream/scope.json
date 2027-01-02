@@ -1,0 +1,32 @@
+{
+  "schema": "ssle-historical-transcription-scope-v1",
+  "title": "十駁五辯歌",
+  "language": "cdo (Foochow/Min Dong in Chinese characters)",
+  "source_file": "source.pdf",
+  "source_sha256": "0f5e7a0a670529a2362849dcc1be77666a8945efaa3731c36c4513945ff3875c",
+  "pdf_page_count": 18,
+  "scored_pdf_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "context_only_pdf_pages": [
+    1,
+    2,
+    18
+  ],
+  "page_id_format": "page-{pdf_page:03d}",
+  "page_number_basis": "PDF file page index starting at 1; not printed folio numbering"
+}

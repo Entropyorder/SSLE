@@ -1,0 +1,251 @@
+{
+  "column_indices": [
+    0,
+    2,
+    4,
+    6,
+    8
+  ],
+  "rows": [
+    {
+      "source_row": 18,
+      "cells": [
+        "R2",
+        "0.985",
+        "0.960",
+        "0.969",
+        "0.970"
+      ]
+    },
+    {
+      "source_row": 19,
+      "cells": [
+        "Sobel test",
+        "",
+        "",
+        "3.608",
+        "3.795"
+      ]
+    },
+    {
+      "source_row": 15,
+      "cells": [
+        "_cons",
+        "(2.414)",
+        "(−0.935)",
+        "(−0.150)",
+        "(1.178)"
+      ]
+    },
+    {
+      "source_row": 13,
+      "cells": [
+        "Control",
+        "YES",
+        "YES",
+        "YES",
+        "YES"
+      ]
+    },
+    {
+      "source_row": 12,
+      "cells": [
+        "Int",
+        "—",
+        "—",
+        "—",
+        "—"
+      ]
+    },
+    {
+      "source_row": 3,
+      "cells": [
+        "Dige",
+        "0.067***",
+        "0.347***",
+        "0.112**",
+        "0.132***"
+      ]
+    },
+    {
+      "source_row": 20,
+      "cells": [
+        "Sobel test",
+        "",
+        "",
+        "0.000***",
+        "0.000***"
+      ]
+    },
+    {
+      "source_row": 22,
+      "cells": [
+        "Bootstrap test",
+        "—",
+        "—",
+        "0.1286657−0.2313534",
+        "0.1286516−0.2223062"
+      ]
+    },
+    {
+      "source_row": 14,
+      "cells": [
+        "_cons",
+        "0.099**",
+        "−0.286",
+        "−0.018",
+        "0.138"
+      ]
+    },
+    {
+      "source_row": 8,
+      "cells": [
+        "ED",
+        "—",
+        "—",
+        "—",
+        "—"
+      ]
+    },
+    {
+      "source_row": 17,
+      "cells": [
+        "Year",
+        "YES",
+        "YES",
+        "YES",
+        "YES"
+      ]
+    },
+    {
+      "source_row": 6,
+      "cells": [
+        "HC",
+        "—",
+        "—",
+        "(5.918)",
+        "—"
+      ]
+    },
+    {
+      "source_row": 23,
+      "cells": [
+        "Contribution rate",
+        "",
+        "",
+        "39%",
+        "29%"
+      ]
+    },
+    {
+      "source_row": 11,
+      "cells": [
+        "Int",
+        "—",
+        "—",
+        "—",
+        "—"
+      ]
+    },
+    {
+      "source_row": 4,
+      "cells": [
+        "Dige",
+        "(3.880)",
+        "(2.699)",
+        "(2.190)",
+        "(2.647)"
+      ]
+    },
+    {
+      "source_row": 7,
+      "cells": [
+        "ED",
+        "—",
+        "—",
+        "—",
+        "—"
+      ]
+    },
+    {
+      "source_row": 5,
+      "cells": [
+        "HC",
+        "—",
+        "—",
+        "1.116***",
+        "—"
+      ]
+    },
+    {
+      "source_row": 16,
+      "cells": [
+        "Province",
+        "YES",
+        "YES",
+        "YES",
+        "YES"
+      ]
+    },
+    {
+      "source_row": 21,
+      "cells": [
+        "Bootstrap test",
+        "—",
+        "—",
+        "0.0301131−0.0405456",
+        "0.0080489−0.0331712"
+      ]
+    },
+    {
+      "source_row": 2,
+      "cells": [
+        "Variables",
+        "HC",
+        "IS",
+        "HC",
+        "IS"
+      ]
+    },
+    {
+      "source_row": 9,
+      "cells": [
+        "IS",
+        "—",
+        "—",
+        "—",
+        "0.158***"
+      ]
+    },
+    {
+      "source_row": 0,
+      "cells": [
+        "Variables",
+        "(2)",
+        "(4)",
+        "(6)",
+        "(8)"
+      ]
+    },
+    {
+      "source_row": 1,
+      "cells": [
+        "Variables",
+        "Mediating variables",
+        "Mediating variables",
+        "NTU",
+        "NTU"
+      ]
+    },
+    {
+      "source_row": 10,
+      "cells": [
+        "IS",
+        "—",
+        "—",
+        "—",
+        "(6.268)"
+      ]
+    }
+  ]
+}

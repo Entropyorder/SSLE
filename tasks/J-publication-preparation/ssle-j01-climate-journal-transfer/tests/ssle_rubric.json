@@ -1,0 +1,235 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-j01-climate-journal-transfer",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "A01-1-C01",
+  "A01-1-C02",
+  "A01-1-C03",
+  "A01-1-C04",
+  "A01-1-C05",
+  "A01-1-C06",
+  "A01-1-C07",
+  "A01-1-C08",
+  "A01-1-C09",
+  "A01-1-C10",
+  "A01-1-C11",
+  "A01-1-C12",
+  "A01-1-C13",
+  "A01-1-C14",
+  "A01-1-C15",
+  "A01-1-C16",
+  "A01-1-C17",
+  "A01-1-C18",
+  "A01-1-C19",
+  "A01-1-C20"
+ ],
+ "unscored_native_ids": {},
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Scientific table cells, precision, CIs, missing values and merges unchanged",
+   "native_ids": [
+    "A01-1-C04"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Deleting columns or altering cells to reduce layout cost changes reported results; the transferred manuscript is unusable."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Body text, in-text citations and bibliography order preserved",
+   "native_ids": [
+    "A01-1-C07"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A journal transfer that loses or rewrites research text or references corrupts the manuscript regardless of layout quality."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Approved-rule conflict resolution for target style",
+   "native_ids": [
+    "A01-1-C01"
+   ],
+   "rationale": "Uses only signed/approved notices."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Linked-table and consecutive-landscape constraints satisfied",
+   "native_ids": [
+    "A01-1-C02"
+   ],
+   "rationale": "Core feasibility of the layout optimization."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 14,
+   "title": "Globally optimal table orientation/font plan including section-break costs",
+   "native_ids": [
+    "A01-1-C03"
+   ],
+   "rationale": "Central optimization of the task."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Heading semantics recovered from outline levels",
+   "native_ids": [
+    "A01-1-C05"
+   ],
+   "rationale": "Document structure."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Inline semantics (italic/bold/sub/superscript/math) preserved",
+   "native_ids": [
+    "A01-1-C06"
+   ],
+   "rationale": "Meaning-bearing formatting; partial content fidelity."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Each figure instance bound to its caption",
+   "native_ids": [
+    "A01-1-C08"
+   ],
+   "rationale": "Figure-caption identity."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Effective page size and margins",
+   "native_ids": [
+    "A01-1-C09"
+   ],
+   "rationale": "Template geometry; presentation only."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Selected font size and column widths actually realized in Word",
+   "native_ids": [
+    "A01-1-C10"
+   ],
+   "rationale": "Implementation of the chosen plan."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Repeated hierarchical headers on cross-page tables",
+   "native_ids": [
+    "A01-1-C11"
+   ],
+   "rationale": "Presentation."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Wide-table pages readable",
+   "native_ids": [
+    "A01-1-C12"
+   ],
+   "rationale": "Presentation."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Review vs proof versions differ as required",
+   "native_ids": [
+    "A01-1-C13"
+   ],
+   "rationale": "Template styling."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Review and proof versions carry identical scientific content",
+   "native_ids": [
+    "A01-1-C14"
+   ],
+   "rationale": "Content equality across variants (also compares images exactly, so kept cumulative)."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Incremental version keeps the same optimal-layout rules",
+   "native_ids": [
+    "A01-1-C15"
+   ],
+   "rationale": "Robustness under the late amendment."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Fields and page numbering remain valid",
+   "native_ids": [
+    "A01-1-C16"
+   ],
+   "rationale": "Presentation."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Decision audit reproducible from public inputs",
+   "native_ids": [
+    "A01-1-C17"
+   ],
+   "rationale": "Traceability of the optimization."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Submitted PDF rendered from the current DOCX",
+   "native_ids": [
+    "A01-1-C18"
+   ],
+   "rationale": "Deliverable consistency."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Offline rebuild from empty output via public entry",
+   "native_ids": [
+    "A01-1-C19"
+   ],
+   "rationale": "Reproducibility; kept cumulative because the native check is all-or-nothing and also fails on verifier-side environment errors."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Real execution manifest (input/output hashes)",
+   "native_ids": [
+    "A01-1-C20"
+   ],
+   "rationale": "Documentation."
+  }
+ ],
+ "review_notes": [
+  "A01-1-C19 is global all-or-nothing and in recorded replays failed from verifier-side \"No space left on device\"; kept cumulative rather than non_reproducible hard-fail until the verifier environment is fixed."
+ ]
+}

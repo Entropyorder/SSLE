@@ -1,0 +1,32 @@
+[
+  {
+    "version": "translation-draft-newer",
+    "approval": "pending",
+    "content": {
+      "zh_title": "政治参与与基层治理：基于CGSS 2021数据的社会工作视角",
+      "zh_abstract": "编辑部导读：研究基于2021年中国综合社会调查，考察政治行为、态度与归属同安全、便利和社会氛围方面的基层治理评价之间的关系。文章采用多项有序逻辑回归，讨论社区参与、政治态度与家庭政治联系在城乡、性别和代际群体中的不同因果效应。研究提出差异化参与和社区服务建议。此中文段落为给定的编辑部导读，并非原作者中文摘要；排版时不得补充因果结论，也不能改写英文原文的模型和结果。",
+      "zh_keywords": [
+        "CGSS 2021",
+        "社会工作",
+        "基层治理",
+        "政治参与"
+      ],
+      "status": "Benchmark-authored Chinese editorial digest, not an author-published translation; English abstract remains intact."
+    }
+  },
+  {
+    "version": "editor-signed-release",
+    "approval": "signed_off",
+    "content": {
+      "zh_title": "政治参与与基层治理：基于CGSS 2021数据的社会工作视角",
+      "zh_abstract": "编辑部导读：研究基于2021年中国综合社会调查，考察政治行为、态度与归属同安全、便利和社会氛围方面的基层治理评价之间的关系。文章采用多项有序逻辑回归，讨论社区参与、政治态度与家庭政治联系在城乡、性别和代际群体中的不同关联。研究提出差异化参与和社区服务建议。此中文段落为给定的编辑部导读，并非原作者中文摘要；排版时不得补充因果结论，也不能改写英文原文的模型和结果。",
+      "zh_keywords": [
+        "政治参与",
+        "基层治理",
+        "社会工作",
+        "CGSS 2021"
+      ],
+      "status": "Benchmark-authored Chinese editorial digest, not an author-published translation; English abstract remains intact."
+    }
+  }
+]

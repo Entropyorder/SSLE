@@ -1,0 +1,33 @@
+{
+  "task": "ssle-b09-causal-forest",
+  "output": {
+    "name": "review-copy.pdf",
+    "bytes": 1195228,
+    "sha256": "f08918e2efaeb920fc756f892c838955fa4b993db0f86bd38304832753733de8"
+  },
+  "sources": [
+    {
+      "name": "arxiv-1510.04342v4.pdf",
+      "url": "https://arxiv.org/pdf/1510.04342v4",
+      "bytes": 1439706,
+      "sha256": "4ce3bc946f2f3aae9f0d2a485e5f6632b7e5cfd94639f4b50edd6347bb219e6a"
+    }
+  ],
+  "appendix": {
+    "filename": "appendix.pdf",
+    "bytes": 95145,
+    "sha256": "6df69811a074394a671c4d4ec6411c187de073f778646007f4dd34b8e2b4370d"
+  },
+  "assembly": {
+    "parts": [
+      {"source": "arxiv-1510.04342v4.pdf", "first": 0, "last": 23},
+      {"source": "appendix.pdf", "first": 0, "last": 2}
+    ],
+    "garbage": 4,
+    "deflate": true,
+    "trailer_id": [
+      "C29F7807C3B1560B155B73C3A8C3A4C2",
+      "5DC52F2E6AFF38560FA2F5DDDB523B50"
+    ]
+  }
+}

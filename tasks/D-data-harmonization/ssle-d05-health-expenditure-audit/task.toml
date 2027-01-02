@@ -1,0 +1,24 @@
+schema_version = "1.4"
+artifacts = ["/app/out", "/app/submission"]
+[task]
+name = "entro-ai/d05-health-expenditure-audit"
+[metadata.ssle]
+id = "ssle-d05-health-expenditure-audit"
+domain = "D"
+domain_name = "Data acquisition & harmonization"
+legacy_domain = "C"
+legacy_name = "social-science/c06"
+legacy_dir = "c-health-expenditure-audit"
+scoring = "ssle-rubric-v1"
+
+[agent]
+timeout_sec = 3600
+[environment]
+build_timeout_sec = 1800
+network_mode = "no-network"
+[verifier]
+timeout_sec = 300
+environment_mode = "separate"
+[verifier.environment]
+build_timeout_sec = 1800
+network_mode = "no-network"

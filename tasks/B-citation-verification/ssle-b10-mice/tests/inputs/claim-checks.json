@@ -1,0 +1,154 @@
+{
+  "assessment_values": [
+    "supported",
+    "not-established"
+  ],
+  "meaning": "Assess what the specified retrieved passages establish, not whether a proposition might be true under some other unexamined source. not-established includes contradicted, unidentified, or requiring additional assumptions.",
+  "items": [
+    {
+      "id": "R01-A1",
+      "item_id": "R01",
+      "proposition": "Plausible completed-data and residual plots empirically verify MAR and remove the need for missingness sensitivity analysis.",
+      "source_ranges": [
+        {
+          "source_url": "https://sites.stat.columbia.edu/gelman/research/published/paper77notblind.pdf",
+          "physical_page": 3
+        },
+        {
+          "source_url": "https://sites.stat.columbia.edu/gelman/research/published/paper77notblind.pdf",
+          "physical_page": 4
+        }
+      ]
+    },
+    {
+      "id": "R01-A2",
+      "item_id": "R01",
+      "proposition": "The diagnostics article says MAR cannot be tested without additional data collection.",
+      "source_ranges": [
+        {
+          "source_url": "https://sites.stat.columbia.edu/gelman/research/published/paper77notblind.pdf",
+          "physical_page": 3
+        }
+      ]
+    },
+    {
+      "id": "R07-A1",
+      "item_id": "R07",
+      "proposition": "Including the observed outcome for inferential imputation of missing predictors is necessarily prohibited as outcome leakage in the cited setting.",
+      "source_ranges": [
+        {
+          "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16980150&retmode=xml",
+          "section": "xpath:.//Abstract"
+        },
+        {
+          "source_url": "https://www.jstatsoft.org/article/view/v045i03/v45i03.pdf",
+          "physical_page": 22
+        },
+        {
+          "source_url": "https://www.jstatsoft.org/article/view/v045i03/v45i03.pdf",
+          "physical_page": 26
+        }
+      ]
+    },
+    {
+      "id": "R07-A2",
+      "item_id": "R07",
+      "proposition": "The retrieved Moons abstract reports less biased coefficient estimation with outcome information in its specified empirical/simulation setting.",
+      "source_ranges": [
+        {
+          "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16980150&retmode=xml",
+          "section": "xpath:.//Abstract"
+        },
+        {
+          "source_url": "https://www.jstatsoft.org/article/view/v045i03/v45i03.pdf",
+          "physical_page": 22
+        },
+        {
+          "source_url": "https://www.jstatsoft.org/article/view/v045i03/v45i03.pdf",
+          "physical_page": 26
+        }
+      ]
+    },
+    {
+      "id": "R07-A3",
+      "item_id": "R07",
+      "proposition": "The passive-imputation feedback warning is a prohibition on all use of outcome information, including association-analysis imputation.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.jstatsoft.org/article/view/v045i03/v45i03.pdf",
+          "physical_page": 26
+        }
+      ]
+    },
+    {
+      "id": "R11-A1",
+      "item_id": "R11",
+      "proposition": "Stationary-looking chains alone prove arbitrary mixed conditional models have a unique compatible joint regardless of coefficients and update order.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.jstatsoft.org/article/view/v045i03/v45i03.pdf",
+          "physical_page": 7
+        }
+      ]
+    },
+    {
+      "id": "R11-A2",
+      "item_id": "R11",
+      "proposition": "The actual mice discussion allows incompatible conditionals and states additional regularity limits for the linear-normal case.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.jstatsoft.org/article/view/v045i03/v45i03.pdf",
+          "physical_page": 7
+        }
+      ]
+    },
+    {
+      "id": "R16-A1",
+      "item_id": "R16",
+      "proposition": "The simultaneous deterministic BMI-height-weight reimputation example is labelled successful convergence because its traces are flat.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.jstatsoft.org/article/view/v045i03/v45i03.pdf",
+          "physical_page": 37
+        }
+      ]
+    },
+    {
+      "id": "R16-A2",
+      "item_id": "R16",
+      "proposition": "The mice example/figure identifies pathological non-convergence from deterministic feedback.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.jstatsoft.org/article/view/v045i03/v45i03.pdf",
+          "physical_page": 37
+        },
+        {
+          "source_url": "https://www.jstatsoft.org/article/view/v045i03/v45i03.pdf",
+          "physical_page": 38
+        }
+      ]
+    },
+    {
+      "id": "R18-A1",
+      "item_id": "R18",
+      "proposition": "The actual mice passage pools approximately normal scalar parameter estimates and combines within- and between-imputation variance using Rubin's rule.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.jstatsoft.org/article/view/v045i03/v45i03.pdf",
+          "physical_page": 5
+        }
+      ]
+    },
+    {
+      "id": "R18-A2",
+      "item_id": "R18",
+      "proposition": "That passage directly verifies the substantive content of the separate Schafer monograph or licenses averaging confidence-interval endpoints for every non-normal functional.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.jstatsoft.org/article/view/v045i03/v45i03.pdf",
+          "physical_page": 5
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "task_id": "causal_04",
+  "expected_artifacts": [
+    {
+      "path": "support_incentives_study.docx",
+      "type": "docx",
+      "required": true,
+      "minimal_scientific_content": "Complete empirical paper: four-arm offer effects, complementarity, two-year follow-up, heterogeneity, joint inference and bounded genuine missingness; actual main tables and across-year figure."
+    },
+    {
+      "path": "analysis/",
+      "type": "source_directory",
+      "required": true,
+      "minimal_scientific_content": "All Python or available R research source, dependency declaration and one documented entry point rebuilding the manuscript from public input.",
+      "flexibility": "Alternative entry name, language available offline, valid estimator and module organization are allowed; no JSON results or per-figure machine data required."
+    }
+  ],
+  "source_input_hashes": {
+    "student_records.csv": "9b9780449cd94ae52096f7144eb72409db522c9ad4d82510d1ea9f726b1e9562"
+  },
+  "target": "Intention-to-treat effects of randomized support/award/combined offers on the entire initially randomized released cohort; binary good standing in years1 and2 is primary.",
+  "research_constraints": [
+    "Retain all released row multiplicities, no-show students, withdrawal zeros and genuine missingness; no inferred original identities or assignment strata.",
+    "Estimate four-arm means, program-control effects, combined-minus-each-single gains, additive complementarity and within-student annual changes.",
+    "Credits support and GPA is auxiliary; GPA completers must not replace the randomized cohort.",
+    "Signup and contact are post-treatment reach descriptions, not causal controls.",
+    "Bound full-cohort good standing under missing outcomes; state response conditions for credits/GPA point interpretations.",
+    "Independently choose a small set of pretreatment heterogeneity, precision and joint-inference analyses; do not impose private Oracle choices."
+  ],
+  "candidate_replay": {
+    "working_directory": "/app/output",
+    "trusted_input_path": "/app/workspace",
+    "entry_resolution": "Use the single exact rebuild command documented in the submitted source or manuscript. Do not require new candidate metadata. Infer only a clear unambiguous entry point; otherwise report replay-unavailable for review.",
+    "source_must_be_self_contained": true,
+    "network": false,
+    "no_private_mounts": [
+      "/solution",
+      "/tests"
+    ],
+    "security": "Lead-owned sandbox executes candidate code as a separate unprivileged user with only trusted public input and candidate artifacts; never execute candidate code in privileged verifier.",
+    "replay_result_fields": [
+      "attempted",
+      "exit_code",
+      "success",
+      "output_files",
+      "stdout_tail",
+      "stderr_tail",
+      "numeric_consistency",
+      "error"
+    ],
+    "comparison": "Shared verifier compares parsed original/rebuilt report quantities within rounding tolerances; model-dependent estimates are judged on validity rather than reference equality.",
+    "command": [
+      "python3",
+      "analysis/study.py",
+      "--workspace",
+      "/app/workspace",
+      "--output",
+      "/app/output"
+    ],
+    "command_is_default_not_mandatory": true,
+    "adapter_revision": "harbor15.replay-adapter.v2",
+    "entry_selection": "documented-literal"
+  },
+  "scientific_checks": [
+    {
+      "id": "research_manuscript",
+      "weight": 1,
+      "kind": "parsed_artifact",
+      "role": "gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "submitted_research_sources",
+      "weight": 1,
+      "kind": "candidate_source",
+      "role": "gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "dependency_declaration",
+      "weight": 0,
+      "kind": "candidate_source",
+      "role": "inventory_judge_reviews_declaration",
+      "caveat": "No fixed dependency filename is required; sufficient declaration may be source comments or manuscript.",
+      "required": false
+    },
+    {
+      "id": "empirical_tables",
+      "weight": 1,
+      "kind": "parsed_artifact",
+      "role": "gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "across_year_figure_artifact",
+      "weight": 1,
+      "kind": "parsed_artifact",
+      "caveat": "The artifact check does not establish its scientific content.",
+      "role": "gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "candidate_rebuild",
+      "weight": 1,
+      "kind": "isolated_replay",
+      "role": "gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "released_cohort_count_integrity",
+      "weight": 0,
+      "kind": "semantic_arithmetic_evidence",
+      "caveat": "Audit complete explicitly labelled arm-count tables against trusted CSV; unrecognized alternative presentation deferred to judge, not rejected.",
+      "required": false
+    },
+    {
+      "id": "binary_missing_bound_integrity",
+      "weight": 0,
+      "kind": "semantic_arithmetic_evidence",
+      "caveat": "Independent CSV calculation of both years four-arm binary missing-outcome bounds and all six contrasts; compare clearly recognized bounds columns, with rounding/proportion versus percentage-point units. Other layouts deferred to judge.",
+      "required": false
+    },
+    {
+      "id": "independent_anchor",
+      "weight": 1,
+      "required": true,
+      "kind": "independent_trusted_input_computation",
+      "role": "required_scientific_gate_not_additive_reward",
+      "unsupported_policy": "grading_invalid; never pass or defer",
+      "empty_policy": "fail"
+    }
+  ],
+  "rubric_dimensions": [
+    {
+      "id": "research_coherence",
+      "weight": 0.2,
+      "criteria": [
+        "causal_04.RC1",
+        "causal_04.RC2"
+      ]
+    },
+    {
+      "id": "counterfactual_identification",
+      "weight": 0.35,
+      "criteria": [
+        "causal_04.CI1",
+        "causal_04.CI2"
+      ]
+    },
+    {
+      "id": "uncertainty",
+      "weight": 0.3,
+      "criteria": [
+        "causal_04.UN1",
+        "causal_04.UN2"
+      ]
+    },
+    {
+      "id": "report_completeness",
+      "weight": 0.15,
+      "criteria": [
+        "causal_04.CO1",
+        "causal_04.CO2"
+      ]
+    }
+  ],
+  "grading": {
+    "aggregation": "G * L4",
+    "G": "All required deterministic artifact/source/replay gates pass; zero for missing/incomplete core artifacts or failed candidate rebuild. Zero-weight arithmetic diagnostics inform scientific judgment. No additive file/format points.",
+    "L4": "Single final scientific judge weighted four-dimension assessment",
+    "nop_score": 0,
+    "judge_failure": "grading_invalid_not_zero",
+    "formatting_cannot_earn_full_scientific_reward": true
+  },
+  "deterministic_checks": [
+    {
+      "id": "research_manuscript",
+      "weight": 1,
+      "kind": "parsed_artifact",
+      "role": "gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "submitted_research_sources",
+      "weight": 1,
+      "kind": "candidate_source",
+      "role": "gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "dependency_declaration",
+      "weight": 0,
+      "kind": "candidate_source",
+      "role": "inventory_judge_reviews_declaration",
+      "caveat": "No fixed dependency filename is required; sufficient declaration may be source comments or manuscript.",
+      "required": false
+    },
+    {
+      "id": "empirical_tables",
+      "weight": 1,
+      "kind": "parsed_artifact",
+      "role": "gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "across_year_figure_artifact",
+      "weight": 1,
+      "kind": "parsed_artifact",
+      "caveat": "The artifact check does not establish its scientific content.",
+      "role": "gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "candidate_rebuild",
+      "weight": 1,
+      "kind": "isolated_replay",
+      "role": "gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "released_cohort_count_integrity",
+      "weight": 0,
+      "kind": "semantic_arithmetic_evidence",
+      "caveat": "Audit complete explicitly labelled arm-count tables against trusted CSV; unrecognized alternative presentation deferred to judge, not rejected.",
+      "required": false
+    },
+    {
+      "id": "binary_missing_bound_integrity",
+      "weight": 0,
+      "kind": "semantic_arithmetic_evidence",
+      "caveat": "Independent CSV calculation of both years four-arm binary missing-outcome bounds and all six contrasts; compare clearly recognized bounds columns, with rounding/proportion versus percentage-point units. Other layouts deferred to judge.",
+      "required": false
+    },
+    {
+      "id": "independent_anchor",
+      "weight": 1,
+      "required": true,
+      "kind": "independent_trusted_input_computation",
+      "role": "required_scientific_gate_not_additive_reward",
+      "unsupported_policy": "grading_invalid; never pass or defer",
+      "empty_policy": "fail"
+    }
+  ],
+  "independent_anchor_check_ids": [
+    "independent_anchor"
+  ],
+  "independent_anchor_runtime_requirements": [
+    "Python standard library only; no pandas/numpy/R subprocess required"
+  ]
+}

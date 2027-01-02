@@ -1,0 +1,43 @@
+{
+  "id": "A12-2",
+  "scene": 12,
+  "variant": 2,
+  "title": "Social media impact on public attention: Paris Olympics case study",
+  "doi": "10.1371/journal.pone.0336136",
+  "target_profile": {
+    "font": "DejaVu Serif",
+    "body_pt": 11,
+    "spacing": 1.5,
+    "margin_mm": 25,
+    "page_cm": [
+      21,
+      29.7
+    ],
+    "line_numbers": false
+  },
+  "source_group": "doi:10.1371/journal.pone.0336136",
+  "required_outputs": [
+    "portable/main.tex",
+    "portable/build.sh",
+    "archive.pdf",
+    "resource_manifest.json",
+    "execution_report.json",
+    "decisions.json",
+    "relocation_report.json",
+    "resolution_audit.json",
+    "editorial_engineering.json"
+  ],
+  "source_is_real": true,
+  "editorial_orders_are_benchmark_authored": true,
+  "edition": "2026-11-17-v4",
+  "relocation_required": true,
+  "scoring_contract": {
+    "independent_criteria": 20,
+    "maximum_criteria": 30,
+    "minimum_criteria": 10,
+    "total_points": 100,
+    "all_test_cases_including_incremental_and_negative_controls_share_criterion_ids": true
+  },
+  "resource_policy": "V3 capability dependency graph supersedes approved/superseded direct labels.",
+  "v4_contract": "取消能直接决定版本的根能力答案。依赖图本身允许多套可编译资源；结合approved_asset_proof.pdf中重采样/重压缩图像判断批准的实际图，再求整套兼容资源。单看候选哈希、文件名、最新版本或编译成功都不足。图像内容和颜色/对比度均须匹配。"
+}

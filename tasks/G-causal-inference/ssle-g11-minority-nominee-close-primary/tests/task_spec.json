@@ -1,0 +1,200 @@
+{
+  "schema_version": "task-specific-content-v1",
+  "task_id": "causal_11",
+  "expected_artifacts": [
+    {
+      "path": "nomination_results.xlsx",
+      "type": "workbook",
+      "minimal_scientific_content": "Self-contained focused RDD research workbook with sample accounting, effects, selection/missingness, threshold plots and interpretation",
+      "required": true
+    },
+    {
+      "path": "nomination_analysis.Rmd",
+      "type": "source",
+      "minimal_scientific_content": "Complete relocatable R calculations and workbook generation",
+      "required": true
+    }
+  ],
+  "output_flexibility": "Preserve named final artifacts; internal table/sheet/model organization and scientifically justified alternative implementations are not fixed. No JSON summary or machine-readable backing data required. No extra scientific product required.",
+  "source_input_hashes": {
+    "fullRDDdataset20182020_analysis.csv": {
+      "sha256": "acae1a36b9f4d0e127a3407e5312a7c6bc9790faefc40c09c9dc42bfecb6420e",
+      "bytes": 166148
+    }
+  },
+  "research_constraints": {
+    "target": "Local effect at minorityprimarymargin=0 of minority versus white nomination on extended subsequent party general-election share",
+    "units": "District x year x party primary; uniquedist and party keys; repeated districts via uniquedist_noyear",
+    "measurement": "Proportions [0,1]; multiply differences by 100 for pp; general2palt retains known uncontested 0/1 endpoints and genuine NAs",
+    "requirements": [
+      "Audit exact duplicates excluding export index; do not merge unequal keyed records arbitrarily",
+      "Zero-margin nomination rule unavailable: exclude ties from main analysis",
+      "Local full population versus selected contested outcomes explicitly distinguished",
+      "NA uncontestedgen is not evidence of a contested race; no arbitrary NA-to-endpoint replacement",
+      "For genuinely missing extended outcomes, explicit point identification conditions OR local bounded-outcome effect sets, separating sets from sampling uncertainty",
+      "Limited window sensitivity and threshold comparability; account for repeated district structure appropriately"
+    ]
+  },
+  "scientific_checks": [
+    {
+      "id": "artifacts",
+      "weight": 1,
+      "scope": "Required real parsed scientific artifacts and source, not mere filenames",
+      "role": "hard_gate",
+      "required": true
+    },
+    {
+      "id": "content",
+      "weight": 1,
+      "scope": "Executed error-free notebook / nonempty workbook numerical cells / parsed PDF and corresponding source; not a scientific-quality claim",
+      "role": "hard_gate",
+      "required": true
+    },
+    {
+      "id": "replay",
+      "weight": 1,
+      "scope": "Trusted sandbox actually regenerates contracted scientific product",
+      "role": "hard_gate",
+      "required": true
+    },
+    {
+      "id": "arithmetic_audit",
+      "weight": 0,
+      "scope": "Evidence-only numeric consistency diagnostics from recognized tables; unknown layouts deferred to judge, not rejected",
+      "role": "evidence_only",
+      "required": false
+    },
+    {
+      "id": "independent_anchor",
+      "weight": 1,
+      "required": true,
+      "kind": "independent_trusted_data_anchor",
+      "description": "Actual trusted-input numerical computation compared with labelled candidate evidence; unsupported layouts are invalid, not pass."
+    }
+  ],
+  "rubric_dimensions": [
+    {
+      "id": "research_coherence",
+      "weight": 0.2,
+      "criteria": [
+        "causal_11.RC1",
+        "causal_11.RC2"
+      ]
+    },
+    {
+      "id": "counterfactual_identification",
+      "weight": 0.35,
+      "criteria": [
+        "causal_11.CI1",
+        "causal_11.CI2"
+      ]
+    },
+    {
+      "id": "uncertainty",
+      "weight": 0.3,
+      "criteria": [
+        "causal_11.UN1",
+        "causal_11.UN2"
+      ]
+    },
+    {
+      "id": "report_completeness",
+      "weight": 0.15,
+      "criteria": [
+        "causal_11.CO1",
+        "causal_11.CO2"
+      ]
+    }
+  ],
+  "scoring": {
+    "aggregation": "G * L, shared lead-owned final verifier",
+    "gate_checks": [
+      "artifacts",
+      "content",
+      "replay"
+    ],
+    "check_weights": "Relative gate weights only, not additive reward. Arithmetic audit is evidence-only.",
+    "scientific_dimensions": {
+      "research_coherence": 0.2,
+      "counterfactual_identification": 0.35,
+      "uncertainty": 0.3,
+      "report_completeness": 0.15
+    },
+    "formatting_alone_cannot_pass": true,
+    "empty_submission_score": 0,
+    "judge_failure": "grading_invalid, never fabricated zero",
+    "judge": "One final scientific assessment with eight task-specific criteria (two per dimension), ratings 0--4, using rubric plus actual artifacts, trusted input facts and sandbox replay evidence; no intermediate judge or process grading."
+  },
+  "parser_contract": {
+    "extracted": "files,documents,notebooks,workbooks,source_text,all_text per packager prompt",
+    "replay_result": "attempted,exit_code,success,output_files,stdout_tail,stderr_tail,numeric_consistency,error",
+    "trusted_inputs": "root,files,task_id; hashes are input provenance, never answer hashes"
+  },
+  "replay": {
+    "working_directory": "{source_dir}",
+    "environment": {
+      "WORKSPACE_DIR": "{trusted_input_dir}",
+      "OUTPUT_DIR": "{output_dir}",
+      "CANDIDATE_RMD": "{source_dir}/nomination_analysis.Rmd"
+    },
+    "source_files": [
+      "nomination_analysis.Rmd"
+    ],
+    "expected_generated_files": [
+      "nomination_results.xlsx"
+    ],
+    "execution": "Separate unprivileged network-disabled sandbox; only trusted public inputs and candidate source; no /solution, /tests, golden, rubrics or judge configuration. Stage notebook with outputs cleared and serialize newly executed results. Retain source alongside rebuilt products.",
+    "interface_note": "The Rmd can be staged in source_dir and generated artifact written to initially empty output_dir. Candidate-declared compatible rendering entry accepted if Rmd retains required workspace/output interface.",
+    "timeout_seconds": 1800,
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "-e",
+      "knitr::knit(\"{candidate}/nomination_analysis.Rmd\", output=file.path(tempdir(),\"nomination.md\"), quiet=TRUE)"
+    ],
+    "adapter_revision": "harbor15.replay-adapter.v2",
+    "transport_adapter": "rmd-scratch"
+  },
+  "rubric_revision": "harbor15.science.v1",
+  "deterministic_checks": [
+    {
+      "id": "artifacts",
+      "weight": 1,
+      "scope": "Required real parsed scientific artifacts and source, not mere filenames",
+      "role": "hard_gate",
+      "required": true
+    },
+    {
+      "id": "content",
+      "weight": 1,
+      "scope": "Executed error-free notebook / nonempty workbook numerical cells / parsed PDF and corresponding source; not a scientific-quality claim",
+      "role": "hard_gate",
+      "required": true
+    },
+    {
+      "id": "replay",
+      "weight": 1,
+      "scope": "Trusted sandbox actually regenerates contracted scientific product",
+      "role": "hard_gate",
+      "required": true
+    },
+    {
+      "id": "arithmetic_audit",
+      "weight": 0,
+      "scope": "Evidence-only numeric consistency diagnostics from recognized tables; unknown layouts deferred to judge, not rejected",
+      "role": "evidence_only",
+      "required": false
+    },
+    {
+      "id": "independent_anchor",
+      "weight": 1,
+      "required": true,
+      "kind": "independent_trusted_data_anchor",
+      "description": "Actual trusted-input numerical computation compared with labelled candidate evidence; unsupported layouts are invalid, not pass."
+    }
+  ],
+  "independent_anchor_check_ids": [
+    "independent_anchor"
+  ],
+  "independent_anchor_runtime": "Python standard library only; trusted inputs from verified root/files manifest. No candidate execution or reference estimator."
+}

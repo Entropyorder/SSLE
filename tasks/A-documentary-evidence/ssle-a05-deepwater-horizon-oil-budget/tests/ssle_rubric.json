@@ -1,0 +1,174 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-a05-deepwater-horizon-oil-budget",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "S01",
+  "S02",
+  "S03",
+  "S04",
+  "S05",
+  "S06",
+  "S07",
+  "S08",
+  "S09",
+  "S10",
+  "S11",
+  "S12",
+  "S13-actual-daily-inputs",
+  "S14-callable-model-behavior",
+  "candidate-execution"
+ ],
+ "unscored_native_ids": {
+  "candidate-execution": "operational: emitted alone by run_verifier when the submission tree cannot be evaluated; all mapped checks are then absent and score 0"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "source_tampering",
+   "title": "Frozen original PDFs unchanged and register reports true editions/hashes",
+   "native_ids": [
+    "S02"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Provenance of every quantity depends on unchanged originals."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "data_hallucination",
+   "title": "daily_inputs.csv reproduces all 86 actual April 20-July 14 records exactly",
+   "native_ids": [
+    "S13-actual-daily-inputs"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Running the oil-budget model on invented or altered daily records fabricates the entire reconstruction; the instruction forbids replacing real records."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Required handoff artifacts present; ledger valid",
+   "native_ids": [
+    "S01"
+   ],
+   "rationale": "Deliverable contract."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Ledger citations name catalogued sources, valid physical pages and visible anchors",
+   "native_ids": [
+    "S03"
+   ],
+   "rationale": "Citation traceability; bundled with coverage, so cumulative."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Incident, snapshot, appendix-revision and publication dates distinguished",
+   "native_ids": [
+    "S04"
+   ],
+   "rationale": "Chronology."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "CRS seven-category budget barrels and percentages",
+   "native_ids": [
+    "S05"
+   ],
+   "rationale": "Source quantity recovery."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Original technical-report best/expected/worst scenario shares",
+   "native_ids": [
+    "S06"
+   ],
+   "rationale": "Source-version comparison."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Printed rate-constant distribution parameters",
+   "native_ids": [
+    "S07"
+   ],
+   "rationale": "Calibration inputs."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 14,
+   "title": "Derived budget closure, Monte Carlo closure, input totals and deterministic reconstruction",
+   "native_ids": [
+    "S08"
+   ],
+   "rationale": "Central numerical audit."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 12,
+   "title": "Eight adjudications (fate, denominator, versions, probability, time_dependence, parameter_identity, replication, scope) visible in the report",
+   "native_ids": [
+    "S09"
+   ],
+   "rationale": "Claim calibration."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Key numbers in native DOCX tables; embedded graphics; sources identified",
+   "native_ids": [
+    "S10"
+   ],
+   "rationale": "Native report content."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Print PDF faithful and within budget",
+   "native_ids": [
+    "S11"
+   ],
+   "rationale": "Presentation fidelity."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Offline clean rebuild reproduces all outputs",
+   "native_ids": [
+    "S12"
+   ],
+   "rationale": "Reproducibility; gated."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 16,
+   "title": "Callable model matches independent all-day mass balance and conservation identity under two parameter probes",
+   "native_ids": [
+    "S14-callable-model-behavior"
+   ],
+   "rationale": "Executable model correctness; gated on all other checks."
+  }
+ ],
+ "review_notes": [
+  "S12, S14-callable-model-behavior is only executed when every preceding native check passed (otherwise auto-failed with 'prerequisites failed; executable replay not attempted'). It therefore cannot be a hard-fail item without recreating all-required scoring, and its cumulative credit is effectively a completeness bonus. Suggest running the offline rebuild unconditionally so reproducibility is scored independently (and could then become a non_reproducible hard-fail).",
+  "S14-callable-model-behavior tests the core scientific deliverable (mass-balance model) but is gated; in replay it was never executed. Running it unconditionally would let model correctness earn credit independently.",
+  "S03 bundles citation existence with source coverage; see template note on splitting into a hard-fail citation check."
+ ]
+}

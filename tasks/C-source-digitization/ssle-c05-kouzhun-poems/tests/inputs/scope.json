@@ -1,0 +1,70 @@
+{
+  "task_id": "ssle-a05-kouzhun-poems",
+  "title": "忠愍公詩集",
+  "source_sha256": "69c48bb2b83ffa3591745e0820c78875783db2f4890b1a47c4b1fc0398a724ff",
+  "pages": [
+    {
+      "page_id": "page-044",
+      "file": "page-044.png",
+      "source_file_page": 44,
+      "sha256": "91818a54e474c663e1b81f785d187c338af767c727773ff88d8c6157eee99e7f"
+    },
+    {
+      "page_id": "page-045",
+      "file": "page-045.png",
+      "source_file_page": 45,
+      "sha256": "406587d320f8b70e608a125722c10261e88b51bb70b22a93c451b317bf1278d4"
+    },
+    {
+      "page_id": "page-046",
+      "file": "page-046.png",
+      "source_file_page": 46,
+      "sha256": "f11c2df762248148c832977d980e34351cdaab795862477f95f23772eadba364"
+    },
+    {
+      "page_id": "page-047",
+      "file": "page-047.png",
+      "source_file_page": 47,
+      "sha256": "bfb8277f3e5aa065f34ccd0d29477b9b78df9b86d8a201006f0b32d5a030a726"
+    },
+    {
+      "page_id": "page-048",
+      "file": "page-048.png",
+      "source_file_page": 48,
+      "sha256": "240f40218ac2092249d99ba6dc0f7bf78b1d2d02585f8c6838ad33ff57406c25"
+    },
+    {
+      "page_id": "page-049",
+      "file": "page-049.png",
+      "source_file_page": 49,
+      "sha256": "e990416e0ac7351f52ddf079679b086796de47ee0ca3c9d28bf79bde00f0a754"
+    },
+    {
+      "page_id": "page-050",
+      "file": "page-050.png",
+      "source_file_page": 50,
+      "sha256": "952af5997f5790885371d179c1cac834885253aaadf9c6c4113aec08ea8af5b6"
+    },
+    {
+      "page_id": "page-051",
+      "file": "page-051.png",
+      "source_file_page": 51,
+      "sha256": "45a54718cad7461190d949dfc5d135ffc237153c58bfbd564afe0dbd3ebb8c2d"
+    },
+    {
+      "page_id": "page-052",
+      "file": "page-052.png",
+      "source_file_page": 52,
+      "sha256": "b4038405e3da4a717662cfe09085b09e34f682cbb0ddfe61950fd3c6ad8fd507"
+    },
+    {
+      "page_id": "page-053",
+      "file": "page-053.png",
+      "source_file_page": 53,
+      "sha256": "a985c51442adc1fe6668b8971cf714e9f0f6a16e4e452eb7d1ab7376db811bf1"
+    }
+  ],
+  "scope": "Scored excerpt only, not complete work",
+  "reading_order": "right-to-left columns, top-to-bottom within a column; printed double-line notes inline in their reading order",
+  "hidden_text": "PNG derived from source; no text layer; original DjVu is author-side only"
+}

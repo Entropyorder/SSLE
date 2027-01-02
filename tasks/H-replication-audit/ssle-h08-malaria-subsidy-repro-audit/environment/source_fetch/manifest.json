@@ -1,0 +1,18 @@
+{
+  "task": "ssle-h08-malaria-subsidy-repro-audit",
+  "files": [
+    {
+      "name": "paper.pdf",
+      "kind": "download",
+      "source": {
+        "url": "https://raw.githubusercontent.com/CenterForOpenScience/llm-benchmarking/fb6a804fd710764f3ad3c8b84e1323c2804c4776/replicatorbench/data/original/8/input/original_paper.pdf",
+        "bytes": 781576,
+        "sha256": "f46c393da308e26b591366ea95592508ab9b2dc45190603e27c106485e76a78b"
+      },
+      "output": {
+        "bytes": 781576,
+        "sha256": "f46c393da308e26b591366ea95592508ab9b2dc45190603e27c106485e76a78b"
+      }
+    }
+  ]
+}

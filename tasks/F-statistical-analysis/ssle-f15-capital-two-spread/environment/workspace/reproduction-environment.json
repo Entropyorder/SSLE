@@ -1,0 +1,17 @@
+{
+  "entrypoint": [
+    "python",
+    "analysis.py",
+    "MATERIAL_DIRECTORY",
+    "OUTPUT_DIRECTORY"
+  ],
+  "cpu_seconds": 900,
+  "wall_seconds": 1200,
+  "network": false,
+  "blas_threads": 1,
+  "address_space_bytes": 2147483648,
+  "maximum_file_bytes": 33554432,
+  "maximum_bundle_bytes": 134217728,
+  "maximum_entries": 2048,
+  "scoring": "Local scientific and artifact credit; no global replay cap"
+}

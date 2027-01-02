@@ -1,0 +1,28 @@
+{
+  "schema": "ssle-historical-transcription-scope-v1",
+  "title": "教會信錄",
+  "language": "cdo (Foochow/Min Dong in Chinese characters)",
+  "source_file": "source.pdf",
+  "source_sha256": "8dd0e89c58c7a24b06676e8128e4b471be9139275abd5bfeac9090b1e47e7093",
+  "pdf_page_count": 14,
+  "scored_pdf_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "context_only_pdf_pages": [
+    1,
+    2,
+    14
+  ],
+  "page_id_format": "page-{pdf_page:03d}",
+  "page_number_basis": "PDF file page index starting at 1; not printed folio numbering"
+}

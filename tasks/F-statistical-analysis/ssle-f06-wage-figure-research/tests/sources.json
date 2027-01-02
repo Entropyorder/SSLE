@@ -1,0 +1,45 @@
+{
+  "task": "ssle-f06-wage-figure-research",
+  "files": [
+    {
+      "kind": "render_png",
+      "name": "paper-anchor.png",
+      "source": {
+        "urls": [
+          "https://docs.iza.org/dp282.pdf",
+          "https://web.archive.org/web/20240915112354/https://docs.iza.org/dp282.pdf"
+        ],
+        "bytes": 254321,
+        "sha256": "add2527b55ac2959c45e5e21a1819e24560a14db59312c233f67de45bfeaaf3c"
+      },
+      "page": 36,
+      "scale_to_y": 1400,
+      "expected_size": [1082, 1400],
+      "bytes": 34170,
+      "sha256": "7b4926c7ce463febbad40dc9d3ff95f8b06147a562d4191e4289e158f7484719",
+      "fonts": [
+        {
+          "name": "arial32.exe",
+          "urls": [
+            "https://web.archive.org/web/20070101002504/http://umn.dl.sourceforge.net:80/sourceforge/corefonts/arial32.exe"
+          ],
+          "bytes": 554208,
+          "sha256": "85297a4d146e9c87ac6f74822734bdee5f4b2a722d7eaa584b7f2cbf76f478f6"
+        },
+        {
+          "name": "times32.exe",
+          "urls": [
+            "https://web.archive.org/web/20061231095534/http://umn.dl.sourceforge.net:80/sourceforge/corefonts/times32.exe"
+          ],
+          "bytes": 661728,
+          "sha256": "db56595ec6ef5d3de5c24994f001f03b2a13e37cee27bc25c58f6f43e8f807ab"
+        }
+      ],
+      "font_aliases": {
+        "Helvetica": "Arial",
+        "Times": "Times New Roman"
+      },
+      "note": "PDF page 36 (printed page 32), Figure 1. The anchor PNG is the exact Poppler render of that page; base14 Helvetica/Times are substituted with the pinned Microsoft core-font installers (Arial/Times New Roman) so the PNG reproduces the original SHA-256 byte-for-byte."
+    }
+  ]
+}

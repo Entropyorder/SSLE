@@ -1,0 +1,31 @@
+schema_version = "1.4"
+artifacts = ["/app/submission", "/app/results"]
+[task]
+name = "entro-ai/h07-immigration-joint-mi"
+[metadata.taskgen]
+verifier_engine = "pytest"
+evaluation_mode = "static"
+[metadata.ssle]
+id = "ssle-h07-immigration-joint-mi"
+domain = "H"
+domain_name = "Replication & audit"
+legacy_domain = "F"
+legacy_name = "science/goal-hard-v3-immigration-joint-mi"
+legacy_dir = "immigration"
+scoring = "ssle-rubric-v1"
+
+[agent]
+timeout_sec = 7200
+[environment]
+build_timeout_sec = 1800
+network_mode = "no-network"
+cpus = 2
+memory_mb = 2048
+[verifier]
+timeout_sec = 7200
+environment_mode = "separate"
+[verifier.environment]
+build_timeout_sec = 2400
+network_mode = "no-network"
+cpus = 2
+memory_mb = 2048

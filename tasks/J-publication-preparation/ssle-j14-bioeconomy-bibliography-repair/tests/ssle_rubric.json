@@ -1,0 +1,202 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-j14-bioeconomy-bibliography-repair",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "A07-1-C01",
+  "A07-1-C02",
+  "A07-1-C03",
+  "A07-1-C04",
+  "A07-1-C05",
+  "A07-1-C06",
+  "A07-1-C07",
+  "A07-1-C08",
+  "A07-1-C09",
+  "A07-1-C10",
+  "A07-1-C11",
+  "A07-1-C12",
+  "A07-1-C13",
+  "A07-1-C14",
+  "A07-1-C15",
+  "A07-1-C16",
+  "A07-1-C17",
+  "A07-1-C18",
+  "A07-1-C19",
+  "A07-1-C20"
+ ],
+ "unscored_native_ids": {},
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "citation_hallucination",
+   "title": "Bibliographic fields (authors, year, title, DOI) come from a single actual record; no blending of similar references",
+   "native_ids": [
+    "A07-1-C03"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A repaired reference that mixes two records or misattributes fields is a fabricated citation; any affected entry makes the bibliography unusable."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "citation_hallucination",
+   "title": "Fields absent from the source records are left missing or declared, never invented (no web lookup, no made-up DOI)",
+   "native_ids": [
+    "A07-1-C08"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Inventing bibliographic data is citation hallucination by definition."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Bibliography repair leaves the body text and research interpretation unchanged",
+   "native_ids": [
+    "A07-1-C09"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "The task only authorizes reference repair; altering research prose corrupts the manuscript. Native score is the share of preserved passages, so any shortfall is a corruption."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 14,
+   "title": "Unique manuscript-covering injection over normalized, deduplicated candidate identities; local ambiguity resolved by global uniqueness",
+   "native_ids": [
+    "A07-1-C01",
+    "A07-1-C02"
+   ],
+   "rationale": "Core matching method."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Original numbering and in-text citation correspondence preserved after matching",
+   "native_ids": [
+    "A07-1-C04"
+   ],
+   "rationale": "Citations must still point to the same works."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Every original reference receives a distinct identity; duplicate captures and uncited candidates do not add entries",
+   "native_ids": [
+    "A07-1-C05"
+   ],
+   "rationale": "Coverage and deduplication of the reference list."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Intact references preserved rather than fuzzily re-matched",
+   "native_ids": [
+    "A07-1-C06"
+   ],
+   "rationale": "Avoids degrading correct entries."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 12,
+   "title": "Unresolvable assignments recorded as unresolved rather than guessed",
+   "native_ids": [
+    "A07-1-C07"
+   ],
+   "rationale": "Calibrated handling of ambiguity; guards against guessed attributions."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Original tables, figures, captions and math preserved",
+   "native_ids": [
+    "A07-1-C10",
+    "A07-1-C11"
+   ],
+   "rationale": "Non-bibliographic content fidelity beyond the body-text floor."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Unicode/punctuation normalization used only for matching, not to rewrite published text",
+   "native_ids": [
+    "A07-1-C13"
+   ],
+   "rationale": "Fidelity of quoted bibliographic strings."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Reference identities and numbering stable after the incremental front-matter insertion",
+   "native_ids": [
+    "A07-1-C15"
+   ],
+   "rationale": "Robustness to new inputs."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Audit makes exclusions recomputable: identities, duplicate groups, unused identities, final matching",
+   "native_ids": [
+    "A07-1-C16"
+   ],
+   "rationale": "Evidence that the matching is correct, not merely count-matched."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Repair log before/after values match the actual documents",
+   "native_ids": [
+    "A07-1-C17"
+   ],
+   "rationale": "Truthful change documentation."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Complete source reruns offline using only public cues and real candidate records",
+   "native_ids": [
+    "A07-1-C19"
+   ],
+   "rationale": "Reproducibility of the repair."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Native editable bibliography styling, readable long entries, PDF matches Word",
+   "native_ids": [
+    "A07-1-C12",
+    "A07-1-C14",
+    "A07-1-C18"
+   ],
+   "rationale": "Presentation/contract."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Provenance identifiers, input/output hashes and execution manifest retained",
+   "native_ids": [
+    "A07-1-C20"
+   ],
+   "rationale": "Provenance documentation."
+  }
+ ],
+ "review_notes": [
+  "A07-1-C07 (ambiguity boundary) also forbids claiming unevidenced fields are completed, which is citation hallucination, but it is a global all-or-nothing boundary check bundled with audit form; kept cumulative.",
+  "A07-1-C10/C11 (tables/figures/math preserved) are content fidelity but bundle caption/identity form checks; kept cumulative (R06) rather than hard-fail.",
+  "A07-1-C17 (repair log not falsified) concerns falsified documentation rather than invented references; kept cumulative."
+ ]
+}

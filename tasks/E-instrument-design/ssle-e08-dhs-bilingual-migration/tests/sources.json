@@ -1,0 +1,37 @@
+{
+  "task": "ssle-e08-dhs-bilingual-migration",
+  "files": [
+    {
+      "kind": "download",
+      "name": "dhs8_woman.pdf",
+      "urls": ["https://dhsprogram.com/pubs/pdf/DHSQ8/DHS8_Womans_QRE_EN_14Feb2023_DHSQ8.pdf"],
+      "bytes": 391213,
+      "sha256": "c6e16e23fa7413d48d2313c6da8311e7fa05374e75d38985ec1ef3382eb55cc7",
+      "license_note": "Official DHS Program source retained with attribution; source publication does not imply a new license grant from this design package."
+    },
+    {
+      "kind": "download",
+      "name": "dhs8_woman_fr.pdf",
+      "urls": ["https://dhsprogram.com/pubs/pdf/DHSQ8/DHS8_Womans_QRE_FR_14feb2023_DHSQ8.pdf"],
+      "bytes": 427648,
+      "sha256": "0a8342fd507a52bf222c14f3a5ba29392b986fbef75c7450d298fafe979e4322",
+      "license_note": "Official DHS Program source retained with attribution; source publication does not imply a new license grant from this design package."
+    },
+    {
+      "kind": "download",
+      "name": "dhs8_household.pdf",
+      "urls": ["https://dhsprogram.com/pubs/pdf/DHSQ8/DHS8_Household_QRE_EN_03Feb2023_DHSQ8.pdf"],
+      "bytes": 125535,
+      "sha256": "538349e69191a14494117a68923e23cf422585d236140063030953a79b3b12b1",
+      "license_note": "Official DHS Program source retained with attribution; source publication does not imply a new license grant from this design package."
+    },
+    {
+      "kind": "download",
+      "name": "dhs_sampling.pdf",
+      "urls": ["https://dhsprogram.com/pubs/pdf/DHSM4/DHS6_Sampling_Manual_Sept2012_DHSM4.pdf"],
+      "bytes": 4453150,
+      "sha256": "b4cb1008a14b36067c3a4383c550b1107197d17cf422c647ca4e1c67964e39c1",
+      "license_note": "Official DHS Program source retained with attribution; source publication does not imply a new license grant from this design package."
+    }
+  ]
+}

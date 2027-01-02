@@ -1,0 +1,46 @@
+[
+  {
+    "source_id": "crs2013",
+    "filename": "crs-feb2013.pdf",
+    "title": "Government Assistance for AIG: Summary and Cost",
+    "edition": "CRS R42953, 2013-02-07",
+    "url": "https://www.everycrsreport.com/files/20130207_R42953_748b03abeb088d346c83298984a17916b6c0e8ac.pdf",
+    "sha256": "74afb72d1de230584ea250e319f390f8dba41a0ecf76559088662ed2c8003836",
+    "pages": 21,
+    "bytes": 356120,
+    "retrieved": "2026-11-16"
+  },
+  {
+    "source_id": "crs2017",
+    "filename": "crs-2017.pdf",
+    "title": "Government Assistance for AIG: Summary and Cost",
+    "edition": "CRS R42953, 2017-10-13",
+    "url": "https://digital.library.unt.edu/ark:/67531/metadc1042217/m2/1/high_res_d/R42953_2017Oct13.pdf",
+    "sha256": "f83d067a141616cf7377418b6d2cd31587311d02056741b4ac0037ad0d3a7e37",
+    "pages": 22,
+    "bytes": 808631,
+    "retrieved": "2026-11-16"
+  },
+  {
+    "source_id": "eesa",
+    "filename": "eesa-2008.pdf",
+    "title": "Emergency Economic Stabilization Act, Division A of Public Law 110-343",
+    "edition": "2008-10-03, 122 Stat. 3765",
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-122/pdf/STATUTE-122-Pg3765.pdf",
+    "sha256": "d39bfffecf6b74f5884cff5707cf9b592b5f3709a406589091e924012d10180a",
+    "pages": 169,
+    "bytes": 575663,
+    "retrieved": "2026-11-16"
+  },
+  {
+    "source_id": "cbo",
+    "filename": "cbo-fed-2010.pdf",
+    "title": "The Budgetary Impact and Subsidy Costs of the Federal Reserve’s Actions During the Financial Crisis",
+    "edition": "CBO study, May2010",
+    "url": "https://fraser.stlouisfed.org/files/docs/historical/fct/cbo_report_20100524.pdf",
+    "sha256": "a2a7030a5d0807e8f288e6c5e3c36e415711d2c3c8a0f17f72dba8775cb761a0",
+    "pages": 43,
+    "bytes": 8170647,
+    "retrieved": "2026-11-16"
+  }
+]

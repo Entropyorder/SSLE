@@ -1,0 +1,71 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-c06-siming-biography",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "characters",
+  "reading-structure",
+  "printed-headings",
+  "index-integrity",
+  "markdown-consistency"
+ ],
+ "unscored_native_ids": {},
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Character fidelity does not collapse (character-weighted CER <= ~2.1%)",
+   "native_ids": [
+    "characters"
+   ],
+   "pass_threshold": 0.5,
+   "rationale": "Native score is the character-weighted mean of exp(-CER/0.03); 0.5 corresponds to CER = 0.03*ln2 = 2.1%, i.e. about one error every 50 characters, roughly one per printed column. Above that rate the transcription cannot be quoted or cited in place of the scan."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 25,
+   "title": "Adjacent-page body edges recorded and matching the source (reading structure)",
+   "native_ids": [
+    "reading-structure"
+   ],
+   "rationale": "Reading order across the page break; the only remaining source-fidelity criterion."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 25,
+   "title": "Printed headings transcribed, ordered and classified as heading",
+   "native_ids": [
+    "printed-headings"
+   ],
+   "rationale": "Edition structure."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 25,
+   "title": "Join index rows agree with the delivered body edges",
+   "native_ids": [
+    "index-integrity"
+   ],
+   "rationale": "Index integrity of the deliverable."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 25,
+   "title": "CommonMark visible text agrees with JSONL per page; ordered page anchors",
+   "native_ids": [
+    "markdown-consistency"
+   ],
+   "rationale": "Format contract."
+  }
+ ],
+ "review_notes": [
+  "FORCED WEIGHTING: the native verifier emits a single 'characters' id and only five ids overall, so with the 25-point cap and >=1 veto the only valid layout is 1 hard-fail + 4x25. Character fidelity is therefore a gate (CER<=2.1%) rather than graded credit, and markdown/index carry 50%. Recommend the ocrpack verifier emit per-page characters-<page> ids (as c01-c05 do) so fidelity can be graded at ~80%.",
+  "Recorded replay used the old 1-CER character score and weights 30/35/15/10/10; its character values (~0.93) correspond to CER ~7% and would fail the current gate. Re-run before reporting.",
+  "reading-structure has a single page edge (2 pages), so it is binary."
+ ]
+}

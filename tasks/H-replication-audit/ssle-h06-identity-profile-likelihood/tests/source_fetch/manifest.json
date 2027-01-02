@@ -1,0 +1,9 @@
+{
+  "task": "ssle-h06-identity-profile-likelihood",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2944260/pdf/nihms141958.pdf",
+  "output": {
+    "name": "original-study.pdf",
+    "bytes": 358341,
+    "sha256": "e4a49cb80e6ca33fa82e77189088c7d4832280b6c543c910011b9366c52e579e"
+  }
+}

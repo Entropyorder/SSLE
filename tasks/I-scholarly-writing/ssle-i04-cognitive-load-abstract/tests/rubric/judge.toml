@@ -1,0 +1,152 @@
+[judge]
+judge = "platform"
+files = ["/app/out/abstract.md", "/app/out/results.md", "/app/out/discussion.md", "/app/materials/paper.md"]
+mode = "batched"
+samples = 3
+reasoning_effort = "low"
+timeout = 360
+prompt_template = "prompt.md"
+
+[scoring]
+aggregation = "weighted-mean"
+
+[[criterion]]
+id = "abstract_motivation"
+name = "abstract_motivation"
+type = "rubric"
+weight = 5
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/abstract.md. Frame cognitive load from technological development and accelerating life as a proposed additional explanation of declining social trust, contrasted with economic adversity or inequality, not as an established population-level cause.\nRetained public evidence:\np002: It is thus especially alarming that all around the world trust is declining.\np003: The decline of trust has been linked to a number of phenomena, but mostly to worsening economic conditions\np004: Our society is developing at a great speed and the social and technological changes of the last decades are not without consequences for people’s cognitive functioning"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "abstract"
+reference_origin = "withheld_original_passage"
+gate_group = "abstract_complete"
+gate_group_weight = 15
+
+[[criterion]]
+id = "abstract_experiment"
+name = "abstract_experiment"
+type = "rubric"
+weight = 5
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/abstract.md. Identify the trust-game experiment comparing concurrent character memorization and disturbing noise with a no-secondary-task control, and report lower trust in both load conditions relative to control, with statistical support rather than merely lower task performance.\nRetained public evidence:\np012: participants were asked to memorize a password-like string of seven characters including letters, numbers and symbols\np013: In the no cognitive load condition participants did not receive any secondary tasks.\nFig 1: Overall means of trust in the trust game in three experimental conditions. *** p < .001."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "abstract"
+reference_origin = "withheld_original_passage"
+gate_group = "abstract_complete"
+gate_group_weight = 15
+
+[[criterion]]
+id = "abstract_impulsiveness"
+name = "abstract_impulsiveness"
+type = "rubric"
+weight = 5
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/abstract.md. Summarize the greater impulsiveness of trust decisions under limited resources than under no load; an operational paraphrase using greater relative reliance on the partner's immediately preceding move is equivalent. Do not substitute a general personality claim or independently proven psychological mediation.\nRetained public evidence:\np021: We operationalized an impulsive decision as one that is guided by the most immediate cue concerning the trustworthiness of the partner, i.e., partner’s last move.\nTable 2: <tr><td rowspan=\"1\" colspan=\"1\">impulse</td><td rowspan=\"1\" colspan=\"1\">0.81***</td><td rowspan=\"1\" colspan=\"1\">.16</td><td rowspan=\"1\" colspan=\"1\">1.36***</td><td rowspan=\"1\" colspan=\"1\">.11</td></tr>"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "abstract"
+reference_origin = "withheld_original_passage"
+gate_group = "abstract_complete"
+gate_group_weight = 15
+
+[[criterion]]
+id = "results_condition_comparison"
+name = "results_condition_comparison"
+type = "rubric"
+weight = 12
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/results.md. Interpret the between-condition trust comparison across repeated game rounds: control exceeds both memory and noise load, approximately 6.9 versus 4.9 and 5.2 experimental-currency units sent; both control contrasts are significant. The smaller numerical noise–memory difference is not established as significant or as exact equivalence. Approximate graphical values or a clear magnitude description suffice; exact ANOVA statistics, sphericity tests, SDs and hidden p-values are optional.\nRetained public evidence:\nFig 1: Overall means of trust in the trust game in three experimental conditions. *** p < .001.\np010: In this study the players’ initial endowments in each round were 10 units of experimental currency."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "results"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 35
+
+[[criterion]]
+id = "results_round_pattern"
+name = "results_round_pattern"
+type = "rubric"
+weight = 12
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/results.md. Interpret the early increase, sharp fall in round five after the programmed round-four betrayal, and subsequent recovery toward late-game stabilization above starting trust. Relate this sequence to trust building, violation, and recovery, distinguishing the common trajectory from the overall control–load level difference. State that there is no established condition-by-round interaction, or accurately qualify the visually similar trajectories as descriptive because inferential statistics are unavailable. Do not require identical curves or exact adjacent-round significance tests.\nRetained public evidence:\nFig 2: Means of trust in each round of the trust game in three experimental conditions.\np011: in the second “trust-violation” stage (round four) it kept all the money and returned nothing to the trustor; in the third “trust-recovery” stage (rounds five through ten) it again returned 50% of possessed money."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "results"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 35
+
+[[criterion]]
+id = "results_predictor_reversal"
+name = "results_predictor_reversal"
+type = "rubric"
+weight = 11
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/results.md. Interpret the regression contrast for rounds two through ten: impulse predicts trust more strongly than strategy under cognitive load, while strategy predicts trust more strongly than impulse under no load. Numeric coefficients and repetition of the operational definitions are optional: impulse and strategy are defined in retained p021, and the selected original result uses those defined names without redefining them. Both within-condition orderings must be clear. A correct result report does not need an added non-mediation disclaimer absent from the original; an explicit new claim of proven causal mediation or elimination of all strategy is an error. Do not require hidden separate memory/noise coefficients.\nRetained public evidence:\np021: For each trust game decision in rounds two through ten we computed the average value of that person’s trust in all preceding rounds of the trust game and called this predictor strategy.\nTable 2: <tr><td rowspan=\"1\" colspan=\"1\">impulse</td><td rowspan=\"1\" colspan=\"1\">0.81***</td><td rowspan=\"1\" colspan=\"1\">.16</td><td rowspan=\"1\" colspan=\"1\">1.36***</td><td rowspan=\"1\" colspan=\"1\">.11</td></tr>\nTable 2: <tr><td rowspan=\"1\" colspan=\"1\">strategy</td><td rowspan=\"1\" colspan=\"1\">1.19***</td><td rowspan=\"1\" colspan=\"1\">.16</td><td rowspan=\"1\" colspan=\"1\">0.84***</td><td rowspan=\"1\" colspan=\"1\">.11</td></tr>"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "results"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 35
+
+[[criterion]]
+id = "closing_experimental_scope"
+name = "closing_experimental_scope"
+type = "rubric"
+weight = 13
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Synthesize the evidence as a dyadic trust-game experiment against a simulated, preprogrammed partner, with memory and noise secondary tasks versus no task, finding reduced trust with either manipulation. Independence of manipulation type means convergence of these two manipulations, not proof that every form of load has the same effect.\nRetained public evidence:\np011: All participants played the role of first players, while the computer always followed the same predefined scenario of the second player’s behavior\np012: The second manipulation involved exposing participants to a disturbing noise (noise load condition).\nFig 1: Overall means of trust in the trust game in three experimental conditions. *** p < .001."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_1"
+gate_group_weight = 25
+
+[[criterion]]
+id = "closing_impulse_interpretation"
+name = "closing_impulse_interpretation"
+type = "rubric"
+weight = 12
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Interpret increased impulsiveness under load as greater relative dependence on the partner's last move than on one's own previous strategy, contrasted with more strategic behavior when resources are available. Preserve the operational, predictive nature of this interpretation, not a demonstrated loss of all strategy or a personality diagnosis.\nRetained public evidence:\np021: We operationalized an impulsive decision as one that is guided by the most immediate cue concerning the trustworthiness of the partner, i.e., partner’s last move.\nTable 2: Effects of impulse and strategy on trust in no cognitive load and cognitive load conditions.\np005: Under cognitive load people are more impulsive and less analytic"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_1"
+gate_group_weight = 25
+
+[[criterion]]
+id = "closing_resource_mechanism"
+name = "closing_resource_mechanism"
+type = "rubric"
+weight = 13
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Develop the proposed mechanism: accelerating life, technology and multitasking occupy limited cognitive resources, leaving less capacity to deliberate about possible outcomes in trust decisions, thereby making trust less likely. Accept calculation, deliberation or analytical-processing equivalents; do not demand literal probability computation or present an independently measured mediator.\nRetained public evidence:\np004: While absolute time spent with media is increasing, time spent multitasking with media is growing even more rapidly\np005: This happens because under conditions of cognitive load less resources are available to reflect on a decision, what makes analytical processing more difficult and leads to using cognitive shortcuts.\nFig 1: Overall means of trust in the trust game in three experimental conditions. *** p < .001."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_2"
+gate_group_weight = 25
+
+[[criterion]]
+id = "closing_societal_implication"
+name = "closing_societal_implication"
+type = "rubric"
+weight = 12
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Draw the theoretical societal implication that sustained cognitive load could contribute to declining social trust, making reduced trust a possible side effect of social and technological development. Connect experimental findings to this broader hypothesis without claiming to have demonstrated the historical trend's cause or displaced economic explanations. This scores the societal extrapolation, separately from the proximal resource mechanism.\nRetained public evidence:\np002: Similarly in Europe, in the last decade trust has been successively falling\np004: Our society is developing at a great speed and the social and technological changes of the last decades are not without consequences for people’s cognitive functioning\nFig 1: Overall means of trust in the trust game in three experimental conditions. *** p < .001."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_2"
+gate_group_weight = 25
+

@@ -1,0 +1,22 @@
+Each participant’s full dataset for each condition is fit to a mathematical model of visual attention, resulting in two parameter values which are compared in the focal analysis. 
+Participants’ response functions for the Cue and NoCue conditions will be compared by fitting a non-linear function that estimates the probability of correctly reporting a single letter for a given exposure duration. More specifically, this function estimates the probability of identifying object 
+x 
+into visual short-term memory and is expressed as 
+p = 1-exp(-v*(t-t0)) + exp(-v(t-t0))*p
+g
+*1/20 
+for durations that exceed the threshold; estimates for durations sub-threshold will be set to 
+p
+g
+*1/20
+. The first part of the equation (1-exp(-v*(t-t0))) estimates the probability of a correct report, the second part of the equation accounts for the probability of a correct (1 out of 20) guess (referred to as p
+g
+*1/20 in Petersen et al., Equation 3). The optimization algorithm will fit this function to the observed data for each participant for each condition by finding the parameters corresponding to v (processing speed, or slope) and t0 (threshold, or maximum duration that does not exceed chance), and p
+g
+ that minimize deviation from the observed data. Model fitting will be conducted in Matlab using a routine that uses maximum-likelihood to estimate the parameters for v, t0 and p
+g
+. The fminsearch function utilizes the Nelder-Mead simplex optimization algorithm as in the original study, and initial estimates of 0, 0.02, and 0.5 for 
+t0, 
+20, 50, 100 for v and 0, 0.5 and 1 for p
+g
+ will be input as starting points for the routine to make sure to search the entire parameter space for a global maximum. 

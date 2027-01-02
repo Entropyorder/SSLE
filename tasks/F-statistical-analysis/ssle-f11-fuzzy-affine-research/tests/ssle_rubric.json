@@ -1,0 +1,314 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-f11-fuzzy-affine-research",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "C01",
+  "C02",
+  "C03",
+  "C04",
+  "C05",
+  "C06",
+  "C07",
+  "C08",
+  "C09",
+  "C10",
+  "C11",
+  "C12",
+  "C13",
+  "C14",
+  "C15",
+  "C16",
+  "C17",
+  "C21",
+  "C22",
+  "C23",
+  "C24",
+  "C25",
+  "C26",
+  "V01",
+  "V02",
+  "V03",
+  "D01"
+ ],
+ "unscored_native_ids": {},
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Original-sample exclusions, cutoff and unused-food audit",
+   "native_ids": [
+    "C01"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Original-sample exclusions and cutoff audit define the RD sample."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Isolated offline rerun reproduces the submitted scientific quantities",
+   "native_ids": [
+    "C24"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Isolated rerun of analysis.py must reproduce the submitted scientific quantities (REPLAY_CONSISTENCY: a reproducible scientific mistake still passes)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Actual support counts and conditional means for every exclusion radius",
+   "native_ids": [
+    "C02"
+   ],
+   "rationale": "Core result correctness against original-data estimands. Native weight 4."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Joint nearest-neighbour original-observation covariance, including cross outcomes",
+   "native_ids": [
+    "C03"
+   ],
+   "rationale": "Statistical inference and uncertainty quantification. Native weight 8."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Restricted scalar weights satisfy both intercept and slope moments",
+   "native_ids": [
+    "C04"
+   ],
+   "rationale": "Identification / estimand content. Native weight 8."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Full component weights satisfy the target moments, allowing balanced zero-coefficient auxiliaries",
+   "native_ids": [
+    "C05"
+   ],
+   "rationale": "Identification / estimand content. Native weight 8."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Restricted estimates, full-covariance uncertainty and exact Peano bias-aware intervals at the submitted weights",
+   "native_ids": [
+    "C06"
+   ],
+   "rationale": "Statistical inference and uncertainty quantification. Native weight 16."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Full affine estimates, full-covariance uncertainty and exact Peano bias-aware intervals at the submitted weights",
+   "native_ids": [
+    "C07"
+   ],
+   "rationale": "Statistical inference and uncertainty quantification. Native weight 16."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Feasible restricted operators attain the minimum half-length within the public objective tolerance",
+   "native_ids": [
+    "C08"
+   ],
+   "rationale": "Identification / estimand content. Native weight 16."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Feasible full affine operators attain the minimum half-length within the public objective tolerance",
+   "native_ids": [
+    "C09"
+   ],
+   "rationale": "Identification / estimand content. Native weight 16."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Triangular comparator selects a rank-valid, concentration-valid near-best grid bandwidth and reports its actual interval",
+   "native_ids": [
+    "C10"
+   ],
+   "rationale": "Robustness and sensitivity analysis. Native weight 8."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Joint moments, covariance and scalar bias projections use the two submitted operators on the same records",
+   "native_ids": [
+    "C11"
+   ],
+   "rationale": "Statistical inference and uncertainty quantification. Native weight 16."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Restricted shared-function joint distance and chi-square reference comparison use the submitted operators",
+   "native_ids": [
+    "C12"
+   ],
+   "rationale": "Identification / estimand content. Native weight 16."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Full affine shared-function joint distance and chi-square reference comparison use the submitted operators",
+   "native_ids": [
+    "C13"
+   ],
+   "rationale": "Identification / estimand content. Native weight 16."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Separate scalar bias rectangles are projected in the actual joint covariance metric",
+   "native_ids": [
+    "C14"
+   ],
+   "rationale": "Robustness and sensitivity analysis. Native weight 8."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Declared anchor support functions retain shared component functions rather than a marginal rectangle",
+   "native_ids": [
+    "C15"
+   ],
+   "rationale": "Identification / estimand content. Native weight 8."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Same-operator contrast coordinates preserve coefficients, weights and the original coupled curvature class",
+   "native_ids": [
+    "C16"
+   ],
+   "rationale": "Identification / estimand content. Native weight 8."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "The induced independent marginal curvature box is evaluated separately at that same transformed operator",
+   "native_ids": [
+    "C17"
+   ],
+   "rationale": "Robustness and sensitivity analysis. Native weight 8."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Static editable SVG figures and matching rendered PNGs",
+   "native_ids": [
+    "C21"
+   ],
+   "rationale": "Presentation: editable SVG figures with matching PNGs."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 1,
+   "title": "The research briefing visibly embeds the submitted figures",
+   "native_ids": [
+    "C22"
+   ],
+   "rationale": "Presentation: briefing embeds the submitted figures."
+  },
+  {
+   "id": "R19",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The input provenance is tied to runnable source",
+   "native_ids": [
+    "C23"
+   ],
+   "rationale": "Documentation: input provenance tied to runnable source (declared hashes)."
+  },
+  {
+   "id": "R20",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The research briefing exposes numerical evidence in visible tables",
+   "native_ids": [
+    "C25"
+   ],
+   "rationale": "Presentation: numerical evidence in visible tables."
+  },
+  {
+   "id": "R21",
+   "type": "cumulative",
+   "weight": 1,
+   "title": "The invocation and actual software are declared",
+   "native_ids": [
+    "C26"
+   ],
+   "rationale": "Documentation: invocation and software versions declared."
+  },
+  {
+   "id": "R22",
+   "type": "cumulative",
+   "weight": 1,
+   "title": "Visible signs, ordering, interval meanings and units agree with submitted numerical evidence; exact numerical correctness remains program-assessed",
+   "native_ids": [
+    "V01"
+   ],
+   "rationale": "Presentation (LLM visual judge): marks agree with numerical evidence."
+  },
+  {
+   "id": "R23",
+   "type": "cumulative",
+   "weight": 1,
+   "title": "Labels and legends are readable at the original delivered PNG pixel size, without evidence-obscuring overlap or clipping; Word downscaled readability is not ass",
+   "native_ids": [
+    "V02"
+   ],
+   "rationale": "Presentation (LLM visual judge): legibility at delivered size."
+  },
+  {
+   "id": "R24",
+   "type": "cumulative",
+   "weight": 1,
+   "title": "The same claim preserves its population, units and interval meaning across figures and the submitted report",
+   "native_ids": [
+    "V03"
+   ],
+   "rationale": "Presentation (LLM visual judge): population/units/interval meaning consistent across figures and report."
+  },
+  {
+   "id": "R25",
+   "type": "cumulative",
+   "weight": 12,
+   "title": "The research memo explains three independently evidenced affine-inference relationships using actual candidate cases and public theory, with calibrated interpre",
+   "native_ids": [
+    "D01"
+   ],
+   "rationale": "Interpretation / diagnosis calibrated to the submitted evidence (LLM judge)."
+  }
+ ],
+ "review_notes": [
+  "The native 0.49 replay-failure cap is replaced by the C24 non_reproducible hard-fail (stricter: reward 0 instead of a 0.49 cap).",
+  "No negative-weight (penalty) checks exist in this rubric (staging and authoring copies identical); no penalty semantics needed handling.",
+  "Native feedback.json is only written when the native reward is exactly 0 or 1 (binary outcomes); otherwise the scoring layer reads metrics.json, whose checks carry fractional 'score'. Both paths map to the same ids."
+ ]
+}

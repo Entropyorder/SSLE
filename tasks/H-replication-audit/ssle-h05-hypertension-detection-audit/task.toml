@@ -1,0 +1,27 @@
+schema_version = "1.4"
+artifacts = ["/app/submission", "/app/results"]
+[task]
+name = "entro-ai/h05-hypertension-detection-audit"
+[metadata.taskgen]
+verifier_engine = "pytest"
+evaluation_mode = "static"
+[metadata.ssle]
+id = "ssle-h05-hypertension-detection-audit"
+domain = "H"
+domain_name = "Replication & audit"
+legacy_domain = "F"
+legacy_name = "science/goal-hypertension-joint-likelihood-region-v15"
+legacy_dir = "hypertension-detection"
+scoring = "ssle-rubric-v1"
+
+[agent]
+timeout_sec = 7200
+[environment]
+build_timeout_sec = 1800
+network_mode = "no-network"
+[verifier]
+timeout_sec = 1200
+environment_mode = "separate"
+[verifier.environment]
+build_timeout_sec = 1800
+network_mode = "no-network"

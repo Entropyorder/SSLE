@@ -1,0 +1,34 @@
+schema_version = "1.4"
+artifacts = ["/app/submission"]
+[task]
+name = "entro-ai/f12-capital-horizon-joint"
+description = "Raw-data scientific figure and interpretation research"
+[metadata]
+qualification = "research_candidate"
+[metadata.ssle]
+id = "ssle-f12-capital-horizon-joint"
+domain = "F"
+domain_name = "Statistical analysis & figures"
+legacy_domain = "D"
+legacy_name = "ssle/capital-horizon-joint-v1-20261114-r6"
+legacy_dir = "12-资本跨期限联合价格"
+scoring = "ssle-rubric-v1"
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 1200
+cpus = 2
+memory_mb = 4096
+storage_mb = 8192
+[agent]
+timeout_sec = 7200
+network_mode = "no-network"
+[verifier]
+timeout_sec = 4800
+environment_mode = "separate"
+[verifier.environment]
+network_mode = "public"
+[verifier.env]
+JUDGE_BASE_URL = "${JUDGE_BASE_URL}"
+JUDGE_MODEL = "${JUDGE_MODEL}"
+JUDGE_API_KEY = "${JUDGE_API_KEY}"

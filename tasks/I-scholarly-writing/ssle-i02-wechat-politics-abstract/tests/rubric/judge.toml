@@ -1,0 +1,138 @@
+[judge]
+judge = "platform"
+files = ["/app/out/abstract.md", "/app/out/results.md", "/app/out/discussion.md", "/app/materials/paper.md"]
+mode = "batched"
+samples = 3
+reasoning_effort = "low"
+timeout = 360
+prompt_template = "prompt.md"
+
+[scoring]
+aggregation = "weighted-mean"
+
+[[criterion]]
+id = "abstract_intensity_contrast"
+name = "abstract_intensity_contrast"
+type = "rubric"
+weight = 5
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/abstract.md. Contrast the positive association of WeChat intensity with online government/politics discussion against its lack of significant association with either internal or external efficacy. Do not translate nonsignificance into proof of no possible effect. A concise summary that WeChat fosters/provides a channel for discussion, immediately contrasted with intensity not enhancing either efficacy dimension, conveys the original abstract's relationship and qualifies even without repeating intensity in the positive clause. Do not require a more explicit predictor phrase than the selected original provides.\nRetained public evidence:\nTable 3: <tr><td>Intensity WeChat use</td><td>0.17</td><td>2.05*</td><td>-0.06</td><td>-0.69</td><td>-0.02</td><td>-0.17</td></tr>"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "abstract"
+reference_origin = "withheld_original_passage"
+gate_group = "abstract_complete"
+gate_group_weight = 15
+
+[[criterion]]
+id = "abstract_motives_implication"
+name = "abstract_motives_implication"
+type = "rubric"
+weight = 10
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/abstract.md. Report information/cognition and recognition motives as positive predictors of internal efficacy and connect the pattern to the potential civic/democratic engagement relevance of mobile communication in the Chinese/developing-country setting, without treating democratization as a measured outcome.\nRetained public evidence:\nTable 3: <tr><td>Recognition needs</td><td>-0.09</td><td>-1.30</td><td>.083</td><td>1.23</td><td>0.158</td><td>2.22*</td></tr>\nTable 3: <tr><td>Cognition needs</td><td>-0.09</td><td>-1.48</td><td>0.02</td><td>0.24</td><td>0.19</td><td>2.71**</td></tr>\np044: it is plausible that those who become more active in using their mobile app tend to be involved in mass-mediated and interpersonal political communication online\n\nAdditional indispensable component (no standalone credit):\nAssess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/abstract.md. Identify the uses-and-gratifications study of Chinese college students, using a survey of 282 WeChat users to relate motives and mobile-use intensity to online political discussion and political efficacy. Present this as an empirical relationship study, not an experiment.\nRetained public evidence:\np026: a total of 282 respondents aged 18 years or older from China filled in the questionnaires\np040: extends the theory of uses and gratification to the new media adoption in the political life of people\np041: investigates how the motivations, political interest, and WeChat use on mobile devices associate with political discussion and political efficacy"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "abstract"
+reference_origin = "withheld_original_passage"
+gate_group = "abstract_complete"
+gate_group_weight = 15
+
+[[criterion]]
+id = "results_intensity_models"
+name = "results_intensity_models"
+type = "rubric"
+weight = 12
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/results.md. Explain separate hierarchical regressions for discussion and two efficacy dimensions; intensity positively predicts discussion (coefficient about .17, significant at .05), but neither efficacy dimension significantly. Convey support for the discussion hypothesis but not the intensity-efficacy hypotheses; labels are optional. Do not require the gold's swapped null coefficients, unavailable exact p-values or whole-model significance claims.\nRetained public evidence:\np033: hierarchical multiple OLS regression analysis was implemented to explore the extent to which respondents used the WeChat for online political discussion and political efficacy\nTable 3: <tr><td>Intensity WeChat use</td><td>0.17</td><td>2.05*</td><td>-0.06</td><td>-0.69</td><td>-0.02</td><td>-0.17</td></tr>"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "results"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 35
+
+[[criterion]]
+id = "results_discussion_motives__results_discussion_controls"
+name = "results_discussion_motives__results_discussion_controls"
+type = "rubric"
+weight = 12
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/results.md. Among measured motives, fashion/status alone significantly positively predicts discussion (about .16); informational and entertainment motives fail to support the hypothesized positive-information/negative-recreation pattern. Distinguish fashion/status from entertainment despite their shared recreational grouping.\nRetained public evidence:\nTable 3: <tr><td>Fashion or status</td><td>0.16</td><td>2.65**</td><td>0.31</td><td>5.09 ***</td><td>-0.02</td><td>-0.26</td></tr>\nTable 3: <tr><td>Entertainments</td><td>-0.09</td><td>-1.40</td><td>-0.06</td><td>-0.94</td><td>-0.10</td><td>-1.44</td></tr>\nTable 3: <tr><td>Cognition needs</td><td>-0.09</td><td>-1.48</td><td>0.02</td><td>0.24</td><td>0.19</td><td>2.71**</td></tr>\n\nAssess ONLY /app/out/results.md. Interpret political interest as positively associated with discussion (about .41), and age as negatively associated (about -.14), with other demographic predictors not significant in the displayed table. Relate coefficients to greater discussion among more interested/younger respondents rather than treating block order as causal importance. No disputed variance-increment ranking is required.\nRetained public evidence:\nTable 3: <tr><td>Political interest</td><td>0.41</td><td>6.47***</td><td>0.19</td><td>2.95**</td><td>0.22</td><td>3.28**</td></tr>\nTable 3: <tr><td>Age</td><td>-0.14</td><td>-2.08*</td><td>-0.23</td><td>-3.32*</td><td>-0.16</td><td>-2.26*</td></tr>"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "results"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 35
+
+[[criterion]]
+id = "results_external__results_internal"
+name = "results_external__results_internal"
+type = "rubric"
+weight = 11
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/results.md. For external efficacy, interpret positive fashion/status (.31) and accessibility (.21) associations, fashion/status the larger coefficient of these two; also report age-negative and political-interest-positive associations. Accept the published efficacy interpretation or an explicit qualification about the negatively worded item; do not require a variance-majority claim.\nRetained public evidence:\nTable 3: <tr><td>Fashion or status</td><td>0.16</td><td>2.65**</td><td>0.31</td><td>5.09 ***</td><td>-0.02</td><td>-0.26</td></tr>\nTable 3: <tr><td>Accessibility</td><td>-0.05</td><td>-0.74</td><td>0.21</td><td>3.18**</td><td>0.12</td><td>1.72</td></tr>\nTable 3: <tr><td>Age</td><td>-0.14</td><td>-2.08*</td><td>-0.23</td><td>-3.32*</td><td>-0.16</td><td>-2.26*</td></tr>\nTable 3: <tr><td>Political interest</td><td>0.41</td><td>6.47***</td><td>0.19</td><td>2.95**</td><td>0.22</td><td>3.28**</td></tr>\n\nAssess ONLY /app/out/results.md. Interpret recognition and cognition/information motives as positive internal-efficacy predictors (roughly .16 and .18–.19), unlike intensity. Explain information seeking as associated with political confidence, and report negative age and positive political-interest relationships for internal efficacy. Do not convert these outcomes into observed political participation or require the erroneous H4a/total-hypothesis summary. In this original efficacy paragraph, loose closing wording about online political activities may be interpreted as political orientation/confidence if the paragraph otherwise clearly assigns results to internal efficacy. Do not infer a newly measured participation outcome from that ambiguous phrase alone. Explicit new claims of measured behavioral participation still fail that component.\nRetained public evidence:\nTable 3: <tr><td>Recognition needs</td><td>-0.09</td><td>-1.30</td><td>.083</td><td>1.23</td><td>0.158</td><td>2.22*</td></tr>\nTable 3: <tr><td>Cognition needs</td><td>-0.09</td><td>-1.48</td><td>0.02</td><td>0.24</td><td>0.19</td><td>2.71**</td></tr>\nTable 3: <tr><td>Age</td><td>-0.14</td><td>-2.08*</td><td>-0.23</td><td>-3.32*</td><td>-0.16</td><td>-2.26*</td></tr>\nTable 3: <tr><td>Political interest</td><td>0.41</td><td>6.47***</td><td>0.19</td><td>2.95**</td><td>0.22</td><td>3.28**</td></tr>\np012: information from the new media is a crucial source that can reinforce one’s ability and confidence to engage in politics"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "results"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 35
+
+[[criterion]]
+id = "closing_discussion_mechanism"
+name = "closing_discussion_mechanism"
+type = "rubric"
+weight = 9
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Explain why fashion/status can relate to discussion: keeping up with peers/social trends is social connection, not merely amusement. Connect greater intensity and discussion to WeChat's opportunity for exchanging political views in China's constrained media setting. These are interpretations or possible mechanisms, not experimentally proven mediation.\nRetained public evidence:\np035: Fashion/status (eigenvalue = 1.90, Cronbach’s alpha = 0.94, variance explained: 13.81 percent) is related to look cool, fashion and stylish\nTable 3: <tr><td>Fashion or status</td><td>0.16</td><td>2.65**</td><td>0.31</td><td>5.09 ***</td><td>-0.02</td><td>-0.26</td></tr>\np008: Due to mass media are strictly controlled by the government in China, the Internet has increasingly become a perfect public sphere for like-minded users to touch on some of politically touchy topics\np044: it is plausible that those who become more active in using their mobile app tend to be involved in mass-mediated and interpersonal political communication online"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_1"
+gate_group_weight = 17
+
+[[criterion]]
+id = "closing_external_reasoning"
+name = "closing_external_reasoning"
+type = "rubric"
+weight = 8
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Connect accessibility/convenience and fashion/status with external rather than internal efficacy. Develop the proposed convenience-to-interaction/support-to-community-bonds reasoning and relate external efficacy to perceived government responsiveness, allowing measurement caveats and avoiding proof of mediation.\nRetained public evidence:\nTable 3: <tr><td>Accessibility</td><td>-0.05</td><td>-0.74</td><td>0.21</td><td>3.18**</td><td>0.12</td><td>1.72</td></tr>\nTable 3: <tr><td>Fashion or status</td><td>0.16</td><td>2.65**</td><td>0.31</td><td>5.09 ***</td><td>-0.02</td><td>-0.26</td></tr>\np035: includes four items that estimate how the WeChat assists users respond to friends and strangers anytime and anywhere\np011: external efficacy refers to citizens’ perceptions that officials and government institutions are likely to be responsive to their needs and interests"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_1"
+gate_group_weight = 17
+
+[[criterion]]
+id = "closing_internal_reasoning"
+name = "closing_internal_reasoning"
+type = "rubric"
+weight = 9
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Explain recognition and cognition/information motives as related to internal political competence/confidence: recognition involves self-confidence/identity and information seeking can improve political understanding. Contrast this with trivial/amusement use without asserting a statistically demonstrated negative entertainment effect. The published contrast with trivial/amusement use (including the phrase opposite appears to be the case) is accepted as a theoretical interpretation in this closing section, without requiring an explicit new nonsignificance disclaimer absent from the original. Penalize only an explicit newly asserted statistical negative entertainment effect or proven causal mechanism; do not infer such a claim from a faithful interpretive contrast alone.\nRetained public evidence:\np035: students use the social media site principally to develop self-confidence, win respect and support, build their own personal identity gain and so on\np012: information from the new media is a crucial source that can reinforce one’s ability and confidence to engage in politics\np017: However, recreational use is not found a positive association with political efficacy\nTable 3: <tr><td>Cognition needs</td><td>-0.09</td><td>-1.48</td><td>0.02</td><td>0.24</td><td>0.19</td><td>2.71**</td></tr>\nTable 3: <tr><td>Recognition needs</td><td>-0.09</td><td>-1.30</td><td>.083</td><td>1.23</td><td>0.158</td><td>2.22*</td></tr>"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_2"
+gate_group_weight = 33
+
+[[criterion]]
+id = "closing_scope_measurement"
+name = "closing_scope_measurement"
+type = "rubric"
+weight = 24
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Explain restricted generalizability from the student sample to all Chinese young people, motivating broader age/employment coverage. Explain that the adapted aggregate intensity measure can obscure distinct contact/use patterns, motivating multidimensional or more differentiated measurement and improved reliability. Do not require the authors' unobservable budget rationale or a specific future instrument.\nRetained public evidence:\np026: all the respondents were selected by using snowball sampling method\np026: Sampling procedures started with posting links to the online questionnaire on popular forums and social networking sites among Chinese students for two weeks\np029: Responses to the entire set of nine questions were subsequently averaged to establish a WeChat intensity scale for later study\np044: different requirement types, can bring about radical results, which might not be evident if scholars only gauged frequently of media technology use\n\nAdditional indispensable component (no standalone credit):\nAssess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Recognize cross-sectional data as unable to resolve whether student social-media behavior over time increases civic/political involvement; motivate longitudinal research to examine temporal/causal models rather than treating the present associations as a demonstrated causal sequence. Longitudinal data alone need not be described as sufficient causal identification.\nRetained public evidence:\np026: respondents aged 18 years or older from China filled in the questionnaires from August to September 2015\np033: hierarchical multiple OLS regression analysis was implemented to explore the extent to which respondents used the WeChat for online political discussion and political efficacy\np044: it is plausible that those who become more active in using their mobile app tend to be involved in mass-mediated and interpersonal political communication online"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_2"
+gate_group_weight = 33
+

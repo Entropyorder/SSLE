@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "task_id": "ssle-a06-siming-biography-short",
+  "layout": "continuous",
+  "pages": [
+    {
+      "page_id": "page-008",
+      "image": "page-008.png",
+      "source_page": 1
+    },
+    {
+      "page_id": "page-009",
+      "image": "page-009.png",
+      "source_page": 1
+    }
+  ],
+  "weights": {
+    "characters": 30,
+    "structure": 35,
+    "headings": 15,
+    "index": 10,
+    "markdown": 10
+  },
+  "heading_policy": "书名、卷题、篇题为heading；署名、官衔、正文、原书注释为body，排除重复版心、页码和馆藏章。",
+  "materials": {
+    "page-008.png": "a4280b28b47fac68fc87407054984222e0a378676691a58e723e3b58a6802e94",
+    "page-009.png": "8d4a9c6124bc1db677884bb1a9d37f094e423d361c895c22af334fb3f8139406"
+  },
+  "sources": [
+    {
+      "file": "page-008.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CADAL01060126_%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu"
+    },
+    {
+      "file": "page-009.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CADAL01060126_%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu"
+    }
+  ]
+}

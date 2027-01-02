@@ -1,0 +1,35 @@
+[
+  {
+    "source_id": "technical",
+    "filename": "oil-budget-nov2010.pdf",
+    "title": "Oil Budget Calculator: Deepwater Horizon, Technical Documentation",
+    "edition": "Federal Interagency Solutions Group, November2010",
+    "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PR-PURL-gpo1684/pdf/GOVPUB-PR-PURL-gpo1684.pdf",
+    "sha256": "69839be9807f903d1dd416e7c19640d79afc205bbacaae5527e923836e40e3c8",
+    "pages": 217,
+    "bytes": 9674577,
+    "retrieved": "2026-11-16"
+  },
+  {
+    "source_id": "crs",
+    "filename": "crs-jan2011.pdf",
+    "title": "Deepwater Horizon Oil Spill: The Fate of the Oil",
+    "edition": "CRS R41531, 2011-01-05",
+    "url": "https://www.everycrsreport.com/files/20110105_R41531_4145b2f73dbe7eebaa18e88d1bb444c9aa796fc9.pdf",
+    "sha256": "f6f5be5dd183bcfbc0e913eb56068db2ac9902aaa44a06407e34abdd3a22f12a",
+    "pages": 26,
+    "bytes": 1018088,
+    "retrieved": "2026-11-16"
+  },
+  {
+    "source_id": "commission",
+    "filename": "commission-estimates-2010.pdf",
+    "title": "The Use of Surface and Subsea Dispersants During the BP Deepwater Horizon Oil Spill",
+    "edition": "National Commission staff working paperNo.4, 2010",
+    "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PR-PURL-gpo184/pdf/GOVPUB-PR-PURL-gpo184.pdf",
+    "sha256": "4718563be1ecd27b2a7563cd997d4d98678c9818f9330a942808dac25d70f58b",
+    "pages": 21,
+    "bytes": 431682,
+    "retrieved": "2026-11-16"
+  }
+]

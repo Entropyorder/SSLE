@@ -1,0 +1,11 @@
+{
+  "id": "C05",
+  "scope": "孟加拉国、巴西、哥伦比亚、埃及、埃塞俄比亚、印度、印度尼西亚、肯尼亚、墨西哥、尼泊尔、尼日利亚、巴基斯坦、秘鲁、菲律宾、南非、越南；2000—2023年。",
+  "research_context": "发展金融团队将侨汇作为外部资源研究，需要用真实美元金额和GDP占比制作国别报告，同时识别来源修订和定义差异造成的核对残差。",
+  "authorship": "Research assignment composed for this benchmark; official observations and questionnaires are not synthetic. This is not a claim of an actual client commission.",
+  "data_generation_forbidden": true,
+  "analysis_data_available": true,
+  "extension": null,
+  "main_workbook": "remittances_reconciliation.xlsx",
+  "external_network_at_solve_time": false
+}

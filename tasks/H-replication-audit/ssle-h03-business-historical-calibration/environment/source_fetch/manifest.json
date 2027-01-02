@@ -1,0 +1,18 @@
+{
+  "task": "ssle-h03-business-historical-calibration",
+  "files": [
+    {
+      "name": "original-methods-paper.pdf",
+      "kind": "download",
+      "source": {
+        "url": "https://raw.githubusercontent.com/CenterForOpenScience/llm-benchmarking/fb6a804fd710764f3ad3c8b84e1323c2804c4776/robustness/data/McDevitt_JournPoliEco_2014_yQeR/WW7AB/mcdevitt-abusinessname-2014__1_.pdf",
+        "bytes": 2702831,
+        "sha256": "496672994acb6c6321102e73ce27f2c659f85e0d6fec1939bc3778d025a4ea64"
+      },
+      "output": {
+        "bytes": 2702831,
+        "sha256": "496672994acb6c6321102e73ce27f2c659f85e0d6fec1939bc3778d025a4ea64"
+      }
+    }
+  ]
+}

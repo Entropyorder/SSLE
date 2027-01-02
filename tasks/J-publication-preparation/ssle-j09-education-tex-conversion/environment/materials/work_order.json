@@ -1,0 +1,40 @@
+{
+  "id": "A05-2",
+  "scene": 5,
+  "variant": 2,
+  "title": "The evolution and driving mechanism of education inequality in China: From 2003 to 2020",
+  "doi": "10.1371/journal.pone.0314297",
+  "target_profile": {
+    "font": "DejaVu Serif",
+    "body_pt": 11,
+    "spacing": 1.5,
+    "margin_mm": 25,
+    "page_cm": [
+      21,
+      29.7
+    ],
+    "line_numbers": false
+  },
+  "source_group": "doi:10.1371/journal.pone.0314297",
+  "required_outputs": [
+    "editable.docx",
+    "editable.pdf",
+    "execution_report.json",
+    "decisions.json",
+    "resolution_audit.json",
+    "editorial_engineering.json"
+  ],
+  "source_is_real": true,
+  "editorial_orders_are_benchmark_authored": true,
+  "edition": "2026-11-17-v4",
+  "macro_policy": "TeX group scope applies; local redefinitions never leak to later paragraphs. Preserve original expanded wording. V3 adds nested two-argument RatioWrapper/Ratio around actual mathematical fractions; argument token ordering and group scope must be exact, not a plain-text macro search/replace.",
+  "incremental_required": true,
+  "scoring_contract": {
+    "independent_criteria": 20,
+    "maximum_criteria": 30,
+    "minimum_criteria": 10,
+    "total_points": 100,
+    "all_test_cases_including_incremental_and_negative_controls_share_criterion_ids": true
+  },
+  "v4_contract": "多处真实论文表格行用同名宏包装，局部重定义改变参数顺序，包含可选默认参数、显式可选参数和嵌套调用。必须按词法作用域恢复正确单元格归属；全球替换宏名或只保证编译会产生单元格内容错序。保留原论文中存在的数学，不人为新增数学内容。"
+}

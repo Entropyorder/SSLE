@@ -1,0 +1,1061 @@
+{
+  "entries": [
+    {
+      "item_id": "R01",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "John P. A. Ioannidis"
+        ],
+        "year": 2005,
+        "title": "Why Most Published Research Findings Are False",
+        "venue": "PLoS Medicine",
+        "volume": "2",
+        "issue": "8",
+        "pages": "e124",
+        "doi": "10.1371/journal.pmed.0020124"
+      },
+      "explanation": "Correct pages. PLoS Medicine2(8):e124 is an article identifier.124–130 invents a journal page interval.",
+      "evidence_ids": [
+        "E001",
+        "E002",
+        "E003"
+      ],
+      "version_resolution": "The product-beta extension is real, but the source conditions on AT LEAST ONE claimed significant finding among independent studies. For unequal powers this is 1−product(beta_i) under a true relationship, against 1−(1−alpha)^n under null; it is not the event all four are significant. If the event is all four independent tests significant, the likelihood terms are product(1−beta_i) and alpha^4, subject to the same model/prior assumptions. Shared observations generally invalidate the independent product forms. R is pre-study odds, with prior probability R/(R+1), not an interchangeable prevalence. The task is to audit citation applicability and conditioning events, not infer field truth frequencies or recompute an empirical replication project.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "false-findings.pdf, physical PDF page 1; definition of R, prior probability, power and alpha; false-findings.pdf, physical PDF page 2; event and equal-power n-team formula; false-findings.pdf, physical PDF page 2; unequal-power product-beta extension",
+        "reason": "The product-beta extension is real, but the source conditions on AT LEAST ONE claimed significant finding among independent studies. For unequal powers this is 1−product(beta_i) under a true relationship, against 1−(1−alpha)^n under null; it is not the event all four are significant. If the event is all four independent tests significant, the likelihood terms are product(1−beta_i) and alpha^4, subject to the same model/prior assumptions. Shared observations generally invalidate the independent product forms. R is pre-study odds, with prior probability R/(R+1), not an interchangeable prevalence. The task is to audit citation applicability and conditioning events, not infer field truth frequencies or recompute an empirical replication project.",
+        "findings": [
+          {
+            "id": "R01-A1",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E003",
+                "quote": "increasing number of independent \nstudies, PPV tends to decrease, unless \n1 − β < α, i.e., typically 1 − β < 0.05. \nThis is shown for different levels of \npower and for different pre-study odds \nin Figure 2. For n studies of different \npower, the term βn is replaced by the \nproduct of the terms βi for i = 1 to n,",
+                "physical_page": 2
+              }
+            ]
+          },
+          {
+            "id": "R01-A2",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E003",
+                "quote": "about their data. Regardless, reverse \nbias may be modeled in the same way as \nbias above. Also reverse bias should not \nbe confused with chance variability that \nmay lead to missing a true relationship \nbecause of chance.\nTesting by Several Independent \nTeams",
+                "physical_page": 2
+              }
+            ]
+          },
+          {
+            "id": "R01-A3",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E003",
+                "quote": "Bias\nFirst, let us deﬁ ne bias as the \ncombination of various design, data, \nanalysis, and presentation factors that \ntend to produce research ﬁ ndings \nwhen they should not be produced. \nLet u be the proportion of probed \nanalyses that would not have been",
+                "physical_page": 2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R02",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "Katherine S. Button",
+          "John P. A. Ioannidis",
+          "Claire Mokrysz",
+          "Brian A. Nosek",
+          "Jonathan Flint",
+          "Emma S. J. Robinson",
+          "Marcus R. Munafò"
+        ],
+        "year": 2013,
+        "title": "Power failure: why small sample size undermines the reliability of neuroscience",
+        "venue": "Nature Reviews Neuroscience",
+        "volume": "14",
+        "issue": "5",
+        "pages": "365-376",
+        "doi": "10.1038/nrn3475"
+      },
+      "explanation": "Correct year.",
+      "evidence_ids": [
+        "E004",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R03",
+      "status": "corrected",
+      "error_fields": [
+        "doi"
+      ],
+      "corrected": {
+        "authors": [
+          "Daniele Fanelli"
+        ],
+        "year": 2010,
+        "title": "“Positive” Results Increase Down the Hierarchy of the Sciences",
+        "venue": "PLoS ONE",
+        "volume": "5",
+        "issue": "4",
+        "pages": "e10068",
+        "doi": "10.1371/journal.pone.0010068"
+      },
+      "explanation": "Correct doi.",
+      "evidence_ids": [
+        "E005",
+        "E002",
+        "E006"
+      ],
+      "version_resolution": "Physical page 4 states the first-hypothesis rule for N=151 multiple-hypothesis papers and the roughly 2.3 odds contrast after adjustment for pure/applied and multiple-hypothesis status. The response is positive reported support, not true/false findings. Odds differ from probabilities: a baseline positive probability p0 maps under OR theta to theta*p0/(1−p0+theta*p0), so one must not call theta a probability ratio. Changing the coding to any-positive per multi-hypothesis paper changes the response and selection mechanism; the reported coefficient cannot be asserted to remain unchanged. Also distinguish the approximately fivefold discipline-specific contrast (Psychology/Economics versus Space Science) from the 2.3 domain contrast.",
+      "claim_audit": {
+        "verdict": "supported",
+        "source_locator": "positive-hierarchy.pdf, physical PDF page 4; first-hypothesis sampling/coding rule and domain imbalance; positive-hierarchy.pdf, physical PDF page 4; fivefold discipline contrast versus adjusted domain odds; positive-hierarchy.pdf, physical PDF page 4; approximately 2.3 social/physical odds after two controls",
+        "reason": "Physical page 4 states the first-hypothesis rule for N=151 multiple-hypothesis papers and the roughly 2.3 odds contrast after adjustment for pure/applied and multiple-hypothesis status. The response is positive reported support, not true/false findings. Odds differ from probabilities: a baseline positive probability p0 maps under OR theta to theta*p0/(1−p0+theta*p0), so one must not call theta a probability ratio. Changing the coding to any-positive per multi-hypothesis paper changes the response and selection mechanism; the reported coefficient cannot be asserted to remain unchanged. Also distinguish the approximately fivefold discipline-specific contrast (Psychology/Economics versus Space Science) from the 2.3 domain contrast.",
+        "findings": [
+          {
+            "id": "R03-A1",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E006",
+                "quote": "(tot N = 685, Wald = 9.669, df = 1, p = 0.002, OR(95%CI) =\n2.046(1.303–3.213), while no difference between human and non-\nhuman was observed among biological, non-behavioural studies\n(tot N = 1328, Wald = 0.232, df = 1, p = 0.630, OR(95%CI) =\n1.088(0.771–1.537); power to detect a small, medium and large\neffect, respectively = 0.551, 0.991 and 0.999). These latter reported\nsignificantly more positive results than behavioural studies on\nnon-humans\n(tot\nN = 1511,\nWald = 4.764,\ndf = 1,\np = 0.029,\nOR(95%CI) = 1.541(1.045–2.273).\nConfounding factors and corrected Odds-Ratios\nPositive and negative results were not significantly associated\nwith the five-year impact factor of the journal standardized by\ndiscipline (N = 2273, Student’s t (equal variances not assumed) =\n-1.356,\ndf = 511.827,\np = 0.176;\npower\nto\ndetect\na\nsmall\neffect = 0.968), nor to the year of publication (X2 = 11.413,\ndf = 7, p = 0.122, Cramer’s V = 0.068; power to detect a small\neffect = 0.97). Controlling for these two factors in regression",
+                "physical_page": 4
+              }
+            ]
+          },
+          {
+            "id": "R03-A2",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E006",
+                "quote": "subfields and/or specific factors that might influence outcomes.\nThese factors, summarized below, are few and could be tested by\nfuture studies.\nThe probability of a paper to report a positive result depends\nessentially on three components: 1-whether the tested hypothesis\nis actually true or false; 2-logical and methodological rigour with\nTable 1. Logistic regression slope, standard error, Wald test\nwith statistical significance, Odds Ratio and 95% Confidence",
+                "physical_page": 5
+              }
+            ]
+          },
+          {
+            "id": "R03-A3",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E006",
+                "quote": "df = 7, p = 0.122, Cramer’s V = 0.068; power to detect a small\neffect = 0.97). Controlling for these two factors in regression\nmodels did not alter the results in any relevant way.\nThe frequency of negative results in papers that tested multiple\nhypotheses (N = 151, in which only the first hypothesis was\nconsidered), was significantly higher than in papers testing only\none hypothesis (X2 = 13.591, df = 1, p,0.001). Multiple-hypothe-\nses papers were more frequent in the social than in the biological\nand the physical sciences (respectively, 18.47% (number of\nmultiple papers N = 76), 4.46% (N = 62) and 1.87% (N = 12),\nX2 = 140.308, df = 2, p,0.001, Cramer’s V = 0.240), and were\nmost frequent in the discipline of Economics and Business (47%,\nN = 55). However, the frequency of negative results in multiple-\nhypotheses papers was not significantly different between disci-\nplines nor between disciplinary domains (respectively, X2 = 15.567\ndf = 17, p = 0.555, V = 0.322, and X2 = 4.303, df = 2, p = 0.116,\nV = 0.169), although only large effects can be excluded with",
+                "physical_page": 4
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R04",
+      "status": "corrected",
+      "error_fields": [
+        "title"
+      ],
+      "corrected": {
+        "authors": [
+          "Leslie K. John",
+          "George Loewenstein",
+          "Drazen Prelec"
+        ],
+        "year": 2012,
+        "title": "Measuring the Prevalence of Questionable Research Practices With Incentives for Truth Telling",
+        "venue": "Psychological Science",
+        "volume": "23",
+        "issue": "5",
+        "pages": "524-532",
+        "doi": "10.1177/0956797611430953"
+      },
+      "explanation": "Correct title.",
+      "evidence_ids": [
+        "E007",
+        "E002",
+        "E003"
+      ],
+      "version_resolution": "Ioannidis defines u over probed analyses that would otherwise not be findings but are converted to reported findings; it is neither the respondent-level ever-admission proportion nor the fraction of publications that are false. Transporting a survey percentage to u needs a measurement/selection model. The displayed formula assumes u is the same under true and null relationships. Its monotonicity statement excludes power<=alpha; at equality the positive-report probabilities under true and null are equal, so PPV is prior prevalence and constant in u. Do not treat an observed QRP prevalence as a calibrated bias parameter, or suppress the condition that determines the sign of the effect.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "false-findings.pdf, physical PDF page 2; analysis-level bias conversion definition; false-findings.pdf, physical PDF page 2; equal-u truth-status assumption and biased-PPV formula; false-findings.pdf, physical PDF page 2; monotonicity exception at power<=alpha",
+        "reason": "Ioannidis defines u over probed analyses that would otherwise not be findings but are converted to reported findings; it is neither the respondent-level ever-admission proportion nor the fraction of publications that are false. Transporting a survey percentage to u needs a measurement/selection model. The displayed formula assumes u is the same under true and null relationships. Its monotonicity statement excludes power<=alpha; at equality the positive-report probabilities under true and null are equal, so PPV is prior prevalence and constant in u. Do not treat an observed QRP prevalence as a calibrated bias parameter, or suppress the condition that determines the sign of the effect.",
+        "findings": [
+          {
+            "id": "R04-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E003",
+                "quote": "lead to even smaller probabilities of the \nresearch ﬁ ndings being indeed true. \nWe will try to model these two factors in \nthe context of similar 2 × 2 tables.\nBias\nFirst, let us deﬁ ne bias as the \ncombination of various design, data, \nanalysis, and presentation factors that",
+                "physical_page": 2
+              }
+            ]
+          },
+          {
+            "id": "R04-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E003",
+                "quote": "in the analysis or reporting of ﬁ ndings. \nSelective or distorted reporting is a \ntypical form of such bias. We may \nassume that u does not depend on \nwhether a true relationship exists \nor not. This is not an unreasonable \nassumption, since typically it is \nimpossible to know which relationships",
+                "physical_page": 2
+              }
+            ]
+          },
+          {
+            "id": "R04-A3",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E003",
+                "quote": "conducted in a scientiﬁ c ﬁ eld, the less \nlikely the research ﬁ ndings are to be \ntrue. Small sample size means smaller \npower and, for all functions above, \nthe PPV for a true research ﬁ nding \ndecreases as power decreases towards \n1 − β = 0.05. Thus, other factors being \nequal, research ﬁ ndings are more likely",
+                "physical_page": 2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R05",
+      "status": "corrected",
+      "error_fields": [
+        "venue"
+      ],
+      "corrected": {
+        "authors": [
+          "Matthew C. Makel",
+          "Jonathan A. Plucker",
+          "Boyd Hegarty"
+        ],
+        "year": 2012,
+        "title": "Replications in Psychology Research: How Often Do They Really Occur?",
+        "venue": "Perspectives on Psychological Science",
+        "volume": "7",
+        "issue": "6",
+        "pages": "537-542",
+        "doi": "10.1177/1745691612460688"
+      },
+      "explanation": "Correct venue.",
+      "evidence_ids": [
+        "E008",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R06",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Jelte M. Wicherts",
+          "Denny Borsboom",
+          "Judith Kats",
+          "Dylan Molenaar"
+        ],
+        "year": 2006,
+        "title": "The poor availability of psychological research data for reanalysis.",
+        "venue": "American Psychologist",
+        "volume": "61",
+        "issue": "7",
+        "pages": "726-728",
+        "doi": "10.1037/0003-066x.61.7.726"
+      },
+      "explanation": "Correct pages.",
+      "evidence_ids": [
+        "E009",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R07",
+      "status": "corrected",
+      "error_fields": [
+        "volume"
+      ],
+      "corrected": {
+        "authors": [
+          "Norbert L. Kerr"
+        ],
+        "year": 1998,
+        "title": "HARKing: Hypothesizing After the Results are Known",
+        "venue": "Personality and Social Psychology Review",
+        "volume": "2",
+        "issue": "3",
+        "pages": "196-217",
+        "doi": "10.1207/s15327957pspr0203_4"
+      },
+      "explanation": "Correct volume.",
+      "evidence_ids": [
+        "E010",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R08",
+      "status": "corrected",
+      "error_fields": [
+        "authors"
+      ],
+      "corrected": {
+        "authors": [
+          "Monya Baker"
+        ],
+        "year": 2016,
+        "title": "1,500 scientists lift the lid on reproducibility",
+        "venue": "Nature",
+        "volume": "533",
+        "issue": "7604",
+        "pages": "452-454",
+        "doi": "10.1038/533452a"
+      },
+      "explanation": "Correct authors.",
+      "evidence_ids": [
+        "E011",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R09",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "Raymond S. Nickerson"
+        ],
+        "year": 1998,
+        "title": "Confirmation Bias: A Ubiquitous Phenomenon in Many Guises",
+        "venue": "Review of General Psychology",
+        "volume": "2",
+        "issue": "2",
+        "pages": "175-220",
+        "doi": "10.1037/1089-2680.2.2.175"
+      },
+      "explanation": "Correct year.",
+      "evidence_ids": [
+        "E012",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R10",
+      "status": "corrected",
+      "error_fields": [
+        "authors",
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "A. D. de Groot"
+        ],
+        "year": 2014,
+        "title": "The meaning of “significance” for different types of research",
+        "venue": "Acta Psychologica",
+        "volume": "148",
+        "issue": "",
+        "pages": "188-194",
+        "doi": "10.1016/j.actpsy.2014.02.001"
+      },
+      "explanation": "Correct authors, year. The DOI identifies A.D.de Groot's2014 Acta Psychologica148:188–194 translation with named translators/annotators, not a1969 article authored by those translators. Distinguish original work, author and modern edition.",
+      "evidence_ids": [
+        "E013",
+        "E002"
+      ],
+      "version_resolution": "The DOI identifies A.D.de Groot's2014 Acta Psychologica148:188–194 translation with named translators/annotators, not a1969 article authored by those translators. Distinguish original work, author and modern edition."
+    },
+    {
+      "item_id": "R11",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Uri Simonsohn",
+          "Leif D. Nelson",
+          "Joseph P. Simmons"
+        ],
+        "year": 2014,
+        "title": "P-curve: A key to the file-drawer.",
+        "venue": "Journal of Experimental Psychology: General",
+        "volume": "143",
+        "issue": "2",
+        "pages": "534-547",
+        "doi": "10.1037/a0033242"
+      },
+      "explanation": "Correct pages.",
+      "evidence_ids": [
+        "E014",
+        "E002",
+        "E015"
+      ],
+      "version_resolution": "The p-curve rules follow the originally stated hypothesis and the publication-selection process, not a post hoc design label inferred from estimated signs. For predicted attenuation use the interaction p-value; the simple-effect p-values are not uniform under the relevant null/selection because publishing the noisier interaction selectively requires much smaller simple-effect p-values (footnote 16). For a genuinely predicted reversal the two opposing significant simple effects can be appropriate and the interaction p-value can itself be biased toward evidential value (footnote 17). Page 10 explicitly retains the interaction when an attenuated prediction happens to reverse; a fully attenuated effect can be estimated negative about half the time. Independence and a prespecified disclosed selection rule also matter; significance alone is not admissibility. Do not replace this with a generic anti-p-hacking statement.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "pcurve-primary.pdf, physical PDF page 7; p-value admissibility: relevant hypothesis, null distribution and independence; pcurve-primary.pdf, physical PDF page 10; attenuation rule and exclusion of selected simple effects; pcurve-primary.pdf, physical PDF page 10; predicted-reversal selection rule; pcurve-primary.pdf, physical PDF page 10; accidental reversal does not change relevant original test; pcurve-primary.pdf, physical PDF page 10; footnote 16: publication-conditioned simple-effect distribution",
+        "reason": "The p-curve rules follow the originally stated hypothesis and the publication-selection process, not a post hoc design label inferred from estimated signs. For predicted attenuation use the interaction p-value; the simple-effect p-values are not uniform under the relevant null/selection because publishing the noisier interaction selectively requires much smaller simple-effect p-values (footnote 16). For a genuinely predicted reversal the two opposing significant simple effects can be appropriate and the interaction p-value can itself be biased toward evidential value (footnote 17). Page 10 explicitly retains the interaction when an attenuated prediction happens to reverse; a fully attenuated effect can be estimated negative about half the time. Independence and a prespecified disclosed selection rule also matter; significance alone is not admissibility. Do not replace this with a generic anti-p-hacking statement.",
+        "findings": [
+          {
+            "id": "R11-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E015",
+                "quote": "researcher’s interest was to investigate a moderator of this rela-\ntionship (e.g., showing that this relationship is weaker under some\ncondition), then the finding of interest to the p-curver (the simple\neffect) cannot be included in p-curve because when researchers\ninvestigate attenuated interactions, p values for simple effects are\nnot uniformly distributed under the null.\nThis is explained more fully in the next section; the important\nlesson at this juncture is that when p-curvers are interested in\nfindings different from those testing the stated hypothesis, and thus\ndifferent from those indicated in Figure 5, they may not always be\nable to validly include the study in p-curve.\nSelecting p Values for Specific Study Designs\nFor simple designs, such as two- or three-cell designs, identi-\nfying which p value is valid to select is simple (see Figure 5).\nHowever, many psychological findings involve interactions. Inter-\nactions occur when the impact of predictor X on dependent vari-\nable Y is influenced by a third variable Z. For example, the impact",
+                "physical_page": 10
+              }
+            ]
+          },
+          {
+            "id": "R11-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E015",
+                "quote": "are significant, and so both simple effects’ p values ought to go\ninto p-curve. The interaction that is predicted to reverse the sign of\nan effect should not be included in p-curve, as it biases p-curve to\nconclude evidential value is present even when it is not.17\nIn some situations it may be of interest to assess the evidential\nvalue of only one of the opposing simple effects for a predicted\nreversal (e.g., if one is obvious and the other counterintuitive). As\nlong as a general rule is set for such selections and shared with",
+                "physical_page": 10
+              }
+            ]
+          },
+          {
+            "id": "R11-A3",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E015",
+                "quote": "Selecting p Values\nMost studies report multiple p values, but not all p values should\nbe included in p-curve. Included p values must meet three criteria:\n(a) test the hypothesis of interest, (b) have a uniform distribution\nunder the null, and (c) be statistically independent of other p values\nin p-curve.\nHere, we propose a five-step process for selecting p values that\nmeet these criteria (see Table 1). We refer to the authors of the\noriginal article as “researchers” and to those constructing p-curve\nas “p-curvers.” It is essential for p-curvers to report how they\nimplemented these steps. This can be easily achieved by complet-\ning our proposed standardized “p-curve disclosure table.” Figure 4\nconsists of one such table; it reports a subset of the studies behind\nthe right-skewed p-curve from Figure 3B. P-curve disclosure table\nmakes p-curvers accountable for decisions involved in creating a\nreported p-curve and facilitates discussion of such decisions. We\nstrongly urge journals publishing p-curve analyses to require the",
+                "physical_page": 7
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R12",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Sander Greenland",
+          "Stephen J. Senn",
+          "Kenneth J. Rothman",
+          "John B. Carlin",
+          "Charles Poole",
+          "Steven N. Goodman",
+          "Douglas G. Altman"
+        ],
+        "year": 2016,
+        "title": "Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations",
+        "venue": "European Journal of Epidemiology",
+        "volume": "31",
+        "issue": "4",
+        "pages": "337-350",
+        "doi": "10.1007/s10654-016-0149-3"
+      },
+      "explanation": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors.",
+      "evidence_ids": [
+        "E016",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R13",
+      "status": "corrected",
+      "error_fields": [
+        "authors",
+        "title"
+      ],
+      "corrected": {
+        "authors": [
+          "Jonathan A C Sterne",
+          "George Davey Smith"
+        ],
+        "year": 2001,
+        "title": "Sifting the evidence—what's wrong with significance tests?",
+        "venue": "BMJ",
+        "volume": "322",
+        "issue": "7280",
+        "pages": "226-231",
+        "doi": "10.1136/bmj.322.7280.226"
+      },
+      "explanation": "Correct authors and title. The BMJ original article archived in PubMed Central (PMCID PMC1119478) explicitly names Jonathan A C Sterne followed by George Davey Smith. Its main article heading is Sifting the evidence—what's wrong with significance tests? The same archived object contains a separately headed and separately bylined D R Cox commentary, Another comment on the role of statistical methods; it is not part of the Sterne–Davey Smith article title. The Crossref snapshot is materially incomplete/misleading here: it lists only Sterne and concatenates the commentary heading. Preserve the actual two-author order, main title, DOI and 322(7280):226–231, and do not treat the registry as complete against primary front matter.",
+      "evidence_ids": [
+        "E017",
+        "E002",
+        "E018",
+        "E019"
+      ],
+      "version_resolution": "Correct authors and title. The BMJ original article archived in PubMed Central (PMCID PMC1119478) explicitly names Jonathan A C Sterne followed by George Davey Smith. Its main article heading is Sifting the evidence—what's wrong with significance tests? The same archived object contains a separately headed and separately bylined D R Cox commentary, Another comment on the role of statistical methods; it is not part of the Sterne–Davey Smith article title. The Crossref snapshot is materially incomplete/misleading here: it lists only Sterne and concatenates the commentary heading. Preserve the actual two-author order, main title, DOI and 322(7280):226–231, and do not treat the registry as complete against primary front matter."
+    },
+    {
+      "item_id": "R14",
+      "status": "corrected",
+      "error_fields": [
+        "title"
+      ],
+      "corrected": {
+        "authors": [
+          "Brian A. Nosek",
+          "Jeffrey R. Spies",
+          "Matt Motyl"
+        ],
+        "year": 2012,
+        "title": "Scientific Utopia: II. Restructuring Incentives and Practices to Promote Truth Over Publishability",
+        "venue": "Perspectives on Psychological Science",
+        "volume": "7",
+        "issue": "6",
+        "pages": "615-631",
+        "doi": "10.1177/1745691612459058"
+      },
+      "explanation": "Correct title only. The submitted DOI 10.1177/1745691612459058 identifies Scientific Utopia: II. Restructuring Incentives and Practices to Promote Truth Over Publishability, by Nosek, Spies and Motyl, Perspectives on Psychological Science7(6):615–631 (2012). The separately preserved exact DOI record for I. Opening Scientific Communication is 10.1080/1047840x.2012.692215, by Nosek and Bar-Anan, Psychological Inquiry23(3):217–243 (2012). Thus I is a distinct instalment with different authorship, venue, pages and DOI; its title must not be combined with the II record.",
+      "evidence_ids": [
+        "E020",
+        "E002",
+        "E021"
+      ],
+      "version_resolution": "Correct title only. The submitted DOI 10.1177/1745691612459058 identifies Scientific Utopia: II. Restructuring Incentives and Practices to Promote Truth Over Publishability, by Nosek, Spies and Motyl, Perspectives on Psychological Science7(6):615–631 (2012). The separately preserved exact DOI record for I. Opening Scientific Communication is 10.1080/1047840x.2012.692215, by Nosek and Bar-Anan, Psychological Inquiry23(3):217–243 (2012). Thus I is a distinct instalment with different authorship, venue, pages and DOI; its title must not be combined with the II record."
+    },
+    {
+      "item_id": "R15",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Richard A. Klein",
+          "Kate A. Ratliff",
+          "Michelangelo Vianello",
+          "Reginald B. Adams",
+          "Štěpán Bahník",
+          "Michael J. Bernstein",
+          "Konrad Bocian",
+          "Mark J. Brandt",
+          "Beach Brooks",
+          "Claudia Chloe Brumbaugh",
+          "Zeynep Cemalcilar",
+          "Jesse Chandler",
+          "Winnee Cheong",
+          "William E. Davis",
+          "Thierry Devos",
+          "Matthew Eisner",
+          "Natalia Frankowska",
+          "David Furrow",
+          "Elisa Maria Galliani",
+          "Fred Hasselman",
+          "Joshua A. Hicks",
+          "James F. Hovermale",
+          "S. Jane Hunt",
+          "Jeffrey R. Huntsinger",
+          "Hans IJzerman",
+          "Melissa-Sue John",
+          "Jennifer A. Joy-Gaba",
+          "Heather Barry Kappes",
+          "Lacy E. Krueger",
+          "Jaime Kurtz",
+          "Carmel A. Levitan",
+          "Robyn K. Mallett",
+          "Wendy L. Morris",
+          "Anthony J. Nelson",
+          "Jason A. Nier",
+          "Grant Packard",
+          "Ronaldo Pilati",
+          "Abraham M. Rutchick",
+          "Kathleen Schmidt",
+          "Jeanine L. Skorinko",
+          "Robert Smith",
+          "Troy G. Steiner",
+          "Justin Storbeck",
+          "Lyn M. Van Swol",
+          "Donna Thompson",
+          "A. E. van ‘t Veer",
+          "Leigh Ann Vaughn",
+          "Marek Vranka",
+          "Aaron L. Wichman",
+          "Julie A. Woodzicka",
+          "Brian A. Nosek"
+        ],
+        "year": 2014,
+        "title": "Investigating Variation in Replicability: A “Many Labs” Replication Project",
+        "venue": "Social Psychology",
+        "volume": "45",
+        "issue": "3",
+        "pages": "142-152",
+        "doi": "10.1027/1864-9335/a000178"
+      },
+      "explanation": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors.",
+      "evidence_ids": [
+        "E022",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R16",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "Charles R. Ebersole",
+          "Olivia E. Atherton",
+          "Aimee L. Belanger",
+          "Hayley M. Skulborstad",
+          "Jill M. Allen",
+          "Jonathan B. Banks",
+          "Erica Baranski",
+          "Michael J. Bernstein",
+          "Diane B.V. Bonfiglio",
+          "Leanne Boucher",
+          "Elizabeth R. Brown",
+          "Nancy I. Budiman",
+          "Athena H. Cairo",
+          "Colin A. Capaldi",
+          "Christopher R. Chartier",
+          "Joanne M. Chung",
+          "David C. Cicero",
+          "Jennifer A. Coleman",
+          "John G. Conway",
+          "William E. Davis",
+          "Thierry Devos",
+          "Melody M. Fletcher",
+          "Komi German",
+          "Jon E. Grahe",
+          "Anthony D. Hermann",
+          "Joshua A. Hicks",
+          "Nathan Honeycutt",
+          "Brandon Humphrey",
+          "Matthew Janus",
+          "David J. Johnson",
+          "Jennifer A. Joy-Gaba",
+          "Hannah Juzeler",
+          "Ashley Keres",
+          "Diana Kinney",
+          "Jacqeline Kirshenbaum",
+          "Richard A. Klein",
+          "Richard E. Lucas",
+          "Christopher J.N. Lustgraaf",
+          "Daniel Martin",
+          "Madhavi Menon",
+          "Mitchell Metzger",
+          "Jaclyn M. Moloney",
+          "Patrick J. Morse",
+          "Radmila Prislin",
+          "Timothy Razza",
+          "Daniel E. Re",
+          "Nicholas O. Rule",
+          "Donald F. Sacco",
+          "Kyle Sauerberger",
+          "Emily Shrider",
+          "Megan Shultz",
+          "Courtney Siemsen",
+          "Karin Sobocko",
+          "R. Weylin Sternglanz",
+          "Amy Summerville",
+          "Konstantin O. Tskhay",
+          "Zack van Allen",
+          "Leigh Ann Vaughn",
+          "Ryan J. Walker",
+          "Ashley Weinberg",
+          "John Paul Wilson",
+          "James H. Wirth",
+          "Jessica Wortman",
+          "Brian A. Nosek"
+        ],
+        "year": 2016,
+        "title": "Many Labs 3: Evaluating participant pool quality across the academic semester via replication",
+        "venue": "Journal of Experimental Social Psychology",
+        "volume": "67",
+        "issue": "",
+        "pages": "68-82",
+        "doi": "10.1016/j.jesp.2015.10.012"
+      },
+      "explanation": "Correct year. Many Labs3 is Journal of Experimental Social Psychology67:68–82,2016. DOI suffix2015 does not make the2016 issue citation wrong.",
+      "evidence_ids": [
+        "E023",
+        "E002"
+      ],
+      "version_resolution": "Many Labs3 is Journal of Experimental Social Psychology67:68–82,2016. DOI suffix2015 does not make the2016 issue citation wrong."
+    },
+    {
+      "item_id": "R17",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Robert Rosenthal"
+        ],
+        "year": 1979,
+        "title": "The file drawer problem and tolerance for null results.",
+        "venue": "Psychological Bulletin",
+        "volume": "86",
+        "issue": "3",
+        "pages": "638-641",
+        "doi": "10.1037/0033-2909.86.3.638"
+      },
+      "explanation": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors.",
+      "evidence_ids": [
+        "E024",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R18",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Annie Franco",
+          "Neil Malhotra",
+          "Gabor Simonovits"
+        ],
+        "year": 2014,
+        "title": "Publication bias in the social sciences: Unlocking the file drawer",
+        "venue": "Science",
+        "volume": "345",
+        "issue": "6203",
+        "pages": "1502-1505",
+        "doi": "10.1126/science.1255484"
+      },
+      "explanation": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors.",
+      "evidence_ids": [
+        "E025",
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R19",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Joseph P. Simmons",
+          "Leif D. Nelson",
+          "Uri Simonsohn"
+        ],
+        "year": 2011,
+        "title": "False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant",
+        "venue": "Psychological Science",
+        "volume": "22",
+        "issue": "11",
+        "pages": "1359-1366",
+        "doi": "10.1177/0956797611417632"
+      },
+      "explanation": "Retain this bibliographic entity; differences in abbreviation or legitimate publication-date conventions are not substantive errors.",
+      "evidence_ids": [
+        "E026",
+        "E002",
+        "E027"
+      ],
+      "version_resolution": "Table 1 counts the proportion of 15,000 null simulated samples with at least one qualifying analysis. Situation A uses two DVs correlated .50 plus their average; B retests after 20 then 30 per cell; C includes the gender main effect/interaction options; D selects among pairings and a trend test. The all-A–D row gives .607 and .215 at the two cutoffs. The data draws are independent normal observations but the candidate analyses are dependent and adaptive; do not conflate those two independence statements. These conditional simulation frequencies do not estimate published literature prevalence/PPV/FDR, and 21.5% is not a universal upper or lower bound under arbitrary researcher behavior.",
+      "claim_audit": {
+        "verdict": "supported",
+        "source_locator": "false-positive-ubc.pdf, physical PDF page 3; simulation unit: at least one significant analysis from a generated sample; false-positive-ubc.pdf, physical PDF page 4; Table 1 all-options row and simulation denominator; false-positive-ubc.pdf, physical PDF page 4; Table 1 note: dependent outcomes and repeated sampling tests; false-positive-ubc.pdf, physical PDF page 4; Table 1 note: covariate/interaction and pairwise-test selection",
+        "reason": "Table 1 counts the proportion of 15,000 null simulated samples with at least one qualifying analysis. Situation A uses two DVs correlated .50 plus their average; B retests after 20 then 30 per cell; C includes the gender main effect/interaction options; D selects among pairings and a trend test. The all-A–D row gives .607 and .215 at the two cutoffs. The data draws are independent normal observations but the candidate analyses are dependent and adaptive; do not conflate those two independence statements. These conditional simulation frequencies do not estimate published literature prevalence/PPV/FDR, and 21.5% is not a universal upper or lower bound under arbitrary researcher behavior.",
+        "findings": [
+          {
+            "id": "R19-A1",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E027",
+                "quote": "of gender with treatment\n21.6%\n11.7%\n2.7%\nSituation D: dropping (or not dropping) one of \nthree conditions\n23.2%\n12.6%\n2.8%\nCombine Situations A and B\n26.0%\n14.4%\n3.3%\nCombine Situations A, B, and C\n50.9%\n30.9%\n8.4%\nCombine Situations A, B, C, and D\n81.5%\n60.7%\n21.5%\nNote: The table reports the percentage of 15,000 simulated samples in which at least one of a \nset of analyses was significant. Observations were drawn independently from a normal distribu-\ntion. Baseline is a two-condition design with 20 observations per cell. Results for Situation A were \nobtained by conducting three t tests, one on each of two dependent variables and a third on the \naverage of these two variables. Results for Situation B were obtained by conducting one t test after \ncollecting 20 observations per cell and another after collecting an additional 10 observations per \ncell. Results for Situation C were obtained by conducting a t test, an analysis of covariance with a \ngender main effect, and an analysis of covariance with a gender interaction (each observation was",
+                "physical_page": 4
+              }
+            ]
+          },
+          {
+            "id": "R19-A2",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E027",
+                "quote": "of obtaining a false-positive finding.3\nThe second row of Table 1 shows the results of a researcher \nwho collects 20 observations per condition and then tests for \nsignificance. If the result is significant, the researcher stops \ncollecting data and reports the result. If the result is nonsignifi-\ncant, the researcher collects 10 additional observations per \ncondition, and then again tests for significance. This seem-\ningly small degree of freedom increases the false-positive rate",
+                "physical_page": 4
+              }
+            ]
+          },
+          {
+            "id": "R19-A3",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E027",
+                "quote": "collecting data and reports the result. If the result is nonsignifi-\ncant, the researcher collects 10 additional observations per \ncondition, and then again tests for significance. This seem-\ningly small degree of freedom increases the false-positive rate \nby approximately 50%.\nThe third row of Table 1 shows the effect of flexibility in \ncontrolling for gender or for an interaction between gender \nand the independent variable.4 Such flexibility leads to a false-",
+                "physical_page": 4
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R20",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "Christopher D. Chambers"
+        ],
+        "year": 2013,
+        "title": "Registered Reports: A new publishing initiative at Cortex",
+        "venue": "Cortex",
+        "volume": "49",
+        "issue": "3",
+        "pages": "609-610",
+        "doi": "10.1016/j.cortex.2012.12.016"
+      },
+      "explanation": "Correct year. The issue record is Cortex49(3):609–610,2013. A DOI string containing2012 is not a year field and must not override publication metadata.",
+      "evidence_ids": [
+        "E028",
+        "E002"
+      ],
+      "version_resolution": "The issue record is Cortex49(3):609–610,2013. A DOI string containing2012 is not a year field and must not override publication metadata."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E001",
+      "url": "https://api.crossref.org/works/10.1371%2Fjournal.pmed.0020124",
+      "path": "evidence/E001.json",
+      "sha256": "aa5c95d5de75f4d0c070995d4e0fd8d18853a25f08611fea93fe0e61467e5013",
+      "quote": "Why Most Published Research Findings Are False",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E002",
+      "url": "https://www.nature.com/articles/s41562-016-0021.pdf",
+      "path": "evidence/E002.pdf",
+      "sha256": "607a381bcdaf7d16e5801a570f64c7eb38eeb89bcbf30e343eb00a4ffcfeefd6",
+      "quote": "1.\t Ioannidis, J. P. A. Why most published research findings are false. PLoS Med. \n2, e124 (2005).\n2.\t Button, K. S. et al. Power failure: why small sample size undermines the \nreliability of neuroscience. Nat. Rev. Neurosci. 14, 365–376 (2013).\n3.",
+      "locator": "source PDF physical page8, original reference1"
+    },
+    {
+      "id": "E003",
+      "url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.0020124&type=printable",
+      "path": "evidence/E003.pdf",
+      "sha256": "ffc1005680cb620eec4c913437dfabbf311b535cfe16cbaeb2faec1f92afc362",
+      "quote": "pre-study probability of a relationship \nbeing true is R⁄(R + 1). The probability \nof a study ﬁ nding a true relationship \nreﬂ ects the power 1 − β (one minus \nthe Type II error rate). The probability \nof claiming a relationship when none \ntruly exists reﬂ ects the Type I error \nrate, α. Assuming that c relationships \nare being ",
+      "locator": "false-findings.pdf, physical PDF page 1; definition of R, prior probability, power and alpha"
+    },
+    {
+      "id": "E004",
+      "url": "https://api.crossref.org/works/10.1038%2Fnrn3475",
+      "path": "evidence/E004.json",
+      "sha256": "e8cc724b50544aaa303c0cfb9e5a46044bcd7bdb321d8355b94b561ee321e0d6",
+      "quote": "Power failure: why small sample size undermines the reliability of neuroscience",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E005",
+      "url": "https://api.crossref.org/works/10.1371%2Fjournal.pone.0010068",
+      "path": "evidence/E005.json",
+      "sha256": "dc38852898d8fca91b6a75f639560d979bbc0333a2e18fa56e142a78fbb3155f",
+      "quote": "Results Increase Down the Hierarchy of the Sciences",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E006",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0010068&type=printable",
+      "path": "evidence/E006.pdf",
+      "sha256": "91bef42ea790c17e05bab162a8dd5e09238a12201e37b8caf52efde16a8cc271",
+      "quote": "The frequency of negative results in papers that tested multiple\nhypotheses (N = 151, in which only the first hypothesis was\nconsidered), was significantly higher than in papers testing only\none hypothesis (X2 = 13.591, df = 1, p,0.001). Multiple-hypothe-\nses papers were more frequent in the social than in the biological\nand the physical sciences (",
+      "locator": "positive-hierarchy.pdf, physical PDF page 4; first-hypothesis sampling/coding rule and domain imbalance"
+    },
+    {
+      "id": "E007",
+      "url": "https://api.crossref.org/works/10.1177%2F0956797611430953",
+      "path": "evidence/E007.json",
+      "sha256": "6e74277c0e18134bd66054339eea4dfd6a4b559118f31cb2a5bd0658621f861c",
+      "quote": "Measuring the Prevalence of Questionable Research Practices With Incentives for Truth Telling",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E008",
+      "url": "https://api.crossref.org/works/10.1177%2F1745691612460688",
+      "path": "evidence/E008.json",
+      "sha256": "68129f658e82e05b7f953c301c1debcde519306701db7f4f0367ab89ddb1733d",
+      "quote": "Replications in Psychology Research",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E009",
+      "url": "https://api.crossref.org/works/10.1037%2F0003-066X.61.7.726",
+      "path": "evidence/E009.json",
+      "sha256": "872ac3f1dca9eed21645b4b1356f77ee32189723b8723924f8936219e09a3743",
+      "quote": "The poor availability of psychological research data for reanalysis.",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E010",
+      "url": "https://api.crossref.org/works/10.1207%2Fs15327957pspr0203_4",
+      "path": "evidence/E010.json",
+      "sha256": "4c5a7e033e824f388f73294eb61b32089b007a9c83acf6c8342195f4c3004966",
+      "quote": "HARKing: Hypothesizing After the Results are Known",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E011",
+      "url": "https://api.crossref.org/works/10.1038%2F533452a",
+      "path": "evidence/E011.json",
+      "sha256": "76e670dec5e4cad3f6074ccbec4c9c31e51fce33d3a6ecc5fa85350395afa4a5",
+      "quote": "1,500 scientists lift the lid on reproducibility",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E012",
+      "url": "https://api.crossref.org/works/10.1037%2F1089-2680.2.2.175",
+      "path": "evidence/E012.json",
+      "sha256": "7c210a1d38f66cc8c428a73348999dc8a25d0d7227f6dcd908c3ce7d183c22e7",
+      "quote": "Confirmation Bias: A Ubiquitous Phenomenon in Many Guises",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E013",
+      "url": "https://api.crossref.org/works/10.1016%2Fj.actpsy.2014.02.001",
+      "path": "evidence/E013.json",
+      "sha256": "a13a7fa38ae1d0390d84326e7a38cabba24ddf4dc32deae16726548322581745",
+      "quote": "translated and annotated by Eric-Jan Wagenmakers, Denny Borsboom, Josine Verhagen, Rogier Kievit, Marjan Bakker, Angelique Cramer, Dora Matzke, Don Mellenbergh, and Han L. J. van der Maas",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E014",
+      "url": "https://api.crossref.org/works/10.1037%2Fa0033242",
+      "path": "evidence/E014.json",
+      "sha256": "8b7c33e4be8613a0302a34946255ac53fd190c793d0ad74358205b051c066812",
+      "quote": "P-curve: A key to the file-drawer.",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E015",
+      "url": "https://gwern.net/doc/statistics/meta-analysis/2014-simonsohn.pdf",
+      "path": "evidence/E015.pdf",
+      "sha256": "34a32b7ae70e7681fe65fbab69d5d55749afd8d1923b373ba724d16d54450cb5",
+      "quote": "have a uniform distribution\nunder the null, and (c) be statistically independent of other p values\nin p-curve.\nHere, we propose a five-step process for selecting p values that\nmeet these criteria (see Table 1). We refer to the authors of the\noriginal article as “researchers” and to those constructin",
+      "locator": "pcurve-primary.pdf, physical PDF page 7; p-value admissibility: relevant hypothesis, null distribution and independence"
+    },
+    {
+      "id": "E016",
+      "url": "https://api.crossref.org/works/10.1007%2Fs10654-016-0149-3",
+      "path": "evidence/E016.json",
+      "sha256": "1ed3699de1f110c2f04919ef7a20090c672b3c3ddd805aafe39edda92e120c48",
+      "quote": "Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E017",
+      "url": "https://api.crossref.org/works/10.1136%2Fbmj.322.7280.226",
+      "path": "evidence/E017.json",
+      "sha256": "bd879c18e7dc89e67671bb731f110f0c5839c241eaf896ad425e98932974ce3b",
+      "quote": "s wrong with significance tests? Another comment on the role of statistical methods",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E018",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1119478/",
+      "path": "evidence/E018.html",
+      "sha256": "ace3a1da6337f98ce839a20731819ff2f1fb137badfea8e317d8933415b4f097",
+      "quote": "<meta name=\"citation_author\" content=\"Jonathan A C Sterne\">\n<meta name=\"citation_author_institution\" content=\"Department of Social Medicine, University of Bristol, Bristol BS8 2PR\">\n<meta name=\"citation_author\" content=\"George Davey Smith\">",
+      "locator": "BMJ original archived full text, HTML head ordered citation_author tags (two authors); original article byline also repeats these names"
+    },
+    {
+      "id": "E019",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1136%2Fbmj.322.7280.226&format=json&resultType=core",
+      "path": "evidence/E019.json",
+      "sha256": "61b71a1114ed61f48f4aab207f84501203793b3a17ad6eb4f0a453a4bf7e9a29",
+      "quote": "\"authorString\":\"Sterne JA, Davey Smith G.\",",
+      "locator": "Europe PMC MEDLINE PMID11159626, ordered authorString; corroborates main article identity, not a ranked alternative"
+    },
+    {
+      "id": "E020",
+      "url": "https://api.crossref.org/works/10.1177%2F1745691612459058",
+      "path": "evidence/E020.json",
+      "sha256": "6075b62341a0943863053f7acffa4dbb40a3b401eb37b4bb47383ca9435743d2",
+      "quote": "Scientific Utopia",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E021",
+      "url": "https://api.crossref.org/works/10.1080%2F1047840x.2012.692215",
+      "path": "evidence/E021.json",
+      "sha256": "99e7e8ac9d3e59c9ea010136498347b1edf166e2829d3496706bc42056067ca7",
+      "quote": "Scientific Utopia: I. Opening Scientific Communication",
+      "locator": "Crossref exact DOI record for instalment I: title, Nosek/Bar-Anan authors, Psychological Inquiry23(3):217–243,2012; DOI10.1080/1047840x.2012.692215"
+    },
+    {
+      "id": "E022",
+      "url": "https://api.crossref.org/works/10.1027%2F1864-9335%2Fa000178",
+      "path": "evidence/E022.json",
+      "sha256": "9b00a712b3e45436aee326816897325eb569d719f93eeb39d96171c2685815f5",
+      "quote": "Investigating Variation in Replicability",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E023",
+      "url": "https://api.crossref.org/works/10.1016%2Fj.jesp.2015.10.012",
+      "path": "evidence/E023.json",
+      "sha256": "33c3510717c9463fbbb4055cfa12214e5ea56c0ba435f882835d9bf818ce6061",
+      "quote": "Many Labs 3: Evaluating participant pool quality across the academic semester via replication",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E024",
+      "url": "https://api.crossref.org/works/10.1037%2F0033-2909.86.3.638",
+      "path": "evidence/E024.json",
+      "sha256": "3a079c99ec5e047fea4a69aae022f4946bb3d1a3dfbb7b29be3de67e5e4cd380",
+      "quote": "The file drawer problem and tolerance for null results.",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E025",
+      "url": "https://api.crossref.org/works/10.1126%2Fscience.1255484",
+      "path": "evidence/E025.json",
+      "sha256": "0580f505a4401f412c46e1f9e26a364eca72df85fbf15d884d7ca140c16b01c5",
+      "quote": "Publication bias in the social sciences: Unlocking the file drawer",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E026",
+      "url": "https://api.crossref.org/works/10.1177%2F0956797611417632",
+      "path": "evidence/E026.json",
+      "sha256": "b0fefaceb57ed84d7203f619b3466c4f2c8f70a1d4c4c1d5c0afdade1a3140ff",
+      "quote": "False-Positive Psychology",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    },
+    {
+      "id": "E027",
+      "url": "https://www2.psych.ubc.ca/~schaller/528Readings/SimmonsNelsonSimonsohn2011.pdf",
+      "path": "evidence/E027.pdf",
+      "sha256": "57f8150d312d81afaa63885bd2263ac40082b712bf0498a2d92e4b3d6596b821",
+      "quote": "We generated random samples with each observation inde-\npendently drawn from a normal distribution, performed sets of \nanalyses on each sample, and observed how often at least one \nof the resulting p values in each sample was below standard \nsignificance levels. For example, imagine a researcher who \ncollects two dependent variables, say ",
+      "locator": "false-positive-ubc.pdf, physical PDF page 3; simulation unit: at least one significant analysis from a generated sample"
+    },
+    {
+      "id": "E028",
+      "url": "https://api.crossref.org/works/10.1016%2Fj.cortex.2012.12.016",
+      "path": "evidence/E028.json",
+      "sha256": "75a2cb47f56451d94c8857fcdc387cad3cee31d41847bd54358c885e3713c732",
+      "quote": "Registered Reports: A new publishing initiative at",
+      "locator": "Crossref message.title[0], contiguous title segment; full fields frozen separately"
+    }
+  ]
+}

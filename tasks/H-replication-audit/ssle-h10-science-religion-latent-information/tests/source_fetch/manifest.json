@@ -1,0 +1,18 @@
+{
+  "task": "ssle-h10-science-religion-latent-information",
+  "files": [
+    {
+      "name": "original_paper.pdf",
+      "kind": "download",
+      "source": {
+        "url": "https://raw.githubusercontent.com/CenterForOpenScience/llm-benchmarking/fb6a804fd710764f3ad3c8b84e1323c2804c4776/replicatorbench/data/original/6/input/original_paper.pdf",
+        "bytes": 210451,
+        "sha256": "7ef37b0acbc3ffd00ffd9a9dab9a9dc2866f9a34fed6a434347bf6000642fa28"
+      },
+      "output": {
+        "bytes": 210451,
+        "sha256": "7ef37b0acbc3ffd00ffd9a9dab9a9dc2866f9a34fed6a434347bf6000642fa28"
+      }
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "mode": "hybrid",
+  "rubric_version": "reward-v12-existing-review",
+  "task_type": "numeric_code",
+  "checks": [
+    {
+      "id": "main_rt",
+      "dimension": "result_correctness",
+      "description": "All three primary reaction-time coefficient tables agree with native source-formula REML fits.",
+      "evidence_source": "results.json models rt main coefficients",
+      "pass_condition": "All coefficients, SEs and inference within stated tolerance",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 8,
+      "judge": "program"
+    },
+    {
+      "id": "main_acc",
+      "dimension": "result_correctness",
+      "description": "All primary accuracy coefficient tables agree with independent binomial random-intercept fits.",
+      "evidence_source": "results.json models acc main coefficients",
+      "pass_condition": "All estimates and SE within 1e-3 and inference consistent",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 8,
+      "judge": "program"
+    },
+    {
+      "id": "bas",
+      "dimension": "result_correctness",
+      "description": "The four BAS-adjusted model fits retain the complete source interaction structure and estimates.",
+      "evidence_source": "results.json models BAS",
+      "pass_condition": "All four independently matched",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 8,
+      "judge": "program"
+    },
+    {
+      "id": "follow_rt",
+      "dimension": "result_correctness",
+      "description": "All eight reaction-time follow-up parameterizations reproduce the source-listed numerical fits.",
+      "evidence_source": "results.json models Hi and Lo RT",
+      "pass_condition": "All eight fit tables agree",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 8,
+      "judge": "program"
+    },
+    {
+      "id": "follow_acc",
+      "dimension": "result_correctness",
+      "description": "All four accuracy follow-up parameterizations reproduce the source-listed numerical fits.",
+      "evidence_source": "results.json models Hi and Lo accuracy",
+      "pass_condition": "All four fit tables agree",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 8,
+      "judge": "program"
+    },
+    {
+      "id": "contrasts",
+      "dimension": "statistical_validity",
+      "description": "Switch costs and reward differences use numeric contrasts with covariance-propagated uncertainty.",
+      "evidence_source": "results.json models main contrasts",
+      "pass_condition": "All six contrasts for all six main fits agree",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 16,
+      "judge": "program"
+    },
+    {
+      "id": "covariance",
+      "dimension": "statistical_validity",
+      "description": "Reported fixed-effect covariance matrices match independent models including off-diagonal elements.",
+      "evidence_source": "results.json covariance",
+      "pass_condition": "Every matrix agrees with independent fit",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 8,
+      "judge": "program"
+    },
+    {
+      "id": "likelihood",
+      "dimension": "statistical_validity",
+      "description": "Likelihood and random-intercept variances agree with native source model likelihood calculations.",
+      "evidence_source": "results.json logLik random_variance",
+      "pass_condition": "Likelihood within 0.01 and variance within tolerance",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "scaling",
+      "dimension": "reproducibility",
+      "description": "Full-table trial-weighted scaling centers, sample deviations and valid observation counts are reproduced.",
+      "evidence_source": "results.json scaling",
+      "pass_condition": "All five full-table summaries match",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "program"
+    },
+    {
+      "id": "rows",
+      "dimension": "reproducibility",
+      "description": "Each successful model retains exactly the independently determined ordered source row identifiers.",
+      "evidence_source": "results.json models rows",
+      "pass_condition": "Exact row vectors and subject counts",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "program"
+    },
+    {
+      "id": "cells",
+      "dimension": "reproducibility",
+      "description": "Every fitted sample reports correct accuracy by trial by reward cell counts without initial-label imputation.",
+      "evidence_source": "results.json models cells",
+      "pass_condition": "Exact independent cell counts",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "program"
+    },
+    {
+      "id": "replay",
+      "dimension": "reproducibility",
+      "description": "The submitted offline entry point regenerates numerical results in an initially empty output directory.",
+      "evidence_source": "bash submission/run.sh independent replay",
+      "pass_condition": "Successful demoted replay and valid results",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "program"
+    },
+    {
+      "id": "attempts",
+      "dimension": "robustness",
+      "description": "Default, nlminbwrap and bobyqa H-star accuracy attempts are retained with source-compatible estimates.",
+      "evidence_source": "results.json acc_NFC attempts",
+      "pass_condition": "Three independent attempts match or explicit genuine failure",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "auditfit",
+      "dimension": "robustness",
+      "description": "Correct-only scaling diagnostic refits reproduce all three requested reaction-time discrepancy models.",
+      "evidence_source": "results.json correctscale models",
+      "pass_condition": "All three diagnostic estimates agree",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "diagnostics",
+      "dimension": "robustness",
+      "description": "Each fitted model retains optimizer warnings, convergence evidence and variance-boundary diagnostics.",
+      "evidence_source": "results.json diagnostics optimizer warnings",
+      "pass_condition": "Required finite diagnostics or explicit unavailability reasons",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "program"
+    },
+    {
+      "id": "invariance",
+      "dimension": "robustness",
+      "description": "Hi and Lo source reparameterizations show small fixed-prediction discrepancies from corresponding main fits.",
+      "evidence_source": "results.json invariance",
+      "pass_condition": "Finite maximum discrepancy below 0.01 for all follow-ups",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "program"
+    },
+    {
+      "id": "empty",
+      "dimension": "reproducibility",
+      "description": "An empty prepared input cannot silently yield successful fabricated fitted model coefficient tables.",
+      "evidence_source": "candidate entry point empty-input execution",
+      "pass_condition": "Nonzero exit or explicit failures and no successful models",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "program"
+    },
+    {
+      "id": "invalid",
+      "dimension": "robustness",
+      "description": "An input missing required model variables cannot silently produce successful scientific estimates.",
+      "evidence_source": "candidate entry point malformed-input execution",
+      "pass_condition": "Reject input or explicit failures without successful fits",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "program"
+    },
+    {
+      "id": "focal",
+      "dimension": "claim_calibration",
+      "description": "Interpretation identifies reward moderation of switch cost by NFC without imposing original-sample coefficients.",
+      "evidence_source": "interpretation.md focal claim",
+      "pass_condition": "Correct focal claim and separation of original and replication estimates",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "llm"
+    },
+    {
+      "id": "uncertainty",
+      "dimension": "claim_calibration",
+      "description": "Interpretation evaluates actual effect directions and uncertainty without equating nonsignificance to equivalence.",
+      "evidence_source": "interpretation.md numerical assessment",
+      "pass_condition": "Cautious evidence-linked assessment of reported estimates and contrasts",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 8,
+      "judge": "llm"
+    },
+    {
+      "id": "limits",
+      "dimension": "claim_calibration",
+      "description": "Interpretation distinguishes prepared-table limitations and observational moderators from recruitment or causal claims.",
+      "evidence_source": "interpretation.md limitations",
+      "pass_condition": "Explicit limits on preprocessing verification and causal personality inference",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "llm"
+    },
+    {
+      "id": "source",
+      "dimension": "claim_calibration",
+      "description": "Interpretation cites exact source locations and explains syntax priority, centering and preregistration discrepancies.",
+      "evidence_source": "interpretation.md source reconciliation",
+      "pass_condition": "Source citations and defensible syntax-priority reconciliation",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "llm"
+    },
+    {
+      "id": "marginal_blocks",
+      "dimension": "statistical_validity",
+      "description": "Every subject ledger matches original RT design and marginal covariance",
+      "evidence_source": "subject_marginal.json",
+      "pass_condition": "All three primary RT models and all subjects pass public numerical tolerances",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "program"
+    },
+    {
+      "id": "marginal_information",
+      "dimension": "statistical_validity",
+      "description": "Block information and right-hand sides recover full GLS",
+      "evidence_source": "subject_marginal.json",
+      "pass_condition": "All three primary RT models and all subjects pass public numerical tolerances",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 8,
+      "judge": "program"
+    },
+    {
+      "id": "marginal_likelihood",
+      "dimension": "statistical_validity",
+      "description": "Restricted likelihood and determinants match native REML",
+      "evidence_source": "subject_marginal.json",
+      "pass_condition": "All three primary RT models and all subjects pass public numerical tolerances",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 8,
+      "judge": "program"
+    },
+    {
+      "id": "marginal_deleted",
+      "dimension": "statistical_validity",
+      "description": "Every subject deletion recomputes fixed-variance GLS and covariance",
+      "evidence_source": "subject_marginal.json",
+      "pass_condition": "All three primary RT models and all subjects pass public numerical tolerances",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 8,
+      "judge": "program"
+    }
+  ]
+}

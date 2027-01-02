@@ -1,0 +1,868 @@
+[
+  {
+    "file": "share9_en.pdf",
+    "page_count": 140,
+    "method": "Verbatim PDF text keyword location, not authoritative module boundaries or an answer. Read surrounding pages and actual question IDs.",
+    "hits": [
+      {
+        "pdf_page": 1,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 2,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 3,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 4,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 5,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 6,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 7,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 9,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 10,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 11,
+        "matched_terms": [
+          "proxy",
+          "respondent",
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 12,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 13,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 14,
+        "matched_terms": [
+          "respondent",
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 15,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 16,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 17,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 18,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 19,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 20,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 21,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 22,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 39,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 40,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 42,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 44,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 45,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 46,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 49,
+        "matched_terms": [
+          "proxy",
+          "respondent",
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 50,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 51,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 54,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 55,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 56,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 57,
+        "matched_terms": [
+          "respondent",
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 58,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 59,
+        "matched_terms": [
+          "proxy",
+          "respondent",
+          "cognitive"
+        ]
+      },
+      {
+        "pdf_page": 60,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 61,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 62,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 63,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 64,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 66,
+        "matched_terms": [
+          "proxy",
+          "respondent",
+          "cognitive"
+        ]
+      },
+      {
+        "pdf_page": 67,
+        "matched_terms": [
+          "proxy",
+          "respondent",
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 69,
+        "matched_terms": [
+          "proxy",
+          "respondent",
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 70,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 71,
+        "matched_terms": [
+          "respondent",
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 72,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 73,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 74,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 77,
+        "matched_terms": [
+          "respondent",
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 80,
+        "matched_terms": [
+          "respondent",
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 81,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 82,
+        "matched_terms": [
+          "respondent",
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 83,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 85,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 86,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 87,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 88,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 89,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 90,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 92,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 93,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 94,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 96,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 97,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 98,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 99,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 100,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 101,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 102,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 103,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 105,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 106,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 107,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 108,
+        "matched_terms": [
+          "proxy",
+          "respondent",
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 112,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 113,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 114,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 115,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 118,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 122,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 124,
+        "matched_terms": [
+          "respondent",
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 125,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 126,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 127,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 128,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 129,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 130,
+        "matched_terms": [
+          "proxy"
+        ]
+      },
+      {
+        "pdf_page": 134,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 136,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 137,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 139,
+        "matched_terms": [
+          "health"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "share9_de.pdf",
+    "page_count": 135,
+    "method": "Verbatim PDF text keyword location, not authoritative module boundaries or an answer. Read surrounding pages and actual question IDs.",
+    "hits": [
+      {
+        "pdf_page": 3,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 11,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 13,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 14,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 16,
+        "matched_terms": [
+          "respondent",
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 17,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 18,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 19,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 21,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 39,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 48,
+        "matched_terms": [
+          "respondent",
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 49,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 50,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 54,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 55,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 58,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 62,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 64,
+        "matched_terms": [
+          "proxy",
+          "respondent",
+          "cognitive"
+        ]
+      },
+      {
+        "pdf_page": 65,
+        "matched_terms": [
+          "proxy",
+          "respondent",
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 67,
+        "matched_terms": [
+          "proxy",
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 69,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 71,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 75,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 77,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 79,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 80,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 82,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 83,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 84,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 85,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 86,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 94,
+        "matched_terms": [
+          "health"
+        ]
+      },
+      {
+        "pdf_page": 95,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 117,
+        "matched_terms": [
+          "proxy"
+        ]
+      },
+      {
+        "pdf_page": 121,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 123,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 124,
+        "matched_terms": [
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 125,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "share9_cover.pdf",
+    "page_count": 6,
+    "method": "Verbatim PDF text keyword location, not authoritative module boundaries or an answer. Read surrounding pages and actual question IDs.",
+    "hits": [
+      {
+        "pdf_page": 1,
+        "matched_terms": [
+          "proxy",
+          "respondent"
+        ]
+      },
+      {
+        "pdf_page": 3,
+        "matched_terms": [
+          "proxy"
+        ]
+      }
+    ]
+  }
+]

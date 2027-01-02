@@ -1,0 +1,24 @@
+schema_version = "1.4"
+artifacts = ["/app/out", "/app/submission"]
+[task]
+name = "entro-ai/j11-tuberculosis-revision-resolution"
+[metadata.ssle]
+id = "ssle-j11-tuberculosis-revision-resolution"
+domain = "J"
+domain_name = "Publication preparation"
+legacy_domain = "I"
+legacy_name = "Documents/a06-1"
+legacy_dir = "i-tuberculosis-revision-resolution"
+scoring = "ssle-rubric-v1"
+
+[agent]
+timeout_sec = 3600
+[environment]
+build_timeout_sec = 1800
+network_mode = "no-network"
+[verifier]
+timeout_sec = 900
+environment_mode = "separate"
+[verifier.environment]
+build_timeout_sec = 1800
+network_mode = "no-network"

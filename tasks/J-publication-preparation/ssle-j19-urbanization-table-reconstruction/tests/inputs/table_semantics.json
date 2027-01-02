@@ -1,0 +1,201 @@
+[
+  {
+    "id": "pone.0321663.t001",
+    "file": "tables/table_1.csv",
+    "columns": 5,
+    "header_rows": 1,
+    "group_columns": [
+      0,
+      1
+    ],
+    "caption": "Table 1. Evaluation index system of the rural digital economy.",
+    "notes": [],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0321663.t002",
+    "file": "tables/table_2.csv",
+    "columns": 4,
+    "header_rows": 1,
+    "group_columns": [
+      0
+    ],
+    "caption": "Table 2. Evaluation index system of new-type urbanization.",
+    "notes": [],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0321663.t004",
+    "file": "tables/table_3.csv",
+    "columns": 3,
+    "header_rows": 1,
+    "group_columns": [
+      0
+    ],
+    "caption": "Table 4. Indicators of urban-rural market integration.",
+    "notes": [],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0321663.t003",
+    "file": "tables/table_4.csv",
+    "columns": 4,
+    "header_rows": 1,
+    "group_columns": [
+      0
+    ],
+    "caption": "Table 3. Model variables.",
+    "notes": [],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0321663.t005",
+    "file": "tables/table_5.csv",
+    "columns": 10,
+    "header_rows": 1,
+    "group_columns": [],
+    "caption": "Table 5. The development level of the rural digital economy in the 31 provincial-level administrative regions of China from 2014 to 2022.",
+    "notes": [
+      "Note: First, the evaluation score of Dige in each province in each year was calculated using Entropy TOPSIS, then, the average score of each geographical region in each year was calculated based on them."
+    ],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0321663.t006",
+    "file": "tables/table_6.csv",
+    "columns": 10,
+    "header_rows": 1,
+    "group_columns": [],
+    "caption": "Table 6. The development level of new-type urbanization in the 31 provincial-level administrative regions of China from 2014 to 2022.",
+    "notes": [
+      "Note: First, the evaluation score of NTU in each province in each year was calculated using CRITIC, then, the average score of each geographical region in each year was calculated based on them."
+    ],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0321663.t007",
+    "file": "tables/table_7.csv",
+    "columns": 7,
+    "header_rows": 3,
+    "group_columns": [],
+    "caption": "Table 7. Global Moran’s I.",
+    "notes": [],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0321663.t008",
+    "file": "tables/table_8.csv",
+    "columns": 11,
+    "header_rows": 2,
+    "group_columns": [],
+    "caption": "Table 8. Local Moran’s I.",
+    "notes": [],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0321663.t009",
+    "file": "tables/table_9.csv",
+    "columns": 11,
+    "header_rows": 2,
+    "group_columns": [],
+    "caption": "Table 9. Geary’s C index.",
+    "notes": [],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0321663.t010",
+    "file": "tables/table_10.csv",
+    "columns": 10,
+    "header_rows": 1,
+    "group_columns": [
+      6
+    ],
+    "caption": "Table 10. Descriptive statistics of variables and multicollinearity test results.",
+    "notes": [],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0321663.t011",
+    "file": "tables/table_11.csv",
+    "columns": 9,
+    "header_rows": 2,
+    "group_columns": [],
+    "caption": "Table 11. Baseline regression results.",
+    "notes": [
+      "Note: t-values are shown in parentheses; ***, **, and * indicate significance at the 1%, 5%, and 10% levels, respectively."
+    ],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0321663.t012",
+    "file": "tables/table_12.csv",
+    "columns": 9,
+    "header_rows": 3,
+    "group_columns": [],
+    "caption": "Table 12. Results of endogenous test.",
+    "notes": [
+      "Note: Data in parentheses are t-test values; ***, **, * are significant at the 1%, 5%, and 10% levels, respectively."
+    ],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0321663.t013",
+    "file": "tables/table_13.csv",
+    "columns": 5,
+    "header_rows": 3,
+    "group_columns": [],
+    "caption": "Table 13. Results of robustness test.",
+    "notes": [
+      "Note: Data in parentheses are t-test values; ***, **, * are significant at the 1%, 5%, and 10% levels, respectively."
+    ],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0321663.t014",
+    "file": "tables/table_14.csv",
+    "columns": 11,
+    "header_rows": 3,
+    "group_columns": [
+      0,
+      1,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "caption": "Table 14. Structural regression results.",
+    "notes": [
+      "Note: Data in parentheses are t-test values; ***, **, * are significant at the 1%, 5%, and 10% levels, respectively."
+    ],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0321663.t015",
+    "file": "tables/table_15.csv",
+    "columns": 11,
+    "header_rows": 3,
+    "group_columns": [
+      0
+    ],
+    "caption": "Table 15. Heterogeneity regression results.",
+    "notes": [
+      "Note: Data in parentheses are t-test values; ***, **, * are significant at the 1%, 5%, and 10% levels, respectively"
+    ],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  },
+  {
+    "id": "pone.0321663.t016",
+    "file": "tables/table_16.csv",
+    "columns": 10,
+    "header_rows": 3,
+    "group_columns": [
+      0
+    ],
+    "caption": "Table 16. Validation of mediating effects.",
+    "notes": [
+      "Note: Data in parentheses are t-test values; ***, **, * are significant at the 1%, 5%, and 10% levels, respectively."
+    ],
+    "rule": "Merge contiguous identical group values within their parent groups; never merge numeric measure columns merely because values coincide. Header repetitions denote spanning groups."
+  }
+]

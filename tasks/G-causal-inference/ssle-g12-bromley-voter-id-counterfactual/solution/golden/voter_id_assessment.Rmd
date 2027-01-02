@@ -1,0 +1,462 @@
+---
+title: "Mixed Voter Identification Requirements and Local Election Participation"
+subtitle: "A Single-Borough Counterfactual Assessment of the 2018 Bromley Pilot"
+author: ""
+date: ""
+output:
+  pdf_document:
+    latex_engine: xelatex
+    keep_tex: false
+    fig_caption: false
+    number_sections: false
+    dev: cairo_pdf
+    highlight: null
+params:
+  workspace: "../Workspace"
+documentclass: article
+classoption: a4paper
+fontsize: 11pt
+mainfont: "Liberation Serif"
+sansfont: "Liberation Serif"
+mathfont: "TeX Gyre Termes Math"
+geometry: "left=25mm,right=25mm,top=24mm,bottom=24mm"
+colorlinks: false
+header-includes:
+  - \usepackage{booktabs}
+  - \usepackage{float}
+  - \usepackage{fancyhdr}
+  - \usepackage{caption}
+  - \usepackage{titlesec}
+  - \usepackage{unicode-math}
+  - \PassOptionsToPackage{pdflang={en-US}}{hyperref}
+  - \setlength{\parindent}{2em}
+  - \setlength{\parskip}{0.15em}
+  - \linespread{1.25}
+  - \widowpenalty=10000
+  - \clubpenalty=10000
+  - \displaywidowpenalty=10000
+  - \raggedbottom
+  - \pagestyle{fancy}
+  - \fancyhf{}
+  - \fancyfoot[C]{\thepage}
+  - \renewcommand{\headrulewidth}{0pt}
+  - \renewcommand{\footrulewidth}{0pt}
+  - \fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0pt}\renewcommand{\footrulewidth}{0pt}}
+  - \titleformat{\section}{\fontsize{13}{18}\selectfont\rmfamily\bfseries}{}{0em}{}
+  - \titleformat{\subsection}{\fontsize{11}{16}\selectfont\rmfamily\bfseries}{}{0em}{}
+  - \titlespacing{\section}{0pt}{1.2em}{0.6em}
+  - \titlespacing{\subsection}{0pt}{0.8em}{0.4em}
+  - \captionsetup{font=small,labelfont=normalfont,labelsep=quad,skip=5pt}
+  - \captionsetup[table]{position=top}
+  - \renewcommand{\tablename}{Table}
+  - \renewcommand{\figurename}{Figure}
+  - \makeatletter
+  - \let\@afterindentfalse\@afterindenttrue\@afterindenttrue
+  - \renewcommand{\@maketitle}{\begin{center}{\rmfamily\bfseries\fontsize{17}{24}\selectfont\@title\par}\end{center}\vspace{0.4em}}
+  - \makeatother
+---
+
+```{r setup, include=FALSE}
+# Rebuild: rmarkdown::render('voter_id_assessment.Rmd', params=list(workspace='/app/workspace'), output_dir='/app/output')
+# R >= 4.3; rmarkdown, knitr, quadprog; Pandoc and XeLaTeX with installed fonts.
+# All analytical inputs come exclusively from params$workspace; no network analysis calls.
+knitr::opts_chunk$set(echo=FALSE, warning=FALSE, message=FALSE,
+  fig.align='default', fig.pos='H', fig.width=6.25, fig.height=4.2,
+  dev='cairo_pdf', dev.args=list(family='Liberation Serif'), dpi=160)
+# Emit native vector inclusions inside the explicit figure/caption containers.
+knitr::knit_hooks$set(plot=function(x,options) paste0(
+  '\\includegraphics[width=\\linewidth]{',x,'}\n'))
+options(width=110, digits=8)
+stopifnot(requireNamespace('quadprog',quietly=TRUE))
+# render() may evaluate the Task command's lazy relative parameter after knitr
+# enters Golden_Solution; resolve the same sibling Workspace in that case.
+workspace_path <- params$workspace
+if(!dir.exists(workspace_path) && dir.exists(file.path('..',workspace_path)))
+  workspace_path <- file.path('..',workspace_path)
+ws <- normalizePath(workspace_path, mustWork=TRUE)
+b <- read.delim(file.path(ws,'data_borough_trnt.tab'), check.names=FALSE)
+w <- read.csv(file.path(ws,'data_ward_full.csv'), check.names=FALSE)
+stopifnot(nrow(b)==480L, length(unique(b$borough))==32L,
+  !anyDuplicated(b[c('borough','year')]), !anyNA(b),
+  all(b$trnt>=0 & b$trnt<=1), all(b$treat==as.integer(b$borough=='Bromley' & b$year==2018)))
+years <- sort(unique(b$year)); donors <- sort(setdiff(unique(b$borough),'Bromley'))
+# Explicit indexed construction is insensitive to source row ordering.
+Y <- matrix(NA_real_,nrow=32,ncol=length(years),dimnames=list(c(donors,'Bromley'),as.character(years)))
+Y[cbind(match(b$borough,rownames(Y)),match(b$year,years))] <- b$trnt
+stopifnot(!anyNA(Y))
+
+# A convex simplex least-squares problem, with an unpenalized intercept when centered.
+simplex_fit <- function(X,y,ridge=0,intercept=TRUE) {
+  if(intercept) { X <- scale(X,center=TRUE,scale=FALSE); y <- y-mean(y) }
+  n <- nrow(X); k <- ncol(X)
+  D <- 2*(crossprod(X)/n+diag(max(ridge,1e-12),k))
+  dv <- 2*drop(crossprod(X,y))/n
+  z <- quadprog::solve.QP(D,dv,cbind(rep(1,k),diag(k)),c(1,rep(0,k)),meq=1)$solution
+  stopifnot(min(z)>-1e-7,abs(sum(z)-1)<1e-7)
+  z[z<0] <- 0; z/sum(z)
+}
+fit_cf <- function(A,method='sdid',ridge_factor=1) {
+  n <- nrow(A)-1; T0 <- ncol(A)-1
+  stopifnot(n>=2,T0>=2)
+  C <- A[seq_len(n),seq_len(T0),drop=FALSE]; yy <- A[n+1,seq_len(T0)]
+  D <- C[,-1,drop=FALSE]-C[,-T0,drop=FALSE]
+  D <- sweep(D,2,colMeans(D),'-')
+  sigma <- max(sqrt(mean(D^2)),1e-6)
+  if(method=='did') { omega <- rep(1/n,n); lambda <- rep(1/T0,T0) }
+  else if(method=='sc') {
+    omega <- simplex_fit(t(C),yy,ridge=1e-12,intercept=FALSE)
+    lambda <- rep(1/T0,T0)
+  } else {
+    omega <- simplex_fit(t(C),yy,ridge=ridge_factor*sigma^2,intercept=TRUE)
+    lambda <- simplex_fit(C,A[seq_len(n),T0+1],ridge=1e-6*sigma^2,intercept=TRUE)
+  }
+  raw <- drop(omega %*% A[seq_len(n),,drop=FALSE])
+  gaps <- A[n+1,]-raw
+  offset <- if(method=='sc') 0 else sum(lambda*gaps[seq_len(T0)])
+  counterfactual <- raw+offset
+  pre_error <- yy-counterfactual[seq_len(T0)]
+  list(tau=unname(A[n+1,T0+1]-counterfactual[T0+1]),
+    counterfactual=counterfactual,raw=raw,omega=omega,lambda=lambda,
+    offset=offset,rmse=sqrt(mean(pre_error^2)),maxerr=max(abs(pre_error)),sigma=sigma,
+    pathgap=unname(A[n+1,]-counterfactual))
+}
+# Four pre-policy rolling forecast tests; 2018 never enters window selection.
+starts <- c(1964L,1982L,1994L); folds <- c(2002L,2006L,2010L,2014L)
+validate <- function(M) {
+  err <- sapply(starts,function(st) sapply(folds,function(yr) {
+    jj <- as.integer(colnames(M))>=st & as.integer(colnames(M))<=yr
+    fit_cf(M[,jj,drop=FALSE])$tau
+  }))
+  colnames(err)<-as.character(starts);rownames(err)<-as.character(folds)
+  score<-sqrt(colMeans(err^2)); start<-starts[which.min(score)]
+  list(start=start,score=score,errors=err)
+}
+cv <- validate(Y); first <- cv$start
+keep <- years>=first
+M <- Y[,keep,drop=FALSE]; yrs <- years[keep]; T0<-ncol(M)-1
+main <- fit_cf(M)
+observed<-Y['Bromley','2018']; cf<-tail(main$counterfactual,1)
+ord<-order(main$omega,decreasing=TRUE); top<-donors[ord[1:5]]
+# Each control borough becomes a pseudo-treated unit; Bromley is always excluded.
+placebo <- do.call(rbind,lapply(donors,function(u) {
+  d<-setdiff(donors,u); A<-Y[c(d,u),,drop=FALSE]; v<-validate(A)
+  f<-fit_cf(A[,years>=v$start,drop=FALSE])
+  data.frame(borough=u,start=v$start,tau=f$tau,rmse=f$rmse,
+    ratio=abs(f$tau)/max(f$rmse,1e-8))
+}))
+stat<-abs(main$tau)/max(main$rmse,1e-8)
+rank_abs<-(1+sum(abs(placebo$tau)>=abs(main$tau)))/32
+rank_ratio<-(1+sum(placebo$ratio>=stat))/32
+eligible<-placebo$rmse<=2*main$rmse
+rank_fit<-(1+sum(placebo$ratio[eligible]>=stat))/(1+sum(eligible))
+q<-quantile(placebo$tau,c(.025,.975),names=FALSE,type=8)
+ref_interval<-c(main$tau-q[2],main$tau-q[1])
+loo<-do.call(rbind,lapply(donors,function(u) {
+  f<-fit_cf(M[rownames(M)!=u,,drop=FALSE])
+  data.frame(borough=u,weight=main$omega[match(u,donors)],tau=f$tau,rmse=f$rmse)
+}))
+flagged<-sort(unique(b$borough[b$bound_ch==1]))
+sens<-data.frame(design=character(),n=integer(),pre=integer(),tau=double(),rmse=double())
+add_sens<-function(label,A,method='sdid',ridge=1) {
+  f<-fit_cf(A,method,ridge)
+  data.frame(design=label,n=nrow(A)-1,pre=ncol(A)-1,tau=f$tau,rmse=f$rmse)
+}
+sens<-rbind(sens,
+  add_sens('Main: validated window',M),
+  add_sens('Full history: 1964–2014',Y),
+  add_sens('Recent window: 2002–2014',Y[,years>=2002,drop=FALSE]),
+  add_sens('Drop boundary-flagged donors',M[!rownames(M)%in%flagged,,drop=FALSE]),
+  add_sens('Drop same-day election: 2010',M[,!yrs%in%c(2010),drop=FALSE]),
+  add_sens('Also drop European election: 2014',M[,!yrs%in%c(2010,2014),drop=FALSE]),
+  add_sens('Donor penalty × 0.25',M,ridge=.25),
+  add_sens('Donor penalty × 4',M,ridge=4),
+  add_sens('Equal-weight borough DiD',M,method='did'),
+  add_sens('Synthetic control: no adjustment',M,method='sc'),
+  add_sens('Drop general-election years: 1964/1974/2010',M[,!yrs%in%c(1964,1974,2010),drop=FALSE]))
+# Complete, unique ward panels are a measurement check, never independent treatments.
+ward_groups<-split(seq_len(nrow(w)),w$ward_code)
+ok<-vapply(ward_groups,function(ii) length(ii)==5L &&
+  !anyDuplicated(w$year[ii]) && identical(sort(w$year[ii]),c(2002L,2006L,2010L,2014L,2018L)) &&
+  length(unique(w$loc[ii]))==1L && !anyNA(w$trnt[ii]),logical(1))
+bal<-w[w$ward_code%in%names(ward_groups)[ok],]
+wardcheck<-do.call(rbind,lapply(c(2002,2006,2010,2014,2018),function(yr) {
+  bb<-bal[bal$loc=='Bromley' & bal$year==yr,]
+  data.frame(year=yr,n=nrow(bb),borough=Y['Bromley',as.character(yr)],wardmean=mean(bb$trnt))
+}))
+pp<-function(x,d=2)formatC(100*x,format='f',digits=d)
+num<-function(x,d=3)formatC(x,format='f',digits=d)
+kable3<-function(x,caption=NULL,digits=3,align=NULL,note=NULL,position='H') {
+  tab<-knitr::kable(x,format='latex',booktabs=TRUE,row.names=FALSE,digits=digits,
+    caption=caption,align=align,escape=TRUE,linesep='',position=position)
+  tab<-sub('\\centering',
+    '\\centering\n\\small\\linespread{1.0}\\selectfont\n\\setlength{\\tabcolsep}{5pt}',
+    tab,fixed=TRUE)
+  if(!is.null(note))tab<-sub('\\end{table}',paste0(
+    '\\par\\vspace{3pt}\\begin{minipage}{\\linewidth}',
+    '\\footnotesize\\linespread{1.12}\\selectfont\\noindent Note: ',note,
+    '\\end{minipage}\n\\end{table}'),tab,fixed=TRUE)
+  tab
+}
+plot_setup<-function(...)par(mar=c(3.6,4.2,1.5,.8),mgp=c(2.3,.7,0),
+  family='Liberation Serif',cex=.92,...)
+# Optional evidence dump is a build-side diagnostic only and is disabled by default.
+qa_file<-Sys.getenv('ASSESSMENT_QA_RDS','')
+if(nzchar(qa_file))saveRDS(list(cv=cv,main=main,placebo=placebo,loo=loo,
+  sensitivity=sens,wardcheck=wardcheck,years=yrs,donors=donors,
+  reference_interval=ref_interval,rank=c(rank_abs,rank_ratio,rank_fit),
+  session=sessionInfo()),qa_file)
+```
+
+# Abstract
+
+In 2018, Bromley piloted mixed identification requirements in London local council elections: collecting a ballot in person required one photographic document or two non-photographic documents. This study estimates the effect on borough turnout in that election relative to retaining name-and-address verification. A counterfactual is constructed from the other 31 London boroughs, with the historical window selected through pre-treatment rolling forecasts. Observed turnout was **`r pp(observed)`%**, counterfactual turnout was **`r pp(cf)`%**, and the difference was **`r pp(main$tau)` percentage points**.
+
+The main estimate uses synthetic difference-in-differences with a level-gap adjustment. The policy was assigned to a single borough in 2018; geographical placebos and donor deletions are implemented at that same level. Estimates after deleting any one donor range from `r pp(min(loo$tau))` to `r pp(max(loo$tau))` percentage points. The main absolute standardized gap ranks `r 1+sum(placebo$ratio>=stat)` among 32 geographical positions. The analysis connects these results to individual donors, historical fit, boundary flags, and concurrent elections to answer two questions: the counterfactual turnout level and dependence on particular donors.
+
+# 1. Policy, Estimand, and Identification
+
+The 32 London boroughs held local council elections at the same time. In 2018, Bromley was the only borough implementing this pilot; the other 31 retained name-and-address verification. The mixed ID requirement applied to in-person voting, while postal voting procedures were unchanged. The estimand is therefore the borough-level effect of the entire pilot on overall turnout, including the net effects of publicity, preparations, and changes in voting mode.
+
+Let $Y_{Bt}(d)$ denote Bromley borough turnout in election year $t$ under policy state $d$. The target estimand is
+
+\[
+\tau_B=Y_{B,2018}(1)-Y_{B,2018}(0). \tag{1}
+\]
+
+Local authorities first expressed interest and then applied to join the pilot. Identification rests on a conditional synthetic comparison: weighted non-pilot boroughs continue Bromley's untreated trajectory; contemporaneous common shocks are absorbed by the comparison boroughs; Bromley faces no additional unique contemporaneous shock; there is no substantial cross-borough policy interference or pre-treatment behavioral response; and boundaries and turnout measurement are comparable. These assumptions support a counterfactual estimate for one policy borough in one election.
+
+# 2. Data and Counterfactual Construction
+
+## 2.1 Measurement
+
+The borough panel contains `r nrow(b)` borough–election-year observations, covering 15 elections from 1964 to 2018, with no duplicate keys or missing turnout. The input variable `trnt` is a proportion between 0 and 1; displayed turnout is multiplied by 100, and differences are interpreted in percentage points. The 1964 and 1974 local elections were held in the same years as general elections, but on different dates; the 2010 local and general elections were held on the same day, as were the 2014 local and European Parliament elections. Common election shocks can be absorbed by contemporaneous comparisons; differential responses are examined by omitting these years.
+
+The variable `bound_ch` flags borough–years affected by ward boundary changes in more recent elections. The flag covers `r length(flagged)` donors and is zero for Bromley throughout. The main analysis retains the complete borough measure; the boundary check removes each flagged donor as a whole borough while retaining a common time axis. The ward file contains processed measurement-check data with unbalanced records, missing values, and some duplicate keys. The check uses only wards with unique keys, all five periods, and nonmissing turnout; wards are not treated as independently assigned policy units.
+
+## 2.2 Weights, Level Adjustment, and Estimator
+
+Let $C$ denote the donor set and $\mathcal T_0$ the pre-treatment elections. Weights on $\Delta_C$ are nonnegative and sum to one. Following Arkhangelsky et al. (2021), donor weights and an intercept solve
+
+\[
+(\hat a,\hat\omega)=\arg\min_{a,\omega\in\Delta_C}
+\frac{1}{T_0}\sum_{t\in\mathcal T_0}
+\left(Y_{Bt}-a-\sum_{j\in C}\omega_jY_{jt}\right)^2
++\hat\sigma^2\sum_{j\in C}\omega_j^2. \tag{2}
+\]
+
+Here $\hat\sigma^2$ is the mean square of donor first differences after subtracting the cross-donor mean for the same period. The penalty reduces excessive concentration of donor weights. Time weights fit the donors' 2018 outcomes:
+
+\[
+(\hat b,\hat\lambda)=\arg\min_{b,\lambda\in\Delta_{T_0}}
+\frac{1}{|C|}\sum_{j\in C}\left(Y_{j,2018}-b-
+\sum_{t\in\mathcal T_0}\lambda_tY_{jt}\right)^2
++10^{-6}\hat\sigma^2\sum_{t\in\mathcal T_0}\lambda_t^2. \tag{3}
+\]
+
+Define the unadjusted gap as $g_t=Y_{Bt}-\sum_j\hat\omega_jY_{jt}$. The baseline adjustment is $\hat c=\sum_t\hat\lambda_tg_t$, giving the counterfactual path
+
+\[
+\widehat Y_{Bt}(0)=\sum_j\hat\omega_jY_{jt}+\hat c,
+\qquad \hat\tau_B=g_{2018}-\hat c. \tag{4}
+\]
+
+Donor weights are fitted using only Bromley's pre-treatment trajectory; time weights use the final-period outcomes of non-pilot donors. All optimization problems are solved directly by simplex-constrained quadratic programming. The intercept in equation (2) serves donor selection, while the final path consistently uses the time-weighted adjustment in equation (4). The final-period gap in the figure therefore coincides exactly with the reported effect.
+
+# 3. Window Validation and Pre-treatment Fit
+
+The years 2002, 2006, 2010, and 2014 are treated sequentially as pseudo-final periods; each forecast uses only earlier observations to fit and predict that year. Candidate windows begin in 1964, 1982, and 1994, with the same 31 donors. The window minimizing the root mean square of the four forecast errors is selected. Bromley's 2018 outcome does not enter the selection.
+
+```{r validation, results='asis'}
+cvtab<-data.frame('Start'=starts,
+  t(cv$errors)*100,'Validation RMSE'=cv$score*100,check.names=FALSE)
+names(cvtab)<-c('Start','2002 gap','2006 gap','2010 gap','2014 gap','CV RMSE')
+cat(kable3(cvtab,digits=2,caption='Pre-treatment rolling validation: pseudo-final gaps and RMSE (pp)',
+  note='Gaps equal observed minus counterfactual turnout in the pseudo-final period. RMSE denotes root mean square error throughout. Each forecast uses only earlier observations; the smallest validation RMSE selects the main window.'))
+```
+
+The smallest validation error selects the **`r first`–2014** pre-treatment window, containing `r T0` pre-treatment elections. Its fitted RMSE is **`r pp(main$rmse)` percentage points**, and its largest absolute fitting error is `r pp(main$maxerr)` percentage points. This RMSE is calculated from the same final adjusted counterfactual path and includes actual deviations in fitting historical fluctuations.
+
+```{r prefit, results='asis'}
+pretab<-data.frame('Year'=yrs[seq_len(T0)],
+  'Observed'=100*M['Bromley',seq_len(T0)],
+  'Adjusted CF'=100*main$counterfactual[seq_len(T0)],
+  'Gap'=100*main$pathgap[seq_len(T0)],check.names=FALSE)
+cat(kable3(pretab,digits=2,caption='Pre-treatment fit in the main window (percent / pp)',
+  note='Observed and counterfactual turnout are percentages; gaps are in percentage points. The counterfactual consistently uses the adjustment in equation (4).'))
+```
+
+Results for the full history, recent window, and different penalty strengths are presented together in Section 6. The validation procedure is independently repeated for every geographical placebo, so that its forecast error reflects the same selection step.
+
+# 4. Bromley Turnout without the Pilot
+
+\begin{figure}[H]
+\centering
+
+```{r trajectory, fig.height=4.2}
+plot_setup(mfrow=c(2,1))
+plot(yrs,100*M['Bromley',],type='o',pch=16,lwd=1.4,
+  ylim=range(100*c(M['Bromley',],main$counterfactual)),
+  xlab='',ylab='Turnout (%)',xaxt='n',bty='l')
+axis(1,at=yrs,labels=yrs,cex.axis=.8)
+lines(yrs,100*main$counterfactual,lty=2,lwd=1.5,pch=1,type='o')
+abline(v=2016,lty=3,col='gray45')
+legend('topleft',c('Bromley observed','Adjusted synthetic CF'),lty=c(1,2),pch=c(16,1),bty='n',cex=.85)
+mtext('(a) Observed and counterfactual turnout',side=3,line=.4,adj=0,cex=.8)
+plot(yrs,100*main$pathgap,type='o',pch=16,lwd=1.4,
+  xlab='Local council election year',ylab='Gap (pp)',
+  ylim=range(c(0,100*main$pathgap))*1.15,xaxt='n',bty='l')
+axis(1,at=yrs,labels=yrs,cex.axis=.8)
+abline(h=0,lty=2,col='gray50'); abline(v=2016,lty=3,col='gray45')
+points(2018,100*main$tau,pch=19,cex=1.4)
+mtext('(b) Observed minus counterfactual turnout',side=3,line=.4,adj=0,cex=.8)
+```
+
+\caption{Observed turnout, adjusted counterfactual, and the gap for the same estimator}
+\begin{minipage}{\linewidth}
+\footnotesize\linespread{1.12}\selectfont\noindent
+Note: The vertical dotted line separates the last pre-treatment election from the pilot election, marking the policy-period boundary; observations exist only for election years. The upper panel is in percent and the lower panel in percentage points. The 2018 gap equals the main estimate in equation (4).
+\end{minipage}
+\end{figure}
+
+The unadjusted weighted donor turnout in 2018 is `r pp(tail(main$raw,1))`%. Adding the baseline level adjustment of `r pp(main$offset)` percentage points yields counterfactual turnout of `r pp(cf)`%. Observed turnout is `r pp(observed)`%, and the final-period difference in equation (4) is **`r pp(main$tau)` percentage points**. The main estimate implies that, under the previous verification rules, Bromley turnout would have been `r if(main$tau<0)'higher' else 'lower'` than observed turnout under the pilot by `r pp(abs(main$tau))` percentage points.
+
+# 5. Donor Weights, Time Weights, and Borough-level Inference
+
+## 5.1 Which Observations Support the Counterfactual?
+
+```{r weights, results='asis'}
+wt<-data.frame('Donor'=donors[ord],'Weight'=main$omega[ord],check.names=FALSE)
+# Pair two halves so every control is visible without a long table.
+k<-16; padded<-rbind(wt,data.frame('Donor'='', 'Weight'=NA_real_,check.names=FALSE))
+wtpair<-cbind(padded[1:k,],padded[(k+1):(2*k),]);names(wtpair)<-c('Donor','Weight','Donor','Weight')
+options(knitr.kable.NA='')
+cat(kable3(wtpair,digits=4,caption='All main-estimate donor weights, in descending order',
+  note='Read the left half first, then the right: all 31 donors are shown. Weights are nonnegative and sum to one; displayed values are rounded to four decimal places.'))
+lw<-data.frame('Year'=as.character(yrs[seq_len(T0)]),'Weight'=main$lambda,check.names=FALSE)
+nh<-ceiling(nrow(lw)/2)
+if(nrow(lw)%%2)lw<-rbind(lw,data.frame('Year'='', 'Weight'=NA_real_,check.names=FALSE))
+lwpair<-cbind(lw[seq_len(nh),],lw[nh+seq_len(nh),]);names(lwpair)<-c('Year','Weight','Year','Weight')
+cat(kable3(lwpair,digits=4,caption='Pre-treatment time weights',
+  note='Read the left half first, then the right, covering all pre-treatment years in the main window. Weights are nonnegative and sum to one.'))
+```
+
+Donor weights and time weights each sum to one. The largest donor is **`r donors[ord[1]]`**, with weight `r num(main$omega[ord[1]],4)`; the five largest donors account for `r pp(sum(main$omega[ord[1:5]]))`% of the total. The effective number of donors, $1/\sum_j\hat\omega_j^2$, is `r num(1/sum(main$omega^2),2)`. The largest time weight falls on `r yrs[which.max(main$lambda)]`, with weight `r num(max(main$lambda),4)`. These weights determine which baseline gaps receive the adjustment in equation (4).
+
+## 5.2 Error Distribution from Geographical Placebos
+
+Each of the 31 non-pilot boroughs is treated in turn as a pseudo-policy borough, with 2018 as its pseudo-policy year. Each fit uses the other 30 non-pilot boroughs, always excludes Bromley, and repeats the four-fold window validation. The comparison statistic is the absolute final-period gap divided by that borough's pre-treatment RMSE, measuring final-period deviation relative to historical fitting error. Placebo ranks measure relative unusualness, conditional on comparability of geographical prediction errors; the application-based assignment mechanism remains nonrandom.
+
+\begin{figure}[H]
+\centering
+
+```{r placebo_plot, fig.height=3.0}
+plot_setup()
+rr<-order(placebo$tau)
+plot(seq_along(rr),100*placebo$tau[rr],pch=1,xlab='Non-pilot boroughs, ordered by pseudo-effect',
+  ylab='2018 gap (pp)',ylim=range(100*c(placebo$tau,main$tau)),bty='l')
+abline(h=0,lty=3,col='gray55');abline(h=100*main$tau,lwd=1.4)
+legend('topleft',c('Borough placebos','Bromley main estimate'),pch=c(1,NA),lty=c(NA,1),bty='n',cex=.85)
+```
+
+\caption{Pseudo-policy gaps in all non-pilot boroughs and the Bromley main estimate}
+\begin{minipage}{\linewidth}
+\footnotesize\linespread{1.12}\selectfont\noindent
+Note: Open circles show pseudo-policy gaps for all 31 non-pilot boroughs; the solid line is the Bromley main estimate, in percentage points. Each geographical placebo independently reselects the window and re-estimates weights. The horizontal dotted line marks zero.
+\end{minipage}
+\end{figure}
+
+```{r inference, results='asis'}
+it<-data.frame('Comparison'=c('Absolute gap: inclusive tail share',
+  'Absolute gap / RMSE: inclusive tail share',
+  'Standardized tail share after fit screening',
+  'Number of placebos passing fit screening',
+  'Mean placebo gap (pp)','Standard deviation of placebo gaps (pp)'),
+  'Value'=c(num(rank_abs,4),num(rank_ratio,4),num(rank_fit,4),as.character(sum(eligible)),
+  pp(mean(placebo$tau)),pp(sd(placebo$tau))),check.names=FALSE)
+cat(kable3(it,caption='Borough-level unusualness and error scale',
+  note='Tail shares are dimensionless proportions including the policy borough itself. The fit-screening threshold is twice Bromley\'s pre-treatment RMSE.'))
+```
+
+The tail share is calculated as $(1+\#\{|s_j|\ge |s_B|\})/(1+J)$, including the policy borough itself. Fit screening retains pseudo-policy boroughs whose pre-treatment RMSE is no more than twice Bromley's, using a rule fixed in advance. The full-sample standardized rank is `r 1+sum(placebo$ratio>=stat)` out of 32, with a tail share of `r num(rank_ratio,4)`; the screened share is `r num(rank_fit,4)`.
+
+Using the 2.5th and 97.5th percentiles of all borough pseudo-effects to calibrate prediction error gives $[\hat\tau_B-q_{.975},\hat\tau_B-q_{.025}]$, or **[`r pp(ref_interval[1])`, `r pp(ref_interval[2])`] percentage points**. This is an empirical reference interval conditional on comparable geographical prediction errors; it `r if(ref_interval[1]<=0 && ref_interval[2]>=0)'includes zero' else 'excludes zero'`. On this error scale, the `r if(main$tau<0)'negative' else 'positive'` change indicated by the main point estimate is `r if(rank_ratio<=.05)'a relatively unusual final-period deviation' else 'an estimate within the range of borough-level final-period fluctuations'`.
+
+# 6. Dependence on Individual Donors and Comparison Choices
+
+## 6.1 Leave-one-donor-out Analysis
+
+Keeping the main window fixed, each donor is removed in turn and both sets of weights and the level adjustment are re-estimated. Deletion operates on whole boroughs, and the estimand remains the Bromley 2018 effect. Figure 3 covers all 31 deletions; Table 6 reports the ten donors with the largest main-model weights.
+
+\begin{figure}[H]
+\centering
+
+```{r loo_plot, fig.height=3.0}
+plot_setup()
+lo<-loo[order(loo$tau),]
+plot(seq_len(nrow(lo)),100*lo$tau,pch=16,
+  xlab='Donors, ordered by deletion estimate',ylab='Deletion effect (pp)',
+  ylim=range(c(100*lo$tau,100*main$tau,0)),bty='l')
+abline(h=0,lty=3,col='gray55');abline(h=100*main$tau,lty=2)
+i<-match(top,lo$borough);points(i,100*lo$tau[i],pch=1,cex=1.8)
+legend('topleft',c('Borough deletions','Five largest-weight donors','Main estimate'),pch=c(16,1,NA),
+  lty=c(NA,NA,2),bty='n',cex=.8)
+```
+
+\caption{Estimates after deleting each donor in turn}
+\begin{minipage}{\linewidth}
+\footnotesize\linespread{1.12}\selectfont\noindent
+Note: Filled points cover all 31 whole-borough deletions; open circles identify deletions of the five largest-weight donors. Estimates are in percentage points. The horizontal dashed line is the main estimate and the dotted line marks zero. Every deletion retains the main window and re-estimates weights and the level adjustment.
+\end{minipage}
+\end{figure}
+
+```{r loo_table, results='asis'}
+l<-loo[match(donors[ord[1:10]],loo$borough),]
+lt<-data.frame('Deleted donor'=l$borough,'Original weight'=l$weight,
+  'Effect'=100*l$tau,'Change'=100*(l$tau-main$tau),check.names=FALSE)
+cat(kable3(lt,digits=3,caption='Deletion of important donors (effects in pp)',
+  note='The ten largest-weight donors in the main model are shown. Original weights are dimensionless proportions; effects and changes from the main estimate are in percentage points.'))
+```
+
+All deletion estimates range from **`r pp(min(loo$tau))` to `r pp(max(loo$tau))` percentage points**. The largest absolute change follows deletion of `r loo$borough[which.max(abs(loo$tau-main$tau))]`, shifting the estimate by `r pp(max(abs(loo$tau-main$tau)))` percentage points. Of the 31 deletions, `r sum(sign(loo$tau)==sign(main$tau))` retain the main effect's sign. Donor dependence takes the form of `r if(all(sign(loo$tau)==sign(main$tau)))'varying magnitudes but a consistent direction' else 'sign changes following some donor deletions'`.
+
+## 6.2 Historical Windows, Boundaries, and Concurrent Elections
+
+```{r sensitivity, results='asis'}
+s<-sens
+names(s)<-c('Specification','Donors','Periods','Effect','Fit RMSE')
+s$Effect<-100*s$Effect;s[['Fit RMSE']]<-100*s[['Fit RMSE']]
+cat(kable3(s,digits=2,caption='Sensitivity to comparison choices: effects and RMSE (pp)',
+  note='Donors and periods count comparison boroughs and pre-treatment elections, respectively. Every specification uses the same Bromley 2018 estimand.',
+  position='!htbp'))
+```
+
+Removing all `r length(flagged)` boundary-flagged donor boroughs leaves `r 31-length(flagged)` donors and an effect of `r pp(sens$tau[4])` percentage points. The Bromley series is unchanged.
+
+Omitting only 2010, when the general election was on the same day, gives an effect of `r pp(sens$tau[5])` percentage points; additionally omitting 2014, when the European Parliament election was on the same day, gives `r pp(sens$tau[6])` percentage points. Removing all years shared with a general election (1964, 1974, and 2010) gives `r pp(sens$tau[11])` percentage points. Both sets of weights and the level adjustment are re-estimated for every specification.
+
+Equal-weight borough difference-in-differences gives `r pp(sens$tau[9])` percentage points, while synthetic control without level adjustment gives `r pp(sens$tau[10])` percentage points. These use uniform weights and direct level matching, respectively, illustrating the roles of donor fitting and baseline adjustment.
+
+# 7. Measurement Check and Policy Answer
+
+```{r wardcheck, results='asis'}
+z<-wardcheck
+z$borough<-100*z$borough;z$wardmean<-100*z$wardmean
+z$difference<-z$wardmean-z$borough
+names(z)<-c('Year','Complete wards','Borough','Ward mean','Difference')
+cat(kable3(z,digits=2,caption='Comparison of two Bromley turnout measures (percent / pp)',
+  note='Borough turnout and the equally weighted ward mean are percentages; their difference is the latter minus the former in percentage points. Wards serve only as a measurement check.'))
+```
+
+The check uses `r sum(ok)` complete ward panels, including `r unique(wardcheck$n)` Bromley wards in every period. The main conclusion uses the borough measure; Table 8 reports its differences from the equally weighted ward mean.
+
+The answer to “what would have happened without the pilot?” is a synthetic counterfactual turnout of **`r pp(cf)`%** for Bromley in 2018, compared with **`r pp(observed)`%** observed turnout, and a single-borough policy effect of **`r pp(main$tau)` percentage points**. As to dependence on any one donor, leave-one-borough-out estimates range from **`r pp(min(loo$tau))` to `r pp(max(loo$tau))` percentage points**, and `r if(all(sign(loo$tau)==sign(main$tau)))'the estimated direction is consistent across all deletions' else 'the estimated direction changes after some donor deletions'`. The standardized geographical-placebo tail share is `r num(rank_ratio,4)`, and the empirical error reference interval is [`r pp(ref_interval[1])`, `r pp(ref_interval[2])`] percentage points. The point estimate, error scale, and donor dependence jointly constitute the policy assessment of this mixed ID pilot.
+
+# References
+
+\begingroup
+\small\linespread{1.12}\selectfont
+\begin{list}{}{\setlength{\leftmargin}{2em}\setlength{\itemindent}{-2em}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}}
+\item[]
+Arkhangelsky, D., Athey, S., Hirshberg, D. A., Imbens, G. W., and Wager, S. (2021). Synthetic difference-in-differences. \textit{American Economic Review}, 111(12), 4088–4118.
+\end{list}
+\endgroup

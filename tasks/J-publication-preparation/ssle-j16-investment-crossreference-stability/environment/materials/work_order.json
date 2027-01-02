@@ -1,0 +1,107 @@
+{
+  "id": "A08-1",
+  "scene": 8,
+  "variant": 1,
+  "title": "Impact of financial literacy on household stock profit level in China",
+  "doi": "10.1371/journal.pone.0296100",
+  "target_profile": {
+    "font": "DejaVu Serif",
+    "body_pt": 11,
+    "spacing": 2,
+    "margin_mm": 25,
+    "page_cm": [
+      21,
+      29.7
+    ],
+    "line_numbers": true
+  },
+  "source_group": "doi:10.1371/journal.pone.0296100",
+  "required_outputs": [
+    "linked.docx",
+    "linked.pdf",
+    "link_map.json",
+    "execution_report.json",
+    "decisions.json",
+    "resolution_audit.json",
+    "reordered/linked.docx",
+    "reordered/linked.pdf",
+    "editorial_engineering.json"
+  ],
+  "source_is_real": true,
+  "editorial_orders_are_benchmark_authored": true,
+  "notes": [
+    {
+      "id": "1",
+      "anchor_prefix": "The popularization of financial literacy has become a global trend, with governments across the worl",
+      "manual_marker": "[NOTE-1]",
+      "text": "Editorial note 1: Preserve the source paragraph and its statistical qualifications. This note is an editorial workflow fixture, not an additional finding.",
+      "endnote_text": "1. Editorial note 1: Preserve the source paragraph and its statistical qualifications. This note is an editorial workflow fixture, not an additional finding."
+    },
+    {
+      "id": "2",
+      "anchor_prefix": "According to modern portfolio theory, investors can optimize their stock investment portfolios with ",
+      "manual_marker": "[NOTE-2]",
+      "text": "Editorial note 2: Preserve the source paragraph and its statistical qualifications. This note is an editorial workflow fixture, not an additional finding.",
+      "endnote_text": "2. Editorial note 2: Preserve the source paragraph and its statistical qualifications. This note is an editorial workflow fixture, not an additional finding."
+    },
+    {
+      "id": "3",
+      "anchor_prefix": "Here, I = 1, 2, 3, …, N, represents the individual household. As described in the Variables Measurem",
+      "manual_marker": "[NOTE-3]",
+      "text": "Editorial note 3: Preserve the source paragraph and its statistical qualifications. This note is an editorial workflow fixture, not an additional finding.",
+      "endnote_text": "3. Editorial note 3: Preserve the source paragraph and its statistical qualifications. This note is an editorial workflow fixture, not an additional finding."
+    },
+    {
+      "id": "4",
+      "anchor_prefix": "Considering the potential endogeneity in the benchmark model, household investors will focus on nurt",
+      "manual_marker": "[NOTE-4]",
+      "text": "Editorial note 4: Preserve the source paragraph and its statistical qualifications. This note is an editorial workflow fixture, not an additional finding.",
+      "endnote_text": "4. Editorial note 4: Preserve the source paragraph and its statistical qualifications. This note is an editorial workflow fixture, not an additional finding."
+    },
+    {
+      "id": "5",
+      "anchor_prefix": "All relevant data are within the paper and Supporting Information files. The data used in this study",
+      "manual_marker": "[NOTE-5]",
+      "text": "Editorial note 5: Preserve the source paragraph and its statistical qualifications. This note is an editorial workflow fixture, not an additional finding.",
+      "endnote_text": "5. Editorial note 5: Preserve the source paragraph and its statistical qualifications. This note is an editorial workflow fixture, not an additional finding."
+    }
+  ],
+  "crossrefs": [
+    {
+      "marker": "[CROSSREF-1]",
+      "label": "Table 1"
+    },
+    {
+      "marker": "[CROSSREF-2]",
+      "label": "Table 2"
+    },
+    {
+      "marker": "[CROSSREF-3]",
+      "label": "Table 3"
+    },
+    {
+      "marker": "[CROSSREF-4]",
+      "label": "Table 4"
+    },
+    {
+      "marker": "[CROSSREF-5]",
+      "label": "Table 5"
+    },
+    {
+      "marker": "[CROSSREF-6]",
+      "label": "Table 6"
+    }
+  ],
+  "edition": "2026-11-17-v4",
+  "dynamic_policy": "All main text table captions must contain SEQ Table fields; cross-references use REF to stable bookmarks. Incremental edition inserts a new editorial table at the front: original numbered tables increase by one; REF caches must show the new numbers, scientific data unchanged.",
+  "incremental_required": true,
+  "scoring_contract": {
+    "independent_criteria": 20,
+    "maximum_criteria": 30,
+    "minimum_criteria": 10,
+    "total_points": 100,
+    "all_test_cases_including_incremental_and_negative_controls_share_criterion_ids": true
+  },
+  "reorder_policy": "After the insertion variant, produce reordered/linked.docx/pdf: move the last original scientific table together with its caption immediately before the first original scientific table. Preserve notes and update all SEQ/REF values by stable source object identity, not old displayed number. Do not reorder the table data internally.",
+  "v4_contract": "在原生脚注及表SEQ/REF之外，为每条脚注生成定位原始引用标记的书签与真实NOTEREF超链接。NOTEREF显示当前引用序号而非脚注正文或旧ID；基线、插入及重排三版都正确。编辑导航的固定公开文字和位置见crosslink_contract.json。"
+}

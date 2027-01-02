@@ -1,0 +1,22 @@
+{
+  "schema": "ssle-drawing-tool-policy-v1",
+  "tool_neutral": true,
+  "numerical_computation": "R or Python or another declared installed runtime; audit source data and results",
+  "figure_editing": "code, native SVG, or declared desktop editing; preserve editable outputs and replay",
+  "allowed_methods": {
+    "code": {
+      "support": "conditional",
+      "requires": "installed runtime and reproducible replay"
+    },
+    "svg": {
+      "support": "conditional",
+      "requires": "data-linked editable SVG and available renderer"
+    },
+    "desktop": {
+      "support": "conditional",
+      "requires": "explicit desktop declaration and GUI capability evidence"
+    }
+  },
+  "runtime_verified": false,
+  "validation_status": "declaration_valid_runtime_unverified"
+}

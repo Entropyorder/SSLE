@@ -1,0 +1,224 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-h07-immigration-joint-mi",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "test_outputs::test_fixed_effects[delivered]",
+  "test_outputs::test_fixed_effects[replayed]",
+  "test_outputs::test_covariance[delivered]",
+  "test_outputs::test_covariance[replayed]",
+  "test_outputs::test_pooling[pooled-fields0]",
+  "test_outputs::test_pooling[pool_covariances-fields1]",
+  "test_outputs::test_samples",
+  "test_outputs::test_likelihood",
+  "test_outputs::test_completion",
+  "test_outputs::test_documentation",
+  "test_outputs::test_invalid_cli",
+  "test_outputs::test_empty_input_rejection",
+  "test_outputs::test_joint_imputation_audit[spectrum]",
+  "test_outputs::test_joint_imputation_audit[direction]",
+  "test_outputs::test_joint_imputation_audit[directional]",
+  "test_outputs::test_joint_imputation_audit[blocks]",
+  "test_outputs::test_joint_imputation_audit[leave_mean]",
+  "test_outputs::test_joint_imputation_audit[leave_covariance]",
+  "test_outputs::test_joint_imputation_audit[leave_functional]"
+ ],
+ "unscored_native_ids": {},
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Fit samples, country counts and row selection match the documented coding",
+   "native_ids": [
+    "test_outputs::test_samples"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A different analysis sample per model mis-states the population of every pooled estimate. (native score-policy.json weight 1)."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Replayed (rebuilt) fixed effects match the independent reconstruction",
+   "native_ids": [
+    "test_outputs::test_fixed_effects[replayed]"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Checks the numbers produced by re-running the delivered launcher; if the rebuild does not yield the core estimates, the delivered results are not reproducible. (native score-policy.json weight 4)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "test_fixed_effects[delivered]: Core independent mixed-model numerical reconstruction",
+   "native_ids": [
+    "test_outputs::test_fixed_effects[delivered]"
+   ],
+   "rationale": "Program-verified; native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "test_covariance[delivered]: Core independent mixed-model numerical reconstruction",
+   "native_ids": [
+    "test_outputs::test_covariance[delivered]"
+   ],
+   "rationale": "Program-verified; native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "test_covariance[replayed]: Core independent mixed-model numerical reconstruction",
+   "native_ids": [
+    "test_outputs::test_covariance[replayed]"
+   ],
+   "rationale": "Program-verified; native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 22,
+   "title": "test_pooling[pooled-fields0]: Rubin pooled inference: uncertainty, missing-information fraction, degrees of freedom and intervals",
+   "native_ids": [
+    "test_outputs::test_pooling[pooled-fields0]"
+   ],
+   "rationale": "Program-verified; native weight 16 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 11,
+   "title": "test_pooling[pool_covariances-fields1]: Multivariate total covariance pooling",
+   "native_ids": [
+    "test_outputs::test_pooling[pool_covariances-fields1]"
+   ],
+   "rationale": "Program-verified; native weight 8 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "test_likelihood: Core independent mixed-model numerical reconstruction",
+   "native_ids": [
+    "test_outputs::test_likelihood"
+   ],
+   "rationale": "Program-verified; native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 1,
+   "title": "test_completion: Supporting sample integrity, documentation or input rejection",
+   "native_ids": [
+    "test_outputs::test_completion"
+   ],
+   "rationale": "Program-verified; native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 1,
+   "title": "test_documentation: Supporting sample integrity, documentation or input rejection",
+   "native_ids": [
+    "test_outputs::test_documentation"
+   ],
+   "rationale": "Program-verified; native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 1,
+   "title": "test_invalid_cli: Supporting sample integrity, documentation or input rejection",
+   "native_ids": [
+    "test_outputs::test_invalid_cli"
+   ],
+   "rationale": "Program-verified; native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 1,
+   "title": "test_empty_input_rejection: Supporting sample integrity, documentation or input rejection",
+   "native_ids": [
+    "test_outputs::test_empty_input_rejection"
+   ],
+   "rationale": "Program-verified; native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "test_joint_imputation_audit[spectrum]: Joint imputation spectrum, transported functional or deletion uncertainty",
+   "native_ids": [
+    "test_outputs::test_joint_imputation_audit[spectrum]"
+   ],
+   "rationale": "Program-verified; native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "test_joint_imputation_audit[direction]: Joint imputation spectrum, transported functional or deletion uncertainty",
+   "native_ids": [
+    "test_outputs::test_joint_imputation_audit[direction]"
+   ],
+   "rationale": "Program-verified; native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "test_joint_imputation_audit[directional]: Joint imputation spectrum, transported functional or deletion uncertainty",
+   "native_ids": [
+    "test_outputs::test_joint_imputation_audit[directional]"
+   ],
+   "rationale": "Program-verified; native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "test_joint_imputation_audit[blocks]: Joint imputation spectrum, transported functional or deletion uncertainty",
+   "native_ids": [
+    "test_outputs::test_joint_imputation_audit[blocks]"
+   ],
+   "rationale": "Program-verified; native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "test_joint_imputation_audit[leave_mean]: Joint imputation spectrum, transported functional or deletion uncertainty",
+   "native_ids": [
+    "test_outputs::test_joint_imputation_audit[leave_mean]"
+   ],
+   "rationale": "Program-verified; native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "test_joint_imputation_audit[leave_covariance]: Joint imputation spectrum, transported functional or deletion uncertainty",
+   "native_ids": [
+    "test_outputs::test_joint_imputation_audit[leave_covariance]"
+   ],
+   "rationale": "Program-verified; native weight 4 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "test_joint_imputation_audit[leave_functional]: Joint imputation spectrum, transported functional or deletion uncertainty",
+   "native_ids": [
+    "test_outputs::test_joint_imputation_audit[leave_functional]"
+   ],
+   "rationale": "Program-verified; native weight 4 over 1 check(s), weight proportional to native importance."
+  }
+ ],
+ "review_notes": [
+  "The replay fixture asserts returncode==0, so a failed rebuild becomes a pytest error (verifier error), not 0. HF2 only catches rebuilds that run but produce wrong numbers."
+ ]
+}

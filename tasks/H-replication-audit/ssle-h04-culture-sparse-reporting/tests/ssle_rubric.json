@@ -1,0 +1,178 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-h04-culture-sparse-reporting",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "test_outputs::test_daily",
+  "test_outputs::test_growth",
+  "test_outputs::test_country",
+  "test_outputs::test_regression",
+  "test_outputs::test_boundary",
+  "test_outputs::test_invalid",
+  "test_outputs::test_audit",
+  "test_outputs::test_leave_country_estimates",
+  "test_outputs::test_leave_country_uncertainty",
+  "test_outputs::test_two_stage_day_influence",
+  "test_outputs::test_two_stage_day_uncertainty",
+  "test_outputs::test_reporting_robustness_certificate[feasible]",
+  "test_outputs::test_reporting_robustness_certificate[dual]",
+  "test_outputs::test_reporting_robustness_certificate[witness]",
+  "test_outputs::test_reporting_robustness_certificate[inference]",
+  "test_outputs::test_bounded_reporting_certificate[primal]",
+  "test_outputs::test_bounded_reporting_certificate[dual]",
+  "test_outputs::test_bounded_reporting_certificate[witness]",
+  "test_outputs::test_bounded_reporting_certificate[inference]",
+  "test_outputs::test_absolute_reporting_error[primal]",
+  "test_outputs::test_absolute_reporting_error[dual]",
+  "test_outputs::test_absolute_reporting_error[witness]",
+  "test_outputs::test_absolute_reporting_error[inference]"
+ ],
+ "unscored_native_ids": {
+  "test_outputs::test_invalid": "zero-weight operational check (duplicate-key / missing-input rejection)"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Daily panel coding (eligibility threshold, event time, 30-day selection, log outcome) matches the source in delivered and replayed output",
+   "native_ids": [
+    "test_outputs::test_daily"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "The daily panel defines the analysed sample for every downstream estimate; wrong selection/coding is a 口径 error. Also requires the replay to have produced daily.csv. (native score-policy.json weight 1)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "test_growth: Original reconstruction / sensitivity requirement; supporting evidence for the central robustness audit",
+   "native_ids": [
+    "test_outputs::test_growth"
+   ],
+   "rationale": "Program-verified; native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "test_country: Original reconstruction / sensitivity requirement; supporting evidence for the central robustness audit",
+   "native_ids": [
+    "test_outputs::test_country"
+   ],
+   "rationale": "Program-verified; native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "test_regression: Original reconstruction / sensitivity requirement; supporting evidence for the central robustness audit",
+   "native_ids": [
+    "test_outputs::test_regression"
+   ],
+   "rationale": "Program-verified; native weight 3 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "test_boundary: Original reconstruction / sensitivity requirement; supporting evidence for the central robustness audit",
+   "native_ids": [
+    "test_outputs::test_boundary"
+   ],
+   "rationale": "Program-verified; native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "test_audit: Original reconstruction / sensitivity requirement; supporting evidence for the central robustness audit",
+   "native_ids": [
+    "test_outputs::test_audit"
+   ],
+   "rationale": "Program-verified; native weight 1 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "test_leave_country_estimates: Original reconstruction / sensitivity requirement; supporting evidence for the central robustness audit",
+   "native_ids": [
+    "test_outputs::test_leave_country_estimates"
+   ],
+   "rationale": "Program-verified; native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "test_leave_country_uncertainty: Original reconstruction / sensitivity requirement; supporting evidence for the central robustness audit",
+   "native_ids": [
+    "test_outputs::test_leave_country_uncertainty"
+   ],
+   "rationale": "Program-verified; native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "test_two_stage_day_influence: Original reconstruction / sensitivity requirement; supporting evidence for the central robustness audit",
+   "native_ids": [
+    "test_outputs::test_two_stage_day_influence"
+   ],
+   "rationale": "Program-verified; native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "test_two_stage_day_uncertainty: Original reconstruction / sensitivity requirement; supporting evidence for the central robustness audit",
+   "native_ids": [
+    "test_outputs::test_two_stage_day_uncertainty"
+   ],
+   "rationale": "Program-verified; native weight 2 over 1 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 25,
+   "title": "test_reporting_robustness_certificate: Feasibility of claimed robustness boundary",
+   "native_ids": [
+    "test_outputs::test_reporting_robustness_certificate[feasible]",
+    "test_outputs::test_reporting_robustness_certificate[dual]",
+    "test_outputs::test_reporting_robustness_certificate[witness]",
+    "test_outputs::test_reporting_robustness_certificate[inference]"
+   ],
+   "rationale": "Program-verified; native weight 17 over 4 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 25,
+   "title": "test_bounded_reporting_certificate: Feasibility and objective of claimed robustness boundary",
+   "native_ids": [
+    "test_outputs::test_bounded_reporting_certificate[primal]",
+    "test_outputs::test_bounded_reporting_certificate[dual]",
+    "test_outputs::test_bounded_reporting_certificate[witness]",
+    "test_outputs::test_bounded_reporting_certificate[inference]"
+   ],
+   "rationale": "Program-verified; native weight 17 over 4 check(s), weight proportional to native importance."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 25,
+   "title": "test_absolute_reporting_error: Feasibility and objective of claimed robustness boundary",
+   "native_ids": [
+    "test_outputs::test_absolute_reporting_error[primal]",
+    "test_outputs::test_absolute_reporting_error[dual]",
+    "test_outputs::test_absolute_reporting_error[witness]",
+    "test_outputs::test_absolute_reporting_error[inference]"
+   ],
+   "rationale": "Program-verified; native weight 17 over 4 check(s), weight proportional to native importance."
+  }
+ ],
+ "review_notes": [
+  "The replay fixture records failures instead of raising, so a failed rebuild surfaces as test_daily failing (HF1). There is no separate non_reproducible id."
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "max_landscape_tables": 1,
+  "nine_point_penalty": 15,
+  "allowed_table_fonts_pt": [
+    9,
+    10
+  ],
+  "portrait_table_width_mm": 160,
+  "landscape_table_width_mm": 247,
+  "width_strategies": [
+    "equal",
+    "text_weighted",
+    "first_column_emphasis"
+  ],
+  "cost_rule": "For each cell, line estimate=max(1,ceil(font_advance_pt/(column_width_mm*72/25.4-6))); row height=max(cell_lines*font_pt*1.15+3). Table cost=20*sum(max(0,longest_word_advance-available_width) over every word)+sum(cell_lines)+0.02*sum(row_heights)+(nine_point_penalty if 9pt). Sum across tables; minimize under orientation budget. Use exact provided DejaVu Serif font at 4x size with Pillow getlength divided by4. Equal cost ties may use any solution.",
+  "physical_validation": "Objective is a documented production cost surrogate, not sufficient proof of readable pages. Final PDF bounds and unchanged data required.",
+  "turn_cost": 25,
+  "max_consecutive_landscape": 2,
+  "linked_table_pairs": [
+    [
+      1,
+      2
+    ]
+  ],
+  "sequence_policy": "Start/end in portrait. Add turn_cost per orientation transition including boundaries. Linked table pairs share orientation AND font size. No more than max_consecutive_landscape scientific tables consecutively landscape. Minimize old cell cost PLUS transition cost under original landscape budget. Retain individual column-width strategy choices."
+}

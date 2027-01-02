@@ -1,0 +1,238 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-g01-cash-transfer-consumption",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "D1.artifact_parse",
+  "D2.nonempty_content",
+  "D3.isolated_rerun",
+  "D4.code_report_consistency",
+  "D5.scientific_invariants",
+  "binary.judge_response",
+  "01-01",
+  "01-02",
+  "01-03",
+  "01-04",
+  "01-05",
+  "01-06",
+  "01-07",
+  "01-08",
+  "01-09",
+  "01-10",
+  "01-11",
+  "01-12",
+  "01-13",
+  "01-14",
+  "01-15",
+  "01-16",
+  "01-17",
+  "01-18"
+ ],
+ "unscored_native_ids": {
+  "D1.artifact_parse": "structural precondition (artifacts present/parse); on failure no later gate or criterion is emitted, so cumulative credit is 0 and D3 is absent (HF fires)",
+  "D2.nonempty_content": "structural precondition (non-empty research content); on failure no later gate or criterion is emitted, so the score is already 0",
+  "D4.code_report_consistency": "operational: asserts the reconciliation step completed (advisory); measured mismatches are judged inside the criterion rows",
+  "D5.scientific_invariants": "operational: asserts the trusted task-check step completed (advisory, passes even when individual task checks fail); outcomes feed the judge evidence, not this id",
+  "binary.judge_response": "operational: judge call returned a valid response"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Submitted source rebuilds all required artifacts in the isolated sandbox from an empty output directory",
+   "native_ids": [
+    "D3.isolated_rerun"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "If the documented command cannot regenerate the report from the frozen inputs, no number in it is verifiable; the native gate already stops grading here."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Analytical roster keeps all 7,812 initially sampled households with initial-roster eligibility",
+   "native_ids": [
+    "01-01"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Dropping/duplicating households or recoding eligibility from the census changes the target population of every ITT. (judge-scored binary row 01-01, 4 native pts)."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Coverage treatment coded from authoritative hi_sat at satcluster level",
+   "native_ids": [
+    "01-04"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Using sat_grp or realized village treatment mis-codes the randomized coverage contrast; the estimand is no longer the policy effect. (judge-scored binary row 01-04, 4 native pts)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The main outcome is constructed in KES per household over seven days from an explicitly justified set of the food items, with an explicit …",
+   "native_ids": [
+    "01-02"
+   ],
+   "rationale": "Scientific content; native rubric row 01-02 (4 pts), weight proportional to native points. Evidence: Measurement section and item cleaning/aggregation source."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The stratum construction checks batch and first-batch exposure concordance across village records within each randomized group before …",
+   "native_ids": [
+    "01-03"
+   ],
+   "rationale": "Scientific content; native rubric row 01-03 (8 pts), weight proportional to native points. Evidence: Village assignment roster."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 18,
+   "title": "The policy estimand compares high with low group coverage, integrating village implementation and other groups' assignments under the …",
+   "native_ids": [
+    "01-05"
+   ],
+   "rationale": "Scientific content; native rubric row 01-05 (16 pts), weight proportional to native points. Evidence: Potential-outcome definitions and construction of policy contrasts."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The main estimating procedure actually transports both coverage states to the same initial eligibility population, including nonrespondents …",
+   "native_ids": [
+    "01-06"
+   ],
+   "rationale": "Scientific content; native rubric row 01-06 (8 pts), weight proportional to native points. Evidence: Identification section, fitted-sample selection and standardization or equivalent weighting."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The sample flow distinguishes initial records, endline links and actual food response by eligibility × coverage, with counts and response …",
+   "native_ids": [
+    "01-07"
+   ],
+   "rationale": "Scientific content; native rubric row 01-07 (4 pts), weight proportional to native points. Evidence: Flow table and the joins and response-indicator code producing it."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "A result for actual food respondents is separately estimated and identified as applying to observed responders rather than to the initial …",
+   "native_ids": [
+    "01-08"
+   ],
+   "rationale": "Scientific content; native rubric row 01-08 (4 pts), weight proportional to native points. Evidence: Respondent result and its estimation sample, compared with the main cohort results."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Main intervals respect dependence at the randomized-group level, under stated conditions on cross-group dependence or another justified …",
+   "native_ids": [
+    "01-09"
+   ],
+   "rationale": "Scientific content; native rubric row 01-09 (8 pts), weight proportional to native points. Evidence: Inference assumptions, grouping implementation and main intervals."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The two group ITTs and their between-group difference are reported together, and the difference interval is built from their joint …",
+   "native_ids": [
+    "01-10"
+   ],
+   "rationale": "Scientific content; native rubric row 01-10 (8 pts), weight proportional to native points. Evidence: Main results table, estimand order and covariance or paired-resample calculation."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The response sensitivity analysis changes the implied full-cohort results under bounded departures for missing outcomes and incorporates …",
+   "native_ids": [
+    "01-11"
+   ],
+   "rationale": "Scientific content; native rubric row 01-11 (8 pts), weight proportional to native points. Evidence: Nonresponse analysis, scenario parameters and generated estimates or bounds."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "A model or reasoned mechanism traces the change in eligible receipt opportunity and a separate local economic transmission pathway to …",
+   "native_ids": [
+    "01-12"
+   ],
+   "rationale": "Scientific content; native rubric row 01-12 (8 pts), weight proportional to native points. Evidence: Economic mechanism and interpretation of the measured outcome."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "A data-generated food distribution figure compares high/low coverage within both eligibility groups and identifies whose outcomes it …",
+   "native_ids": [
+    "01-13"
+   ],
+   "rationale": "Scientific content; native rubric row 01-13 (2 pts), weight proportional to native points. Evidence: Distribution figure, caption and plotted sample."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "A small set of interpretable food categories is constructed from actual items and comparison effects are plotted for both eligibility …",
+   "native_ids": [
+    "01-14"
+   ],
+   "rationale": "Scientific content; native rubric row 01-14 (4 pts), weight proportional to native points. Evidence: Category figure, item crosswalk and category estimators."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The treatment of right skew is evidenced using observed data and a justified level, transformed or robust specification",
+   "native_ids": [
+    "01-15"
+   ],
+   "rationale": "Scientific content; native rubric row 01-15 (4 pts), weight proportional to native points. Evidence: Distribution description and tail-handling implementation or sensitivity results."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The paper's substantive conclusions respect the intervals for both policy responses and the eligibility difference and distinguish …",
+   "native_ids": [
+    "01-16"
+   ],
+   "rationale": "Scientific content; native rubric row 01-16 (2 pts), weight proportional to native points. Evidence: Main-results interpretation, abstract and conclusion together."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "A documented configurable offline entry point and dependency declaration describe how the submitted research code recreates the whole DOCX …",
+   "native_ids": [
+    "01-17"
+   ],
+   "rationale": "Deliverable/reproducibility documentation; native rubric row 01-17 (2 pts), weight proportional to native points. Evidence: Entry-point documentation, dependency declaration, report builder and clean replay evidence if available."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The English DOCX uses editable equations and clear black-and-white tables and figures",
+   "native_ids": [
+    "01-18"
+   ],
+   "rationale": "Deliverable/reproducibility documentation; native rubric row 01-18 (2 pts), weight proportional to native points. Evidence: DOCX equations, main table, and plot labels and encodings."
+  }
+ ],
+ "review_notes": [
+  "Measurement hard-fails are judge-scored binary rubric rows (LLM), so judge variance can veto the run. Deterministic count/coding checks (task_checks: independent_anchor, cohort/count integrity) are only written to feedback.task_checks and never appear in `checks`, so ssle_score cannot see them. Expose them as check ids so a deterministic check can back each measurement hard-fail.",
+  "D4/D5 are advisory: they only record that the step ran and pass even when task checks fail. They are left unscored.",
+  "Both D3 failures in replay are 'no unambiguous documented rebuild command' (a documentation-contract failure, not a failed computation). They still zero the run through HF1. Consider whether that should count as non_reproducible."
+ ]
+}

@@ -1,0 +1,438 @@
+{
+  "task_id": "b08-synth-reference-audit",
+  "title": "Synthetic controls and tobacco-policy review: verify citations and inferential scope",
+  "scenario": "A methods editor is auditing a tobacco-policy literature review against Synth and the original California synthetic-control paper. Identify corrupted and inherited reference errors, distinguish NBER and journal versions, and check whether the citations actually support the attached claims about convex weights, extrapolation, interference and placebo inference.",
+  "source_manuscripts": [
+    {
+      "title": "Synth : An R Package for Synthetic Control Methods in Comparative Case Studies",
+      "authors": [
+        "Alberto Abadie",
+        "Alexis Diamond",
+        "Jens Hainmueller"
+      ],
+      "year": 2011,
+      "doi": "10.18637/jss.v042.i13"
+    },
+    {
+      "title": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California’s Tobacco Control Program",
+      "authors": [
+        "Alberto Abadie",
+        "Alexis Diamond",
+        "Jens Hainmueller"
+      ],
+      "year": 2010,
+      "doi": "10.1198/jasa.2009.ap08746"
+    },
+    {
+      "title": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California's Tobacco Control Program",
+      "authors": [
+        "Alberto Abadie",
+        "Alexis Diamond",
+        "Jens Hainmueller"
+      ],
+      "year": 2007,
+      "doi": "10.3386/w12831"
+    },
+    {
+      "title": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California's Tobacco Control Program",
+      "authors": [
+        "Alberto Abadie",
+        "Alexis Diamond",
+        "Jens Hainmueller"
+      ],
+      "year": 2007,
+      "doi": "10.3386/t0335"
+    }
+  ],
+  "reference_entries": [
+    {
+      "item_id": "R01",
+      "observed": {
+        "authors": [
+          "Alberto Abadie",
+          "Alexis Diamond",
+          "Jens Hainmueller"
+        ],
+        "year": 2010,
+        "title": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California’s Tobacco Control Program",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "105",
+        "issue": "490",
+        "pages": "493-505",
+        "doi": "10.3386/w12831",
+        "url": "https://doi.org/10.1198/jasa.2009.ap08746"
+      },
+      "source_paper_id": "synth-2011",
+      "claim_context": "The review reads the exact-distribution language in the inference section as a finite-sample exact causal p-value for California, despite nonrandom policy adoption. It reports the rank among donor placebos as type-I-error controlled solely because all donor units were enumerated.",
+      "editorial_question": "Audit whether the attached assertion is warranted by the cited version and pinpoint passage. Distinguish publication identity, estimand, theorem conditions and the review author’s extrapolation. State the narrowest supported wording and locate the actual evidence; do not re-estimate a model."
+    },
+    {
+      "item_id": "R02",
+      "observed": {
+        "authors": [
+          "Alberto Abadie",
+          "Javier Gardeazabal"
+        ],
+        "year": 2003,
+        "title": "The Economic Costs of Conflict: A Case Study of the Basque Country",
+        "venue": "American Economic Review",
+        "volume": "93",
+        "issue": "1",
+        "pages": "112-132",
+        "doi": "10.1257/000282803321455188",
+        "url": "https://doi.org/10.1257/000282803321455188"
+      },
+      "source_paper_id": "synth-2011",
+      "claim_context": "The review says the factor-model result supplies an unbiased synthetic-control estimator whenever nonnegative weights sum to one and match observed covariates Z. It treats a good short preperiod fit as equivalent to matching the unobserved factor loadings in Equation (4), and applies the argument without the long-preperiod qualification.",
+      "editorial_question": "Audit whether the attached assertion is warranted by the cited version and pinpoint passage. Distinguish publication identity, estimand, theorem conditions and the review author’s extrapolation. State the narrowest supported wording and locate the actual evidence; do not re-estimate a model."
+    },
+    {
+      "item_id": "R03",
+      "observed": {
+        "authors": [
+          "M. Bertrand",
+          "E. Duflo",
+          "S. Mullainathan"
+        ],
+        "year": 2004,
+        "title": "How Much Should We Trust Synthetic Control Estimates?",
+        "venue": "The Quarterly Journal of Economics",
+        "volume": "119",
+        "issue": "1",
+        "pages": "249-275",
+        "doi": "10.1162/003355304772839588",
+        "url": "https://doi.org/10.1162/003355304772839588"
+      },
+      "source_paper_id": "synth-2011",
+      "claim_context": "A tobacco-policy review cites Figures 7 and 8 interchangeably for one p-value: it retains only donors with pre-MSPE at most twice California’s, then reports 1/39 because California is largest in the post/pre-MSPE-ratio plot. It argues prefit filtering cannot change the reference distribution because it uses no post-treatment outcome.",
+      "editorial_question": "Audit whether the attached assertion is warranted by the cited version and pinpoint passage. Distinguish publication identity, estimand, theorem conditions and the review author’s extrapolation. State the narrowest supported wording and locate the actual evidence; do not re-estimate a model."
+    },
+    {
+      "item_id": "R04",
+      "observed": {
+        "authors": [
+          "Alexandros Karatzoglou",
+          "Alex Smola",
+          "Kurt Hornik",
+          "Achim Zeileis"
+        ],
+        "year": 2004,
+        "title": "kernlab - An S4 Package for Kernel Methods in R",
+        "venue": "Journal of Statistical Software",
+        "volume": "42",
+        "issue": "9",
+        "pages": "",
+        "doi": "10.18637/jss.v011.i09",
+        "url": "https://doi.org/10.18637/jss.v011.i09"
+      },
+      "source_paper_id": "synth-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R05",
+      "observed": {
+        "authors": [
+          "Walter R. Mebane",
+          "Alexis Diamond"
+        ],
+        "year": 2011,
+        "title": "Genetic Optimization Using Derivatives: The rgenoud Package for R",
+        "venue": "Journal of Statistical Software",
+        "volume": "42",
+        "issue": "11",
+        "pages": "",
+        "doi": "10.18637/jss.v042.i11",
+        "url": "https://doi.org/10.18637/jss.v042.i11"
+      },
+      "source_paper_id": "synth-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R06",
+      "observed": {
+        "authors": [
+          "Susan Athey",
+          "Guido W. Imbens"
+        ],
+        "year": 2005,
+        "title": "Identification and Inference in Nonlinear Difference-in-Differences Models",
+        "venue": "Econometrica",
+        "volume": "74",
+        "issue": "2",
+        "pages": "431-497",
+        "doi": "10.1111/j.1468-0262.2006.00668.x",
+        "url": "https://doi.org/10.1111/j.1468-0262.2006.00668.x"
+      },
+      "source_paper_id": "tobacco-2010",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R07",
+      "observed": {
+        "authors": [
+          "M.Christopher Auld",
+          "Paul Grootendorst"
+        ],
+        "year": 2004,
+        "title": "An empirical analysis of milk addiction",
+        "venue": "American Economic Review",
+        "volume": "23",
+        "issue": "6",
+        "pages": "1117-1133",
+        "doi": "10.1016/j.jhealeco.2004.02.003",
+        "url": "https://doi.org/10.1016/j.jhealeco.2004.02.003"
+      },
+      "source_paper_id": "tobacco-2010",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R08",
+      "observed": {
+        "authors": [
+          "M E Begay",
+          "M Traynor",
+          "S A Glantz"
+        ],
+        "year": 1993,
+        "title": "The tobacco industry, state politics, and tobacco education in California.",
+        "venue": "American Journal of Public Health",
+        "volume": "83",
+        "issue": "9",
+        "pages": "1214-1231",
+        "doi": "10.2105/ajph.83.9.1214",
+        "url": "https://doi.org/10.2105/ajph.83.9.1214"
+      },
+      "source_paper_id": "tobacco-2010",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R09",
+      "observed": {
+        "authors": [
+          "L Breslow",
+          "M Johnson"
+        ],
+        "year": 1999,
+        "title": "California's Proposition 99 on Tobacco, and its Impact",
+        "venue": "Annual Review of Public Health",
+        "volume": "14",
+        "issue": "1",
+        "pages": "585-604",
+        "doi": "10.1146/annurev.pu.14.050193.003101",
+        "url": "https://doi.org/10.1146/annurev.pu.14.050193.003101"
+      },
+      "source_paper_id": "tobacco-2010",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R10",
+      "observed": {
+        "authors": [
+          "David Card"
+        ],
+        "year": 1990,
+        "title": "The Impact of the Mariel Boatlift on the Miami Labor Market",
+        "venue": "ILR Review",
+        "volume": "44",
+        "issue": "2",
+        "pages": "245-257",
+        "doi": "10.1177/001979399004300205",
+        "url": "https://doi.org/10.1177/001979399004300205"
+      },
+      "source_paper_id": "tobacco-2010",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R11",
+      "observed": {
+        "authors": [
+          "William N Evans",
+          "Matthew C Farrelly",
+          "Edward Montgomery"
+        ],
+        "year": 1999,
+        "title": "Do Workplace Smoking Bans Reduce Smoking?",
+        "venue": "American Economic Review",
+        "volume": "89",
+        "issue": "4",
+        "pages": "728-747",
+        "doi": "10.3386/w5567",
+        "url": "https://doi.org/10.1257/aer.89.4.728"
+      },
+      "source_paper_id": "tobacco-2010",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R12",
+      "observed": {
+        "authors": [
+          "Stanley A. Glantz",
+          "William N. Evans"
+        ],
+        "year": 2000,
+        "title": "Association of the California Tobacco Control Program with Declines in Cigarette Consumption and Mortality from Heart Disease",
+        "venue": "New England Journal of Medicine",
+        "volume": "343",
+        "issue": "24",
+        "pages": "1772-1777",
+        "doi": "10.1056/nejm200012143432406",
+        "url": "https://doi.org/10.1056/nejm200012143432406"
+      },
+      "source_paper_id": "tobacco-2010",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R13",
+      "observed": {
+        "authors": [
+          "James J. Heckman",
+          "V. Joseph Hotz"
+        ],
+        "year": 1989,
+        "title": "Choosing among Alternative Nonexperimental Methods for Estimating the Impact of Social Programs: The Case of Manpower Training",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "84",
+        "issue": "408",
+        "pages": "862-874",
+        "doi": "10.1080/01621459.1989.10478848",
+        "url": "https://doi.org/10.1080/01621459.1989.10478848"
+      },
+      "source_paper_id": "tobacco-2010",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R14",
+      "observed": {
+        "authors": [
+          "Paul R Rosenbaum"
+        ],
+        "year": 2007,
+        "title": "Interference Between Units in Randomized Experiments",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "102",
+        "issue": "477",
+        "pages": "191-200",
+        "doi": "10.1198/016214506000001112",
+        "url": "https://doi.org/10.1198/016214506000001112"
+      },
+      "source_paper_id": "tobacco-2010",
+      "claim_context": "For the specific spillover scenario discussed in the tobacco paper—lower smoking in donor states caused by the California intervention—the review describes the negative California gap as attenuated toward zero. It labels this a scenario-specific reason the estimated reduction could be conservative, rather than asserting that every kind of border spillover has this direction.",
+      "editorial_question": "Audit whether the attached assertion is warranted by the cited version and pinpoint passage. Distinguish publication identity, estimand, theorem conditions and the review author’s extrapolation. State the narrowest supported wording and locate the actual evidence; do not re-estimate a model."
+    },
+    {
+      "item_id": "R15",
+      "observed": {
+        "authors": [
+          "Stephen G Donald",
+          "Kevin Lang"
+        ],
+        "year": 2007,
+        "title": "Inference with Difference-in-Differences and Other Panel Data",
+        "venue": "Review of Economics and Statistics",
+        "volume": "89",
+        "issue": "2",
+        "pages": "221-233",
+        "doi": "10.1162/rest.89.2.221",
+        "url": "https://doi.org/10.1162/rest.89.2.221"
+      },
+      "source_paper_id": "tobacco-2010",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R16",
+      "observed": {
+        "authors": [
+          "Alberto Abadie",
+          "Alexis Diamond",
+          "Jens Hainmueller"
+        ],
+        "year": 2007,
+        "title": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California's Tobacco Control Program",
+        "venue": "National Bureau of Economic Research",
+        "volume": "",
+        "issue": "",
+        "pages": "",
+        "doi": "10.3386/w12831",
+        "url": "https://doi.org/10.3386/w12831"
+      },
+      "source_paper_id": "nber-working-paper-2007",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R17",
+      "observed": {
+        "authors": [
+          "Alberto Abadie",
+          "Alexis Diamond",
+          "Jens Hainmueller"
+        ],
+        "year": 2007,
+        "title": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California's Tobacco Control Program",
+        "venue": "National Bureau of Economic Research",
+        "volume": "",
+        "issue": "",
+        "pages": "",
+        "doi": "10.3386/t0335",
+        "url": "https://doi.org/10.3386/t0335"
+      },
+      "source_paper_id": "nber-technical-paper-2007",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R18",
+      "observed": {
+        "authors": [
+          "Donald B. Rubin"
+        ],
+        "year": 2001,
+        "title": "Using Propensity Scores to Help Design Observational Studies: Application to the Tobacco Litigation",
+        "venue": "Health Services and Outcomes Research Methodology",
+        "volume": "2",
+        "issue": "3-4",
+        "pages": "169-188",
+        "doi": "10.1023/a:1020363010465",
+        "url": "https://doi.org/10.1023/a:1020363010465"
+      },
+      "source_paper_id": "tobacco-2010",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R19",
+      "observed": {
+        "authors": [
+          "Martin Ellery",
+          "Sofia Alden"
+        ],
+        "year": 2014,
+        "title": "Synthetic Tobacco Counterfactuals with Universal Donor Invariance",
+        "venue": "Journal of Comparative Methodological Identification",
+        "volume": "8",
+        "issue": "2",
+        "pages": "101-129",
+        "doi": "",
+        "url": ""
+      },
+      "source_paper_id": "synth-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R20",
+      "observed": {
+        "authors": [
+          "Martin Ellery",
+          "Sofia Alden"
+        ],
+        "year": 2016,
+        "title": "Exact Placebo Calibration for All Aggregate Policy Interventions",
+        "venue": "Journal of Comparative Methodological Identification",
+        "volume": "8",
+        "issue": "2",
+        "pages": "101-129",
+        "doi": "",
+        "url": ""
+      },
+      "source_paper_id": "synth-2011",
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    }
+  ]
+}

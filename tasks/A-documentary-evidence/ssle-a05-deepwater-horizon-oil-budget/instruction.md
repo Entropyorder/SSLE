@@ -1,0 +1,30 @@
+Deepwater Horizon: audit an oil-budget model reconstructed from PDFs
+
+An environmental-policy methods editor needs to decide whether the published oil-budget figures can support a retrospective claim about the success of the spill response. Reconstruct the evidence and the underlying numerical model from the three unchanged original PDFs in `/app/materials/`, offline. The archive contains narrative reports, raster tables, mathematical appendices, daily response records and peer-review correspondence. The PDFs are authoritative; the catalogue is provenance.
+
+Recover the complete seven-category budget, its denominator, source dates, assumptions and measurement basis. Compare the technical report's original figures/tables with the later CRS redraw. Preserve material differences and rounded nonclosure, with attribution; do not silently choose a convenient edition or manufacture exact hidden inputs. Distinguish the initial operational calculator from its retrospective revision and distinguish incident, snapshot, appendix revision and publication dates.
+
+The central audit is **whether the original PDF mathematics and probability calibration define a reproducible, defensible uncertainty calculation**:
+
+1. Recover the full daily-input table for April 20–July 14, the mass-balance equations, rate-constant definitions and probability-model parameters. Implement the nonlinear model with its actual lagged states, units and physical partition. Derive a conservation identity independently of your implementation and check it over the full observed path. Do not replace the real records with invented cases or tune the endpoint to match a headline.
+2. Reconcile the elicited rate-constant information, printed distribution parameters and displayed fitting equations. Derive the relevant distribution identities and investigate any inconsistency rather than assuming all printed expressions agree. Distinguish a literal source reading, a proposed repair and an unknown feature of the original implementation.
+3. Reconstruct the stated uncertainty protocol, including which quantities vary across scenarios and which vary independently across days. Run a reproducible Monte Carlo analysis using the printed parameters and actual records, and compare it with evaluation at the elicited means. Use at least 32,768 scenarios; report seed, sample size, algorithm, Monte Carlo limitations, marginal quantiles and any physically inadmissible outcomes. Explain whether discrepancies reflect numerical implementation, calibration, nonlinear expectation, source rounding or unresolved provenance.
+4. Determine precisely what the source's best/expected/worst scenarios and uncertainty envelope mean. Reconstruct the scenario-selection reasoning, distinguish associated configurations from marginal intervals, and assess the published sensitivity analysis and excluded uncertainty. State what this does and does not establish about final environmental fate, ecological effects and the benefits of dispersants.
+
+Give a publishable executive decision, an evidence chronology and adjudications for `fate` (all non-Other oil was removed), `denominator` (net entry can replace the published denominator), `versions` (all later and original expected shares agree), `probability` (best/worst are absolute or freely combinable bounds), `time_dependence` (all inputs can be redrawn independently each day), `parameter_identity` (printed parameters exactly reproduce elicited means and plug-in evaluation equals expectation), `replication` (an implementation must force all source endpoints to match), and `scope` (the envelope includes all model error and establishes dispersant benefits). Use supported/qualified/contradicted verdicts with bounded corrections.
+
+Deliver under `/app/submission/`:
+
+- `report.docx`: an editable methods-audit dossier with native source/model/calibration tables, derivations, chronology, decisions, limitations and source log. Embed two original evidence graphics: the source-version comparison and the reconstructed uncertainty relevant to the decision.
+- `report.pdf`: faithful DOCX print rendering, no more than 26 pages. Inspect every page; correct clipped tables and unreadable mathematical/graphic labels.
+- `evidence.json`, using `evidence-schema.json` and `ledger-contract.md`, separating published quantities from analyst-derived results. Include formulas, units and source variants.
+- `daily_inputs.csv`, `model_reconstruction.py` and `model_results.json`: the actual original-record transcription, executable model and reproducible numerical audit. The ledger contract defines the callable numerical interface so the verifier can test it on the same actual path without running your document renderer.
+- `figures/`: editable SVGs, embedded PNGs and actual CSV plot data for both figures.
+- Complete editable source, executable `run.sh` and `handoff.md`, rebuilding all outputs offline after deleting generated artifacts. Do not rebuild from hidden copies of the final documents.
+
+Cite every substantive finding/table/figure and ledger row with source ID, **1-based physical PDF page** and a visible anchor. Count covers and blank pages. Identify editions and hashes; record visual/extraction checks actually performed. Retain the source's anomalies and unresolved ambiguities. Do not claim unavailable original code, external expert signoff, a causal impact estimate or target-agent results.
+
+Numerical reporting: ledger values use the units specified in `ledger-contract.md`; retain source counts and published entries as printed. Native tables may attach customary unit abbreviations directly to a number (for example `nm`, `bn`, or `µg/L`) and may use thousands separators or scientific notation. These are presentation equivalents, not permission to change units, signs or magnitudes.
+
+
+Deterministic evidence handoff: reproduce every substantive issue decision (and, when present, finding/resolution) from the evidence companion in the native report; punctuation and typography may differ. The supplied research-note assertions are claims to audit, not premises: explicitly qualify or reject any unsupported overclaim.

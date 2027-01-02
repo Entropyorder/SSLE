@@ -1,0 +1,5 @@
+[[reward]]
+name = "reward"
+aggregation = "weighted-mean"
+weights = { static = 1.0 }
+

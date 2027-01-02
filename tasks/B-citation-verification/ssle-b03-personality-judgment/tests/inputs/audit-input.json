@@ -1,0 +1,372 @@
+{
+  "task_id": "b03-personality-judgment-reference-audit",
+  "title": "Personality judgment: chapter authorship, legacy digitization and publication versions",
+  "scenario": "A journal methods editor must authenticate a real personality-judgment bibliography and adjudicate five proposed uses of the cited literature. Beyond correcting publication identity, audit the estimand behind accuracy, base-rate transport of discrimination, the geometry of sparse regression, artifact-correction targets and round-robin measurement. Retrieve the primary passages and give supported or bounded corrections without reestimating the citing article.",
+  "source_manuscripts": [
+    {
+      "title": "Computer-based personality judgments are more accurate than those made by humans",
+      "authors": [
+        "Wu Youyou",
+        "Michal Kosinski",
+        "David Stillwell"
+      ],
+      "year": 2015,
+      "doi": "10.1073/pnas.1418680112"
+    }
+  ],
+  "reference_entries": [
+    {
+      "item_id": "R01",
+      "observed": {
+        "authors": [
+          "David C. Funder"
+        ],
+        "year": 2012,
+        "title": "Accurate Personality Judgment",
+        "venue": "Current Directions in Psychological Science",
+        "volume": "21",
+        "issue": "3",
+        "pages": "1-18",
+        "doi": "10.1177/0963721412445309"
+      },
+      "claim_context": "Funder's Realistic Accuracy Model is a sequential relevance–availability–detection–utilization account. Consequently, an observed difference between two judges' self–other correlations can be assigned specifically to detection/utilization once both judges saw the same online profile; equal exposure fixes all relevance and availability terms and self–other agreement provides an error-free target.",
+      "editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: Funder's Realistic Accuracy Model is a sequential relevance–availability–detection–utilization account. Consequently, an observed difference between two judges' self–other correlations can be assigned specifically to detection/utilization once both judges saw the same online profile; equal exposure fixes all relevance and availability terms and self–other agreement provides an error-free target."
+    },
+    {
+      "item_id": "R02",
+      "observed": {
+        "authors": [
+          "Tera D. Letzring"
+        ],
+        "year": 2007,
+        "title": "The good judge of personality: Characteristics, behaviors, and observer accuracy",
+        "venue": "Journal of Research in Personality",
+        "volume": "42",
+        "issue": "4",
+        "pages": "914-932",
+        "doi": "10.1016/j.jrp.2007.12.003"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R03",
+      "observed": {
+        "authors": [
+          "David C. Funder",
+          "Stephen G. West"
+        ],
+        "year": 2006,
+        "title": "Consensus, Self‐Other Agreement, and Accuracy in Personality Judgment: An Introduction",
+        "venue": "Journal of Personality",
+        "volume": "61",
+        "issue": "4",
+        "pages": "457-476",
+        "doi": "10.1111/j.1467-6494.1993.tb00778.x"
+      },
+      "editorial_question": "Does an online archive date supersede the original issue date?"
+    },
+    {
+      "item_id": "R04",
+      "observed": {
+        "authors": [
+          "Tera D. Letzring",
+          "Lauren J. Human"
+        ],
+        "year": 2014,
+        "title": "An Examination of Information Quality as a Moderator of Accurate Personality Judgment",
+        "venue": "Journal of Personality",
+        "volume": "82",
+        "issue": "5",
+        "pages": "440-415",
+        "doi": "10.1111/jopy.12075"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R05",
+      "observed": {
+        "authors": [
+          "David C. Funder"
+        ],
+        "year": 1995,
+        "title": "On the accuracy of personality judgment: A realistic approach.",
+        "venue": "Psychological Review",
+        "volume": "112",
+        "issue": "4",
+        "pages": "652-670",
+        "doi": "10.1037/0033-295x.102.4.652"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R06",
+      "observed": {
+        "authors": [
+          "David C. Funder",
+          "David C. Kolar",
+          "Melinda C. Blackman"
+        ],
+        "year": 1995,
+        "title": "Agreement among judges of personality: Interpersonal relations, similarity, and acquaintanceship.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "69",
+        "issue": "4",
+        "pages": "656-672",
+        "doi": "10.1037/0022-3514.69.4.656"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R07",
+      "observed": {
+        "authors": [
+          "Susan T. Fiske",
+          "Daniel T. Gilbert",
+          "Gardner Lindzey"
+        ],
+        "year": 2010,
+        "title": "Perceiving People",
+        "venue": "Handbook of Personality Psychology",
+        "volume": "",
+        "issue": "",
+        "pages": "428-463",
+        "doi": "10.1002/9780470561119.socpsy001012"
+      },
+      "editorial_question": "Resolve chapter authors versus handbook editors and the actual edition/pagination. Reconcile any discrepancy between chapter-level and parent-book metadata; do not fill an unverified volume from assumption."
+    },
+    {
+      "item_id": "R08",
+      "observed": {
+        "authors": [
+          "Peter Borkenau",
+          "Anette Liebler"
+        ],
+        "year": 1993,
+        "title": "Convergence of acquaintance ratings of personality and intelligence with self-ratings, partner ratings, and measured intelligence.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "65",
+        "issue": "3",
+        "pages": "546-553",
+        "doi": "10.1037/0022-3514.65.3.546"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R09",
+      "observed": {
+        "authors": [
+          "Dana R. Carney",
+          "C. Randall Colvin",
+          "Judith A. Hall"
+        ],
+        "year": 2007,
+        "title": "A thin slice perspective on the accuracy of first impressions",
+        "venue": "Journal of Research in Personality",
+        "volume": "41",
+        "issue": "5",
+        "pages": "1054-1072",
+        "doi": "10.1037/a0021212"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R10",
+      "observed": {
+        "authors": [
+          "Michal Kosinski",
+          "David Stillwell",
+          "Thore Graepel"
+        ],
+        "year": 2013,
+        "title": "Private traits and attributes are predictable from digital records of human behavior",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "110",
+        "issue": "15",
+        "pages": "5802-5815",
+        "doi": "10.1073/pnas.1218772110"
+      },
+      "claim_context": "The reported male-sexual-orientation AUC of .88 is a ranking result. A deployment group with 5% prevalence can therefore use .88 as the positive predictive value at any operating threshold without further calibration, and the selected Likes identify the causal mechanism that changes sexual orientation.",
+      "editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: The reported male-sexual-orientation AUC of .88 is a ranking result. A deployment group with 5% prevalence can therefore use .88 as the positive predictive value at any operating threshold without further calibration, and the selected Likes identify the causal mechanism that changes sexual orientation."
+    },
+    {
+      "item_id": "R11",
+      "observed": {
+        "authors": [
+          "Michal Kosinski",
+          "Yoram Bachrach",
+          "Pushmeet Kohli",
+          "David Stillwell",
+          "Thore Graepel"
+        ],
+        "year": 2013,
+        "title": "Manifestations of user personality in website choice and behaviour on online social networks",
+        "venue": "Machine Learning",
+        "volume": "95",
+        "issue": "3",
+        "pages": "357-380",
+        "doi": "10.1007/s10994-013-5415-y"
+      },
+      "editorial_question": "Are the first online date and the paginated volume year interchangeable for this entry?"
+    },
+    {
+      "item_id": "R12",
+      "observed": {
+        "authors": [
+          "Daniele Quercia",
+          "Michal Kosinski",
+          "David Stillwell",
+          "Jon Crowcroft"
+        ],
+        "year": 2011,
+        "title": "Our Twitter Profiles, Our Selves: Predicting Personality with Twitter",
+        "venue": "Proceedings of the International AAAI Conference on Web and Social Media",
+        "volume": "",
+        "issue": "",
+        "pages": "180-185",
+        "doi": "10.1109/passat/socialcom.2011.26"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R13",
+      "observed": {
+        "authors": [
+          "Lewis R. Goldberg",
+          "John A. Johnson",
+          "Herbert W. Eber",
+          "Robert Hogan",
+          "Michael C. Ashton",
+          "C. Robert Cloninger",
+          "Harrison G. Gough"
+        ],
+        "year": 2006,
+        "title": "The international personality item pool and the future of public-domain personality measures",
+        "venue": "Journal of Research in Personality",
+        "volume": "40",
+        "issue": "1",
+        "pages": "84-96",
+        "doi": "10.1016/j.jrp.2005.08.007"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R14",
+      "observed": {
+        "authors": [
+          "Robert Tibshirani"
+        ],
+        "year": 2018,
+        "title": "Regression Shrinkage and Selection Via the Lasso",
+        "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+        "volume": "58",
+        "issue": "1",
+        "pages": "267-288",
+        "doi": "10.1111/j.2517-6161.1996.tb02080.x"
+      },
+      "claim_context": "Tibshirani's constraint depends only on the total coefficient magnitude. Therefore an arbitrary orthogonal rotation of two equally scaled predictors, followed by the same lasso bound t and back-transformation, preserves the feasible fitted functions and their sparsity interpretation. In particular, rotating a coefficient vector (a,0) by 45 degrees does not change the relevant norm.",
+      "editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: Tibshirani's constraint depends only on the total coefficient magnitude. Therefore an arbitrary orthogonal rotation of two equally scaled predictors, followed by the same lasso bound t and back-transformation, preserves the feasible fitted functions and their sparsity interpretation. In particular, rotating a coefficient vector (a,0) by 45 degrees does not change the relevant norm."
+    },
+    {
+      "item_id": "R15",
+      "observed": {
+        "authors": [
+          "Ronald Taft"
+        ],
+        "year": 1955,
+        "title": "The ability to judge people.",
+        "venue": "Psychological Bulletin",
+        "volume": "52",
+        "issue": "1",
+        "pages": "1-23",
+        "doi": "10.1037/h0044999"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R16",
+      "observed": {
+        "authors": [
+          "David Watson",
+          "Brock Hubbard",
+          "David Wiese"
+        ],
+        "year": 2000,
+        "title": "Self–other agreement in personality and affectivity: The role of acquaintanceship, trait visibility, and assumed similarity.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "78",
+        "issue": "3",
+        "pages": "546-558",
+        "doi": "10.1037/0022-3514.78.3.546"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    },
+    {
+      "item_id": "R17",
+      "observed": {
+        "authors": [
+          "Brian S. Connelly",
+          "Deniz S. Ones"
+        ],
+        "year": 2010,
+        "title": "An other perspective on personality: Meta-analytic integration of observers' accuracy and predictive validity.",
+        "venue": "Psychological Bulletin",
+        "volume": "136",
+        "issue": "6",
+        "pages": "1092-1122",
+        "doi": "10.1037/a0021212"
+      },
+      "claim_context": "Connelly and Ones first make multi-observer self–other correlations comparable to single-observer correlations, then report separate test–retest and interrater corrections. The two corrected estimates are alternative noise adjustments for the same estimand, so either can be compared directly with an uncorrected multi-observer composite when attributing a computer–human accuracy gap to detection and utilization.",
+      "editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: Connelly and Ones first make multi-observer self–other correlations comparable to single-observer correlations, then report separate test–retest and interrater corrections. The two corrected estimates are alternative noise adjustments for the same estimand, so either can be compared directly with an uncorrected multi-observer composite when attributing a computer–human accuracy gap to detection and utilization."
+    },
+    {
+      "item_id": "R18",
+      "observed": {
+        "authors": [
+          "Simine Vazire"
+        ],
+        "year": 2010,
+        "title": "Who knows what about a person? The self–other knowledge asymmetry (SOKA) model.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "98",
+        "issue": "2",
+        "pages": "281-300",
+        "doi": "10.1037/a0017908"
+      },
+      "claim_context": "The SOKA study's negative friend/stranger anxiety reliability entries should trigger a trait-specific measurement warning, rather than deleting the whole observer dataset as corrupt. The forced distinct-score instructions and fixed-resource footnote matter; the SRM result about target variance and the independent anxiety criterion describe different parts of the measurement problem and must be reported separately.",
+      "editorial_question": "Audit this proposed use of the citation against the cited full text. State supported, qualified or unsupported, with precise original locators and reasoning: The SOKA study's negative friend/stranger anxiety reliability entries should trigger a trait-specific measurement warning, rather than deleting the whole observer dataset as corrupt. The forced distinct-score instructions and fixed-resource footnote matter; the SRM result about target variance and the independent anxiety criterion describe different parts of the measurement problem and must be reported separately."
+    },
+    {
+      "item_id": "R19",
+      "observed": {
+        "authors": [
+          "Simine Vazire",
+          "Samuel D. Gosling"
+        ],
+        "year": 2004,
+        "title": "e-Perceptions: Personality Impressions Based on Personal Websites.",
+        "venue": "Journal of Personality and Social Psychology",
+        "volume": "87",
+        "issue": "1",
+        "pages": "123-2",
+        "doi": "10.1037/0022-3514.87.1.123"
+      },
+      "editorial_question": "Does the abbreviated page string identify a legitimate terminal page?"
+    },
+    {
+      "item_id": "R20",
+      "observed": {
+        "authors": [
+          "David A. Kenny"
+        ],
+        "year": 1991,
+        "title": "A general model of consensus and accuracy in interpersonal perception.",
+        "venue": "Psychological Review",
+        "volume": "98",
+        "issue": "2",
+        "pages": "155-163",
+        "doi": "10.1037/0033-295x.98.2.155"
+      },
+      "editorial_question": "Establish the exact cited work and edition, verify its fields and explain any version or page-number discrepancy supported by source evidence."
+    }
+  ]
+}

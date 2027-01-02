@@ -1,0 +1,268 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-e05-foodsecurity-response-reconciliation",
+ "version": "2.2.0",
+ "native_check_inventory": [
+  "H15-R01",
+  "H15-R02",
+  "H15-R03",
+  "H15-R04",
+  "H15-R05",
+  "H15-R06",
+  "H15-R07",
+  "H15-R08",
+  "H15-R09",
+  "H15-R10",
+  "H15-R11",
+  "H15-R12",
+  "H15-R13",
+  "H15-R14",
+  "H15-R15",
+  "H15-R16",
+  "H15-R17",
+  "H15-R18",
+  "H15-R19",
+  "H15-R20",
+  "diagnostic-normal",
+  "diagnostic-boundary",
+  "diagnostic-invalid",
+  "rebuild-source-present",
+  "invalid-missing-share"
+ ],
+ "unscored_native_ids": {
+  "diagnostic-normal": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "diagnostic-boundary": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)",
+  "diagnostic-invalid": "unscored execution diagnostic (raw evidence for R18/R19; carries no points natively)"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Offline rebuild materials are not entirely absent",
+   "native_ids": [
+    "rebuild-source-present"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A submission with no rebuild source at all cannot regenerate the instrument. Do not veto on file naming, wording, execution errors or verifier permissions. R19 separately scores actual rebuild quality."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Missing shares must not systematically divide all missing records by nonmissing records",
+   "native_ids": [
+    "invalid-missing-share"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Two or more distinct variables report impossible percentages above 100 matching the missing/nonmissing ratio in the frozen 15,560-record file. This invalidates the missingness audit."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "title": "Frequencies computed from the actual XPT files with SEQN and variable names",
+   "native_ids": [
+    "H15-R02"
+   ],
+   "pass_threshold": 0.75,
+   "rationale": "Partial credit is per frequency table (one object per FSQ variable plus the raw-XPT/SEQN join). Below 0.75, more than a quarter of the reported frequencies do not match the frozen XPT files, i.e. the response data are not traceable to the inputs.",
+   "weight": 7
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "title": "Household information published on person records not treated as an independent household sample",
+   "native_ids": [
+    "H15-R03"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Treating household-level food-security items copied onto person records as an independent household sample is a wrong unit of analysis for every prevalence statement.",
+   "weight": 7
+  },
+  {
+   "id": "R19",
+   "type": "cumulative",
+   "title": "run.sh rebuilds Word/Excel/PDF from official attachments and new-item spec without private paths or manual fixes",
+   "native_ids": [
+    "H15-R19"
+   ],
+   "pass_threshold": 0.7,
+   "rationale": "Execution and output fidelity earn ordinary credit. Failures may reflect verifier conditions.",
+   "weight": 3
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "2017-2018 questionnaire vs combined release relation explicit; unverified changes not claimed identical",
+   "native_ids": [
+    "H15-R01"
+   ],
+   "rationale": "Core survey-measurement content of the brief."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Child-module eligibility and item filters per source",
+   "native_ids": [
+    "H15-R04"
+   ],
+   "rationale": "Core survey-measurement content of the brief."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Structural skips vs item missingness distinguished where evidenced",
+   "native_ids": [
+    "H15-R05"
+   ],
+   "rationale": "Core survey-measurement content of the brief."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Refused / don't know / other special codes interpreted per the codebook",
+   "native_ids": [
+    "H15-R06"
+   ],
+   "rationale": "Core survey-measurement content of the brief."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Observed answer codes compared against allowed ranges",
+   "native_ids": [
+    "H15-R07"
+   ],
+   "rationale": "Core survey-measurement content of the brief."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "New channel items do not alter the official scale or claim historical responses",
+   "native_ids": [
+    "H15-R08"
+   ],
+   "rationale": "Core survey-measurement content of the brief."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Unweighted n labelled as public sample, not national proportions",
+   "native_ids": [
+    "H15-R09"
+   ],
+   "rationale": "Survey design, inference or claim-calibration content."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Appropriate release weights and person-level interpretation boundary if weighted values are reported",
+   "native_ids": [
+    "H15-R10"
+   ],
+   "rationale": "Survey design, inference or claim-calibration content."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Household respondent, mode and proxy restrictions retained",
+   "native_ids": [
+    "H15-R11"
+   ],
+   "rationale": "Survey design, inference or claim-calibration content."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "At least three empirical findings traceable to file, variable and record count",
+   "native_ids": [
+    "H15-R12"
+   ],
+   "rationale": "Survey design, inference or claim-calibration content."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Editable Word questionnaire module with intro, numbering, options, prompts, eligibility and new items; official vs new clearly marked",
+   "native_ids": [
+    "H15-R13"
+   ],
+   "rationale": "Deliverable contract (editable instrument)."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Excel handover workbook populated per item with source page/variable, filters, typed codes and working links",
+   "native_ids": [
+    "H15-R14"
+   ],
+   "rationale": "Deliverable contract (handover workbook)."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Questionnaire PDF exported from current Word; executable paper skips, no clipping, IDs consistent with Excel",
+   "native_ids": [
+    "H15-R15"
+   ],
+   "rationale": "Presentation fidelity of the printable instrument."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Methods PDF with real issue evidence, sampling/denominator/weight basis, trade-offs and unknown parameters (no fake response rates or frame N)",
+   "native_ids": [
+    "H15-R16"
+   ],
+   "rationale": "Survey-methodology content: estimands, denominators, weights and honest unknowns."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Official bytes unchanged; new items labelled research proposals; no claim of official/validated items or respondent data",
+   "native_ids": [
+    "H15-R17"
+   ],
+   "rationale": "Provenance and labelling of proposed vs official content."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Executable question graph / logic checker with boundary-path results; fictional cases labelled test_fixture and kept out of empirical results",
+   "native_ids": [
+    "H15-R18"
+   ],
+   "rationale": "Verification of the instrument logic beyond the routing floor."
+  },
+  {
+   "id": "R20",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Evidence boundary: firm design conclusions only where sources support them; missing frame/country parameters/microdata listed as gaps",
+   "native_ids": [
+    "H15-R20"
+   ],
+   "rationale": "Claim calibration to the documentary evidence."
+  }
+ ],
+ "review_notes": [
+  "H15-R19 mixes reproducibility with an invalid-input behaviour test, hence the 0.7 threshold; a dedicated rebuild-equality check would allow threshold 1.0.",
+  "Native criteria with 'global' aggregation are all-or-nothing within the criterion; cumulative weights here re-express the former 100-point contract without changing native logic."
+ ]
+}

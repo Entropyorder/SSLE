@@ -1,0 +1,41 @@
+{
+  "id": "A09-3",
+  "scene": 9,
+  "variant": 3,
+  "title": "The impact of the rural digital economy on China’s new-type urbanization",
+  "doi": "10.1371/journal.pone.0321663",
+  "target_profile": {
+    "font": "DejaVu Serif",
+    "body_pt": 10,
+    "spacing": 1.15,
+    "margin_mm": 20,
+    "page_cm": [
+      29.7,
+      21
+    ],
+    "line_numbers": true
+  },
+  "source_group": "doi:10.1371/journal.pone.0321663",
+  "required_outputs": [
+    "statistical_appendix.docx",
+    "statistical_appendix.pdf",
+    "table_inventory.json",
+    "execution_report.json",
+    "decisions.json",
+    "resolution_audit.json",
+    "editorial_engineering.json"
+  ],
+  "source_is_real": true,
+  "editorial_orders_are_benchmark_authored": true,
+  "edition": "2026-11-17-v4",
+  "incremental_required": true,
+  "scoring_contract": {
+    "independent_criteria": 20,
+    "maximum_criteria": 30,
+    "minimum_criteria": 10,
+    "total_points": 100,
+    "all_test_cases_including_incremental_and_negative_controls_share_criterion_ids": true
+  },
+  "layout_policy": "V3 overrides old all-wide-table landscape rule: select feasible subset under layout_budget, optimize widths and font, keep data and minimum font. Baseline and incremental use same model.",
+  "v4_contract": "完整CSV改为列分片，行顺序在每个分片中不同。必须按坐标无损重组字符串矩阵，验证坐标覆盖，再推导多级表头/父子分组跨度。布局同时有表组同字号/同方向、换节成本、连续横向限制及总预算；不能用错位的可读表蒙混过关。"
+}

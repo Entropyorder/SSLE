@@ -1,0 +1,335 @@
+---
+title: "Nomination Choices and General-Election Performance in Nearly Tied Primaries"
+output: html_document
+---
+
+The unit of analysis is a district × year × party primary. We examine how a party’s subsequent general-election two-party vote share changes when a minority candidate narrowly wins nomination against a white candidate. The main product, `nomination_results.xlsx`, is organized around the research question, sample, main effects, selection, missing-outcome bounds, threshold diagnostics, and figures.
+
+## Execution
+
+Requires R ≥ 4.3 and rdrobust, rddensity, knitr, and openxlsx; package versions are recorded in the workbook. Use UTF-8. The following single command executes all code and generates the workbook without Pandoc or web rendering:
+
+```sh
+WORKSPACE_DIR=/app/workspace OUTPUT_DIR=/app/output Rscript -e 'knitr::knit("/app/output/nomination_analysis.Rmd", output=file.path(tempdir(),"nomination.md"), quiet=TRUE)'
+```
+
+The environment variables may point to any relocated input and output directories. If unset, they default to `../Workspace` beside this file and the current directory, respectively. Temporary figures are embedded in the workbook and are not additional deliverables.
+
+## Question, counterfactual, and identification
+
+Let X be the minority candidate’s primary vote margin, measured as a proportion: X>0 denotes minority nomination and X<0 white nomination. The target is the local average nomination effect at zero, $\tau=\mathrm{E}[Y(1)-Y(0)\mid X=0]$. The counterfactual is general-election performance if the other candidate had won the same nearly tied primary. In multimember primaries, the margin concerns the cross-ethnic contest for the last nomination slot.
+
+The main outcome Y is the extended two-party vote share: party votes divided by the sum of the two major parties’ votes in contested elections; in known uncontested elections, 1 for the vote-receiving party and 0 for its opponent. Genuine missing outcomes remain missing. The contested-election measure is used only for selection comparisons. The effect includes changes in the candidate slate and subsequent campaign responses: it concerns the nomination decision as a whole.
+
+A local counterfactual comparison at zero requires continuity of potential outcomes, no precise manipulation of the margin by voters or candidates, and the same outcome definition on both sides. Point estimation among observed outcomes additionally assumes that local outcome observation is mean-independent of potential outcomes conditional on X. The main table reports conditional point estimates under this assumption. The bounds table instead uses only Y∈[0,1] and threshold continuity of complete potential-outcome means, without this observation assumption.
+
+## Data and estimation
+
+Exact deduplication ignores the CSV export row number and compares every other field; records sharing a key but differing in content are not merged. Ties X=0 are excluded because the actual nomination rule is unavailable. Estimation uses separate local linear regressions on either side, a triangular kernel, and quadratic bias correction. The main bandwidth is the common MSE bandwidth under clustered variance estimation. Both point estimates and intervals use the Robust row of rdrobust, avoiding a mixture of uncorrected points and corrected intervals. Standard errors cluster by the actual district key without year. Fixed-window and covariate specifications retain the same h/b ratio to distinguish window choice from precision choices.
+
+```{r setup, include=FALSE}
+options(stringsAsFactors=FALSE, scipen=6)
+library(rdrobust)
+library(rddensity)
+library(openxlsx)
+ws <- normalizePath(Sys.getenv("WORKSPACE_DIR", "../Workspace"), mustWork=TRUE)
+out <- Sys.getenv("OUTPUT_DIR", ".")
+dir.create(out, recursive=TRUE, showWarnings=FALSE)
+out <- normalizePath(out, mustWork=TRUE)
+knitr::opts_chunk$set(echo=TRUE, warning=TRUE, message=FALSE)
+csv <- file.path(ws, "fullRDDdataset20182020_analysis.csv")
+raw <- read.csv(csv, check.names=FALSE, na.strings=c("NA", ""))
+stopifnot(ncol(raw)==29L, names(raw)[1]=="")
+dat <- raw[, -1, drop=FALSE]
+duplicate_rows <- duplicated(dat)
+dat <- dat[!duplicate_rows, , drop=FALSE]
+stopifnot(!anyDuplicated(dat[c("uniquedist", "party")]))
+for (nm in c("general2p", "general2palt")) {
+  stopifnot(all(is.na(dat[[nm]]) | (dat[[nm]]>=0 & dat[[nm]]<=1)))
+}
+eligible <- !is.na(dat$minorityprimarymargin) & dat$minorityprimarymargin!=0
+d <- dat[eligible, , drop=FALSE]
+d$x <- d$minorityprimarymargin
+d$treated <- as.integer(d$x>0)
+d$cid <- as.integer(factor(d$uniquedist_noyear))
+d$obs_alt <- as.integer(!is.na(d$general2palt))
+d$obs_comp <- as.integer(!is.na(d$general2p))
+d$flag_uncontested <- as.integer(!is.na(d$uncontestedgen) & d$uncontestedgen==1)
+d$flag_mmd <- as.integer(!is.na(d$mmd2keep) & d$mmd2keep==1)
+d$republican <- as.integer(d$party=="Republican")
+d$year19 <- as.integer(d$year.x==2019)
+d$year20 <- as.integer(d$year.x==2020)
+rd <- function(y, data=d, h=NULL, b=NULL, covs=NULL) {
+  args <- list(y=y, x=data$x, p=1, q=2, c=0, kernel="triangular",
+               cluster=data$cid, vce="cr1", masspoints="adjust", level=95)
+  if (!is.null(h)) args$h <- h
+  if (!is.null(b)) args$b <- b
+  if (!is.null(covs)) args$covs <- covs
+  do.call(rdrobust, args)
+}
+main <- rd(d$general2palt)
+h <- as.numeric(main$bws[1,1]); b <- as.numeric(main$bws[2,1]); rho <- h/b
+fmt <- function(x, k=2) formatC(x, format="f", digits=k)
+result_row <- function(label, outcome, f) {
+  data.frame(Specification=label, Outcome=outcome, Effect_pp=100*f$coef[3,1],
+             Lower_pp=100*f$ci[3,1], Upper_pp=100*f$ci[3,2], p_value=f$pv[3,1],
+             h=f$bws[1,1], b=f$bws[2,1], N_left=f$N_h[1], N_right=f$N_h[2],
+             check.names=FALSE)
+}
+```
+
+```{r main-effects}
+fits <- list(main)
+labels <- c("Automatic main bandwidth", "0.75 × main bandwidth", "1.25 × main bandwidth", "Fixed h=0.10", "Fixed h=0.15", "Fixed h=0.25")
+windows <- c(.75*h, 1.25*h, .10, .15, .25)
+for (hh in windows) fits[[length(fits)+1]] <- rd(d$general2palt, h=hh, b=hh/rho)
+covs <- as.matrix(d[c("republican", "incumbentrunning", "Upper.x", "year19", "year20")])
+stopifnot(!anyNA(covs))
+fits[[7]] <- rd(d$general2palt, h=h, b=b, covs=covs)
+single <- d[d$flag_mmd==0, , drop=FALSE]
+fits[[8]] <- rd(single$general2palt, data=single, h=h, b=b)
+labels <- c(labels, "Main h + predetermined covariates", "Main h: single-member districts")
+effects <- do.call(rbind, lapply(seq_along(fits), function(i) result_row(labels[i], "Extended share", fits[[i]])))
+print(effects)
+```
+
+## Selection and observation
+
+Comparisons use the same bandwidth and kernel. Observation indicators are estimated over all valid-margin observations. The flagged-uncontested indicator distinguishes records marked 1 from all others; NA alone is not interpreted as verified contested status. Comparisons of contested and extended outcomes use both their respective observed samples and a common observed sample, separating changes in sample composition from changes in outcome definition.
+
+```{r selection}
+selection_names <- c("Extended outcome observed", "Contested outcome observed", "Flagged uncontested")
+selection_vars <- c("obs_alt", "obs_comp", "flag_uncontested")
+sel_fits <- lapply(selection_vars, function(v) rd(d[[v]], h=h, b=b))
+selection <- do.call(rbind, lapply(seq_along(sel_fits), function(i) result_row(selection_names[i], "Probability difference", sel_fits[[i]])))
+common <- d[!is.na(d$general2palt) & !is.na(d$general2p), , drop=FALSE]
+compare_fits <- list(main, rd(d$general2p, h=h, b=b),
+                     rd(common$general2palt, data=common, h=h, b=b),
+                     rd(common$general2p, data=common, h=h, b=b))
+comparison <- do.call(rbind, lapply(1:4, function(i) result_row(
+  c("Respective observed", "Respective observed", "Common observed", "Common observed")[i],
+  c("Extended share", "Contested share", "Extended share", "Contested share")[i], compare_fits[[i]])))
+stopifnot(all(abs(common$general2palt-common$general2p)<1e-12))
+count_one <- function(z, name) data.frame(Population=name, N_left=sum(z$x<0), N_right=sum(z$x>0),
+  Main_h_left=sum(z$x<0 & abs(z$x)<h), Main_h_right=sum(z$x>0 & abs(z$x)<h),
+  Districts_left=length(unique(z$uniquedist_noyear[z$x<0 & abs(z$x)<h])),
+  Districts_right=length(unique(z$uniquedist_noyear[z$x>0 & abs(z$x)<h])), check.names=FALSE)
+counts <- rbind(count_one(d, "Valid margin"), count_one(d[d$obs_alt==1,], "Extended outcome observed"),
+                count_one(d[d$obs_comp==1,], "Contested outcome observed"), count_one(common, "Both outcomes observed"),
+                count_one(d[d$flag_uncontested==1,], "Flagged uncontested"),
+                count_one(d[d$obs_alt==0,], "Extended outcome missing"))
+missing_cases <- d[d$obs_alt==0, c("uniquedist", "party", "x", "general2p", "flag_mmd")]
+names(missing_cases) <- c("District_year", "Party", "Margin", "Contested share", "Multimember")
+print(selection); print(comparison); print(counts)
+```
+
+## Missing-outcome bounds under bounded support
+
+Let R indicate observation of the extended outcome, A=RY (missing set to 0), and B=RY+1−R (missing set to 1). The right side of zero denotes treatment 1 and the left side treatment 0; subscripts indicate side-specific limits. Then $L=\mathrm{E}[A\mid 0^{+}]-\mathrm{E}[B\mid 0^{-}]$ and $U=\mathrm{E}[B\mid 0^{+}]-\mathrm{E}[A\mid 0^{-}]$. Under continuity of complete outcomes and support [0,1], τ∈[L,U]. Lower and upper outcomes are constructed on each side using all valid-margin observations, retaining missing records. Endpoint substitutions are not treated as observed outcomes or point estimates.
+
+For the lower endpoint, the pseudo-outcome is A on the right and B on the left; the upper endpoint reverses this construction. Local linear estimation and robust bias correction are applied separately to both pseudo-outcomes. Combining the lower limit of L’s two-sided 95% interval with the upper limit of U’s two-sided 95% interval yields an asymptotic outer interval with at least 95% coverage (two one-sided 97.5% bounds, Bonferroni), intersected with the theoretical range [−100,100] percentage points. Estimated identification sets and sampling-uncertainty intervals are reported separately.
+
+```{r bounds}
+A <- ifelse(d$obs_alt==1, d$general2palt, 0)
+B <- ifelse(d$obs_alt==1, d$general2palt, 1)
+zL <- ifelse(d$treated==1, A, B)
+zU <- ifelse(d$treated==1, B, A)
+bound_windows <- c(h, .10, .25)
+bound_fits <- lapply(bound_windows, function(hh) list(L=rd(zL,h=hh,b=hh/rho), U=rd(zU,h=hh,b=hh/rho)))
+bounds <- do.call(rbind, lapply(seq_along(bound_windows), function(i) {
+  f <- bound_fits[[i]]; hh <- bound_windows[i]
+  data.frame(Window=c("Main bandwidth", "h=0.10", "h=0.25")[i], h=hh,
+    Set_lower_pp=max(-100,100*f$L$coef[3,1]), Set_upper_pp=min(100,100*f$U$coef[3,1]),
+    Outer_lower_pp=max(-100,100*f$L$ci[3,1]), Outer_upper_pp=min(100,100*f$U$ci[3,2]),
+    N_left=f$L$N_h[1], N_right=f$L$N_h[2],
+    Missing_left=sum(d$x<0 & abs(d$x)<hh & d$obs_alt==0),
+    Missing_right=sum(d$x>0 & abs(d$x)<hh & d$obs_alt==0),check.names=FALSE)
+}))
+stopifnot(all(bounds$Set_lower_pp<=bounds$Set_upper_pp))
+print(bounds)
+```
+
+## Threshold comparability
+
+Predetermined-variable checks use the same main window: party, incumbent participation before the primary, chamber, and year. Missing observations of the 2016 Democratic presidential vote share are counted separately. Multiyear demographic summaries are not treated as strictly predetermined controls. Individual p-values and Holm-adjusted values are reported separately. The density test is a supporting diagnostic for the absence of manipulation, using all valid margins and rddensity robust jackknife inference (an independent-observations approximation); effect tables separately use district-clustered inference.
+
+```{r diagnostics}
+bal_vars <- c("republican", "incumbentrunning", "Upper.x", "year19", "year20", "Dem_2pyShare")
+bal_names <- c("Republican primary", "Incumbent running", "Upper chamber", "2019", "2020", "2016 Democratic presidential share")
+bal_fits <- lapply(bal_vars, function(v) rd(d[[v]], h=h, b=b))
+balance <- do.call(rbind, lapply(seq_along(bal_vars), function(i) result_row(bal_names[i], "Proportion difference", bal_fits[[i]])))
+balance$Holm_p <- p.adjust(balance$p_value, method="holm")
+density <- rddensity(d$x, c=0, p=2, q=3, kernel="triangular", vce="jackknife", massPoints=TRUE)
+density_tab <- data.frame(Test="Local polynomial density", T=density$test$t_jk, p_value=density$test$p_jk,
+  h_left=as.numeric(density$h[1]), h_right=as.numeric(density$h[2]), N_left=sum(d$x<0), N_right=sum(d$x>0), check.names=FALSE)
+print(balance); print(density_tab)
+```
+
+## Threshold plots
+
+Each outcome panel shows actual input observations within the main window. Black points are fixed-bin means, gray points are observations, and black lines are local linear fits; the lines do not provide interval inference. The final panel shows a fixed-width histogram of all valid margins.
+
+```{r figures, include=FALSE}
+fig <- file.path(tempdir(), "nomination_thresholds.png")
+grDevices::png(fig, width=2800, height=1650, res=300, type="cairo")
+par(mfrow=c(2,2), mar=c(4.5,4.7,2.5,1.2), family="Liberation Serif", mgp=c(2.6,.7,0), cex=1.02)
+panel <- function(y, title, ylab) {
+  keep <- is.finite(y) & abs(d$x)<h
+  x <- d$x[keep]; y <- y[keep]
+  plot(x,y, xlim=c(-h,h), ylim=c(-.05,1.05), pch=16, col=gray(.75), cex=.5,
+       xlab="Minority primary margin (proportion)", ylab=ylab, main=title)
+  abline(v=0,lty=2,col=gray(.4))
+  for (side in c(-1,1)) {
+    k <- if(side<0) x<0 else x>0
+    xx <- x[k]; yy <- y[k]; w <- 1-abs(xx)/h
+    fit <- lm(yy~xx, weights=w)
+    gx <- if(side<0) seq(-h,0,length.out=100) else seq(0,h,length.out=100)
+    lines(gx,predict(fit,newdata=data.frame(xx=gx)),lwd=1.8)
+    breaks <- if(side<0) seq(-h,0,length.out=7) else seq(0,h,length.out=7)
+    group <- cut(xx,breaks,include.lowest=TRUE)
+    points(tapply(xx,group,mean),tapply(yy,group,mean),pch=16,cex=1)
+  }
+}
+panel(d$general2palt,"(a) Extended election share", "Party two-party share")
+panel(d$general2p,"(b) Observed contested share", "Party two-party share")
+panel(d$obs_alt,"(c) Extended outcome observed", "Outcome observed")
+hist(d$x, breaks=seq(-1,1,by=.05), col="white", border="black",
+     xlab="Minority primary margin (proportion)", main="(d) Sample distribution of margins", ylab="Number of primaries")
+abline(v=0,lty=2)
+dev.off()
+```
+
+## Integrated workbook
+
+```{r workbook, include=FALSE}
+wb <- createWorkbook(creator="Electoral Research")
+basefont <- "Liberation Serif"
+modifyBaseFont(wb, fontSize=10.5, fontName=basefont, fontColour="black")
+style_title <- createStyle(fontName="Liberation Serif",fontSize=14,textDecoration="bold",valign="center",halign="center")
+style_head <- createStyle(fontName="Liberation Serif",fontSize=9.5,textDecoration="bold",border=c("top","bottom"),borderColour="black",halign="center",valign="center",wrapText=TRUE)
+style_text <- createStyle(fontName=basefont,fontSize=10.5,valign="center",wrapText=TRUE)
+style_num <- createStyle(fontName="Liberation Serif",fontSize=10.5,numFmt="0.00",halign="right",valign="center")
+style_p <- createStyle(fontName="Liberation Serif",fontSize=10.5,numFmt="0.000",halign="right",valign="center")
+style_int <- createStyle(fontName="Liberation Serif",fontSize=10.5,numFmt="0",halign="right",valign="center")
+style_bw <- createStyle(fontName="Liberation Serif",fontSize=10.5,numFmt="0.0000",halign="right",valign="center")
+style_foot <- createStyle(fontName=basefont,fontSize=10,wrapText=TRUE,valign="center")
+sheet <- function(name,title,widths=rep(12,10)) {
+  addWorksheet(wb,name,gridLines=FALSE)
+  setColWidths(wb,name,cols=seq_along(widths),widths=widths)
+  mergeCells(wb,name,cols=seq_along(widths),rows=1)
+  writeData(wb,name,title,startRow=1,colNames=FALSE)
+  addStyle(wb,name,style_title,rows=1,cols=1)
+  setRowHeights(wb,name,rows=1:40,heights=4)
+  setRowHeights(wb,name,rows=1,heights=32)
+  pageSetup(wb,name,orientation="landscape",paperSize=9,fitToWidth=1,fitToHeight=1,
+    left=.91,right=.91,top=.91,bottom=.91,header=0,footer=.35)
+  setHeaderFooter(wb,name,header=c("","",""),evenHeader=c("","",""),firstHeader=c("","",""),
+    footer=c("","&P",""),evenFooter=c("","&P",""),firstFooter=c("","&P",""))
+  freezePane(wb,name,firstActiveRow=4)
+}
+note <- function(name,row,text,ncol=10,height=38,size="body") {
+  mergeCells(wb,name,cols=1:ncol,rows=row)
+  writeData(wb,name,text,startRow=row,colNames=FALSE)
+  addStyle(wb,name,if(size=="foot") style_foot else style_text,rows=row,cols=1)
+  setRowHeights(wb,name,rows=row,heights=max(34,height*1.18))
+}
+tab <- function(name,x,row=4) {
+  shown <- x
+   headers <- c(Specification="Specification", Outcome="Outcome", Effect_pp="Effect\n(pp)",
+     Lower_pp="Lower\n(pp)", Upper_pp="Upper\n(pp)", p_value="p-value", h="h", b="b",
+     N_left="Left N", N_right="Right N", Population="Population", Main_h_left="Main h\nleft N",
+     Main_h_right="Main h\nright N", Districts_left="Left\ndistricts", Districts_right="Right\ndistricts",
+     District_year="District-year", Party="Party", Margin="Margin", "Contested share"="Contested\nshare", Multimember="Multi-\nmember",
+     Window="Window", Set_lower_pp="Set lower\n(pp)", Set_upper_pp="Set upper\n(pp)",
+     Outer_lower_pp="Outer lower\n(pp)", Outer_upper_pp="Outer upper\n(pp)",
+     Missing_left="Missing\nleft", Missing_right="Missing\nright", Holm_p="Holm\np-value",
+     Test="Test", T="T", h_left="Left h", h_right="Right h")
+   names(shown) <- unname(headers[names(shown)])
+  writeData(wb,name,shown,startRow=row,keepNA=TRUE,na.string="—",headerStyle=style_head)
+  setRowHeights(wb,name,rows=row,heights=34)
+  if(nrow(x)>0) {
+    rr <- row+seq_len(nrow(x)); setRowHeights(wb,name,rr,heights=24)
+    for(j in seq_len(ncol(x))) {
+      sty <- if(is.numeric(x[[j]])) style_num else style_text
+      if(grepl("^N_|^Main_h_|^Districts_|^Missing_|^Multimember$",names(x)[j])) sty <- style_int
+      if(grepl("p_value|Holm",names(x)[j])) sty <- style_p
+      if(names(x)[j] %in% c("h","b","h_left","h_right","Margin")) sty <- style_bw
+      addStyle(wb,name,sty,rows=rr,cols=j,gridExpand=TRUE)
+    }
+    addStyle(wb,name,createStyle(border="bottom",borderColour="black"),rows=max(rr),cols=seq_len(ncol(x)),gridExpand=TRUE,stack=TRUE)
+  }
+}
+main_est <- 100*main$coef[3,1]; main_ci <- 100*main$ci[3,]
+main_sentence <- sprintf("The local extended-share estimate is %s percentage points (pp), with a 95%% robust interval [%s, %s], p=%s. The point estimate is positive; the interval includes zero and permits changes in either direction.", fmt(main_est),fmt(main_ci[1]),fmt(main_ci[2]),fmt(main$pv[3,1],3))
+sheet("Overview","Nomination Choices and General-Election Performance in Nearly Tied Primaries")
+note("Overview",3,"Question: How does a party’s subsequent general-election performance change when a minority candidate narrowly defeats a white candidate in a cross-ethnic primary? Unit: district × year × party primary.",height=46)
+note("Overview",5,"Treatment and counterfactual: X is the minority primary margin; X>0 denotes minority nomination and X<0 white nomination. Target: E[Y(1)−Y(0)|X=0]. Multimember primaries concern the final nomination slot.",height=48)
+note("Overview",7,"Outcome: Y is the extended general-election two-party share. It equals the party’s two-party share in contested races; in known uncontested races it is 1 for the vote-receiving party and 0 for its opponent. Unknown values remain missing. Multiply proportion differences by 100 to obtain pp.",height=44)
+note("Overview",9,"Identification: potential-outcome means are continuous at zero, precise manipulation is absent, and outcome definitions agree across sides. Observed-outcome point estimates additionally require locally mean-ignorable observation conditional on the margin. Bounds for the full population instead use support [0,1].",height=48)
+note("Overview",11,main_sentence,height=46)
+note("Overview",13,sprintf("For the full local population, the estimated effect identification set is [%s, %s] pp; the 95%% outer interval incorporating sampling uncertainty is [%s, %s] pp.",fmt(bounds$Set_lower_pp[1]),fmt(bounds$Set_upper_pp[1]),fmt(bounds$Outer_lower_pp[1]),fmt(bounds$Outer_upper_pp[1])),height=42)
+note("Overview",15,"Interpretation: the estimates compare two nomination decisions and their subsequent campaign responses. Contested-outcome tables describe threshold contrasts in selected samples; the extended outcome and its missing-outcome bounds address the full nomination question.",height=44)
+note("Overview",17,"Reading order: Sample → Main effects → Selection → Missing bounds → Comparability → Threshold plots. All tables and figures are generated from the input CSV by the same R Markdown file.",height=38)
+sheet("Sample","Table 1. Sample Processing, Denominators, and Missing Extended Outcomes",c(31,11,11,12,12,13,13,2,2,2))
+pageSetup(wb,"Sample",orientation="landscape",paperSize=9,fitToWidth=1,fitToHeight=1,
+  left=.91,right=.91,top=.91,bottom=.91,header=0,footer=.35)
+note("Sample",3,sprintf("Input: %d rows; removing %d exact duplicates (ignoring export row numbers) leaves %d rows. Missing margins: %d; excluded zero margins: %d; valid margins: %d.",nrow(raw),sum(duplicate_rows),nrow(dat),sum(is.na(dat$minorityprimarymargin)),sum(dat$minorityprimarymargin==0,na.rm=TRUE),nrow(d)),height=34)
+tab("Sample",counts,5)
+note("Sample",13,sprintf("Main window: |X|<%s. District counts use uniquedist_noyear; the two sides may share clusters. Observed extended outcomes: %d; observed contested outcomes: %d. The two samples are not fully nested.",fmt(h,5),sum(d$obs_alt),sum(d$obs_comp)),height=35)
+note("Sample",15,"Below are all records with valid margins but missing extended outcomes; 1 marks multimember districts. Some contested shares are observed, but extended outcomes retain their own missing status. An em dash denotes genuine missingness.",height=34)
+tab("Sample",missing_cases,17)
+note("Sample",27,"Note: deduplicate only when all non-export fields match exactly; do not automatically merge unequal records sharing a key. Do not assign treatment to ties. uncontestedgen=NA means only that the record is not flagged 1; no contested outcomes are fabricated.",height=34)
+sheet("Main effects","Table 2. Extended General-Election Share: Local Linear Threshold Effects",c(29,16,10,10,10,9,9,9,8,8))
+note("Main effects",3,"Units: effects and intervals are in pp. All points and 95% intervals use robust bias correction. h is the estimation bandwidth and b the bias bandwidth, in margin proportions; N counts observed outcomes within h on each side.",height=36)
+tab("Main effects",effects,5)
+note("Main effects",15,main_sentence,height=46)
+note("Main effects",17,"Note: triangular kernel; separate linear fits and quadratic bias correction; clustering by district key without year, with CR1 variance. Automatic MSE bandwidth selection uses observed extended outcomes; other specifications fix h/b. Predetermined covariates: party, incumbent participation, upper chamber, and year.",height=48)
+note("Main effects",19,"Additional point-identification condition: near zero, conditional on the margin, observation of the extended outcome is independent of its potential mean. Missing-outcome bounds provide an alternative answer for all valid-margin observations. The single-member row assesses design-composition sensitivity.",height=46)
+sheet("Selection","Table 3. Outcome Observation, Contested-Race Selection, and Common-Window Comparisons",c(29,18,10,10,10,9,9,9,8,8))
+note("Selection",3,"Table 3a: discontinuities in status probabilities, using all valid-margin observations as the denominator. Table 3b: respective observed and common observed samples at the same main h and b. All effects are in pp.",height=35)
+tab("Selection",selection,5)
+tab("Selection",comparison,11)
+note("Selection",17,sprintf("The observation-probability jump for contested outcomes is %s pp (95%% interval [%s, %s]); for extended outcomes it is %s pp. The uncontested indicator uses flagged status only.",fmt(selection$Effect_pp[2]),fmt(selection$Lower_pp[2]),fmt(selection$Upper_pp[2]),fmt(selection$Effect_pp[1])),height=42)
+note("Selection",19,"Note: the two shares agree row by row in the common observed sample. Changes in threshold contrasts across their respective samples reflect sample composition. Contested-outcome observation is post-nomination selection; selected populations and observation conditions are distinguished explicitly.",height=44)
+sheet("Missing bounds","Table 4. Full Local Population: Effect Sets under Bounded Outcomes",c(17,11,13,13,13,13,10,10,10,10))
+note("Missing bounds",3,"R=1 indicates an observed extended outcome. A=RY (missing set to 0), B=RY+1−R (missing set to 1). L=E[A|0+]−E[B|0−]; U=E[B|0+]−E[A|0−].",height=42)
+tab("Missing bounds",bounds,6)
+note("Missing bounds",11,"Note: set columns report robust bias-corrected endpoint estimates of [L,U]; the outer interval incorporates endpoint estimation uncertainty. These are distinct quantities. Endpoints and outer intervals are intersected with the theoretical effect support [−100,100] pp.",height=46)
+note("Missing bounds",13,"Endpoint calculation: the lower pseudo-outcome uses A to the right and B to the left; the upper reverses this assignment. Both RDDs use all valid margins, the same h/b, and district clustering. Missing outcomes are set to 0/1 only to construct worst-case bounds.",height=46)
+note("Missing bounds",15,"95% outer interval: combine the lower limit of the lower endpoint’s two-sided 95% robust interval with the upper limit of the upper endpoint’s two-sided 95% robust interval. Bonferroni combination of two one-sided 97.5% bounds gives asymptotic coverage of at least 95%.",height=46)
+note("Missing bounds",17,sprintf("Missing in the main window: %d left, %d right. Main-bandwidth set estimate: [%s, %s] pp; 95%% outer interval: [%s, %s] pp. The outer interval, allowing for sampling error, includes zero.",bounds$Missing_left[1],bounds$Missing_right[1],fmt(bounds$Set_lower_pp[1]),fmt(bounds$Set_upper_pp[1]),fmt(bounds$Outer_lower_pp[1]),fmt(bounds$Outer_upper_pp[1])),height=44)
+note("Missing bounds",19,"This table uses only outcome support [0,1], local continuity of potential-outcome means, and observed outcomes. Observation status may change with nomination; the main point estimate’s ignorable-observation condition is not required.",height=40)
+sheet("Comparability","Table 5. Threshold Diagnostics for Predetermined Background and Margin Density",c(32,16,10,10,10,9,9,9,8,8,10))
+note("Comparability",3,"Table 5a: predetermined background at the same main h/b; effects in pp. The final column gives Holm-adjusted p-values for six tests. Observed 2016 presidential-share samples are counted separately; the remaining predetermined covariates are complete among valid margins.",ncol=11,height=38)
+tab("Comparability",balance,5)
+note("Comparability",13,"Table 5b. Margin Density Test",ncol=11,height=24)
+tab("Comparability",density_tab,14)
+note("Comparability",17,sprintf("Note: robust margin-density test T=%s, p=%s; rddensity uses local quadratic density estimation, cubic bias correction, and jackknife variance. This supporting test approximates independent observations; effect tables cluster by district.",fmt(density$test$t_jk,3),fmt(density$test$p_jk,3)),ncol=11,height=44)
+note("Comparability",19,sprintf("The smallest Holm-adjusted p-value across six background checks is %s. Missing 2016 presidential shares: %d. Density and observed background assess local comparability across the threshold.",fmt(min(balance$Holm_p),3),sum(is.na(d$Dem_2pyShare))),ncol=11,height=40)
+note("Comparability",21,paste("Runtime versions: ",R.version.string,"; ",paste(sapply(c("rdrobust","rddensity","knitr","openxlsx"),function(p) paste0(p," ",packageVersion(p))),collapse="; ")),ncol=11,height=38,size="foot")
+sheet("Threshold plots","Outcomes and Observation Status within the Main Window",rep(12,10))
+insertImage(wb,"Threshold plots",fig,startRow=3,startCol=1,width=9.2,height=9.2*1650/2800,units="in")
+setRowHeights(wb,"Threshold plots",rows=3:28,heights=15.1)
+note("Threshold plots",29,"Figure 1. General-Election Outcomes and Observation near the Nomination Threshold",height=27)
+addStyle(wb,"Threshold plots",createStyle(fontName="Liberation Serif",fontSize=10.5,halign="center"),rows=29,cols=1,stack=TRUE)
+note("Threshold plots",30,sprintf("Note: (a)–(c) use |X|<%s. Gray points: actual observations; black points: six bin means per side; solid lines: triangular-kernel local linear fits; dashed line: zero threshold. (d) uses all valid margins, with bin width 0.05. Fitted lines are not confidence intervals; see Table 2 for inference.",fmt(h,4)),height=44,size="foot")
+for (nm in names(wb)) {
+  last <- switch(nm,"Overview"=18,"Sample"=28,"Main effects"=20,"Selection"=20,"Missing bounds"=20,"Comparability"=22,"Threshold plots"=33)
+  nc <- if(nm=="Comparability") 11 else 10
+  titleRows <- switch(nm,"Sample"=5,"Main effects"=5,"Selection"=5,"Missing bounds"=6,"Comparability"=5,NULL)
+  if(!is.null(titleRows)) pageSetup(wb,nm,printTitleRows=1:titleRows,fitToWidth=1,fitToHeight=1,
+    left=.91,right=.91,top=.91,bottom=.91,header=0,footer=.35)
+  # OOXML local print ranges keep each research sheet on its own printed page.
+  idx <- match(nm,names(wb))-1L
+  wb$workbook$definedNames <- c(wb$workbook$definedNames,
+    sprintf('<definedName name="_xlnm.Print_Area" localSheetId="%d">\'%s\'!$A$1:$%s$%d</definedName>',
+            idx,nm,int2col(nc),last))
+  # Remove unused default OOXML relationships (no printer binary or VML).
+  rels <- wb$worksheets_rels[[idx+1L]]
+  wb$worksheets_rels[[idx+1L]] <- if(nm=="Threshold plots") rels[grepl('/drawing"',rels,fixed=TRUE)] else character(0)
+  wb$worksheets[[idx+1L]]$pageSetup <- gsub(' r:id="rId2"',"",wb$worksheets[[idx+1L]]$pageSetup,fixed=TRUE)
+}
+saveWorkbook(wb,file.path(out,"nomination_results.xlsx"),overwrite=TRUE)
+```
+
+Workbook values are generated by the calculations above. All input paths are resolved from `WORKSPACE_DIR`. The core scientific tables, denominators, and threshold plots are generated in the same execution.

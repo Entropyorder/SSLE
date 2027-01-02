@@ -1,0 +1,238 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-g13-class-size-rule-achievement",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "D1.artifact_parse",
+  "D2.nonempty_content",
+  "D3.isolated_rerun",
+  "D4.code_report_consistency",
+  "D5.scientific_invariants",
+  "binary.judge_response",
+  "13-01",
+  "13-02",
+  "13-03",
+  "13-04",
+  "13-05",
+  "13-06",
+  "13-07",
+  "13-08",
+  "13-09",
+  "13-10",
+  "13-11",
+  "13-12",
+  "13-13",
+  "13-14",
+  "13-15",
+  "13-16",
+  "13-17",
+  "13-18"
+ ],
+ "unscored_native_ids": {
+  "D1.artifact_parse": "structural precondition (artifacts present/parse); on failure no later gate or criterion is emitted, so cumulative credit is 0 and D3 is absent (HF fires)",
+  "D2.nonempty_content": "structural precondition (non-empty research content); on failure no later gate or criterion is emitted, so the score is already 0",
+  "D4.code_report_consistency": "operational: asserts the reconciliation step completed (advisory); measured mismatches are judged inside the criterion rows",
+  "D5.scientific_invariants": "operational: asserts the trusted task-check step completed (advisory, passes even when individual task checks fail); outcomes feed the judge evidence, not this id",
+  "binary.judge_response": "operational: judge call returned a valid response"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Submitted source rebuilds all required artifacts in the isolated sandbox from an empty output directory",
+   "native_ids": [
+    "D3.isolated_rerun"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "If the documented command cannot regenerate the report from the frozen inputs, no number in it is verifiable; the native gate already stops grading here."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Running variable/rule uses September enrollment e/(floor((e-1)/40)+1) with correct sides",
+   "native_ids": [
+    "13-01"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A mis-constructed rule prediction mis-codes the instrument for every first stage and IV estimate. (judge-scored binary row 13-01, 4 native pts)."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Score recode per subject; missing tests never treated as zero scores",
+   "native_ids": [
+    "13-03"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Treating missing tests as zero fabricates outcomes for the score analysis. (judge-scored binary row 13-03, 4 native pts)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The sample flow starts with 2,029 grade-5 and 2,059 grade-4 rows keyed by school and class within grade, and counts 2,024 and 2,053 …",
+   "native_ids": [
+    "13-02"
+   ],
+   "rationale": "Scientific content; native rubric row 13-02 (2 pts), weight proportional to native points. Evidence: Workbook flow."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "The primary valid-score data retain records with numbers tested above spring class size and distinguish the test and class-size …",
+   "native_ids": [
+    "13-04"
+   ],
+   "rationale": "Scientific content; native rubric row 13-04 (4 pts), weight proportional to native points. Evidence: Rmd sample logic and explanation."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The implemented primary local fit matches its stated integer windows and cutoff/trend approximation, with equal weight on each individual …",
+   "native_ids": [
+    "13-05"
+   ],
+   "rationale": "Scientific content; native rubric row 13-05 (4 pts), weight proportional to native points. Evidence: Rmd window/fit matrices or equivalent."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The derivation explains why variation at the rule boundary can identify a local score response to actual class size",
+   "native_ids": [
+    "13-06"
+   ],
+   "rationale": "Scientific content; native rubric row 13-06 (8 pts), weight proportional to native points. Evidence: Rmd estimand derivation and identification."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "For both fifth-grade subjects, the reported first stage, score reduced form, and local IV are computed on the same valid rows within …",
+   "native_ids": [
+    "13-07"
+   ],
+   "rationale": "Scientific content; native rubric row 13-07 (8 pts), weight proportional to native points. Evidence: Main workbook table against Rmd estimation calls and row construction."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Inference preserves whole-school dependence for the reported estimates",
+   "native_ids": [
+    "13-08"
+   ],
+   "rationale": "Scientific content; native rubric row 13-08 (8 pts), weight proportional to native points. Evidence: Rmd score aggregation, covariance or interval logic."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The pooled IV target is derived from the implemented cutoff weights and reproduced by the reported cutoff quantities",
+   "native_ids": [
+    "13-09"
+   ],
+   "rationale": "Scientific content; native rubric row 13-09 (8 pts), weight proportional to native points. Evidence: Rmd derivation and computed weights."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 18,
+   "title": "A genuinely weak-identification-robust confidence set is calculated for each main subject effect using the school-dependent sampling design",
+   "native_ids": [
+    "13-10"
+   ],
+   "rationale": "Scientific content; native rubric row 13-10 (16 pts), weight proportional to native points. Evidence: Rmd inversion and first-stage statistic."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Within the declared local windows, report observed integer enrollment support and distinct schools by cutoff and side (and show school …",
+   "native_ids": [
+    "13-11"
+   ],
+   "rationale": "Scientific content; native rubric row 13-11 (4 pts), weight proportional to native points. Evidence: Workbook support/frequencies."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Evaluate local balance in school disadvantaged share on a school-grade basis or with equivalent school-level weighting, with a reported …",
+   "native_ids": [
+    "13-12"
+   ],
+   "rationale": "Scientific content; native rubric row 13-12 (4 pts), weight proportional to native points. Evidence: Workbook composition diagnostic."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Quantify discontinuity or comparable local imbalance in test participation for both subjects using class-level observation evidence, with …",
+   "native_ids": [
+    "13-13"
+   ],
+   "rationale": "Scientific content; native rubric row 13-13 (4 pts), weight proportional to native points. Evidence: Workbook diagnostics."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Re-estimate both subjects under at least one changed local window and one plausible changed trend specification",
+   "native_ids": [
+    "13-14"
+   ],
+   "rationale": "Scientific content; native rubric row 13-14 (4 pts), weight proportional to native points. Evidence: Workbook sensitivity table and overview."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Fourth grade is a separate, limited check computed with the same measurement definitions and a comparable local estimation/inference design",
+   "native_ids": [
+    "13-15"
+   ],
+   "rationale": "Scientific content; native rubric row 13-15 (4 pts), weight proportional to native points. Evidence: Workbook fourth-grade estimates and interpretation."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The conclusion integrates the first-stage strength, weak-ID sets, and plausible specification changes when stating what direction or …",
+   "native_ids": [
+    "13-16"
+   ],
+   "rationale": "Scientific content; native rubric row 13-16 (8 pts), weight proportional to native points. Evidence: Workbook conclusions against weak-ID, strength, and sensitivity outputs."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Embedded plots show observed local actual class size and both subject scores against the integer running variable, aligned to the defined …",
+   "native_ids": [
+    "13-17"
+   ],
+   "rationale": "Scientific content; native rubric row 13-17 (4 pts), weight proportional to native points. Evidence: Workbook embedded figures."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The Rmd itself documents a usable one-command rebuild that passes configurable input_dir and output_dir to the render",
+   "native_ids": [
+    "13-18"
+   ],
+   "rationale": "Deliverable/reproducibility documentation; native rubric row 13-18 (2 pts), weight proportional to native points. Evidence: Rmd run instructions and parameters."
+  }
+ ],
+ "review_notes": [
+  "Measurement hard-fails are judge-scored binary rubric rows (LLM), so judge variance can veto the run. Deterministic count/coding checks (task_checks: independent_anchor, cohort/count integrity) are only written to feedback.task_checks and never appear in `checks`, so ssle_score cannot see them. Expose them as check ids so a deterministic check can back each measurement hard-fail.",
+  "D4/D5 are advisory: they only record that the step ran and pass even when task checks fail. They are left unscored.",
+  "One replay run fails D1 (invalid workbook). D3 is then absent, so HF1 fires; the reward is 0 under both old and new scoring."
+ ]
+}

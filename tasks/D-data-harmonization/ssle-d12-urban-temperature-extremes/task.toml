@@ -1,0 +1,24 @@
+schema_version = "1.4"
+artifacts = ["/app/submission", "/app/out"]
+[task]
+name = "entro-ai/d12-urban-temperature-extremes"
+[metadata.ssle]
+id = "ssle-d12-urban-temperature-extremes"
+domain = "D"
+domain_name = "Data acquisition & harmonization"
+legacy_domain = "C"
+legacy_name = "social-science/c14"
+legacy_dir = "c-urban-temperature-extremes"
+scoring = "ssle-rubric-v1"
+
+[agent]
+timeout_sec = 3600
+[environment]
+build_timeout_sec = 1800
+network_mode = "no-network"
+[verifier]
+timeout_sec = 300
+environment_mode = "separate"
+[verifier.environment]
+build_timeout_sec = 1800
+network_mode = "no-network"

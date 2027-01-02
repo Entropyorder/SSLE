@@ -1,0 +1,180 @@
+[judge]
+judge = "platform"
+files = ["/app/out/abstract.md", "/app/out/results.md", "/app/out/discussion.md", "/app/materials/paper.md"]
+mode = "batched"
+samples = 3
+reasoning_effort = "low"
+timeout = 360
+prompt_template = "prompt.md"
+
+[scoring]
+aggregation = "weighted-mean"
+
+[[criterion]]
+id = "abstract_gap__abstract_design_scope"
+name = "abstract_gap__abstract_design_scope"
+type = "rubric"
+weight = 5
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/abstract.md. Restore the gap: prior empirical heat–substate-violence findings have informed climate-security predictions, but mediation by disrupted LOCAL agricultural output is an untested assumption. Distinguish association from an established mechanism.\nRetained public evidence:\np003: Such reported temperature-conflict correlations have been met with skepticism on the basis that they either are spurious or suffer from omitted variable bias. Furthermore, the mechanisms that would explain the conditions under which variations in temperature predict violent behavior have not been rigorously investigated. In the extant literature, the causal mechanism is undertheorized and rests heavily on the assumption that local agricultural output is the crucial mediating variable.\np006: Most previous studies have theorized that the effect of climate on conflict operates through local economic conditions. The first step in this chain of causation is that higher temperatures depress agricultural output. Within Africa, this effect is well established: “[t]emperature can affect agricultural yields both through increases in crop evapotranspiration (and hence heightened water stress in the absence of irrigation) and through accelerated crop development, with the combined effect of these two mechanisms often reducing African staple crop yields by 10%–30% per °C of warming” [9].\n\nAssess ONLY /app/out/abstract.md. Recover the subnational/province-level empirical design and global scope rather than an Africa-only or country-aggregate study. No exact sample count or model name is required in the Abstract. Do not label it randomized or claim identified within-province temperature shocks.\nRetained public evidence:\np023: To test these hypotheses, conditional logistic regression is used first to generate an association between annual incidence of substate conflict and temperatures for every first-order internal administrative boundary (state, province, governorate, etc.) in the world over the past two decades for which temperature and precipitation data is available. First, the following equation is tested: P ( Y t , i = 1 | T t , i , P t , i , S t , i ) = l o g i t - 1 ( α i + β T t , i + δ P t , i + ξ S t , i + ϱ t , k ) (1) where t, i, and k denote time periods {1, …, m}, subnational units {1, …, n}, and counties {1, …, p}, respectively.\np024: Incidents of substate violence resulting in 25 battlefield deaths or more are denoted by Yt, i [29]. Temperature and precipitation data are denoted, respectively, Tt, i, Pt, i ∈ ℝ [30]. Vector St, i includes subnational controls. Finally, country-year fixed effects are added so that inferences are drawn from within-country comparisons as well as to minimize possible omitted variable bias not eliminated by the controls themselves. Conditional logistic regression is used so that coefficients of interest are not biased by the inclusion of fixed effects. Summary statistics for all variables are presented in Table 2."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "abstract"
+reference_origin = "withheld_original_passage"
+gate_group = "abstract_complete"
+gate_group_weight = 15
+
+[[criterion]]
+id = "abstract_main_finding__abstract_nonfarm_test"
+name = "abstract_main_finding__abstract_nonfarm_test"
+type = "rubric"
+weight = 5
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/abstract.md. Recover the positive temperature–substate-conflict association at provincial scale. The published positive-temperature-deviations phrasing is allowed; do not upgrade it into proven causal within-province warming effects.\nRetained public evidence:\nTable 1: 0.076 (0.011)***\np023: To test these hypotheses, conditional logistic regression is used first to generate an association between annual incidence of substate conflict and temperatures for every first-order internal administrative boundary (state, province, governorate, etc.) in the world over the past two decades for which temperature and precipitation data is available. First, the following equation is tested: P ( Y t , i = 1 | T t , i , P t , i , S t , i ) = l o g i t - 1 ( α i + β T t , i + δ P t , i + ξ S t , i + ϱ t , k ) (1) where t, i, and k denote time periods {1, …, m}, subnational units {1, …, n}, and counties {1, …, p}, respectively.\n\nAssess ONLY /app/out/abstract.md. Recover BOTH the positive association in areas with no meaningful local agriculture AND the implication that diminished LOCAL farm output cannot account for the whole relationship. This does not rule out every agriculture-linked mechanism.\nRetained public evidence:\np022: If temperature change influences conflict likelihood, more substate violence should be observed where temperatures are higher. Furthermore, if increased temperature serves to increase conflict likelihood exclusively through localized effects of agricultural production, conflict should not covary with temperatures in areas of the world that do not produce crops.\np025: This analysis is then replicated for areas without economically meaningful levels of agriculture by eliminating all province-year units containing more than a single unit of croplands. Additionally, areas that contain either camps of refugees or internally displaced people are also eliminated to control for climate-induced migration [31].\nTable 1: 0.195 (0.040)***"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "abstract"
+reference_origin = "withheld_original_passage"
+gate_group = "abstract_complete"
+gate_group_weight = 15
+
+[[criterion]]
+id = "abstract_alternatives"
+name = "abstract_alternatives"
+type = "rubric"
+weight = 5
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/abstract.md. Restore the research agenda with BOTH direct individual heat/aggression effects AND macroeconomic transmission such as food-price shocks. They are candidate mechanisms motivating further work, not mechanisms demonstrated by this provincial analysis.\nRetained public evidence:\np012: Finally, empirical psychological research has established the tendency of individuals to behave more violently at higher temperatures, leaving “little doubt or controversy about the existence of a heat-violence relation in real-world data” [23]. Relying on the records collected by law enforcement agencies, several robust analyses have found that much variation in violent offenses can be explained by temperature change [23, 24]. In post-conflict environments where peace is tenuous, temperature induced aggression may be sufficient to trigger escalatory violence, leading to renewed fighting.\np010: Excessive heat can reduce the supply of crops, which in most circumstances raises the price of food. In turn, higher food prices have been shown to lead to social instability, including incidents of group violence [17]. However, the “causal link between food insecurity and civil conflict is complex” and depends on a set of economic and political dimensions [18]. The association may exist only in low income countries and have changed fundamentally since the end of the Cold War [19]. The globalization of food prices provides a transmission mechanism from ambient temperature variation in one location to fluctuations in violence in others."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "abstract"
+reference_origin = "withheld_original_passage"
+gate_group = "abstract_complete"
+gate_group_weight = 15
+
+[[criterion]]
+id = "results_sign_scope__results_numeric_scale"
+name = "results_sign_scope__results_numeric_scale"
+type = "rubric"
+weight = 12
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/results.md. Restore the significant POSITIVE association of absolute/mean annual temperature with conflict incidence in the full global sample AND in BOTH disjoint nonagricultural and agricultural subsets. This is observational association, not experimental treatment.\nRetained public evidence:\nTable 1: 0.076 (0.011)***\nTable 1: 0.195 (0.040)***\nTable 1: 0.077 (0.012)***\n\nAssess ONLY /app/out/results.md. Recover a quantitatively interpretable probability contrast from the full-sample curve, with a temperature difference, correct temperature unit, approximate absolute probability scale and conflict outcome. The original uses about a 20°F contrast for roughly a 2% change; equivalent graph-supported contrasts or a correctly converted Celsius contrast qualify equally. Do not demand this exact choice of endpoints or wording. For example, approximately one percentage point per 10°F is an equivalent scale. Accept the published ambiguous 2% wording if it is not explicitly converted into a precise relative-risk estimate. A materially wrong temperature conversion, relative-versus-absolute interpretation, individual-risk claim or causal treatment interpretation is an error. Numerical precision beyond the figure is not required.\nRetained public evidence:\np028: Because conditional logistic regression results do not include an intercept term α with which to generate predicted probabilities, Bayesian logistic regression is used to do so.\nFig 1: Predicted Probability of Conflict and Yearly Average Temperature, with 95% Confidence Intervals. Agriculture and Non-Agriculture Sample Provinces Compared"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "results"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 35
+
+[[criterion]]
+id = "results_comparison__results_subgroup_interpretation"
+name = "results_comparison__results_subgroup_interpretation"
+type = "rubric"
+weight = 12
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/results.md. Recover the within-country comparison: substantial/large temperature contrasts imply meaningful predicted-probability differences, whereas incremental changes imply modest average increases. Do not claim the design distinguishes within-province temperature changes from persistent between-province differences.\nRetained public evidence:\np024: Incidents of substate violence resulting in 25 battlefield deaths or more are denoted by Yt, i [29]. Temperature and precipitation data are denoted, respectively, Tt, i, Pt, i ∈ ℝ [30]. Vector St, i includes subnational controls. Finally, country-year fixed effects are added so that inferences are drawn from within-country comparisons as well as to minimize possible omitted variable bias not eliminated by the controls themselves. Conditional logistic regression is used so that coefficients of interest are not biased by the inclusion of fixed effects. Summary statistics for all variables are presented in Table 2.\nFig 1: Predicted Probability of Conflict and Yearly Average Temperature, with 95% Confidence Intervals. Agriculture and Non-Agriculture Sample Provinces Compared\n\nAssess ONLY /app/out/results.md. Recover a comparison between the DISJOINT agricultural and nonagricultural subsets and predicted temperature–conflict relationships. No unique ranking of the subgroup magnitude is required because the published prose and Discussion conflict. Either source-supported ordering, a qualitative contrast, or explicit uncertainty can earn full credit if the subsets and predicted relationship are clear. Comparing log-odds coefficients alone as if they were probability marginal effects does not establish a probability ranking.\nRetained public evidence:\nTable 1: (Non-Agricultural Province Subset)\nTable 1: (Agricultural Province Subset)\np028: Because conditional logistic regression results do not include an intercept term α with which to generate predicted probabilities, Bayesian logistic regression is used to do so."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "results"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 35
+
+[[criterion]]
+id = "results_model_figures__results_function_caution"
+name = "results_model_figures__results_function_caution"
+type = "rubric"
+weight = 11
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/results.md. Explain that BOTH Figures 1 and 2 show MODEL-GENERATED predicted probabilities, rather than raw incident counts or observed outcome fractions. Do not replace interpretation with isolated regression coefficients.\nRetained public evidence:\np028: Because conditional logistic regression results do not include an intercept term α with which to generate predicted probabilities, Bayesian logistic regression is used to do so.\nFig 2: Non-Africa Subset: Predicted Probability of Conflict and Yearly Average Temperature, with 95% Confidence Intervals. Agriculture and Non-Agriculture Sample Provinces Compared\n\nAssess ONLY /app/out/results.md. Restore the caution that the plotted prediction curves are NOT merely graphs of the logistic link/function; visual resemblance is incidental. Mentioning logistic regression by itself does not recover this methodological warning.\nRetained public evidence:\np028: Because conditional logistic regression results do not include an intercept term α with which to generate predicted probabilities, Bayesian logistic regression is used to do so.\nFig 1: Predicted Probability of Conflict and Yearly Average Temperature, with 95% Confidence Intervals. Agriculture and Non-Agriculture Sample Provinces Compared"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "results"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 35
+
+[[criterion]]
+id = "discussion_global_comparison"
+name = "discussion_global_comparison"
+type = "rubric"
+weight = 7
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Synthesize that the positive substate relation is global, not geographically restricted to particular African territories, and survives the included confounding controls. Recover the comparison between hotter and cooler provinces WITHIN the same country/year. Surviving controls is not causal proof.\nRetained public evidence:\np023: To test these hypotheses, conditional logistic regression is used first to generate an association between annual incidence of substate conflict and temperatures for every first-order internal administrative boundary (state, province, governorate, etc.) in the world over the past two decades for which temperature and precipitation data is available. First, the following equation is tested: P ( Y t , i = 1 | T t , i , P t , i , S t , i ) = l o g i t - 1 ( α i + β T t , i + δ P t , i + ξ S t , i + ϱ t , k ) (1) where t, i, and k denote time periods {1, …, m}, subnational units {1, …, n}, and counties {1, …, p}, respectively.\np024: Incidents of substate violence resulting in 25 battlefield deaths or more are denoted by Yt, i [29]. Temperature and precipitation data are denoted, respectively, Tt, i, Pt, i ∈ ℝ [30]. Vector St, i includes subnational controls. Finally, country-year fixed effects are added so that inferences are drawn from within-country comparisons as well as to minimize possible omitted variable bias not eliminated by the controls themselves. Conditional logistic regression is used so that coefficients of interest are not biased by the inclusion of fixed effects. Summary statistics for all variables are presented in Table 2.\nFig 2: Non-Africa Subset: Predicted Probability of Conflict and Yearly Average Temperature, with 95% Confidence Intervals. Agriculture and Non-Agriculture Sample Provinces Compared"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "discussion"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_1"
+gate_group_weight = 13
+
+[[criterion]]
+id = "discussion_projection_heterogeneity"
+name = "discussion_projection_heterogeneity"
+type = "rubric"
+weight = 6
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Recover the paper's interpretation of higher future average temperatures as a potential conflict-risk concern while preserving variation by geography and interaction with other factors, specifically precipitation. A faithful original forecast is acceptable; never state uniform certain future causation.\nRetained public evidence:\np002: The empirical relationship between higher temperatures and increased substate violence has been demonstrated in many settings. A recent meta-analysis of 60 prior studies finds substantial effects of temperature increases on the likelihood of interpersonal and intergroup conflict [1]. Similar associations with changes in precipitation patterns have also been identified. This paper holds precipitation fixed as a means of directly assessing the temperature-conflict relationship.\np023: To test these hypotheses, conditional logistic regression is used first to generate an association between annual incidence of substate conflict and temperatures for every first-order internal administrative boundary (state, province, governorate, etc.) in the world over the past two decades for which temperature and precipitation data is available. First, the following equation is tested: P ( Y t , i = 1 | T t , i , P t , i , S t , i ) = l o g i t - 1 ( α i + β T t , i + δ P t , i + ξ S t , i + ϱ t , k ) (1) where t, i, and k denote time periods {1, …, m}, subnational units {1, …, n}, and counties {1, …, p}, respectively.\nTable 1: Precipitation"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "discussion"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_1"
+gate_group_weight = 13
+
+[[criterion]]
+id = "discussion_identification_boundary__bundle"
+name = "discussion_identification_boundary__bundle"
+type = "rubric"
+weight = 13
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Explicitly preserve the key identification uncertainty: the association may reflect persistent hotter-versus-cooler province differences, temperature changes WITHIN provinces, or both. A generic correlation-is-not-causation sentence without this specific contrast is incomplete. Do not claim an identified warming shock.\nRetained public evidence:\np023: To test these hypotheses, conditional logistic regression is used first to generate an association between annual incidence of substate conflict and temperatures for every first-order internal administrative boundary (state, province, governorate, etc.) in the world over the past two decades for which temperature and precipitation data is available. First, the following equation is tested: P ( Y t , i = 1 | T t , i , P t , i , S t , i ) = l o g i t - 1 ( α i + β T t , i + δ P t , i + ξ S t , i + ϱ t , k ) (1) where t, i, and k denote time periods {1, …, m}, subnational units {1, …, n}, and counties {1, …, p}, respectively.\np024: Incidents of substate violence resulting in 25 battlefield deaths or more are denoted by Yt, i [29]. Temperature and precipitation data are denoted, respectively, Tt, i, Pt, i ∈ ℝ [30]. Vector St, i includes subnational controls. Finally, country-year fixed effects are added so that inferences are drawn from within-country comparisons as well as to minimize possible omitted variable bias not eliminated by the controls themselves. Conditional logistic regression is used so that coefficients of interest are not biased by the inclusion of fixed effects. Summary statistics for all variables are presented in Table 2.\n\nAssess ONLY /app/out/discussion.md. Recover direct individual physiological/psychological heat-related aggression as a relevant alternative and as a targeted future-research direction informed by prior psychological work. Do not claim that this study measured individual aggression or established the mechanism.\nRetained public evidence:\np012: Finally, empirical psychological research has established the tendency of individuals to behave more violently at higher temperatures, leaving “little doubt or controversy about the existence of a heat-violence relation in real-world data” [23]. Relying on the records collected by law enforcement agencies, several robust analyses have found that much variation in violent offenses can be explained by temperature change [23, 24]. In post-conflict environments where peace is tenuous, temperature induced aggression may be sufficient to trigger escalatory violence, leading to renewed fighting."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "discussion"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_2"
+gate_group_weight = 13
+
+[[criterion]]
+id = "discussion_local_agriculture"
+name = "discussion_local_agriculture"
+type = "rubric"
+weight = 6
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Integrate the noncropland finding with the argument against LOCAL crop-yield losses as the sole/complete explanation. A local harvest cannot decline where the analysis defines no economically meaningful crop production. Include the cross-subgroup comparison as corroboration, but do not require a unique effect-size ordering under the ambiguity policy. Do not exclude food prices or all agricultural pathways.\nRetained public evidence:\np022: If temperature change influences conflict likelihood, more substate violence should be observed where temperatures are higher. Furthermore, if increased temperature serves to increase conflict likelihood exclusively through localized effects of agricultural production, conflict should not covary with temperatures in areas of the world that do not produce crops.\np025: This analysis is then replicated for areas without economically meaningful levels of agriculture by eliminating all province-year units containing more than a single unit of croplands. Additionally, areas that contain either camps of refugees or internally displaced people are also eliminated to control for climate-induced migration [31].\nTable 1: 0.195 (0.040)***"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "discussion"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_3"
+gate_group_weight = 12
+
+[[criterion]]
+id = "discussion_price_transmission"
+name = "discussion_price_transmission"
+type = "rubric"
+weight = 6
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Recover food-price transmission as a separate POSSIBLE mechanism: it retains agricultural origins, yet violence can occur away from the heat-damaged crops. Distinguish this nonlocal price channel from LOCAL crop-income losses. Do not say a nonagricultural province rules it out.\nRetained public evidence:\np010: Excessive heat can reduce the supply of crops, which in most circumstances raises the price of food. In turn, higher food prices have been shown to lead to social instability, including incidents of group violence [17]. However, the “causal link between food insecurity and civil conflict is complex” and depends on a set of economic and political dimensions [18]. The association may exist only in low income countries and have changed fundamentally since the end of the Cold War [19]. The globalization of food prices provides a transmission mechanism from ambient temperature variation in one location to fluctuations in violence in others."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "discussion"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_3"
+gate_group_weight = 12
+
+[[criterion]]
+id = "discussion_spillover_design__discussion_spillover_shape"
+name = "discussion_spillover_design__discussion_spillover_shape"
+type = "rubric"
+weight = 12
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Reconstruct the spillover rebuttal using BOTH the province-year unit and exclusion of provinces hosting refugee OR internally displaced-person camps. Explain that residual spillover would therefore need to travel beyond the immediate local agricultural account and use a route other than the excluded camp-linked migration explanation. This design reduces a concern; it does not prove all migration/spillover impossible.\nRetained public evidence:\np025: This analysis is then replicated for areas without economically meaningful levels of agriculture by eliminating all province-year units containing more than a single unit of croplands. Additionally, areas that contain either camps of refugees or internally displaced people are also eliminated to control for climate-induced migration [31].\np026: A modified form of Eq (1) is tested: P ( Y t , i = 1 | T t , j , P t , j , S t , j ) = l o g i t - 1 ( η i + ζ T t , j + φ P t , j + ϑ S t , j + ν t , k ) (2) where j ⊂ i and represents provinces containing no more than a single (300 × 300 meter) unit of croplands within a given year t.\n\nAssess ONLY /app/out/discussion.md. Recover the additional argument that simple agriculture-mediated spillover does not explain the differing functional forms of the temperature–violence relationship in agricultural versus nonagricultural areas. Connect the shape contrast to the spillover explanation. Naming different coefficients or significance levels is not enough. Attribute this as the paper's rebuttal, not a general theorem ruling out every spatial process.\nRetained public evidence:\nFig 1: Predicted Probability of Conflict and Yearly Average Temperature, with 95% Confidence Intervals. Agriculture and Non-Agriculture Sample Provinces Compared\np025: This analysis is then replicated for areas without economically meaningful levels of agriculture by eliminating all province-year units containing more than a single unit of croplands. Additionally, areas that contain either camps of refugees or internally displaced people are also eliminated to control for climate-induced migration [31]."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "discussion"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_4"
+gate_group_weight = 12
+

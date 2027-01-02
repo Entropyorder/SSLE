@@ -1,0 +1,40 @@
+{
+  "id": "A03-2",
+  "scene": 3,
+  "variant": 2,
+  "title": "A longitudinal study on the impact of subjective exclusion on changes in self-esteem: the mediating effect of perceived income inequality",
+  "doi": "10.1371/journal.pone.0321271",
+  "target_profile": {
+    "font": "DejaVu Sans",
+    "body_pt": 10.5,
+    "spacing": 1.2,
+    "margin_mm": 22,
+    "page_cm": [
+      21.59,
+      27.94
+    ],
+    "line_numbers": false
+  },
+  "source_group": "doi:10.1371/journal.pone.0321271",
+  "required_outputs": [
+    "reconstructed.docx",
+    "reconstructed.pdf",
+    "execution_report.json",
+    "decisions.json",
+    "resolution_audit.json",
+    "editorial_engineering.json"
+  ],
+  "source_is_real": true,
+  "editorial_orders_are_benchmark_authored": true,
+  "edition": "2026-11-17-v4",
+  "pdf_reconstruction_policy": "V4 physical imposition decoded by visible PRESS LEAF folios and press_sheet_spec trim geometry, not left/right or PDF storage order.",
+  "incremental_required": true,
+  "scoring_contract": {
+    "independent_criteria": 20,
+    "maximum_criteria": 30,
+    "minimum_criteria": 10,
+    "total_points": 100,
+    "all_test_cases_including_incremental_and_negative_controls_share_criterion_ids": true
+  },
+  "v4_contract": "输入PDF包含旋转方向不同、沟槽宽度不同、叶页顺序打乱的印刷拼版。用页面实际可见PRESS LEAF页序标记恢复逻辑顺序；press_sheet_spec只给物理裁切尺寸，不给逻辑页映射。正确去拼版后还须恢复原生表格、段落和图注。不能按PDF页序或固定左右顺序拼接。"
+}

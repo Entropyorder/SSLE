@@ -1,0 +1,3728 @@
+{
+  "cleaning.csv": {
+    "columns": [
+      "item",
+      "raw",
+      "clean",
+      "n"
+    ]
+  },
+  "profiles.json": {
+    "type": "array",
+    "items": {
+      "fit": "str",
+      "class": "int",
+      "label": "str",
+      "n": "int",
+      "means": {
+        "hotcore": "float",
+        "boyorgrl": "float",
+        "electron": "float",
+        "earthsun": "float",
+        "condrift": "float",
+        "bigbang": "float",
+        "evolved": "float",
+        "odds2": "float",
+        "radioact": "float",
+        "lasers": "float",
+        "viruses": "float",
+        "expdesgn": "float",
+        "odds1": "float",
+        "scistudy": "float",
+        "nextgen": "float",
+        "toofast": "float",
+        "advfront": "float",
+        "scibnfts": "float",
+        "bible": "float",
+        "reliten": "float"
+      },
+      "bible_counts": {
+        "2.0": "int",
+        "3.0": "int",
+        "1.0": "int"
+      }
+    }
+  },
+  "fits.json": {
+    "recent_2_weighted": {
+      "K": "int",
+      "N": "int",
+      "parameter_count": "int",
+      "weighted": "bool",
+      "sum_weights": "float",
+      "logLik": "float",
+      "raw_logLik": "float",
+      "AIC": "float",
+      "BIC": "float",
+      "entropy": "float",
+      "mixing": {
+        "type": "array",
+        "items": "float"
+      },
+      "probabilities": {
+        "hotcore": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "boyorgrl": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "electron": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "earthsun": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "condrift": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bigbang": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "evolved": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds2": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "radioact": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "lasers": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "viruses": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "expdesgn": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds1": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scistudy": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "nextgen": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "toofast": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "advfront": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scibnfts": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bible": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "reliten": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        }
+      },
+      "row_ids": {
+        "type": "array",
+        "items": "int"
+      },
+      "posteriors": "NoneType",
+      "classes": "NoneType",
+      "starts": {
+        "type": "array",
+        "items": {
+          "start": "int",
+          "objective": "float",
+          "iterations": "int",
+          "success": "bool",
+          "message": "str",
+          "gradient_max": "float"
+        }
+      },
+      "winning_start": "int"
+    },
+    "recent_3_weighted": {
+      "K": "int",
+      "N": "int",
+      "parameter_count": "int",
+      "weighted": "bool",
+      "sum_weights": "float",
+      "logLik": "float",
+      "raw_logLik": "float",
+      "AIC": "float",
+      "BIC": "float",
+      "entropy": "float",
+      "mixing": {
+        "type": "array",
+        "items": "float"
+      },
+      "probabilities": {
+        "hotcore": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "boyorgrl": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "electron": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "earthsun": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "condrift": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bigbang": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "evolved": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds2": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "radioact": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "lasers": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "viruses": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "expdesgn": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds1": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scistudy": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "nextgen": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "toofast": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "advfront": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scibnfts": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bible": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "reliten": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        }
+      },
+      "row_ids": {
+        "type": "array",
+        "items": "int"
+      },
+      "posteriors": {
+        "type": "array",
+        "items": {
+          "type": "array",
+          "items": "float"
+        }
+      },
+      "classes": {
+        "type": "array",
+        "items": "int"
+      },
+      "starts": {
+        "type": "array",
+        "items": {
+          "start": "int",
+          "objective": "float",
+          "iterations": "int",
+          "success": "bool",
+          "message": "str",
+          "gradient_max": "float"
+        }
+      },
+      "winning_start": "int",
+      "labels": {
+        "2": "str",
+        "1": "str",
+        "3": "str"
+      },
+      "label_profile_evidence": {
+        "nonconflict_science_mean": {
+          "type": "array",
+          "items": "float"
+        },
+        "religiosity_sum": {
+          "type": "array",
+          "items": "float"
+        }
+      }
+    },
+    "recent_4_unweighted": {
+      "K": "int",
+      "N": "int",
+      "parameter_count": "int",
+      "weighted": "bool",
+      "sum_weights": "float",
+      "logLik": "float",
+      "raw_logLik": "float",
+      "AIC": "float",
+      "BIC": "float",
+      "entropy": "float",
+      "mixing": {
+        "type": "array",
+        "items": "float"
+      },
+      "probabilities": {
+        "hotcore": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "boyorgrl": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "electron": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "earthsun": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "condrift": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bigbang": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "evolved": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds2": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "radioact": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "lasers": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "viruses": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "expdesgn": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds1": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scistudy": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "nextgen": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "toofast": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "advfront": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scibnfts": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bible": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "reliten": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        }
+      },
+      "row_ids": {
+        "type": "array",
+        "items": "int"
+      },
+      "posteriors": "NoneType",
+      "classes": "NoneType",
+      "starts": {
+        "type": "array",
+        "items": {
+          "start": "int",
+          "objective": "float",
+          "iterations": "int",
+          "success": "bool",
+          "message": "str",
+          "gradient_max": "float"
+        }
+      },
+      "winning_start": "int"
+    },
+    "recent_4_weighted": {
+      "K": "int",
+      "N": "int",
+      "parameter_count": "int",
+      "weighted": "bool",
+      "sum_weights": "float",
+      "logLik": "float",
+      "raw_logLik": "float",
+      "AIC": "float",
+      "BIC": "float",
+      "entropy": "float",
+      "mixing": {
+        "type": "array",
+        "items": "float"
+      },
+      "probabilities": {
+        "hotcore": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "boyorgrl": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "electron": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "earthsun": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "condrift": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bigbang": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "evolved": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds2": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "radioact": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "lasers": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "viruses": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "expdesgn": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds1": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scistudy": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "nextgen": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "toofast": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "advfront": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scibnfts": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bible": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "reliten": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        }
+      },
+      "row_ids": {
+        "type": "array",
+        "items": "int"
+      },
+      "posteriors": "NoneType",
+      "classes": "NoneType",
+      "starts": {
+        "type": "array",
+        "items": {
+          "start": "int",
+          "objective": "float",
+          "iterations": "int",
+          "success": "bool",
+          "message": "str",
+          "gradient_max": "float"
+        }
+      },
+      "winning_start": "int"
+    },
+    "all_2_weighted": {
+      "K": "int",
+      "N": "int",
+      "parameter_count": "int",
+      "weighted": "bool",
+      "sum_weights": "float",
+      "logLik": "float",
+      "raw_logLik": "float",
+      "AIC": "float",
+      "BIC": "float",
+      "entropy": "float",
+      "mixing": {
+        "type": "array",
+        "items": "float"
+      },
+      "probabilities": {
+        "hotcore": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "boyorgrl": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "electron": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "earthsun": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "condrift": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bigbang": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "evolved": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds2": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "radioact": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "lasers": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "viruses": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "expdesgn": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds1": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scistudy": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "nextgen": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "toofast": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "advfront": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scibnfts": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bible": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "reliten": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        }
+      },
+      "row_ids": {
+        "type": "array",
+        "items": "int"
+      },
+      "posteriors": "NoneType",
+      "classes": "NoneType",
+      "starts": {
+        "type": "array",
+        "items": {
+          "start": "int",
+          "objective": "float",
+          "iterations": "int",
+          "success": "bool",
+          "message": "str",
+          "gradient_max": "float"
+        }
+      },
+      "winning_start": "int"
+    },
+    "all_3_weighted": {
+      "K": "int",
+      "N": "int",
+      "parameter_count": "int",
+      "weighted": "bool",
+      "sum_weights": "float",
+      "logLik": "float",
+      "raw_logLik": "float",
+      "AIC": "float",
+      "BIC": "float",
+      "entropy": "float",
+      "mixing": {
+        "type": "array",
+        "items": "float"
+      },
+      "probabilities": {
+        "hotcore": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "boyorgrl": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "electron": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "earthsun": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "condrift": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bigbang": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "evolved": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds2": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "radioact": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "lasers": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "viruses": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "expdesgn": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds1": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scistudy": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "nextgen": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "toofast": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "advfront": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scibnfts": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bible": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "reliten": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        }
+      },
+      "row_ids": {
+        "type": "array",
+        "items": "int"
+      },
+      "posteriors": {
+        "type": "array",
+        "items": {
+          "type": "array",
+          "items": "float"
+        }
+      },
+      "classes": {
+        "type": "array",
+        "items": "int"
+      },
+      "starts": {
+        "type": "array",
+        "items": {
+          "start": "int",
+          "objective": "float",
+          "iterations": "int",
+          "success": "bool",
+          "message": "str",
+          "gradient_max": "float"
+        }
+      },
+      "winning_start": "int",
+      "labels": {
+        "2": "str",
+        "1": "str",
+        "3": "str"
+      },
+      "label_profile_evidence": {
+        "nonconflict_science_mean": {
+          "type": "array",
+          "items": "float"
+        },
+        "religiosity_sum": {
+          "type": "array",
+          "items": "float"
+        }
+      }
+    },
+    "all_4_unweighted": {
+      "K": "int",
+      "N": "int",
+      "parameter_count": "int",
+      "weighted": "bool",
+      "sum_weights": "float",
+      "logLik": "float",
+      "raw_logLik": "float",
+      "AIC": "float",
+      "BIC": "float",
+      "entropy": "float",
+      "mixing": {
+        "type": "array",
+        "items": "float"
+      },
+      "probabilities": {
+        "hotcore": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "boyorgrl": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "electron": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "earthsun": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "condrift": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bigbang": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "evolved": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds2": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "radioact": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "lasers": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "viruses": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "expdesgn": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds1": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scistudy": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "nextgen": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "toofast": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "advfront": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scibnfts": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bible": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "reliten": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        }
+      },
+      "row_ids": {
+        "type": "array",
+        "items": "int"
+      },
+      "posteriors": "NoneType",
+      "classes": "NoneType",
+      "starts": {
+        "type": "array",
+        "items": {
+          "start": "int",
+          "objective": "float",
+          "iterations": "int",
+          "success": "bool",
+          "message": "str",
+          "gradient_max": "float"
+        }
+      },
+      "winning_start": "int"
+    },
+    "all_4_weighted": {
+      "K": "int",
+      "N": "int",
+      "parameter_count": "int",
+      "weighted": "bool",
+      "sum_weights": "float",
+      "logLik": "float",
+      "raw_logLik": "float",
+      "AIC": "float",
+      "BIC": "float",
+      "entropy": "float",
+      "mixing": {
+        "type": "array",
+        "items": "float"
+      },
+      "probabilities": {
+        "hotcore": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "boyorgrl": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "electron": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "earthsun": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "condrift": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bigbang": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "evolved": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds2": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "radioact": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "lasers": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "viruses": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "expdesgn": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds1": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scistudy": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "nextgen": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "toofast": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "advfront": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scibnfts": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bible": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "reliten": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        }
+      },
+      "row_ids": {
+        "type": "array",
+        "items": "int"
+      },
+      "posteriors": "NoneType",
+      "classes": "NoneType",
+      "starts": {
+        "type": "array",
+        "items": {
+          "start": "int",
+          "objective": "float",
+          "iterations": "int",
+          "success": "bool",
+          "message": "str",
+          "gradient_max": "float"
+        }
+      },
+      "winning_start": "int"
+    },
+    "early_2_weighted": {
+      "K": "int",
+      "N": "int",
+      "parameter_count": "int",
+      "weighted": "bool",
+      "sum_weights": "float",
+      "logLik": "float",
+      "raw_logLik": "float",
+      "AIC": "float",
+      "BIC": "float",
+      "entropy": "float",
+      "mixing": {
+        "type": "array",
+        "items": "float"
+      },
+      "probabilities": {
+        "hotcore": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "boyorgrl": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "electron": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "earthsun": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "condrift": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bigbang": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "evolved": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds2": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "radioact": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "lasers": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "viruses": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "expdesgn": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds1": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scistudy": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "nextgen": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "toofast": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "advfront": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scibnfts": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bible": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "reliten": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        }
+      },
+      "row_ids": {
+        "type": "array",
+        "items": "int"
+      },
+      "posteriors": "NoneType",
+      "classes": "NoneType",
+      "starts": {
+        "type": "array",
+        "items": {
+          "start": "int",
+          "objective": "float",
+          "iterations": "int",
+          "success": "bool",
+          "message": "str",
+          "gradient_max": "float"
+        }
+      },
+      "winning_start": "int"
+    },
+    "early_3_weighted": {
+      "K": "int",
+      "N": "int",
+      "parameter_count": "int",
+      "weighted": "bool",
+      "sum_weights": "float",
+      "logLik": "float",
+      "raw_logLik": "float",
+      "AIC": "float",
+      "BIC": "float",
+      "entropy": "float",
+      "mixing": {
+        "type": "array",
+        "items": "float"
+      },
+      "probabilities": {
+        "hotcore": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "boyorgrl": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "electron": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "earthsun": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "condrift": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bigbang": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "evolved": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds2": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "radioact": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "lasers": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "viruses": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "expdesgn": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds1": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scistudy": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "nextgen": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "toofast": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "advfront": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scibnfts": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bible": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "reliten": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        }
+      },
+      "row_ids": {
+        "type": "array",
+        "items": "int"
+      },
+      "posteriors": {
+        "type": "array",
+        "items": {
+          "type": "array",
+          "items": "float"
+        }
+      },
+      "classes": {
+        "type": "array",
+        "items": "int"
+      },
+      "starts": {
+        "type": "array",
+        "items": {
+          "start": "int",
+          "objective": "float",
+          "iterations": "int",
+          "success": "bool",
+          "message": "str",
+          "gradient_max": "float"
+        }
+      },
+      "winning_start": "int",
+      "labels": {
+        "3": "str",
+        "2": "str",
+        "1": "str"
+      },
+      "label_profile_evidence": {
+        "nonconflict_science_mean": {
+          "type": "array",
+          "items": "float"
+        },
+        "religiosity_sum": {
+          "type": "array",
+          "items": "float"
+        }
+      }
+    },
+    "early_4_unweighted": {
+      "K": "int",
+      "N": "int",
+      "parameter_count": "int",
+      "weighted": "bool",
+      "sum_weights": "float",
+      "logLik": "float",
+      "raw_logLik": "float",
+      "AIC": "float",
+      "BIC": "float",
+      "entropy": "float",
+      "mixing": {
+        "type": "array",
+        "items": "float"
+      },
+      "probabilities": {
+        "hotcore": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "boyorgrl": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "electron": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "earthsun": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "condrift": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bigbang": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "evolved": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds2": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "radioact": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "lasers": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "viruses": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "expdesgn": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds1": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scistudy": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "nextgen": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "toofast": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "advfront": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scibnfts": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bible": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "reliten": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        }
+      },
+      "row_ids": {
+        "type": "array",
+        "items": "int"
+      },
+      "posteriors": "NoneType",
+      "classes": "NoneType",
+      "starts": {
+        "type": "array",
+        "items": {
+          "start": "int",
+          "objective": "float",
+          "iterations": "int",
+          "success": "bool",
+          "message": "str",
+          "gradient_max": "float"
+        }
+      },
+      "winning_start": "int"
+    },
+    "early_4_weighted": {
+      "K": "int",
+      "N": "int",
+      "parameter_count": "int",
+      "weighted": "bool",
+      "sum_weights": "float",
+      "logLik": "float",
+      "raw_logLik": "float",
+      "AIC": "float",
+      "BIC": "float",
+      "entropy": "float",
+      "mixing": {
+        "type": "array",
+        "items": "float"
+      },
+      "probabilities": {
+        "hotcore": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "boyorgrl": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "electron": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "earthsun": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "condrift": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bigbang": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "evolved": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds2": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "radioact": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "lasers": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "viruses": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "expdesgn": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "odds1": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scistudy": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "nextgen": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "toofast": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "advfront": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "scibnfts": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "bible": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        },
+        "reliten": {
+          "categories": {
+            "type": "array",
+            "items": "float"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "float"
+            }
+          }
+        }
+      },
+      "row_ids": {
+        "type": "array",
+        "items": "int"
+      },
+      "posteriors": "NoneType",
+      "classes": "NoneType",
+      "starts": {
+        "type": "array",
+        "items": {
+          "start": "int",
+          "objective": "float",
+          "iterations": "int",
+          "success": "bool",
+          "message": "str",
+          "gradient_max": "float"
+        }
+      },
+      "winning_start": "int"
+    }
+  },
+  "evolution.json": {
+    "type": "array",
+    "items": {
+      "fit": "str",
+      "post_n": "int",
+      "traditional_n": "int",
+      "post_mean": "float",
+      "traditional_mean": "float",
+      "post_variance": "float",
+      "traditional_variance": "float",
+      "delta": "float",
+      "se": "float",
+      "t": "float",
+      "df": "int",
+      "p": "float",
+      "directional_p": "float"
+    }
+  },
+  "holdout_fits.json": "same fits.json schema for three K3weighted models; probabilities excludes evolved; excluded_items=[evolved]; sample_rule=same_original_twenty_item_complete_case_sample",
+  "holdout_profiles.json": "same profiles.json schema; full20item empirical means allowed after classification",
+  "holdout_evolution.json": "same evolution.json schema; recomputed from newclasses",
+  "holdout_comparison.json": [
+    {
+      "fit": "str",
+      "labels": [
+        "modern",
+        "traditional",
+        "post-secular"
+      ],
+      "transition": [
+        [
+          "int"
+        ]
+      ],
+      "changed_n": "int",
+      "original_delta": "float",
+      "holdout_delta": "float",
+      "delta_change": "float"
+    }
+  ],
+  "latent_information_v10": {
+    "path": "latent_information.json",
+    "container": "six list records",
+    "fields": [
+      "fit",
+      "branch",
+      "terms",
+      "theta",
+      "row_ids",
+      "score",
+      "expected_complete_information",
+      "missing_information",
+      "observed_information"
+    ],
+    "types": "finite numbers; vectors/matrices JSON arrays; axes terms order"
+  }
+}

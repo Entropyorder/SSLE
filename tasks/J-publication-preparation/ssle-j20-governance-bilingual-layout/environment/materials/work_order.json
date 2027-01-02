@@ -1,0 +1,42 @@
+{
+  "id": "A10-3",
+  "scene": 10,
+  "variant": 3,
+  "title": "Political participation and grassroots governance: A social work perspective based on CGSS 2021 data",
+  "doi": "10.1371/journal.pone.0337520",
+  "target_profile": {
+    "font": "DejaVu Serif",
+    "body_pt": 11,
+    "spacing": 2,
+    "margin_mm": 25,
+    "page_cm": [
+      21,
+      29.7
+    ],
+    "line_numbers": true
+  },
+  "source_group": "doi:10.1371/journal.pone.0337520",
+  "required_outputs": [
+    "bilingual.docx",
+    "bilingual.pdf",
+    "language_map.json",
+    "execution_report.json",
+    "decisions.json",
+    "resolution_audit.json",
+    "editorial_engineering.json"
+  ],
+  "source_is_real": true,
+  "editorial_orders_are_benchmark_authored": true,
+  "edition": "2026-11-17-v4",
+  "front_matter_policy": "Chinese editorial digest is not an author translation. Approved Chinese front matter occupies its own pages; original English title and article start on the next page. The newer unapproved draft is not authoritative.",
+  "incremental_required": true,
+  "scoring_contract": {
+    "independent_criteria": 20,
+    "maximum_criteria": 30,
+    "minimum_criteria": 10,
+    "total_points": 100,
+    "all_test_cases_including_incremental_and_negative_controls_share_criterion_ids": true
+  },
+  "layout_policy": "V3 overrides old all-wide-table landscape rule: select feasible subset under layout_budget, optimize widths and font, keep data and minimum font. Baseline and incremental use same model.",
+  "v4_contract": "中文导读和英文全文用真正Word分节。中文前置页小写罗马页码从i开始；英文正文另页从1开始，随后宽表换节持续编号。页眉按语言解除链接，页脚用PAGE域；加入前置说明后仍保持正确节继承。还须完成同方向表组与换节成本布局。"
+}

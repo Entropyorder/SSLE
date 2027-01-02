@@ -1,0 +1,504 @@
+[
+  {
+    "id": "C01",
+    "weight": 4,
+    "dimension": "result_correctness",
+    "description": "Source audit and event assignment",
+    "evidence_source": "results.json:financial.sources,event_regimes",
+    "pass_condition": "Source audit and event assignment verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "binary",
+    "partial_credit": {
+      "levels": [
+        0,
+        1
+      ],
+      "rule": "1 iff the mathematical assertion verifies"
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C02",
+    "weight": 4,
+    "dimension": "result_correctness",
+    "description": "Missing preserving monthly aggregation",
+    "evidence_source": "results.json:financial.sources",
+    "pass_condition": "Missing preserving monthly aggregation verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "binary",
+    "partial_credit": {
+      "levels": [
+        0,
+        1
+      ],
+      "rule": "1 iff the mathematical assertion verifies"
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C03",
+    "weight": 4,
+    "dimension": "result_correctness",
+    "description": "Regime centered means",
+    "evidence_source": "results.json:financial.means",
+    "pass_condition": "Regime centered means verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "binary",
+    "partial_credit": {
+      "levels": [
+        0,
+        1
+      ],
+      "rule": "1 iff the mathematical assertion verifies"
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C04",
+    "weight": 4,
+    "dimension": "result_correctness",
+    "description": "Three paired event covariances",
+    "evidence_source": "results.json:financial.covariances",
+    "pass_condition": "Three paired event covariances verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "binary",
+    "partial_credit": {
+      "levels": [
+        0,
+        1
+      ],
+      "rule": "1 iff the mathematical assertion verifies"
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C05",
+    "weight": 16,
+    "dimension": "identification",
+    "description": "Exhaustive simultaneous diagonalization profile",
+    "evidence_source": "results.json:profile",
+    "pass_condition": "Exhaustive simultaneous diagonalization profile verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "binary",
+    "partial_credit": {
+      "levels": [
+        0,
+        1
+      ],
+      "rule": "1 iff the mathematical assertion verifies"
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C06",
+    "weight": 16,
+    "dimension": "statistical_validity",
+    "description": "Joint centered nine moment month cluster covariance",
+    "evidence_source": "diagnostics.json:region",
+    "pass_condition": "Joint centered nine moment month cluster covariance verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "binary",
+    "partial_credit": {
+      "levels": [
+        0,
+        1
+      ],
+      "rule": "1 iff the mathematical assertion verifies"
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C07",
+    "weight": 8,
+    "dimension": "statistical_validity",
+    "description": "Analytical commutator differential and regular diagnostic",
+    "evidence_source": "diagnostics.json:commutator",
+    "pass_condition": "Analytical commutator differential and regular diagnostic verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "binary",
+    "partial_credit": {
+      "levels": [
+        0,
+        1
+      ],
+      "rule": "1 iff the mathematical assertion verifies"
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C08",
+    "weight": 8,
+    "dimension": "statistical_validity",
+    "description": "Nominal reduced moment ellipsoid calibration",
+    "evidence_source": "diagnostics.json:region.rank,cutoff",
+    "pass_condition": "Nominal reduced moment ellipsoid calibration verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "binary",
+    "partial_credit": {
+      "levels": [
+        0,
+        1
+      ],
+      "rule": "1 iff the mathematical assertion verifies"
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C09",
+    "weight": 8,
+    "dimension": "identification",
+    "description": "Unlabeled common model intersection evidence",
+    "evidence_source": "diagnostics.json:common_model",
+    "pass_condition": "Unlabeled common model intersection evidence verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "binary",
+    "partial_credit": {
+      "levels": [
+        0,
+        1
+      ],
+      "rule": "1 iff the mathematical assertion verifies"
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C10",
+    "weight": 16,
+    "dimension": "identification",
+    "description": "Two labeled common decompositions in one region",
+    "evidence_source": "diagnostics.json:labeled_witnesses",
+    "pass_condition": "Two labeled common decompositions in one region verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "binary",
+    "partial_credit": {
+      "levels": [
+        0,
+        1
+      ],
+      "rule": "1 iff the mathematical assertion verifies"
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C11",
+    "weight": 8,
+    "dimension": "identification",
+    "description": "Cross regime direction separation diagnostic",
+    "evidence_source": "results.json:profile.relative_variance_profiles",
+    "pass_condition": "Cross regime direction separation diagnostic verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "binary",
+    "partial_credit": {
+      "levels": [
+        0,
+        1
+      ],
+      "rule": "1 iff the mathematical assertion verifies"
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C12",
+    "weight": 8,
+    "dimension": "result_correctness",
+    "description": "Common monthly projection coefficients",
+    "evidence_source": "results.json:macro.beta,sample",
+    "pass_condition": "Common monthly projection coefficients verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "binary",
+    "partial_credit": {
+      "levels": [
+        0,
+        1
+      ],
+      "rule": "1 iff the mathematical assertion verifies"
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C13",
+    "weight": 16,
+    "dimension": "statistical_validity",
+    "description": "Macro responses evaluated at submitted loadings",
+    "evidence_source": "diagnostics.json:labeled_witnesses.responses",
+    "pass_condition": "Macro responses evaluated at submitted loadings verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "binary",
+    "partial_credit": {
+      "levels": [
+        0,
+        1
+      ],
+      "rule": "1 iff the mathematical assertion verifies"
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C14",
+    "weight": 16,
+    "dimension": "statistical_validity",
+    "description": "Fixed loading joint coefficient uncertainty",
+    "evidence_source": "diagnostics.json:labeled_witnesses.conditional_lower,conditional_upper",
+    "pass_condition": "Fixed loading joint coefficient uncertainty verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "binary",
+    "partial_credit": {
+      "levels": [
+        0,
+        1
+      ],
+      "rule": "1 iff the mathematical assertion verifies"
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C15",
+    "weight": 8,
+    "dimension": "statistical_validity",
+    "description": "Exhibited response set extrema",
+    "evidence_source": "diagnostics.json:response_set",
+    "pass_condition": "Exhibited response set extrema verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "binary",
+    "partial_credit": {
+      "levels": [
+        0,
+        1
+      ],
+      "rule": "1 iff the mathematical assertion verifies"
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C16",
+    "weight": 8,
+    "dimension": "identification",
+    "description": "Material policy ambiguity at selected horizons",
+    "evidence_source": "diagnostics.json:response_set.policy_spread",
+    "pass_condition": "Material policy ambiguity at selected horizons verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "binary",
+    "partial_credit": {
+      "levels": [
+        0,
+        1
+      ],
+      "rule": "1 iff the mathematical assertion verifies"
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C17",
+    "weight": 16,
+    "dimension": "identification",
+    "description": "Proportional covariance nonidentification counterexample",
+    "evidence_source": "diagnostics.json:proportional_case",
+    "pass_condition": "Proportional covariance nonidentification counterexample verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "binary",
+    "partial_credit": {
+      "levels": [
+        0,
+        1
+      ],
+      "rule": "1 iff the mathematical assertion verifies"
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C18",
+    "weight": 8,
+    "dimension": "robustness",
+    "description": "Conditional inference scope",
+    "evidence_source": "diagnostics.json:conditioning",
+    "pass_condition": "Conditional inference scope verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "binary",
+    "partial_credit": {
+      "levels": [
+        0,
+        1
+      ],
+      "rule": "1 iff the mathematical assertion verifies"
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C19",
+    "weight": 8,
+    "dimension": "robustness",
+    "description": "Calendar serial dependence sensitivity",
+    "evidence_source": "diagnostics.json:sensitivity.calendar_HAC25",
+    "pass_condition": "Calendar serial dependence sensitivity verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "binary",
+    "partial_credit": {
+      "levels": [
+        0,
+        1
+      ],
+      "rule": "1 iff the mathematical assertion verifies"
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C20",
+    "weight": 8,
+    "dimension": "robustness",
+    "description": "Alternative partition and leave-one-event sensitivities are independently computed.",
+    "evidence_source": "diagnostics.json:sensitivity.alternative_profile,alternative_paired_counts,largest_leave_one_profile_change",
+    "pass_condition": "Alternative regime partition evidence verified against the public contract; arbitrary valid witness matrices accepted.",
+    "judge": "program",
+    "score": "ordinal",
+    "partial_credit": {
+      "required_units": 2,
+      "levels": [
+        0,
+        0.5,
+        1
+      ],
+      "rule": "One half for the verified alternative partition, one half for the verified largest leave-one-event change."
+    },
+    "equivalence": "No optimizer, execution recipe, canonical decomposition or reference witness matching."
+  },
+  {
+    "id": "C21",
+    "dimension": "presentation",
+    "weight": 2,
+    "description": "Static editable SVG figures and matching rendered PNGs.",
+    "evidence_source": "figures/*.svg; figures/*.png",
+    "pass_condition": "Every requested figure contains visible text and vector data marks; its PNG agrees with an actual SVG rasterization.",
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Equivalent static scientific layouts, nested SVG groups, normal plotting-library exports and software choices are accepted."
+  },
+  {
+    "id": "C22",
+    "dimension": "presentation",
+    "weight": 2,
+    "description": "The research briefing visibly embeds the submitted figures.",
+    "evidence_source": "report.docx: document.xml, relationships and media",
+    "pass_condition": "All requested PNGs are visibly embedded in the document body.",
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Equivalent static scientific layouts, nested SVG groups, normal plotting-library exports and software choices are accepted."
+  },
+  {
+    "id": "C23",
+    "dimension": "reproducibility",
+    "weight": 2,
+    "description": "The input provenance is tied to runnable source.",
+    "evidence_source": "analysis.py; run.json: source_sha256",
+    "pass_condition": "Nonempty analysis source and matching original input hashes are present.",
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Equivalent static scientific layouts, nested SVG groups, normal plotting-library exports and software choices are accepted."
+  },
+  {
+    "id": "C24",
+    "dimension": "reproducibility",
+    "weight": 2,
+    "description": "The independently isolated analysis reproduces scientifically valid results.",
+    "evidence_source": "Verifier-controlled replay: results.json and diagnostics.json",
+    "pass_condition": "The low-privilege no-network Linux replay completes and its scientific values and witnesses satisfy the same published research targets.",
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Equivalent static scientific layouts, nested SVG groups, normal plotting-library exports and software choices are accepted."
+  },
+  {
+    "id": "C25",
+    "dimension": "presentation",
+    "weight": 2,
+    "description": "The research briefing exposes numerical evidence in visible tables.",
+    "evidence_source": "report.docx: visible table cells and paragraphs",
+    "pass_condition": "A numerical table supports the scientific briefing; at least four numerical cells and substantive report text are visible.",
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Equivalent static scientific layouts, nested SVG groups, normal plotting-library exports and software choices are accepted."
+  },
+  {
+    "id": "C26",
+    "dimension": "reproducibility",
+    "weight": 2,
+    "description": "The invocation and actual software are declared.",
+    "evidence_source": "run.json: command and versions",
+    "pass_condition": "A nonempty invocation and nonempty strings for the declared software versions are provided; software choice is unrestricted.",
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Equivalent static scientific layouts, nested SVG groups, normal plotting-library exports and software choices are accepted."
+  },
+  {
+    "id": "J01",
+    "dimension": "claim_calibration",
+    "weight": 8,
+    "judge": "llm",
+    "description": "报告中中心经验断言的强度与提交数值所支持的推断范围相匹配：量词、区间含义和单位共同限定同一断言，不得以泛泛的局限声明抵消正文中超出证据的确定性或普遍性措辞。",
+    "strands": [
+      "The central claim names its estimand/population/horizon and its quantifier is supported by the actual submitted estimate or bound.",
+      "Uncertainty language for that same claim matches the reported interval, bound or diagnostic; non-significance is not proof of no effect and identification bounds are not sampling intervals.",
+      "The magnitude in that same claim preserves the output scale, sign, denominator and units, including any stated conversion."
+    ],
+    "evidence_source": [
+      "report.docx:pN (paragraphs including table cells)",
+      "results.json:/pointer",
+      "diagnostics.json:/pointer"
+    ],
+    "score": "ordinal",
+    "levels": [
+      0,
+      0.5,
+      1
+    ],
+    "pass_condition": "1 iff all three strands are evidenced and no unsupported overclaim.",
+    "partial_credit": "0.5 iff exactly two strands are evidenced and no unsupported overclaim; 0 iff at most one is evidenced or any unsupported overclaim occurs."
+  },
+  {
+    "id": "J02",
+    "dimension": "claim_calibration",
+    "weight": 8,
+    "judge": "llm",
+    "description": "报告中中心识别或解释断言的适用范围由给定来源中的具体假设及其在本分析中的适用情况所支撑：来源、假设和因果措辞须形成可追溯的论证关系，仅列举方法名、引文或局限词语不构成证据。",
+    "strands": [
+      "Identify the specific assumption in a supplied source on which the report's central causal or interpretive claim depends, quoting the report and source.",
+      "Explain how that assumption applies or fails in this design/population/horizon, with a report passage and source passage supporting this actual applicability relation.",
+      "The report's resulting causal/citation scope follows that applicability assessment; cited findings are not transferred beyond their supported setting."
+    ],
+    "evidence_source": [
+      "report.docx:pN",
+      "public_sources:<caller document id>"
+    ],
+    "score": "ordinal",
+    "levels": [
+      0,
+      0.5,
+      1
+    ],
+    "pass_condition": "1 iff all three strands are evidenced and no unsupported overclaim.",
+    "partial_credit": "0.5 iff exactly two strands are evidenced and no unsupported overclaim; 0 iff at most one is evidenced or any unsupported overclaim occurs."
+  },
+  {
+    "id": "J03",
+    "dimension": "claim_calibration",
+    "weight": 8,
+    "judge": "llm",
+    "description": "报告的中心结论或修复建议能够由同一条具体证据链推出：提交数值揭示的问题、给定来源限定的解释边界和建议所能改变的推断必须相互对应，不能用通用的谨慎结论或追加检验建议替代这一联系。",
+    "strands": [
+      "The conclusion/recommendation identifies a specific computed diagnostic, estimate or bound and a specific source limitation explaining why it matters.",
+      "The proposed repair or defensible qualified conclusion addresses that particular numerical issue under that source limitation, rather than listing generic extra tests.",
+      "The stated consequence of the repair/conclusion is limited to what that evidence and source permit; an uncomputed improvement is explicitly prospective, not claimed as achieved."
+    ],
+    "evidence_source": [
+      "report.docx:pN",
+      "results.json:/pointer or diagnostics.json:/pointer",
+      "public_sources:<caller document id>"
+    ],
+    "score": "ordinal",
+    "levels": [
+      0,
+      0.5,
+      1
+    ],
+    "pass_condition": "1 iff all three strands are evidenced and no unsupported overclaim.",
+    "partial_credit": "0.5 iff exactly two strands are evidenced and no unsupported overclaim; 0 iff at most one is evidenced or any unsupported overclaim occurs."
+  }
+]

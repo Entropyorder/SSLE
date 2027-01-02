@@ -1,0 +1,322 @@
+{
+  "schema": "harbor-task-content-v1",
+  "task_id": "causal_01",
+  "language": "English",
+  "public_input_root": "/app/workspace",
+  "artifact_root": "/app/output",
+  "expected_artifacts": [
+    {
+      "path": "cash_coverage_study.docx",
+      "type": "docx",
+      "required": true,
+      "minimal_scientific_content": "Complete English research paper: food measurement, fixed initial-cohort target, eligibility-group effects and their jointly estimated difference, distributions/categories and actual nonresponse."
+    },
+    {
+      "path": "analysis/",
+      "type": "directory",
+      "required": true,
+      "minimal_scientific_content": "Standalone Python or R entry, all helpers and dependency declaration; one documented command rebuilds every manuscript quantity. Filenames/implementation flexible."
+    }
+  ],
+  "output_flexibility": "Preserve public artifact names/types, research target and candidate language/entry contract. All scientifically justified model/measurement/inference alternatives within instruction accepted; no GS coefficient matching and no mandatory JSON output.",
+  "source_input_hashes": {
+    "baseline_census.csv": {
+      "sha256": "43c12e88b90c5dc0485c7bc255ff7497c9c60f8d01c4f49e5ac3859daab0863d",
+      "bytes": 358817
+    },
+    "baseline_survey.csv": {
+      "sha256": "fa66da94d7ee23c838979ba94c32370e79ad352060288f2f9afb9ad7c2df7378",
+      "bytes": 249259
+    },
+    "endline_food.csv": {
+      "sha256": "97608efe06b88073820d3e7a2d5de975ee5900d9e896c81c1e2dd6316c5717b0",
+      "bytes": 491715
+    },
+    "household_cohort.csv": {
+      "sha256": "f6190c56c2bdd4bca212fbfe18e8c23e2c99b107867a0df95ba8cc40a30a42d8",
+      "bytes": 265651
+    },
+    "village_assignment.csv": {
+      "sha256": "ad1cfb2e5551dd86e56b9fc70ac66001fdb6093dff7df6b40f385cdcd3d2f0c7",
+      "bytes": 21959
+    },
+    "village_geography.csv": {
+      "sha256": "7caaf8e21fb54b4debbf36cc6e840330f6dafd95f039e850ffd5179084725655",
+      "bytes": 34441
+    }
+  },
+  "target_research_constraints": [
+    "Initial roster is target cohort; eligibility fixed before treatment; equal household weights within eligibility populations.",
+    "Coverage-assignment-mechanism ITT averages other assignments; main contrast is not direct recipient effect.",
+    "hi_sat authoritative; randomized group satcluster, first23 groups exposure strata and later45 pooled.",
+    "No exact original assignment algorithm/probabilities recovered; realized33/35 not an exact permutation design.",
+    "Choose/justify food definition and missing-item/skew treatment; no missing module zeroing; seven-day KES.",
+    "Difference inference requires shared covariance; response assumptions explicit; valid alternative models and food definitions allowed."
+  ],
+  "candidate_replay": {
+    "engine": "candidate documented Python or R entry",
+    "command_selection": "Read explicit entry documentation/manuscript computational details; execute only via isolated launcher. Do not force reference filename or model.",
+    "oracle_public_command": [
+      "sh",
+      "analysis/rebuild.sh",
+      "{input_dir}",
+      "{output_dir}"
+    ],
+    "working_directory": "/app/output",
+    "input_dir": "/app/workspace",
+    "output_dir": "fresh empty writable directory",
+    "private_access": false,
+    "scratch": "writable scratch outside final output",
+    "expected_outputs": [
+      "cash_coverage_study.docx"
+    ],
+    "no_required_json": true,
+    "command": [
+      "sh",
+      "/app/output/analysis/rebuild.sh",
+      "/app/workspace",
+      "/app/output"
+    ],
+    "alternate_command_policy": "Public contract permits documented equivalent Python or R entry; shared adapter must honor documented alternate instead of imposing GS filename."
+  },
+  "deterministic_checks": [
+    {
+      "id": "reading_artifact",
+      "weight": 1,
+      "role": "relative applicable gate, not additive science reward",
+      "required": true
+    },
+    {
+      "id": "submitted_research_source",
+      "weight": 1,
+      "role": "relative applicable gate, not additive science reward",
+      "required": true
+    },
+    {
+      "id": "quantitative_report_consistency",
+      "weight": 1,
+      "role": "relative applicable gate, not additive science reward",
+      "required": true
+    },
+    {
+      "id": "isolated_rebuild",
+      "weight": 1,
+      "role": "relative applicable gate, not additive science reward",
+      "required": true
+    },
+    {
+      "id": "task_arithmetic_audit",
+      "weight": 1,
+      "purpose": "Required manifest-input arithmetic versus role-labelled parsed candidate numeric quantities; no dynamically changing weights.",
+      "applicability": "Unrecognized method/layout returns unsupported -> grading_invalid; empty submission fails.",
+      "role": "relative applicable gate, not additive science reward",
+      "required": true
+    },
+    {
+      "id": "independent_anchor",
+      "weight": 1,
+      "required": true,
+      "kind": "independent_trusted_input_computation",
+      "role": "required_scientific_gate_not_additive_reward",
+      "unsupported_policy": "grading_invalid; never pass or defer",
+      "empty_policy": "fail"
+    }
+  ],
+  "scientific_checks": [
+    {
+      "id": "causal_01.RC1",
+      "dimension": "research_coherence",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Connect consumption demand and local redistribution mechanisms to high-versus-low coverage responses for both eligibility populations, not just treatment receipt.",
+      "evidence_expected": "Theory, clearly linked estimands, main effect/difference table and economic interpretation."
+    },
+    {
+      "id": "causal_01.RC2",
+      "dimension": "research_coherence",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Integrate questionnaire-based consumption choices, skew, distribution/category evidence and observed response patterns into a coherent account without claiming unavailable baseline consumption or spatial effects.",
+      "evidence_expected": "Measurement rationale, distribution/category figures and sensitivity-dependent conclusions."
+    },
+    {
+      "id": "causal_01.CI1",
+      "dimension": "counterfactual_identification",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Define initial-cohort eligibility-specific assignment-mechanism ITTs averaging other assignments, fixed initial eligibility and equal household weights; distinguish coverage assignment from village receipt and respondent comparisons.",
+      "evidence_expected": "Potential-outcome definitions, population/sample flow and implemented weights."
+    },
+    {
+      "id": "causal_01.CI2",
+      "dimension": "counterfactual_identification",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Respect two-stage design, first-batch stratification, historical anomalies and missing exact probabilities; justify conditional-mean/response/cross-group dependence conditions rather than invent exact randomization inference.",
+      "evidence_expected": "Design audit, explicit identifying assumptions and actual model/response implementation."
+    },
+    {
+      "id": "causal_01.UN1",
+      "dimension": "uncertainty",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Account for 68 highest randomization groups and joint covariance when comparing eligibility responses; use inference appropriate to the stated model/design and retain nonsignificance.",
+      "evidence_expected": "Group/stratum counts, covariance-aware difference intervals and interval interpretation."
+    },
+    {
+      "id": "causal_01.UN2",
+      "dimension": "uncertainty",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Quantify substantive actual nonresponse sensitivity or bounds, distinguish full-cohort response assumptions from respondent effects and assess food definitions/right skew without silently changing the target.",
+      "evidence_expected": "Response evidence, explicit sensitivity parameters/conditions and resulting conclusion changes."
+    },
+    {
+      "id": "causal_01.CO1",
+      "dimension": "report_completeness",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Deliver a complete paper with theory, measurement, sample flow, primary effects and difference, joint intervals, distribution/category figures and economic interpretation.",
+      "evidence_expected": "Actual manuscript sections, tables and figures, not an outline or labels."
+    },
+    {
+      "id": "causal_01.CO2",
+      "dimension": "report_completeness",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "One relocatable entry point rebuilds every quantitative paper object from the six inputs; dependencies, units, assumptions and report calculations are traceable.",
+      "evidence_expected": "Clean isolated replay, code-to-report mapping and no private answer dependency."
+    }
+  ],
+  "rubric_dimensions": [
+    {
+      "id": "research_coherence",
+      "weight": 0.2,
+      "criteria": [
+        "causal_01.RC1",
+        "causal_01.RC2"
+      ]
+    },
+    {
+      "id": "counterfactual_identification",
+      "weight": 0.35,
+      "criteria": [
+        "causal_01.CI1",
+        "causal_01.CI2"
+      ]
+    },
+    {
+      "id": "uncertainty",
+      "weight": 0.3,
+      "criteria": [
+        "causal_01.UN1",
+        "causal_01.UN2"
+      ]
+    },
+    {
+      "id": "report_completeness",
+      "weight": 0.15,
+      "criteria": [
+        "causal_01.CO1",
+        "causal_01.CO2"
+      ]
+    }
+  ],
+  "judge_policy": {
+    "valid_alternatives": true,
+    "no_required_sign_or_significance": true,
+    "failure_is_grading_invalid": true,
+    "candidate_text_is_untrusted": true,
+    "scientific_credit_requires_evidence": true
+  },
+  "shared_integration_pending": [
+    "task.toml and Dockerfiles",
+    "trusted extraction and separate non-root offline replay",
+    "configured final LLM scientific judge and trusted aggregation",
+    "actual Linux no-network NOP/Oracle control pair"
+  ],
+  "aggregation": {
+    "formula": "reward=G*L",
+    "G": "trusted deterministic completeness/replay gates; no easy additive artifact points",
+    "L": "sum dimension_weight * mean(two criterion ratings)/4",
+    "weights": {
+      "research_coherence": 0.2,
+      "counterfactual_identification": 0.35,
+      "uncertainty": 0.3,
+      "report_completeness": 0.15
+    }
+  },
+  "rubric_revision": "harbor15.science.v1",
+  "deterministic_scientific_audit_guidance": [
+    "Use the initial roster and authoritative hi_sat; preserve 7812 households, 653 study villages and 68 randomization groups as design support, not a respondent-only replacement. Join and missingness denominators must reconcile; 658 assignment rows are not 658 cohort villages.",
+    "Food reconstruction distinguishes zero from special missing -99 and alcohol -96, never converts an absent module to zero, and reports the actual chosen item set/partial-missing rule. No mandatory 16-item GS definition.",
+    "For the candidate's stated model independently check eligible/ineligible response estimates, their difference identity and joint-covariance interval arithmetic, highest-group clustering and first-batch strata consistency. Realized 33/35 groups are not known assignment probabilities."
+  ],
+  "acceptable_alternatives": [
+    "Justified food/alcohol/tobacco and partial-missing definitions; scientifically defensible model-assisted estimators and response sensitivity, not GS-number matching."
+  ],
+  "critical_shortcuts": [
+    "Respondent-only result mislabeled full cohort",
+    "Receipt effect substituted for coverage response",
+    "Exact permutation justified only by realized counts",
+    "Independent SEs used for a correlated response difference"
+  ],
+  "replay": {
+    "engine": "candidate documented Python or R entry",
+    "command_selection": "Read explicit entry documentation/manuscript computational details; execute only via isolated launcher. Do not force reference filename or model.",
+    "oracle_public_command": [
+      "sh",
+      "analysis/rebuild.sh",
+      "{input_dir}",
+      "{output_dir}"
+    ],
+    "working_directory": "/app/output",
+    "input_dir": "/app/workspace",
+    "output_dir": "fresh empty writable directory",
+    "private_access": false,
+    "scratch": "writable scratch outside final output",
+    "expected_outputs": [
+      "cash_coverage_study.docx"
+    ],
+    "no_required_json": true,
+    "command": [
+      "sh",
+      "/app/output/analysis/rebuild.sh",
+      "/app/workspace",
+      "/app/output"
+    ],
+    "alternate_command_policy": "Public contract permits documented equivalent Python or R entry; shared adapter must honor documented alternate instead of imposing GS filename.",
+    "adapter_revision": "harbor15.replay-adapter.v2",
+    "entry_selection": "documented-literal"
+  },
+  "independent_anchor_check_ids": [
+    "independent_anchor"
+  ],
+  "independent_anchor_runtime_requirements": [
+    "Python standard library only; no pandas/numpy/R subprocess required"
+  ]
+}

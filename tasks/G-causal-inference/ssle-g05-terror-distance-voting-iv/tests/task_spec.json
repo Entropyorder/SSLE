@@ -1,0 +1,307 @@
+{
+  "task_id": "causal_05",
+  "content_version": 1,
+  "integration_status": "task_specific_content_shared_plumbing_pending",
+  "expected_artifacts": [
+    {
+      "path": "distance_identification_note.docx",
+      "type": "docx",
+      "required": true,
+      "minimal_scientific_content": [
+        "conditional target/counterfactual and structural equations",
+        "adjustment rationale, sample and observed support",
+        "first stage, reduced form, IV, clustered/weak-identification/finite-cluster evidence",
+        "finite direct-path effect and confidence sets with original-unit conclusion-change boundaries",
+        "targeted attack-cluster influence analysis and calibrated interpretation"
+      ],
+      "required_features": [
+        "key numeric tables",
+        "embedded scientific figures",
+        "formulas"
+      ]
+    },
+    {
+      "path": "analysis/",
+      "type": "source_directory",
+      "required": true,
+      "allowed_languages": [
+        "Python",
+        "R"
+      ],
+      "minimum_content": [
+        "all necessary executable source",
+        "dependency declaration in file, source documentation or note",
+        "one clearly documented offline entry point and rebuild command"
+      ],
+      "filename_flexibility": "Candidate chooses entry/source/dependency filenames and scientifically justified implementation."
+    }
+  ],
+  "not_required": [
+    "results.json",
+    "effect summary JSON",
+    "grid CSV",
+    "PDF",
+    "HTML",
+    "backing database"
+  ],
+  "source_inputs": {
+    "districts.csv": {
+      "sha256": "f56e9f160409cb3b0d7bd58caefd01fb14ce5e3f17afa00e74954eecfd3e2693",
+      "bytes": 49768,
+      "rows": 380,
+      "columns": 14,
+      "key": "lad"
+    }
+  },
+  "target": {
+    "population": "districts not themselves recently attacked: attack01=0",
+    "n": 337,
+    "clusters": 42,
+    "cluster_key": "attack_cluster_cent",
+    "outcome": "remain: percentage",
+    "exposure": "dist_cent / 10: recent centroid distance per 10 km",
+    "candidate_instrument": "dist_hist7079 / 10: historical centroid distance per 10 km",
+    "estimand": "conditional linear distance response within observed within-cluster support, backgrounds and attack environment held fixed",
+    "not_estimand": [
+      "total policy effect of preventing attacks",
+      "automatic binary-treatment complier effect"
+    ]
+  },
+  "research_constraints": [
+    "same main target sample across direct-path scenarios",
+    "zero historical distance is valid",
+    "cluster keys categorical",
+    "justify background adjustment from measured timing and causal role",
+    "separate instrument relevance from orthogonality/exclusion",
+    "account for within-cluster dependence, weak identification and finite-cluster evidence",
+    "derive and compute direct-path scenarios in original units",
+    "distinguish parameter ranges, population identified sets, plug-in sets and confidence sets",
+    "preserve empty/disconnected/unbounded/zero-crossing set topology when applicable",
+    "targeted cluster influence diagnostics do not redefine the main scenario population"
+  ],
+  "candidate_replay": {
+    "execution_owner": "shared separate unprivileged sandbox, not task_checks.py",
+    "trusted_input_path": "/app/workspace",
+    "artifact_path": "/app/output",
+    "workspace_intent": "read_only",
+    "command_discovery": "Use the candidate documented Python or R entry point and arguments; no mandatory metadata file.",
+    "required_interface": "Accept trusted workspace and separate empty rebuild destination; scratch outside final output.",
+    "reference_command_example": "python analysis/run.py --workspace /app/workspace --output /app/output --work-dir /app/scratch/distance_note",
+    "reference_is_not_mandatory": true,
+    "must_not_access": [
+      "/solution",
+      "/tests",
+      "private rubric",
+      "source study",
+      "credentials",
+      "network"
+    ],
+    "replay_result_contract": {
+      "attempted": "bool",
+      "exit_code": "int|null",
+      "success": "bool",
+      "output_files": "list[str] relative to rebuilt output",
+      "stdout_tail": "str",
+      "stderr_tail": "str",
+      "numeric_consistency": "dict",
+      "error": "str|null"
+    },
+    "trusted_inputs_contract": {
+      "root": "str trusted input directory",
+      "files": "dict relative filename -> {sha256,bytes}",
+      "task_id": "str"
+    },
+    "command": [
+      "python3",
+      "{candidate_entry_point}",
+      "--workspace",
+      "{workspace}",
+      "--output",
+      "{output}",
+      "--work-dir",
+      "{scratch}"
+    ],
+    "command_policy": "Template only for documented source-choice Python interface; use the candidate documented equivalent command/arguments, including R if required. No fixed source filename and no candidate metadata file required.",
+    "adapter_revision": "harbor15.replay-adapter.v2",
+    "entry_selection": "documented-literal"
+  },
+  "scientific_checks": [
+    {
+      "id": "readable_research_note",
+      "weight": 1,
+      "kind": "artifact",
+      "aggregation": "deterministic_gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "computed_tables",
+      "weight": 1,
+      "kind": "parsed numeric table presence, not correctness",
+      "aggregation": "deterministic_gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "embedded_figures",
+      "weight": 1,
+      "kind": "artifact",
+      "aggregation": "deterministic_gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "delivered_analysis_source",
+      "weight": 1,
+      "kind": "source completeness presence",
+      "aggregation": "deterministic_gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "independent_rebuild",
+      "weight": 1,
+      "kind": "trusted shared replay",
+      "aggregation": "deterministic_gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "iv_moment_identity_diagnostic",
+      "weight": 0,
+      "kind": "optional rho=beta*pi arithmetic with display-rounding tolerance; no GS expected coefficient",
+      "aggregation": "diagnostic_only_not_gate",
+      "required": false
+    },
+    {
+      "id": "set_endpoint_order_diagnostic",
+      "weight": 0,
+      "kind": "optional mathematical interval order only; no clipping/GS topology requirement",
+      "aggregation": "diagnostic_only_not_gate",
+      "required": false
+    },
+    {
+      "id": "independent_anchor",
+      "weight": 1,
+      "required": true,
+      "kind": "independent_trusted_input_computation",
+      "role": "required_scientific_gate_not_additive_reward",
+      "unsupported_policy": "grading_invalid; never pass or defer",
+      "empty_policy": "fail"
+    }
+  ],
+  "rubric_dimensions": [
+    {
+      "id": "research_coherence",
+      "weight": 0.2,
+      "criteria": [
+        "causal_05.RC1",
+        "causal_05.RC2"
+      ]
+    },
+    {
+      "id": "counterfactual_identification",
+      "weight": 0.35,
+      "criteria": [
+        "causal_05.CI1",
+        "causal_05.CI2"
+      ]
+    },
+    {
+      "id": "uncertainty",
+      "weight": 0.3,
+      "criteria": [
+        "causal_05.UN1",
+        "causal_05.UN2"
+      ]
+    },
+    {
+      "id": "report_completeness",
+      "weight": 0.15,
+      "criteria": [
+        "causal_05.CO1",
+        "causal_05.CO2"
+      ]
+    }
+  ],
+  "scoring_policy": {
+    "aggregation": "G * L",
+    "G": "shared deterministic feasibility/reproducibility gates; positive task check weights indicate gates, not additive points",
+    "L": "sum dimension weight times average of its two 0..4 criterion ratings divided by 4",
+    "deterministic_additive_points": 0,
+    "nop_zero": true,
+    "optional_diagnostics_not_score_gates": true,
+    "valid_alternatives_accepted": true,
+    "no_keyword_science_grading": true,
+    "no_answerhash": true,
+    "no_reference_identity_detection": true,
+    "judge_api_failure": "grading_invalid, not score zero",
+    "candidate_error_vs_infrastructure_error": "shared runtime distinguishes; do not fabricate evidence"
+  },
+  "private_reference": {
+    "directory": "solution/golden",
+    "policy": "Private only. Final DOCX retained as accepted reference, not copied to candidate output. Actual Oracle recalculates via source copied into candidate output. Scientific source byte-exact."
+  },
+  "rubric_revision": "harbor15.science.v1",
+  "deterministic_checks": [
+    {
+      "id": "readable_research_note",
+      "weight": 1,
+      "kind": "artifact",
+      "aggregation": "deterministic_gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "computed_tables",
+      "weight": 1,
+      "kind": "parsed numeric table presence, not correctness",
+      "aggregation": "deterministic_gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "embedded_figures",
+      "weight": 1,
+      "kind": "artifact",
+      "aggregation": "deterministic_gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "delivered_analysis_source",
+      "weight": 1,
+      "kind": "source completeness presence",
+      "aggregation": "deterministic_gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "independent_rebuild",
+      "weight": 1,
+      "kind": "trusted shared replay",
+      "aggregation": "deterministic_gate_not_additive_reward",
+      "required": true
+    },
+    {
+      "id": "iv_moment_identity_diagnostic",
+      "weight": 0,
+      "kind": "optional rho=beta*pi arithmetic with display-rounding tolerance; no GS expected coefficient",
+      "aggregation": "diagnostic_only_not_gate",
+      "required": false
+    },
+    {
+      "id": "set_endpoint_order_diagnostic",
+      "weight": 0,
+      "kind": "optional mathematical interval order only; no clipping/GS topology requirement",
+      "aggregation": "diagnostic_only_not_gate",
+      "required": false
+    },
+    {
+      "id": "independent_anchor",
+      "weight": 1,
+      "required": true,
+      "kind": "independent_trusted_input_computation",
+      "role": "required_scientific_gate_not_additive_reward",
+      "unsupported_policy": "grading_invalid; never pass or defer",
+      "empty_policy": "fail"
+    }
+  ],
+  "independent_anchor_check_ids": [
+    "independent_anchor"
+  ],
+  "independent_anchor_runtime_requirements": [
+    "Python standard library only; no pandas/numpy/R subprocess required"
+  ]
+}

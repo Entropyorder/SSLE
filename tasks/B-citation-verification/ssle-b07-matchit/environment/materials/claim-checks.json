@@ -1,0 +1,139 @@
+{
+  "assessment_values": [
+    "supported",
+    "not-established"
+  ],
+  "meaning": "Assess what the specified retrieved passages establish, not whether a proposition might be true under some other unexamined source. not-established includes contradicted, unidentified, or requiring additional assumptions.",
+  "items": [
+    {
+      "id": "R06-A1",
+      "item_id": "R06",
+      "proposition": "Equal fitted-logit score distributions are a finite-sample guarantee of joint raw-X balance and remove the ignorability requirement.",
+      "source_ranges": [
+        {
+          "source_url": "https://imai.fas.harvard.edu/research/files/matchp.pdf",
+          "physical_page": 20
+        },
+        {
+          "source_url": "https://imai.fas.harvard.edu/research/files/matchp.pdf",
+          "physical_page": 21
+        }
+      ]
+    },
+    {
+      "id": "R06-A2",
+      "item_id": "R06",
+      "proposition": "The practical discussion separates true balancing-score theory from fitted scores and calls for checking raw covariate balance.",
+      "source_ranges": [
+        {
+          "source_url": "https://imai.fas.harvard.edu/research/files/matchp.pdf",
+          "physical_page": 20
+        },
+        {
+          "source_url": "https://imai.fas.harvard.edu/research/files/matchp.pdf",
+          "physical_page": 21
+        }
+      ]
+    },
+    {
+      "id": "R09-A1",
+      "item_id": "R09",
+      "proposition": "Random deletion of controls can improve nonrejection p-values through reduced power without systematically improving sample balance or bias.",
+      "source_ranges": [
+        {
+          "source_url": "https://imai.fas.harvard.edu/research/files/matchse.pdf",
+          "physical_page": 15
+        }
+      ]
+    },
+    {
+      "id": "R09-A2",
+      "item_id": "R09",
+      "proposition": "Balance-test p-values above .05 certify reduced confounding despite unchanged standardized differences.",
+      "source_ranges": [
+        {
+          "source_url": "https://imai.fas.harvard.edu/research/files/matchse.pdf",
+          "physical_page": 15
+        },
+        {
+          "source_url": "https://imai.fas.harvard.edu/research/files/matchse.pdf",
+          "physical_page": 17
+        }
+      ]
+    },
+    {
+      "id": "R11-A1",
+      "item_id": "R11",
+      "proposition": "Pruning treated units outside the control hull preserves the original-sample ATT without further homogeneity/transport assumptions.",
+      "source_ranges": [
+        {
+          "source_url": "https://gking.harvard.edu/files/counterft.pdf",
+          "physical_page": 14
+        }
+      ]
+    },
+    {
+      "id": "R11-A2",
+      "item_id": "R11",
+      "proposition": "Removing controls and removing treated units have interchangeable consequences for the original ATT target.",
+      "source_ranges": [
+        {
+          "source_url": "https://imai.fas.harvard.edu/research/files/matchp.pdf",
+          "physical_page": 20
+        }
+      ]
+    },
+    {
+      "id": "R11-A3",
+      "item_id": "R11",
+      "proposition": "The ATT averaging population is conditional on treatment, so dropping treated units can change that target.",
+      "source_ranges": [
+        {
+          "source_url": "https://gking.harvard.edu/files/counterft.pdf",
+          "physical_page": 14
+        }
+      ]
+    },
+    {
+      "id": "R18-A1",
+      "item_id": "R18",
+      "proposition": "The cited MatchIt implementation includes full matching and explicitly targets ATT using weights that make controls resemble treated units.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.jstatsoft.org/article/view/v042i08/v42i08.pdf",
+          "physical_page": 11
+        },
+        {
+          "source_url": "https://www.jstatsoft.org/article/view/v042i08/v42i08.pdf",
+          "physical_page": 21
+        }
+      ]
+    },
+    {
+      "id": "R18-A2",
+      "item_id": "R18",
+      "proposition": "Both-class subclass membership alone makes arbitrary subclass weights estimate the original ATT.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.jstatsoft.org/article/view/v042i08/v42i08.pdf",
+          "physical_page": 11
+        },
+        {
+          "source_url": "https://www.jstatsoft.org/article/view/v042i08/v42i08.pdf",
+          "physical_page": 21
+        }
+      ]
+    },
+    {
+      "id": "R18-A3",
+      "item_id": "R18",
+      "proposition": "The software convention gives matched treated units weight one and controls weights proportional to the number of treated units to which matched, with stated normalization.",
+      "source_ranges": [
+        {
+          "source_url": "https://www.jstatsoft.org/article/view/v042i08/v42i08.pdf",
+          "physical_page": 21
+        }
+      ]
+    }
+  ]
+}

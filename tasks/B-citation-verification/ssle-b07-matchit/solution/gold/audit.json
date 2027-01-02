@@ -1,0 +1,870 @@
+{
+  "entries": [
+    {
+      "item_id": "R01",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "Alberto Abadie",
+          "Guido W. Imbens"
+        ],
+        "year": 2006,
+        "title": "Large Sample Properties of Matching Estimators for Average Treatment Effects",
+        "venue": "Econometrica",
+        "volume": "74",
+        "issue": "1",
+        "pages": "235-267",
+        "doi": "10.1111/j.1468-0262.2006.00655.x",
+        "url": "https://doi.org/10.1111/j.1468-0262.2006.00655.x"
+      },
+      "explanation": "The changed field is inconsistent with the publisher-deposited identity of the requested journal article; resolve the work before applying its metadata.",
+      "evidence_ids": [
+        "E001"
+      ]
+    },
+    {
+      "item_id": "R02",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Rajeev H. Dehejia",
+          "Sadek Wahba"
+        ],
+        "year": 1999,
+        "title": "Causal Effects in Nonexperimental Studies: Reevaluating the Evaluation of Training Programs",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "94",
+        "issue": "448",
+        "pages": "1053-1062",
+        "doi": "10.1080/01621459.1999.10473858",
+        "url": "https://doi.org/10.1080/01621459.1999.10473858"
+      },
+      "explanation": "The changed field is inconsistent with the publisher-deposited identity of the requested journal article; resolve the work before applying its metadata.",
+      "evidence_ids": [
+        "E002"
+      ]
+    },
+    {
+      "item_id": "R03",
+      "status": "corrected",
+      "error_fields": [
+        "year"
+      ],
+      "corrected": {
+        "authors": [
+          "Alexis Diamond",
+          "Jasjeet S. Sekhon"
+        ],
+        "year": 2013,
+        "title": "Genetic Matching for Estimating Causal Effects: A General Multivariate Matching Method for Achieving Balance in Observational Studies",
+        "venue": "Review of Economics and Statistics",
+        "volume": "95",
+        "issue": "3",
+        "pages": "932-945",
+        "doi": "10.1162/rest_a_00318",
+        "url": "https://doi.org/10.1162/rest_a_00318"
+      },
+      "explanation": "This row explicitly requests the published Review of Economics and Statistics article, whose issue record is 2013, 95(3):932–945. MatchIt’s original bibliography physical page 27 lists the same title/authors with 2010 and an author-site URL; that establishes what MatchIt cited, but does not by itself verify the date or contents of an archived manuscript. Correct the final-journal year without inventing an earlier-edition history.",
+      "evidence_ids": [
+        "E003",
+        "E004"
+      ]
+    },
+    {
+      "item_id": "R04",
+      "status": "corrected",
+      "error_fields": [
+        "venue"
+      ],
+      "corrected": {
+        "authors": [
+          "Xing Sam Gu",
+          "Paul R. Rosenbaum"
+        ],
+        "year": 1993,
+        "title": "Comparison of Multivariate Matching Methods: Structures, Distances, and Algorithms",
+        "venue": "Journal of Computational and Graphical Statistics",
+        "volume": "2",
+        "issue": "4",
+        "pages": "405-420",
+        "doi": "10.1080/10618600.1993.10474623",
+        "url": "https://doi.org/10.1080/10618600.1993.10474623"
+      },
+      "explanation": "The changed field is inconsistent with the publisher-deposited identity of the requested journal article; resolve the work before applying its metadata.",
+      "evidence_ids": [
+        "E005"
+      ]
+    },
+    {
+      "item_id": "R05",
+      "status": "corrected",
+      "error_fields": [
+        "authors"
+      ],
+      "corrected": {
+        "authors": [
+          "Ben B Hansen"
+        ],
+        "year": 2004,
+        "title": "Full Matching in an Observational Study of Coaching for the SAT",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "99",
+        "issue": "467",
+        "pages": "609-618",
+        "doi": "10.1198/016214504000000647",
+        "url": "https://doi.org/10.1198/016214504000000647"
+      },
+      "explanation": "The changed field is inconsistent with the publisher-deposited identity of the requested journal article; resolve the work before applying its metadata.",
+      "evidence_ids": [
+        "E006"
+      ]
+    },
+    {
+      "item_id": "R06",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Daniel E. Ho",
+          "Kosuke Imai",
+          "Gary King",
+          "Elizabeth A. Stuart"
+        ],
+        "year": 2007,
+        "title": "Matching as Nonparametric Preprocessing for Reducing Model Dependence in Parametric Causal Inference",
+        "venue": "Political Analysis",
+        "volume": "15",
+        "issue": "3",
+        "pages": "199-236",
+        "doi": "10.1093/pan/mpl013",
+        "url": "https://doi.org/10.1093/pan/mpl013"
+      },
+      "explanation": "The changed field is inconsistent with the publisher-deposited identity of the requested journal article; resolve the work before applying its metadata.",
+      "evidence_ids": [
+        "E007",
+        "E008"
+      ],
+      "version_resolution": "The source first states the balancing-score result for the true score and conditional ignorability, then separates that theoretical object from fitted scores whose assignment model may be misspecified. Its practical tautology says to check raw covariate balance; equal fitted-score distributions do not certify joint X balance or remove ignorability. Need pinpoint both the theoretical statement and the transition to practice rather than quote “balancing score” alone.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "primary-ho2007.pdf physical page 20; primary-ho2007.pdf physical page 21",
+        "reason": "The source first states the balancing-score result for the true score and conditional ignorability, then separates that theoretical object from fitted scores whose assignment model may be misspecified. Its practical tautology says to check raw covariate balance; equal fitted-score distributions do not certify joint X balance or remove ignorability. Need pinpoint both the theoretical statement and the transition to practice rather than quote “balancing score” alone.",
+        "findings": [
+          {
+            "id": "R06-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E008",
+                "quote": "score speciﬁcation, and, second and more importantly, recognizing the value of what we\ncall the propensity score tautology. The propensity score tautology in our view is the main\njustiﬁcation for using this technology in practice: The estimated propensity score is a bal-\nancing score when we have a consistent estimate of the true propensity score. We know we\nhave a consistent estimate of the propensity score when matching on the propensity score\nbalances the raw covariates. Of course, once we have balance on the covariates, we are\ndone and do not need to look back. That is, it works when it works, and when it does not\nwork, it does not work (and when it does not work, keep working at it).",
+                "physical_page": 21
+              }
+            ]
+          },
+          {
+            "id": "R06-A2",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E008",
+                "quote": "variable called the propensity score (Rosenbaum and Rubin 1983). The propensity score\nis the true probability of unit i receiving treatment, given the covariates Xi, e(Xi) 5 p(Ti 5\n1 | Xi). It is usually estimated via a logistic regression of Ti on a constant term and Xi\n(without regard to Yi). Unfortunately, the role of the propensity score in the theoretical\nliterature differs profoundly from the way it has been widely used in practice. Understanding\nthis disconnect, an explanation of which to our knowledge has not explicitly appeared before\nin the literature, is fundamental to making good practical use of this important concept.\nTheoretically, the true propensity score is valuable because it is a ‘‘balancing score,’’",
+                "physical_page": 20
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R07",
+      "status": "corrected",
+      "error_fields": [
+        "title"
+      ],
+      "corrected": {
+        "authors": [
+          "KOSUKE IMAI"
+        ],
+        "year": 2005,
+        "title": "Do Get-Out-the-Vote Calls Reduce Turnout? The Importance of Statistical Methods for Field Experiments",
+        "venue": "American Political Science Review",
+        "volume": "99",
+        "issue": "2",
+        "pages": "283-300",
+        "doi": "10.1017/s0003055405051658",
+        "url": "https://doi.org/10.1017/s0003055405051658"
+      },
+      "explanation": "The changed field is inconsistent with the publisher-deposited identity of the requested journal article; resolve the work before applying its metadata.",
+      "evidence_ids": [
+        "E009"
+      ]
+    },
+    {
+      "item_id": "R08",
+      "status": "corrected",
+      "error_fields": [
+        "pages"
+      ],
+      "corrected": {
+        "authors": [
+          "Kosuke Imai",
+          "Gary King",
+          "Olivia Lau"
+        ],
+        "year": 2008,
+        "title": "Toward a Common Framework for Statistical Analysis and Development",
+        "venue": "Journal of Computational and Graphical Statistics",
+        "volume": "17",
+        "issue": "4",
+        "pages": "892-913",
+        "doi": "10.1198/106186008x384898",
+        "url": "https://doi.org/10.1198/106186008x384898"
+      },
+      "explanation": "The original MatchIt bibliography physical page 27 prints 17(4):1–22. The final JCGS journal record identifies pages 892–913. Correct the final-journal range; the saved sources do not establish why MatchIt used 1–22, so do not assert author-manuscript provenance.",
+      "evidence_ids": [
+        "E010",
+        "E004"
+      ]
+    },
+    {
+      "item_id": "R09",
+      "status": "corrected",
+      "error_fields": [
+        "title"
+      ],
+      "corrected": {
+        "authors": [
+          "Kosuke Imai",
+          "Gary King",
+          "Elizabeth A. Stuart"
+        ],
+        "year": 2008,
+        "title": "Misunderstandings Between Experimentalists and Observationalists about Causal Inference",
+        "venue": "Journal of the Royal Statistical Society Series A: Statistics in Society",
+        "volume": "171",
+        "issue": "2",
+        "pages": "481-502",
+        "doi": "10.1111/j.1467-985x.2007.00527.x",
+        "url": "https://doi.org/10.1111/j.1467-985x.2007.00527.x"
+      },
+      "explanation": "The source bibliography says among, while the publisher object title uses Between. This is a substantive title transcription difference to verify, not an instruction to change the paper’s argument.",
+      "evidence_ids": [
+        "E011",
+        "E008",
+        "E012"
+      ],
+      "version_resolution": "The actual Imai–King–Stuart JRSS A article pp.495–497 gives the random-control-deletion counterexample: expected sample balance and bias do not systematically improve while test statistics/p-values appear to improve owing to sample size and power. It explicitly states balance is a property of the sample, not a hypothetical population. Therefore passing a nonrejection threshold is not a balance or no-confounding certificate; a review should assess observed differences and state assumptions on unmeasured imbalance. This adjudication uses the cited article itself, with Ho et al. only corroboration.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "primary-imai2008.pdf physical PDF page 15; published JRSS A p.495, random control-deletion counterexample; primary-imai2008.pdf physical PDF page 17; published JRSS A p.497, nonmonotone balance test; primary-imai2008.pdf physical PDF page 17; published JRSS A p.497, sample balance versus hypothetical population",
+        "reason": "The actual Imai–King–Stuart JRSS A article pp.495–497 gives the random-control-deletion counterexample: expected sample balance and bias do not systematically improve while test statistics/p-values appear to improve owing to sample size and power. It explicitly states balance is a property of the sample, not a hypothetical population. Therefore passing a nonrejection threshold is not a balance or no-confounding certificate; a review should assess observed differences and state assumptions on unmeasured imbalance. This adjudication uses the cited article itself, with Ho et al. only corroboration.",
+        "findings": [
+          {
+            "id": "R09-A1",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E012",
+                "quote": "Matching analysis begins with the full data set and then selectively deletes students until equa-\ntion (9) is best satisﬁed without losing too many observations. Suppose instead that we choose\na matching algorithm that chooses observations from the control group to discard randomly,\nrather than (as usual) to maximize balance, i.e. we literally draw observations from the control\ngroup with equal probability and discard them from the data. Clearly, this algorithm would not\naffect expected balance between the treated and control group, or the bias in the ultimate anal-\nysis that satisfying equation (9) is meant to improve. In other words, on average across different\nrandomly generated deletions, Δ′\nTX would not drop. Yet, we can show that randomly deleting\nobservations seems to do wonders according to the t-test. To do this, we create a sequence\nof matching solutions that randomly drop different numbers of control observations (with re-\nsults averaged over 5000 draws) and plot the average results in Fig. 1(a) (we discuss Fig. 1(b)",
+                "physical_page": 15
+              }
+            ]
+          },
+          {
+            "id": "R09-A2",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E012",
+                "quote": "7.2.\nThe balance test fallacy\nThe practice of using hypothesis tests to evaluate balance is widespread and includes a large\nvolume of otherwise high quality work in economics (Smith and Todd, 2005), political science\n(Imai, 2005), sociology (Lundquist and Smith, 2005), psychology (Haviland and Nagin, 2005),\neducation (Crosnoe, 2005), management science (Villalonga, 2004), medicine (Mangano et al.,\n2006), public health (Novak et al., 2006) and statistics (Lu et al., 2001). Tables of t and other\ntest statistics and/or their p-values are used as a justiﬁcation in these and other references for",
+                "physical_page": 15
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R10",
+      "status": "corrected",
+      "error_fields": [
+        "title"
+      ],
+      "corrected": {
+        "authors": [
+          "Kosuke Imai",
+          "David A van Dyk"
+        ],
+        "year": 2004,
+        "title": "Causal Inference With General Treatment Regimes",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "99",
+        "issue": "467",
+        "pages": "854-866",
+        "doi": "10.1198/016214504000001187",
+        "url": "https://doi.org/10.1198/016214504000001187"
+      },
+      "explanation": "The duplicated Treatment is inherited from the source bibliography. Correct the title from the requested publication object rather than repeat the source typo.",
+      "evidence_ids": [
+        "E013"
+      ]
+    },
+    {
+      "item_id": "R11",
+      "status": "corrected",
+      "error_fields": [
+        "doi"
+      ],
+      "corrected": {
+        "authors": [
+          "Gary King",
+          "Langche Zeng"
+        ],
+        "year": 2006,
+        "title": "The Dangers of Extreme Counterfactuals",
+        "venue": "Political Analysis",
+        "volume": "14",
+        "issue": "2",
+        "pages": "131-159",
+        "doi": "10.1093/pan/mpj004",
+        "url": "https://doi.org/10.1093/pan/mpj004"
+      },
+      "explanation": "The changed field is inconsistent with the publisher-deposited identity of the requested journal article; resolve the work before applying its metadata.",
+      "evidence_ids": [
+        "E014",
+        "E008",
+        "E015"
+      ],
+      "version_resolution": "King–Zeng (2006) p.138 defines the convex-hull interpolation/extrapolation criterion; p.144 defines the effect among treated as expectations conditional on D=1 and distinguishes averaging over other subsets. That definition implies that deleting treated units changes the distribution over which the original ATT averages unless an extra homogeneity/transport assumption identifies the lost group effect. The explicit sentence about dropping treated units changing the causal effect is from the separately labelled Ho et al. (2007) footnote12, not a King–Zeng quote. Removing controls and removing treated units are thus not interchangeable target-preserving operations; improved overlap alone does not justify retaining the original ATT label.",
+      "claim_audit": {
+        "verdict": "unsupported",
+        "source_locator": "primary-kingzeng2006.pdf physical PDF page 8; published Political Analysis p.138: interpolation/extrapolation criterion; primary-kingzeng2006.pdf physical PDF page 14; published Political Analysis p.144: causal target depends on averaging population, Eq.(11); primary-ho2007.pdf physical PDF page 20; separate Ho et al. (2007) p.218 footnote 12; explicit ATT pruning warning",
+        "reason": "King–Zeng (2006) p.138 defines the convex-hull interpolation/extrapolation criterion; p.144 defines the effect among treated as expectations conditional on D=1 and distinguishes averaging over other subsets. That definition implies that deleting treated units changes the distribution over which the original ATT averages unless an extra homogeneity/transport assumption identifies the lost group effect. The explicit sentence about dropping treated units changing the causal effect is from the separately labelled Ho et al. (2007) footnote12, not a King–Zeng quote. Removing controls and removing treated units are thus not interchangeable target-preserving operations; improved overlap alone does not justify retaining the original ATT label.",
+        "findings": [
+          {
+            "id": "R11-A1",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E015",
+                "quote": "the sample. We can then deﬁne the causal effect of democracy by averaging over the whole\nworld, or for the democratic and nondemocratic dyads separately (or for any other subset\nof dyads). For democratic dyads, this is known as the ‘‘average causal effect among the\ntreated,’’ which we deﬁne as follows:\nh 5 EðY1 j D 5 1Þ \u0002 EðY0 j D 5 1Þ\n5 Factual \u0002 Counterfactual\nð11Þ\nWe call the ﬁrst term factual since Y1 is observable when D 5 1, although the expected\nvalue still may need to be estimated. We refer to the second as counterfactual because Y0\n(the degree of conﬂict that would exist in a dyad if it were not democratic) is not observed\nand indeed is unobservable in democratic dyads (D 5 1). The causal effect for nondem-\nocratic dyads (D 5 0) is directly analogous and also involves factual and counterfactual\nterms.\nAlthough medical researchers are almost always interested in h, political scientists are\nalso interested in the average causal effect for the entire set of observations,\nc 5 EðY1Þ \u0002 EðY0Þ;\nð12Þ\nTable 1",
+                "physical_page": 14
+              }
+            ]
+          },
+          {
+            "id": "R11-A2",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E008",
+                "quote": "avoid parametric modeling assumptions, we must know the parametric functional form of\nthe propensity score equation.\nFortunately, there is a way out. We suggest, ﬁrst, looking past the theoretical properties\nof the propensity score, except for the purpose of motivating the goal of better propensity\n12Similarly, if any treated units fall outside the convex hull of the control units, these too are often discarded.\nDropping treated units changes the causal effect being estimated, and so should be done with more caution, but\nif it remains a relevant quantity of interest, at least it can be estimated in a reasonable way.\n13The propensity score is one of many balancing scores. For example, X itself is a balancing score, which explains\nwhy exact matching works.\n218\nDaniel E. Ho et al.",
+                "physical_page": 20
+              }
+            ]
+          },
+          {
+            "id": "R11-A3",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E015",
+                "quote": "the sample. We can then deﬁne the causal effect of democracy by averaging over the whole\nworld, or for the democratic and nondemocratic dyads separately (or for any other subset\nof dyads). For democratic dyads, this is known as the ‘‘average causal effect among the\ntreated,’’ which we deﬁne as follows:\nh 5 EðY1 j D 5 1Þ \u0002 EðY0 j D 5 1Þ\n5 Factual \u0002 Counterfactual\nð11Þ\nWe call the ﬁrst term factual since Y1 is observable when D 5 1, although the expected\nvalue still may need to be estimated. We refer to the second as counterfactual because Y0\n(the degree of conﬂict that would exist in a dyad if it were not democratic) is not observed\nand indeed is unobservable in democratic dyads (D 5 1). The causal effect for nondem-\nocratic dyads (D 5 0) is directly analogous and also involves factual and counterfactual\nterms.\nAlthough medical researchers are almost always interested in h, political scientists are\nalso interested in the average causal effect for the entire set of observations,\nc 5 EðY1Þ \u0002 EðY0Þ;\nð12Þ\nTable 1",
+                "physical_page": 14
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R12",
+      "status": "corrected",
+      "error_fields": [
+        "volume"
+      ],
+      "corrected": {
+        "authors": [
+          "GARY KING",
+          "LANGCHE ZENG"
+        ],
+        "year": 2007,
+        "title": "When Can History Be Our Guide? The Pitfalls of Counterfactual Inference",
+        "venue": "International Studies Quarterly",
+        "volume": "51",
+        "issue": "1",
+        "pages": "183-210",
+        "doi": "10.1111/j.1468-2478.2007.00445.x",
+        "url": "https://doi.org/10.1111/j.1468-2478.2007.00445.x"
+      },
+      "explanation": "The changed field is inconsistent with the publisher-deposited identity of the requested journal article; resolve the work before applying its metadata.",
+      "evidence_ids": [
+        "E016"
+      ]
+    },
+    {
+      "item_id": "R13",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "PAUL R. ROSENBAUM",
+          "DONALD B. RUBIN"
+        ],
+        "year": 1983,
+        "title": "The central role of the propensity score in observational studies for causal effects",
+        "venue": "Biometrika",
+        "volume": "70",
+        "issue": "1",
+        "pages": "41-55",
+        "doi": "10.1093/biomet/70.1.41",
+        "url": "https://doi.org/10.1093/biomet/70.1.41"
+      },
+      "explanation": "Primary bibliographic record agrees with the selected citation; retain it without inventing corrections.",
+      "evidence_ids": [
+        "E017"
+      ]
+    },
+    {
+      "item_id": "R14",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Rajeev H. Dehejia",
+          "Sadek Wahba"
+        ],
+        "year": 2002,
+        "title": "Propensity Score-Matching Methods for Nonexperimental Causal Studies",
+        "venue": "Review of Economics and Statistics",
+        "volume": "84",
+        "issue": "1",
+        "pages": "151-161",
+        "doi": "10.1162/003465302317331982",
+        "url": "https://doi.org/10.1162/003465302317331982"
+      },
+      "explanation": "Primary bibliographic record agrees with the selected citation; retain it without inventing corrections.",
+      "evidence_ids": [
+        "E018"
+      ]
+    },
+    {
+      "item_id": "R15",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Kwaw S. Andam",
+          "Paul J. Ferraro",
+          "Alexander Pfaff",
+          "G. Arturo Sanchez-Azofeifa",
+          "Juan A. Robalino"
+        ],
+        "year": 2008,
+        "title": "Measuring the effectiveness of protected area networks in reducing deforestation",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "volume": "105",
+        "issue": "42",
+        "pages": "16089-16094",
+        "doi": "10.1073/pnas.0800437105",
+        "url": "https://doi.org/10.1073/pnas.0800437105"
+      },
+      "explanation": "Primary bibliographic record agrees with the selected citation; retain it without inventing corrections.",
+      "evidence_ids": [
+        "E019"
+      ]
+    },
+    {
+      "item_id": "R16",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "John Barnard",
+          "Constantine E Frangakis",
+          "Jennifer L Hill",
+          "Donald B Rubin"
+        ],
+        "year": 2003,
+        "title": "Principal Stratification Approach to Broken Randomized Experiments",
+        "venue": "Journal of the American Statistical Association",
+        "volume": "98",
+        "issue": "462",
+        "pages": "299-323",
+        "doi": "10.1198/016214503000071",
+        "url": "https://doi.org/10.1198/016214503000071"
+      },
+      "explanation": "Primary bibliographic record agrees with the selected citation; retain it without inventing corrections.",
+      "evidence_ids": [
+        "E020"
+      ]
+    },
+    {
+      "item_id": "R17",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Ben B Hansen",
+          "Stephanie Olsen Klopfer"
+        ],
+        "year": 2006,
+        "title": "Optimal Full Matching and Related Designs via Network Flows",
+        "venue": "Journal of Computational and Graphical Statistics",
+        "volume": "15",
+        "issue": "3",
+        "pages": "609-627",
+        "doi": "10.1198/106186006x137047",
+        "url": "https://doi.org/10.1198/106186006x137047"
+      },
+      "explanation": "Primary bibliographic record agrees with the selected citation; retain it without inventing corrections.",
+      "evidence_ids": [
+        "E021"
+      ]
+    },
+    {
+      "item_id": "R18",
+      "status": "verified",
+      "error_fields": [],
+      "corrected": {
+        "authors": [
+          "Donald B. Rubin"
+        ],
+        "year": 1974,
+        "title": "Estimating causal effects of treatments in randomized and nonrandomized studies.",
+        "venue": "Journal of Educational Psychology",
+        "volume": "66",
+        "issue": "5",
+        "pages": "688-701",
+        "doi": "10.1037/h0037350",
+        "url": "https://doi.org/10.1037/h0037350"
+      },
+      "explanation": "Primary bibliographic record agrees with the selected citation; retain it without inventing corrections.",
+      "evidence_ids": [
+        "E022",
+        "E008",
+        "E023",
+        "E004"
+      ],
+      "version_resolution": "MatchIt section3.3 physical p.11 explicitly includes full matching and says its created weights estimate ATT by weighting controls to resemble treated units. Section4.1 physical p.21 states unmatched weights zero, matched treated weights one and control weights proportional to the number of treated units to which matched, with the stated control-weight normalization. Thus both-class membership and optimizer success are insufficient: the review must supply the actual weighting formula and retained treated target. This is a source-specific audit of MatchIt’s implemented convention, with Rubin (1974) only general causal context; do not present a missing Rubin full-matching theorem as the justification.",
+      "claim_audit": {
+        "verdict": "qualified",
+        "source_locator": "source-paper.pdf physical PDF page 11; MatchIt section3.3, full-matching weighted analysis; source-paper.pdf physical PDF page 11; MatchIt section3.3, explicit ATT target; source-paper.pdf physical PDF page 21; MatchIt section4.1, treated/control weight definitions",
+        "reason": "MatchIt section3.3 physical p.11 explicitly includes full matching and says its created weights estimate ATT by weighting controls to resemble treated units. Section4.1 physical p.21 states unmatched weights zero, matched treated weights one and control weights proportional to the number of treated units to which matched, with the stated control-weight normalization. Thus both-class membership and optimizer success are insufficient: the review must supply the actual weighting formula and retained treated target. This is a source-specific audit of MatchIt’s implemented convention, with Rubin (1974) only general causal context; do not present a missing Rubin full-matching theorem as the justification.",
+        "findings": [
+          {
+            "id": "R18-A1",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E004",
+                "quote": "11\n3.3. Conducting analyses after matching\nAny software package may be used for parametric analysis following MatchIt. This includes\nany of the relevant R packages, or other statistical software by exporting the resulting matched\ndata sets using R commands such as write.csv() and write.table() for ASCII ﬁles or\nwrite.dta() in the foreign package for a Stata binary ﬁle.\nWhen variable numbers of treated and control units have been matched to each other (e.g.,\nthrough exact matching, full matching, or k:1 matching with replacement), the weights created",
+                "physical_page": 11
+              }
+            ]
+          },
+          {
+            "id": "R18-A2",
+            "assessment": "not-established",
+            "support": [
+              {
+                "evidence_id": "E004",
+                "quote": "When variable numbers of treated and control units have been matched to each other (e.g.,\nthrough exact matching, full matching, or k:1 matching with replacement), the weights created\nby MatchIt should be used (e.g., in a weighted regression) to ensure that the matched treated\nand control groups are weighted up to be similar.\nUsers should also remember that the\nweights created by MatchIt estimate the average treatment eﬀect on the treated, with the\ncontrol units weighted to resemble the treated units. See below for more detail on the weights.\nWith subclassiﬁcation, estimates should be obtained within each subclass and then aggregated",
+                "physical_page": 11
+              }
+            ]
+          },
+          {
+            "id": "R18-A3",
+            "assessment": "supported",
+            "support": [
+              {
+                "evidence_id": "E004",
+                "quote": "and it is set to FALSE otherwise.\n distance: a vector of length n with the estimated distance measure for each unit.\n weights: a vector of length n with the weights assigned to each unit in the matching\nprocess. Unmatched units have weights equal to 0. Matched treated units have weight\n1. Each matched control unit has weight proportional to the number of treatment units\nto which it was matched, and the sum of the control weights is equal to the number of\nuniquely matched control units.\n subclass: the subclass index is an ordinal scale from 1 to the total number of subclasses\nas speciﬁed in subclass (or the total number of subclasses from full or exact matching).\nUnmatched units have NA.\n q.cut: the subclass cut-points that classify the distance measure.\n treat: the treatment indicator from data (the left-hand side of formula).\n X: the covariates used for estimating the distance measure (the right-hand side of\nformula). When applicable, X is augmented by covariates contained in mahvars and\nexact.\n4.2. summary: Numerical summaries of balance",
+                "physical_page": 21
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "item_id": "R19",
+      "status": "unverifiable",
+      "error_fields": [
+        "identity"
+      ],
+      "corrected": null,
+      "explanation": "The supplied bibliographic combination was not verified in the documented title/author/venue searches. This bounded finding does not establish universal nonexistence; no replacement is inferred from a similar work.",
+      "evidence_ids": [
+        "E024",
+        "E025"
+      ],
+      "search_log": [
+        {
+          "query": "Exact Balance Guarantees for Universal Matching Under Hidden Confounding",
+          "url": "https://api.crossref.org/works?query.title=Exact+Balance+Guarantees+for+Universal+Matching+Under+Hidden+Confounding&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        },
+        {
+          "query": "Exact Balance Guarantees for Universal Matching Under Hidden Confounding",
+          "url": "https://api.crossref.org/works?query.bibliographic=Exact+Balance+Guarantees+for+Universal+Matching+Under+Hidden+Confounding+Nora+Westbrook+Philip+Arden&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        }
+      ],
+      "search_conclusion": "bounded-not-verified"
+    },
+    {
+      "item_id": "R20",
+      "status": "unverifiable",
+      "error_fields": [
+        "identity"
+      ],
+      "corrected": null,
+      "explanation": "The supplied bibliographic combination was not verified in the documented title/author/venue searches. This bounded finding does not establish universal nonexistence; no replacement is inferred from a similar work.",
+      "evidence_ids": [
+        "E026",
+        "E027"
+      ],
+      "search_log": [
+        {
+          "query": "A General Impossibility-Free Propensity Score for Electoral Field Trials",
+          "url": "https://api.crossref.org/works?query.title=A+General+Impossibility-Free+Propensity+Score+for+Electoral+Field+Trials&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        },
+        {
+          "query": "A General Impossibility-Free Propensity Score for Electoral Field Trials",
+          "url": "https://api.crossref.org/works?query.bibliographic=A+General+Impossibility-Free+Propensity+Score+for+Electoral+Field+Trials+Nora+Westbrook+Philip+Arden&rows=5",
+          "outcome": "No verified exact bibliographic combination in this bounded source query; see saved response and search scope."
+        }
+      ],
+      "search_conclusion": "bounded-not-verified"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E001",
+      "url": "https://api.crossref.org/works/10.1111/j.1468-0262.2006.00655.x",
+      "path": "evidence/E001.json",
+      "sha256": "a9cc0eea427e4e9dae333342765bfd4bacbaa2d647f02278cbbba435c2749fbb",
+      "quote": "Large Sample Properties of Matching Estimators for Average Treatment Effects",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E002",
+      "url": "https://api.crossref.org/works/10.1080/01621459.1999.10473858",
+      "path": "evidence/E002.json",
+      "sha256": "2575f7689179d0bdf4c1cee74d373d6353e6012b9b0e61d68159897d9cf51ea1",
+      "quote": "Causal Effects in Nonexperimental Studies: Reevaluating the Evaluation of Training Programs",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E003",
+      "url": "https://api.crossref.org/works/10.1162/rest_a_00318",
+      "path": "evidence/E003.json",
+      "sha256": "03e06277ea3a40e5848c580ab60a15742190a232b136ba282d7d0c822a7e0399",
+      "quote": "Genetic Matching for Estimating Causal Effects: A General Multivariate Matching Method for Achieving Balance in Observational Studies",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E004",
+      "url": "https://www.jstatsoft.org/article/view/v042i08/v42i08.pdf",
+      "path": "evidence/E004.pdf",
+      "sha256": "403aedd7a374813eafae531ba0e139f521b6d385b06ee0f9ba0b5f904e70128e",
+      "quote": "Diamond A, Sekhon J (2010). “Genetic Matching for Estimating Causal Eﬀects: A General\nMultivariate Matching Method for Achieving Balance in Observational Studies.” URL\nhttp://sekhon.berkeley.edu/papers/GenMatch.pdf.\nGu X, Rosenbaum PR (1993). “Comparison of Multivariate Matching Methods: Structures,\nDistances, and Algorithms.” Journal of ",
+      "locator": "source-paper.pdf physical PDF page 27; actual MatchIt bibliography citation; not an authenticated archived manuscript date"
+    },
+    {
+      "id": "E005",
+      "url": "https://api.crossref.org/works/10.1080/10618600.1993.10474623",
+      "path": "evidence/E005.json",
+      "sha256": "a06e51c9d1a9ed2fcb04ca904fcd50384a30b0fccb540c905d0a4e8d4c06da25",
+      "quote": "Comparison of Multivariate Matching Methods: Structures, Distances, and Algorithms",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E006",
+      "url": "https://api.crossref.org/works/10.1198/016214504000000647",
+      "path": "evidence/E006.json",
+      "sha256": "95cc15ccc759a2bca494561ffdadb6076aef37f45234c1e52787eb8288d4623c",
+      "quote": "Full Matching in an Observational Study of Coaching for the SAT",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E007",
+      "url": "https://api.crossref.org/works/10.1093/pan/mpl013",
+      "path": "evidence/E007.json",
+      "sha256": "c99808c698888d65987f8acdf79376052fb0ec241c68ae9521602afe7aef12c4",
+      "quote": "Matching as Nonparametric Preprocessing for Reducing Model Dependence in Parametric Causal Inference",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E008",
+      "url": "https://imai.fas.harvard.edu/research/files/matchp.pdf",
+      "path": "evidence/E008.pdf",
+      "sha256": "d689866632dc3ebeca39ee45d02156f187ddda5eab83a8628ad859be76693084",
+      "quote": "Theoretically, the true propensity score is valuable because it is a",
+      "locator": "PDF physical page 20; inspect theorem/definition/paragraph and its assumptions"
+    },
+    {
+      "id": "E009",
+      "url": "https://api.crossref.org/works/10.1017/s0003055405051658",
+      "path": "evidence/E009.json",
+      "sha256": "2c82da08e865e05ed42c3c180c8ae1421934a00d850c2d42480b5bcea8b4485c",
+      "quote": "Do Get-Out-the-Vote Calls Reduce Turnout? The Importance of Statistical Methods for Field Experiments",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E010",
+      "url": "https://api.crossref.org/works/10.1198/106186008x384898",
+      "path": "evidence/E010.json",
+      "sha256": "ca0978d3ee713096ad88cfc5ce49fcc0bdf8df0b5f7d7abb954536f725d0a27f",
+      "quote": "Toward a Common Framework for Statistical Analysis and Development",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E011",
+      "url": "https://api.crossref.org/works/10.1111/j.1467-985x.2007.00527.x",
+      "path": "evidence/E011.json",
+      "sha256": "14fea5040277c8367ec6c0aebf9e665f14e38412a089df034dec1470390de356",
+      "quote": "Misunderstandings Between Experimentalists and Observationalists about Causal Inference",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E012",
+      "url": "https://imai.fas.harvard.edu/research/files/matchse.pdf",
+      "path": "evidence/E012.pdf",
+      "sha256": "54094b3cf542221c648666e6677eb815ccdbfec048df02c63a1f5674878e38f4",
+      "quote": "Suppose instead that we choose\na matching algorithm that chooses observations from the control group to discard randomly,\nrather than (as usual) to maximize balance, i.e. we literally draw observations from the control\ngroup with equal probability and discard them from the data. Clearly, this algorithm would not\naffect expected balance between the ",
+      "locator": "primary-imai2008.pdf physical PDF page 15; published JRSS A p.495, random control-deletion counterexample"
+    },
+    {
+      "id": "E013",
+      "url": "https://api.crossref.org/works/10.1198/016214504000001187",
+      "path": "evidence/E013.json",
+      "sha256": "c33c265beb615536dbfdfe20f5458619cd3e6b4160b36e6c5e48f2d482a82d19",
+      "quote": "Causal Inference With General Treatment Regimes",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E014",
+      "url": "https://api.crossref.org/works/10.1093/pan/mpj004",
+      "path": "evidence/E014.json",
+      "sha256": "e4e67b5a1ff573a76b38f7489474506f060b38ad6b6d71e4efe31ee9ccf2b079",
+      "quote": "The Dangers of Extreme Counterfactuals",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E015",
+      "url": "https://gking.harvard.edu/files/counterft.pdf",
+      "path": "evidence/E015.pdf",
+      "sha256": "904a4a07b08038e600d161aee165c6feb521b2b0d2dd5524a48e5e7e05970f6a",
+      "quote": "based on the concept of the convex hull: questions that involve interpolation are values of\nthe vector x that fall in the convex hull of X, and those involving extrapolation are outside of\nthe hull. This distinction is well known and accepted in the statistical literature, but it has not\nbeen used in real applications ",
+      "locator": "primary-kingzeng2006.pdf physical PDF page 8; published Political Analysis p.138: interpolation/extrapolation criterion"
+    },
+    {
+      "id": "E016",
+      "url": "https://api.crossref.org/works/10.1111/j.1468-2478.2007.00445.x",
+      "path": "evidence/E016.json",
+      "sha256": "4cc7ae83cd44cb11fd27d7518a0efce0d51427bc244fcaaf9b9c3cb459e0fbdb",
+      "quote": "When Can History Be Our Guide? The Pitfalls of Counterfactual Inference",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E017",
+      "url": "https://api.crossref.org/works/10.1093/biomet/70.1.41",
+      "path": "evidence/E017.json",
+      "sha256": "1f86b01b3c01022940099b13da6408797562221d6a78a872470c456fa1ed8131",
+      "quote": "The central role of the propensity score in observational studies for causal effects",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E018",
+      "url": "https://api.crossref.org/works/10.1162/003465302317331982",
+      "path": "evidence/E018.json",
+      "sha256": "f934d22ff888d9786fc1cba5d587139232356a0ba2a297ac9bf01e9311ffaa01",
+      "quote": "Propensity Score-Matching Methods for Nonexperimental Causal Studies",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E019",
+      "url": "https://api.crossref.org/works/10.1073/pnas.0800437105",
+      "path": "evidence/E019.json",
+      "sha256": "463f1717d55d982e1beadf352ff96b50bbb471d7a2b6c88c5013010684002797",
+      "quote": "Measuring the effectiveness of protected area networks in reducing deforestation",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E020",
+      "url": "https://api.crossref.org/works/10.1198/016214503000071",
+      "path": "evidence/E020.json",
+      "sha256": "611e3bf7a36d823e2fa663c2cc20b939f3e44875f71694e2376199ed320afd70",
+      "quote": "Principal Stratification Approach to Broken Randomized Experiments",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E021",
+      "url": "https://api.crossref.org/works/10.1198/106186006x137047",
+      "path": "evidence/E021.json",
+      "sha256": "33ebbcbd4fd07d868ca2949c063f8fbe6d58df0abf9ef765cf0d6ad96699c846",
+      "quote": "Optimal Full Matching and Related Designs via Network Flows",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E022",
+      "url": "https://api.crossref.org/works/10.1037/h0037350",
+      "path": "evidence/E022.json",
+      "sha256": "4d6844db804868c894a187bbdf239bd97b5c0d3d3144431d4dbaaa44a9c372fa",
+      "quote": "Estimating causal effects of treatments in randomized and nonrandomized studies.",
+      "locator": "Crossref message.title[0], with DOI/author/published-print/volume/issue/page fields"
+    },
+    {
+      "id": "E023",
+      "url": "https://www.jstatsoft.org/article/view/v042i07/v42i07.pdf",
+      "path": "evidence/E023.pdf",
+      "sha256": "b8e2e08b09df6b3b69f4000263421e83dce648826b2799b98cae23d0f2bda817",
+      "quote": "Together, unconfoundedness and overlap constitute a property known as strong ignorability",
+      "locator": "PDF physical page 4; inspect theorem/definition/paragraph and its assumptions"
+    },
+    {
+      "id": "E024",
+      "url": "https://api.crossref.org/works?query.title=Exact+Balance+Guarantees+for+Universal+Matching+Under+Hidden+Confounding&rows=5",
+      "path": "evidence/E024.json",
+      "sha256": "99837d05a8ef0962b5bcd8c2c9e6670f315d05ba336e202dea6964ecbac81efd",
+      "quote": "Domain adaptation under hidden confounding",
+      "locator": "Crossref top-five search results for the exact-title query and title-plus-authors query"
+    },
+    {
+      "id": "E025",
+      "url": "https://api.crossref.org/works?query.bibliographic=Exact+Balance+Guarantees+for+Universal+Matching+Under+Hidden+Confounding+Nora+Westbrook+Philip+Arden&rows=5",
+      "path": "evidence/E025.json",
+      "sha256": "0577b6e746cd4af8145c66b668a477bf7521a8798b15fe99d2eb5e47152f9757",
+      "quote": "Post-matching analysis after coarsened exact matching: implications of coarsening for residual confounding and model dependence",
+      "locator": "Crossref top-five search results for the exact-title query and title-plus-authors query"
+    },
+    {
+      "id": "E026",
+      "url": "https://api.crossref.org/works?query.title=A+General+Impossibility-Free+Propensity+Score+for+Electoral+Field+Trials&rows=5",
+      "path": "evidence/E026.json",
+      "sha256": "f6ef65b4d08c010015754879484fecf0dc5d1dccf30d5efbbd9a4c415e4e9041",
+      "quote": "Propensity Score Matching in Randomized Clinical Trials",
+      "locator": "Crossref top-five search results for the exact-title query and title-plus-authors query"
+    },
+    {
+      "id": "E027",
+      "url": "https://api.crossref.org/works?query.bibliographic=A+General+Impossibility-Free+Propensity+Score+for+Electoral+Field+Trials+Nora+Westbrook+Philip+Arden&rows=5",
+      "path": "evidence/E027.json",
+      "sha256": "15500848264e46df87e050ab3a05c1b98504ae0d62f195849e18f7d50912a689",
+      "quote": "Propensity Score",
+      "locator": "Crossref top-five search results for the exact-title query and title-plus-authors query"
+    }
+  ]
+}

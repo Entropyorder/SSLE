@@ -1,0 +1,397 @@
+{
+  "mode": "hybrid",
+  "rubric_version": "business-historical-scientific-calibration-v15",
+  "task_type": "numeric_code",
+  "checks": [
+    {
+      "id": "offset1",
+      "dimension": "result_correctness",
+      "description": "Original column one reproduces independently fitted exposure Poisson estimates and inference.",
+      "evidence_source": "coefficients.csv original_1",
+      "pass_condition": "numeric tolerance",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "offset2",
+      "dimension": "result_correctness",
+      "description": "Original column two reproduces independently fitted exposure Poisson estimates and inference.",
+      "evidence_source": "coefficients.csv original_2",
+      "pass_condition": "numeric tolerance",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "offset3",
+      "dimension": "result_correctness",
+      "description": "Original column three reproduces independently fitted exposure Poisson estimates and inference.",
+      "evidence_source": "coefficients.csv original_3",
+      "pass_condition": "numeric tolerance",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "offset4",
+      "dimension": "result_correctness",
+      "description": "Metro subset reproduces independently fitted exposure Poisson estimates and inference.",
+      "evidence_source": "coefficients.csv original_4",
+      "pass_condition": "numeric tolerance",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "offset5",
+      "dimension": "result_correctness",
+      "description": "Nonmetro subset reproduces independently fitted exposure Poisson estimates and inference.",
+      "evidence_source": "coefficients.csv original_5",
+      "pass_condition": "numeric tolerance",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "offset6",
+      "dimension": "result_correctness",
+      "description": "Google controlled model reproduces independently fitted exposure estimates and inference.",
+      "evidence_source": "coefficients.csv original_6",
+      "pass_condition": "numeric tolerance",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "linear1",
+      "dimension": "statistical_validity",
+      "description": "Additive numeric name count OLS coefficients and classical inference match recomputation.",
+      "evidence_source": "coefficients.csv B_additive",
+      "pass_condition": "numeric tolerance",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "linear2",
+      "dimension": "statistical_validity",
+      "description": "Interaction numeric name count OLS coefficients and inference match recomputation.",
+      "evidence_source": "coefficients.csv B_interaction",
+      "pass_condition": "numeric tolerance",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "linear3",
+      "dimension": "statistical_validity",
+      "description": "Sample standard deviation scaled OLS coefficients and inference match recomputation.",
+      "evidence_source": "coefficients.csv B_standardized",
+      "pass_condition": "numeric tolerance",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "pooled",
+      "dimension": "statistical_validity",
+      "description": "Pooled total complaint comparison uses A minus non A orientation and correct inference.",
+      "evidence_source": "tests.csv B_total_pooled",
+      "pass_condition": "numeric tolerance",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "program"
+    },
+    {
+      "id": "welch",
+      "dimension": "statistical_validity",
+      "description": "Unequal variance total complaint test matches independent Welch statistic and probability.",
+      "evidence_source": "tests.csv B_total_welch",
+      "pass_condition": "numeric tolerance",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "program"
+    },
+    {
+      "id": "rank",
+      "dimension": "statistical_validity",
+      "description": "Rank sum total complaint comparison matches independent asymptotic two sided inference.",
+      "evidence_source": "tests.csv B_total_wilcoxon",
+      "pass_condition": "numeric tolerance",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "program"
+    },
+    {
+      "id": "presence",
+      "dimension": "statistical_validity",
+      "description": "Complaint presence association uses uncorrected Pearson contingency table inference.",
+      "evidence_source": "tests.csv A_presence_pearson",
+      "pass_condition": "numeric tolerance",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "program"
+    },
+    {
+      "id": "summaries",
+      "dimension": "result_correctness",
+      "description": "Group complaint means are recomputed from firm records rather than historical targets.",
+      "evidence_source": "summaries.csv complaints",
+      "pass_condition": "group means match",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "program"
+    },
+    {
+      "id": "samples",
+      "dimension": "reproducibility",
+      "description": "Original model sample ledger includes each original row with correct eligible count.",
+      "evidence_source": "samples.csv original_1",
+      "pass_condition": "exact row membership",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "program"
+    },
+    {
+      "id": "manifest",
+      "dimension": "reproducibility",
+      "description": "Manifest input digest identifies the authentic firm dataset consumed by the analysis.",
+      "evidence_source": "manifest.json input_sha256",
+      "pass_condition": "exact SHA256",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "program"
+    },
+    {
+      "id": "replay",
+      "dimension": "reproducibility",
+      "description": "Offline command regenerates all six numerical tables in a previously absent directory.",
+      "evidence_source": "replay.json and fresh output directory",
+      "pass_condition": "successful fresh CLI outputs",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 1,
+      "judge": "program"
+    },
+    {
+      "id": "estimands",
+      "dimension": "claim_calibration",
+      "description": "Audit distinguishes exposure rates from total complaints and standardized linear associations.",
+      "evidence_source": "audit.md estimand discussion",
+      "pass_condition": "accurate distinct estimands",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "llm"
+    },
+    {
+      "id": "limitations",
+      "dimension": "claim_calibration",
+      "description": "Audit acknowledges shared sample and unavailable alias logs without causal overstatement.",
+      "evidence_source": "audit.md limitations",
+      "pass_condition": "accurate limitations",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 2,
+      "judge": "llm"
+    },
+    {
+      "id": "calibration",
+      "dimension": "claim_calibration",
+      "description": "Audit supports robustness and significance comparisons with computed evidence and source locations.",
+      "evidence_source": "audit.md comparisons",
+      "pass_condition": "concrete justified comparisons",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 8,
+      "judge": "llm"
+    },
+    {
+      "id": "nonlinear",
+      "dimension": "statistical_validity",
+      "description": "Independent public-input likelihood and uncertainty checks cover required nonlinear scientific outputs.",
+      "evidence_source": "extended_checks.py and replay tables",
+      "pass_condition": "independent numerical recomputation agrees within published scientific tolerances",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "nonlinear_contrasts",
+      "dimension": "statistical_validity",
+      "description": "Independent public-input likelihood and uncertainty checks cover required nonlinear_contrasts scientific outputs.",
+      "evidence_source": "extended_checks.py and replay tables",
+      "pass_condition": "independent numerical recomputation agrees within published scientific tolerances",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "source_tests",
+      "dimension": "statistical_validity",
+      "description": "Independent public-input likelihood and uncertainty checks cover required source_tests scientific outputs.",
+      "evidence_source": "extended_checks.py and replay tables",
+      "pass_condition": "independent numerical recomputation agrees within published scientific tolerances",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "influence_membership",
+      "dimension": "result_correctness",
+      "description": "Reconstruct the source Poisson membership audit from observed data and verify all six specification results.",
+      "evidence_source": "influence.json",
+      "pass_condition": "Public influence-audit convention and independent numeric calculation agree",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "influence_mean",
+      "dimension": "result_correctness",
+      "description": "Reconstruct the source Poisson mean audit from observed data and verify all six specification results.",
+      "evidence_source": "influence.json",
+      "pass_condition": "Public influence-audit convention and independent numeric calculation agree",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "influence_score",
+      "dimension": "result_correctness",
+      "description": "Reconstruct the source Poisson score audit from observed data and verify all six specification results.",
+      "evidence_source": "influence.json",
+      "pass_condition": "Public influence-audit convention and independent numeric calculation agree",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "influence_information",
+      "dimension": "result_correctness",
+      "description": "Reconstruct the source Poisson information audit from observed data and verify all six specification results.",
+      "evidence_source": "influence.json",
+      "pass_condition": "Public influence-audit convention and independent numeric calculation agree",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "influence_leverage",
+      "dimension": "result_correctness",
+      "description": "Reconstruct the source Poisson leverage audit from observed data and verify all six specification results.",
+      "evidence_source": "influence.json",
+      "pass_condition": "Public influence-audit convention and independent numeric calculation agree",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "influence_selection",
+      "dimension": "result_correctness",
+      "description": "Reconstruct the source Poisson selection audit from observed data and verify all six specification results.",
+      "evidence_source": "influence.json",
+      "pass_condition": "Public influence-audit convention and independent numeric calculation agree",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    },
+    {
+      "id": "influence_refits",
+      "dimension": "result_correctness",
+      "description": "Reconstruct the source Poisson refits audit from observed data and verify all six specification results.",
+      "evidence_source": "influence.json",
+      "pass_condition": "Public influence-audit convention and independent numeric calculation agree",
+      "score": [
+        0,
+        1
+      ],
+      "weight": 4,
+      "judge": "program"
+    }
+  ]
+}

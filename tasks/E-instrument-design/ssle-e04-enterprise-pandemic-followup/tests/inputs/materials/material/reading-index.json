@@ -1,0 +1,220 @@
+[
+  {
+    "file": "wb_covid.pdf",
+    "page_count": 17,
+    "method": "Verbatim PDF text keyword location, not authoritative module boundaries or an answer. Read surrounding pages and actual question IDs.",
+    "hits": [
+      {
+        "pdf_page": 1,
+        "matched_terms": [
+          "covid"
+        ]
+      },
+      {
+        "pdf_page": 2,
+        "matched_terms": [
+          "covid"
+        ]
+      },
+      {
+        "pdf_page": 3,
+        "matched_terms": [
+          "closed",
+          "sales",
+          "covid"
+        ]
+      },
+      {
+        "pdf_page": 4,
+        "matched_terms": [
+          "sales"
+        ]
+      },
+      {
+        "pdf_page": 6,
+        "matched_terms": [
+          "covid"
+        ]
+      },
+      {
+        "pdf_page": 7,
+        "matched_terms": [
+          "sales",
+          "covid"
+        ]
+      },
+      {
+        "pdf_page": 9,
+        "matched_terms": [
+          "temporary",
+          "covid"
+        ]
+      },
+      {
+        "pdf_page": 10,
+        "matched_terms": [
+          "covid"
+        ]
+      },
+      {
+        "pdf_page": 11,
+        "matched_terms": [
+          "sales",
+          "covid"
+        ]
+      },
+      {
+        "pdf_page": 12,
+        "matched_terms": [
+          "covid"
+        ]
+      },
+      {
+        "pdf_page": 13,
+        "matched_terms": [
+          "covid"
+        ]
+      },
+      {
+        "pdf_page": 14,
+        "matched_terms": [
+          "sales"
+        ]
+      },
+      {
+        "pdf_page": 15,
+        "matched_terms": [
+          "closed"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "wb_es2024.pdf",
+    "page_count": 67,
+    "method": "Verbatim PDF text keyword location, not authoritative module boundaries or an answer. Read surrounding pages and actual question IDs.",
+    "hits": [
+      {
+        "pdf_page": 1,
+        "matched_terms": [
+          "closed"
+        ]
+      },
+      {
+        "pdf_page": 7,
+        "matched_terms": [
+          "sales"
+        ]
+      },
+      {
+        "pdf_page": 11,
+        "matched_terms": [
+          "sales"
+        ]
+      },
+      {
+        "pdf_page": 12,
+        "matched_terms": [
+          "sales"
+        ]
+      },
+      {
+        "pdf_page": 14,
+        "matched_terms": [
+          "sales"
+        ]
+      },
+      {
+        "pdf_page": 15,
+        "matched_terms": [
+          "sales"
+        ]
+      },
+      {
+        "pdf_page": 25,
+        "matched_terms": [
+          "sales"
+        ]
+      },
+      {
+        "pdf_page": 32,
+        "matched_terms": [
+          "sales"
+        ]
+      },
+      {
+        "pdf_page": 45,
+        "matched_terms": [
+          "sales"
+        ]
+      },
+      {
+        "pdf_page": 46,
+        "matched_terms": [
+          "sales"
+        ]
+      },
+      {
+        "pdf_page": 48,
+        "matched_terms": [
+          "sales"
+        ]
+      },
+      {
+        "pdf_page": 49,
+        "matched_terms": [
+          "sales"
+        ]
+      },
+      {
+        "pdf_page": 52,
+        "matched_terms": [
+          "sales"
+        ]
+      },
+      {
+        "pdf_page": 55,
+        "matched_terms": [
+          "sales"
+        ]
+      },
+      {
+        "pdf_page": 59,
+        "matched_terms": [
+          "temporary"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "wb_sampling.pdf",
+    "page_count": 13,
+    "method": "Verbatim PDF text keyword location, not authoritative module boundaries or an answer. Read surrounding pages and actual question IDs.",
+    "hits": [
+      {
+        "pdf_page": 2,
+        "matched_terms": [
+          "sales"
+        ]
+      },
+      {
+        "pdf_page": 5,
+        "matched_terms": [
+          "sales"
+        ]
+      },
+      {
+        "pdf_page": 6,
+        "matched_terms": [
+          "sales"
+        ]
+      },
+      {
+        "pdf_page": 8,
+        "matched_terms": [
+          "sales"
+        ]
+      }
+    ]
+  }
+]

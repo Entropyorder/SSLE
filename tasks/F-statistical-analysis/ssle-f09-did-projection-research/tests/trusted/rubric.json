@@ -1,0 +1,362 @@
+[
+  {
+    "id": "C01",
+    "dimension": "result_correctness",
+    "weight": 4,
+    "description": "Original material hashes",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Original material hashes satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C02",
+    "dimension": "result_correctness",
+    "weight": 4,
+    "description": "Complete panel and cohort audit",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Complete panel and cohort audit satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C03",
+    "dimension": "result_correctness",
+    "weight": 16,
+    "description": "Fixed-target four-dimensional mean-change contrast",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Fixed-target four-dimensional mean-change contrast satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C04",
+    "dimension": "result_correctness",
+    "weight": 16,
+    "description": "Full joint covariance under the declared county approximation",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Full joint covariance under the declared county approximation satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C05",
+    "dimension": "result_correctness",
+    "weight": 16,
+    "description": "Aligned original county change-vector evidence",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Aligned original county change-vector evidence satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C06",
+    "dimension": "identification",
+    "weight": 8,
+    "description": "Actual cohort pre/post event support",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Actual cohort pre/post event support satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C07",
+    "dimension": "identification",
+    "weight": 8,
+    "description": "Unique fixed treated and never-treated county membership",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Unique fixed treated and never-treated county membership satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C08",
+    "dimension": "identification",
+    "weight": 8,
+    "description": "Cohort cells and dynamic composition weights",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Cohort cells and dynamic composition weights satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C09",
+    "dimension": "identification",
+    "weight": 8,
+    "description": "Within-cohort and composition decomposition of the dynamic change",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Within-cohort and composition decomposition of the dynamic change satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C10",
+    "dimension": "identification",
+    "weight": 8,
+    "description": "Population plug-in identified-set diagnostics under both restrictions",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Population plug-in identified-set diagnostics under both restrictions satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C11",
+    "dimension": "statistical_validity",
+    "weight": 8,
+    "description": "Joint four-dimensional confidence-region radius",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Joint four-dimensional confidence-region radius satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C12",
+    "dimension": "statistical_validity",
+    "weight": 8,
+    "description": "Post contrasts and covariance-based standard errors",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Post contrasts and covariance-based standard errors satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C13",
+    "dimension": "statistical_validity",
+    "weight": 16,
+    "description": "Relative-magnitude projected endpoint values",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Relative-magnitude projected endpoint values satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C14",
+    "dimension": "statistical_validity",
+    "weight": 16,
+    "description": "Smoothness projected endpoint values",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Smoothness projected endpoint values satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C15",
+    "dimension": "statistical_validity",
+    "weight": 8,
+    "description": "Known-normal joint coverage and projection implication",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Known-normal joint coverage and projection implication satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C16",
+    "dimension": "robustness",
+    "weight": 16,
+    "description": "Complete relative-magnitude endpoint certificates via feasible/dual or independent analytic support evidence",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Complete relative-magnitude endpoint certificates via feasible/dual or independent analytic support evidence satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C17",
+    "dimension": "robustness",
+    "weight": 16,
+    "description": "Smoothness endpoint certificates via feasible/dual or independent analytic slice evidence",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Smoothness endpoint certificates via feasible/dual or independent analytic slice evidence satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C18",
+    "dimension": "robustness",
+    "weight": 8,
+    "description": "Explicit diagonal-covariance diagnostic for the same target",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Explicit diagonal-covariance diagnostic for the same target satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C19",
+    "dimension": "robustness",
+    "weight": 8,
+    "description": "Distinct zero-parameter analytic geometry of both restriction families",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Distinct zero-parameter analytic geometry of both restriction families satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C20",
+    "dimension": "robustness",
+    "weight": 4,
+    "description": "Employment-scale transformation preserves the declared inference objects",
+    "evidence_source": "results.json; diagnostics.json",
+    "judge": "program",
+    "score": "binary",
+    "pass_condition": "Employment-scale transformation preserves the declared inference objects satisfies the public mathematical/empirical definitions within numerical tolerance.",
+    "equivalence": "Independent algorithms, nonunique feasible endpoints and nonnegative dual certificates are accepted; jointly permuted county rows and additional metadata are allowed."
+  },
+  {
+    "id": "C21",
+    "dimension": "presentation",
+    "weight": 2,
+    "description": "Static editable SVG figures and matching rendered PNGs.",
+    "evidence_source": "figures/*.svg; figures/*.png",
+    "pass_condition": "Every requested figure contains visible text and vector data marks; its PNG agrees with an actual SVG rasterization.",
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Equivalent static scientific layouts, nested SVG groups, normal plotting-library exports and software choices are accepted."
+  },
+  {
+    "id": "C22",
+    "dimension": "presentation",
+    "weight": 2,
+    "description": "The research briefing visibly embeds the submitted figures.",
+    "evidence_source": "report.docx: document.xml, relationships and media",
+    "pass_condition": "All requested PNGs are visibly embedded in the document body.",
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Equivalent static scientific layouts, nested SVG groups, normal plotting-library exports and software choices are accepted."
+  },
+  {
+    "id": "C23",
+    "dimension": "reproducibility",
+    "weight": 2,
+    "description": "The input provenance is tied to runnable source.",
+    "evidence_source": "analysis.py; run.json: source_sha256",
+    "pass_condition": "Nonempty analysis source and matching original input hashes are present.",
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Equivalent static scientific layouts, nested SVG groups, normal plotting-library exports and software choices are accepted."
+  },
+  {
+    "id": "C24",
+    "dimension": "reproducibility",
+    "weight": 2,
+    "description": "The independently isolated analysis reproduces scientifically valid results.",
+    "evidence_source": "Verifier-controlled replay: results.json and diagnostics.json",
+    "pass_condition": "The low-privilege no-network Linux replay completes and its scientific values and witnesses satisfy the same published research targets.",
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Equivalent static scientific layouts, nested SVG groups, normal plotting-library exports and software choices are accepted."
+  },
+  {
+    "id": "C25",
+    "dimension": "presentation",
+    "weight": 2,
+    "description": "The research briefing exposes numerical evidence in visible tables.",
+    "evidence_source": "report.docx: visible table cells and paragraphs",
+    "pass_condition": "A numerical table supports the scientific briefing; at least four numerical cells and substantive report text are visible.",
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Equivalent static scientific layouts, nested SVG groups, normal plotting-library exports and software choices are accepted."
+  },
+  {
+    "id": "C26",
+    "dimension": "reproducibility",
+    "weight": 2,
+    "description": "The invocation and actual software are declared.",
+    "evidence_source": "run.json: command and versions",
+    "pass_condition": "A nonempty invocation and nonempty strings for the declared software versions are provided; software choice is unrestricted.",
+    "score": "binary",
+    "judge": "program",
+    "equivalence": "Equivalent static scientific layouts, nested SVG groups, normal plotting-library exports and software choices are accepted."
+  },
+  {
+    "id": "J01",
+    "dimension": "claim_calibration",
+    "weight": 8,
+    "judge": "llm",
+    "description": "报告中中心经验断言的强度与提交数值所支持的推断范围相匹配：量词、区间含义和单位共同限定同一断言，不得以泛泛的局限声明抵消正文中超出证据的确定性或普遍性措辞。",
+    "strands": [
+      "The central claim names its estimand/population/horizon and its quantifier is supported by the actual submitted estimate or bound.",
+      "Uncertainty language for that same claim matches the reported interval, bound or diagnostic; non-significance is not proof of no effect and identification bounds are not sampling intervals.",
+      "The magnitude in that same claim preserves the output scale, sign, denominator and units, including any stated conversion."
+    ],
+    "evidence_source": [
+      "report.docx:pN (paragraphs including table cells)",
+      "results.json:/pointer",
+      "diagnostics.json:/pointer"
+    ],
+    "score": "ordinal",
+    "levels": [
+      0,
+      0.5,
+      1
+    ],
+    "pass_condition": "1 iff all three strands are evidenced and no unsupported overclaim.",
+    "partial_credit": "0.5 iff exactly two strands are evidenced and no unsupported overclaim; 0 iff at most one is evidenced or any unsupported overclaim occurs."
+  },
+  {
+    "id": "J02",
+    "dimension": "claim_calibration",
+    "weight": 8,
+    "judge": "llm",
+    "description": "报告中中心识别或解释断言的适用范围由给定来源中的具体假设及其在本分析中的适用情况所支撑：来源、假设和因果措辞须形成可追溯的论证关系，仅列举方法名、引文或局限词语不构成证据。",
+    "strands": [
+      "Identify the specific assumption in a supplied source on which the report's central causal or interpretive claim depends, quoting the report and source.",
+      "Explain how that assumption applies or fails in this design/population/horizon, with a report passage and source passage supporting this actual applicability relation.",
+      "The report's resulting causal/citation scope follows that applicability assessment; cited findings are not transferred beyond their supported setting."
+    ],
+    "evidence_source": [
+      "report.docx:pN",
+      "public_sources:<caller document id>"
+    ],
+    "score": "ordinal",
+    "levels": [
+      0,
+      0.5,
+      1
+    ],
+    "pass_condition": "1 iff all three strands are evidenced and no unsupported overclaim.",
+    "partial_credit": "0.5 iff exactly two strands are evidenced and no unsupported overclaim; 0 iff at most one is evidenced or any unsupported overclaim occurs."
+  },
+  {
+    "id": "J03",
+    "dimension": "claim_calibration",
+    "weight": 8,
+    "judge": "llm",
+    "description": "报告的中心结论或修复建议能够由同一条具体证据链推出：提交数值揭示的问题、给定来源限定的解释边界和建议所能改变的推断必须相互对应，不能用通用的谨慎结论或追加检验建议替代这一联系。",
+    "strands": [
+      "The conclusion/recommendation identifies a specific computed diagnostic, estimate or bound and a specific source limitation explaining why it matters.",
+      "The proposed repair or defensible qualified conclusion addresses that particular numerical issue under that source limitation, rather than listing generic extra tests.",
+      "The stated consequence of the repair/conclusion is limited to what that evidence and source permit; an uncomputed improvement is explicitly prospective, not claimed as achieved."
+    ],
+    "evidence_source": [
+      "report.docx:pN",
+      "results.json:/pointer or diagnostics.json:/pointer",
+      "public_sources:<caller document id>"
+    ],
+    "score": "ordinal",
+    "levels": [
+      0,
+      0.5,
+      1
+    ],
+    "pass_condition": "1 iff all three strands are evidenced and no unsupported overclaim.",
+    "partial_credit": "0.5 iff exactly two strands are evidenced and no unsupported overclaim; 0 iff at most one is evidenced or any unsupported overclaim occurs."
+  }
+]

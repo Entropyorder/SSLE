@@ -1,0 +1,34 @@
+{
+  "id": "A01-1",
+  "scene": 1,
+  "variant": 1,
+  "title": "Are climate change perceptions related with plastic policy support? Effects of climate change skepticism, guilt, and efficacy on the acceptance of the plastic tax",
+  "doi": "10.1371/journal.pone.0337327",
+  "target_profile": {
+    "font": "DejaVu Serif"
+  },
+  "source_group": "doi:10.1371/journal.pone.0337327",
+  "required_outputs": [
+    "manuscript.docx",
+    "manuscript.pdf",
+    "execution_report.json",
+    "decisions.json",
+    "proof.docx",
+    "proof.pdf",
+    "resolution_audit.json",
+    "editorial_engineering.json"
+  ],
+  "source_is_real": true,
+  "editorial_orders_are_benchmark_authored": true,
+  "edition": "2026-11-17-v4",
+  "incremental_required": true,
+  "scoring_contract": {
+    "independent_criteria": 20,
+    "maximum_criteria": 30,
+    "minimum_criteria": 10,
+    "total_points": 100,
+    "all_test_cases_including_incremental_and_negative_controls_share_criterion_ids": true
+  },
+  "layout_policy": "V3 overrides old all-wide-table landscape rule: select feasible subset under layout_budget, optimize widths and font, keep data and minimum font. Baseline and incremental use same model.",
+  "v4_contract": "layout_budget.json新增相邻表组同方向/同字号、连续横向表上限及换节成本；全稿选择存在联动，逐表贪心不满足工单。必须把选择落实到两个Word版本及追加版本。"
+}

@@ -1,0 +1,70 @@
+{
+  "task": "ssle-f14-capital-ratio-plane",
+  "sources": [
+    {
+      "name": "original-working-paper-2018.pdf",
+      "url": "https://www.nber.org/system/files/working_papers/w20744/w20744.pdf",
+      "bytes": 467070,
+      "sha256": "da7b840017283b70aeb467bd1bd815c33743bdf0da546c3d5bccb2a9986af44e"
+    },
+    {
+      "name": "reappraisal-2021.pdf",
+      "url": "https://afajof.org/wp-content/uploads/Gospodinov-Reappraisal.pdf",
+      "bytes": 362977,
+      "sha256": "486c075dfe28a52e78c88dd70bf07464623359f48176f3010cc71e4ea5a52a05"
+    },
+    {
+      "name": "jofi12772-sup-0001-internetappendix.pdf",
+      "url": "https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Fjofi.12772&file=jofi12772-sup-0001-internetappendix.pdf",
+      "bytes": 383580,
+      "sha256": "d2b4cb7c5ed3e8248736ed7360583d1ee4503b2aa767340cca5a232ed39196c1"
+    },
+    {
+      "name": "Replication_Data.xlsx",
+      "url": "https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Fjofi.12772&file=jofi12772-sup-0002-data.zip",
+      "bytes": 794067,
+      "sha256": "5b4f0cf917fbf644185102c6d70b00c1f75ad3a324306392756565d08536a01e",
+      "archive": {
+        "name": "jofi12772-sup-0002-data.zip",
+        "bytes": 5341788,
+        "sha256": "7f1085ae56f59def7d3ad24c740f41d02036d6571be19e90197e64eac9140ae5",
+        "member": "data/Replication_Data.xlsx"
+      }
+    }
+  ],
+  "judge": {
+    "output": "judge-source-texts.json",
+    "bytes": 56036,
+    "sha256": "d55112a58263c4fd60a8afdc2e91c8862747ff3724f1da9d834995b69ac33578",
+    "pypdf_version": "6.18.0",
+    "authored": "authored.json",
+    "paper_keys": [
+      {
+        "key": "paper-estimands",
+        "source": "original-working-paper-2018.pdf",
+        "pages": [
+          16,
+          19
+        ]
+      },
+      {
+        "key": "paper-identification",
+        "source": "reappraisal-2021.pdf",
+        "pages": [
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "key": "paper-overlap",
+        "source": "reappraisal-2021.pdf",
+        "pages": [
+          12,
+          13,
+          14
+        ]
+      }
+    ]
+  }
+}

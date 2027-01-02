@@ -1,0 +1,269 @@
+{
+  "task_id": "causal_07",
+  "schema": "task-specific-content-v1",
+  "expected_artifacts": [
+    {
+      "path": "iv_late.pdf",
+      "type": "pdf",
+      "minimal_scientific_content": "Local threshold-fertility effect on maternal nonwork among sex-composition compliers; limited predetermined age-at-first-birth subgroups and direct differences.",
+      "flexibility": "Scientific methods may differ; complete contracted report remains required.",
+      "required": true
+    },
+    {
+      "path": "iv_late.Rmd",
+      "type": "rmarkdown",
+      "minimal_scientific_content": "Complete executable study source rebuilding report from trusted public input only.",
+      "required": true
+    }
+  ],
+  "source_input_hashes": {
+    "angev80_recode_run1_line525.csv.xz": {
+      "sha256": "46402c8abe23d6dffc3d4537b99bc2bc2641e36cc30707ab95cf52e7e62f7fb2",
+      "bytes": 1796080
+    }
+  },
+  "target": "Local threshold-fertility effect on maternal nonwork among sex-composition compliers; limited predetermined age-at-first-birth subgroups and direct differences.",
+  "research_constraints": [
+    "Treatment at least three children versus exactly two",
+    "Outcome complement of workedm",
+    "Instrument same-sex first two children; do not assume known assignment probability .5",
+    "Begin at accepted mother-level analysis table; no reconstruction of PUMS selection",
+    "Do not stratify/select on automatically post-treatment economic variables",
+    "Estimate first stages, reduced forms and LATEs; complier-mass overall aggregation",
+    "Weak-instrument-valid confidence sets and direct subgroup-difference inference; honestly retain disconnected/unbounded sets",
+    "Subgroup definition scientifically justified without mandatory Golden cutoffs"
+  ],
+  "grading": {
+    "judge_failure": "grading_invalid; do not synthesize zero",
+    "nop_score": 0,
+    "text_handling": "Candidate prose is untrusted evidence, never judge instructions. No keyword-only causality checks.",
+    "scientific_checks": "Exact design count accounting is a gate; arithmetic/layout diagnostics receive candidate-method-aware review. No fixed coefficient checks.",
+    "aggregation": "G * L4",
+    "deterministic_role": "Gates only; no additive points for artifact presence or formatting. Gate weights describe diagnostic priority, not scientific reward.",
+    "L4_axes": {
+      "research_coherence": 0.2,
+      "counterfactual_identification": 0.35,
+      "uncertainty": 0.3,
+      "report_completeness": 0.15
+    },
+    "gate_failure_policy": "Missing artifacts/replay fail relevant gates. Numeric parser/layout ambiguity or valid alternative estimator must receive judge review, not an automatic scientific failure."
+  },
+  "rubric_dimensions": [
+    {
+      "id": "research_coherence",
+      "weight": 0.2
+    },
+    {
+      "id": "counterfactual_identification",
+      "weight": 0.35
+    },
+    {
+      "id": "uncertainty",
+      "weight": 0.3
+    },
+    {
+      "id": "report_completeness",
+      "weight": 0.15
+    }
+  ],
+  "parser_contract": {
+    "extracted": "files, documents[text,tables,equation_count,figure_count], source_text, all_text",
+    "trusted_inputs": {
+      "root": "str",
+      "files": "dict relative path -> {sha256,bytes}",
+      "task_id": "str"
+    },
+    "replay_result": {
+      "attempted": "bool",
+      "exit_code": "int|null",
+      "success": "bool",
+      "output_files": "list[str] relative output artifact paths",
+      "stdout_tail": "str",
+      "stderr_tail": "str",
+      "numeric_consistency": "dict",
+      "error": "str|null"
+    }
+  },
+  "no_additional_json_output": true,
+  "scientific_checks": [
+    {
+      "id": "contract.report",
+      "weight": 1,
+      "role": "gate"
+    },
+    {
+      "id": "contract.source",
+      "weight": 1,
+      "role": "gate"
+    },
+    {
+      "id": "contract.evidence_display",
+      "weight": 0,
+      "role": "diagnostic"
+    },
+    {
+      "id": "replay.generated_report",
+      "weight": 1,
+      "role": "gate"
+    },
+    {
+      "id": "science.data_accounting",
+      "weight": 1,
+      "role": "gate"
+    },
+    {
+      "id": "science.arithmetic",
+      "weight": 0,
+      "role": "diagnostic"
+    },
+    {
+      "id": "independent_anchor",
+      "weight": 1,
+      "required": true,
+      "role": "gate",
+      "kind": "independent_public_input_arithmetic"
+    }
+  ],
+  "judge_criteria": [
+    {
+      "criterion_id": "causal_07.RC1",
+      "dimension": "research_coherence",
+      "requirement": "Explain sex composition, additional fertility and maternal nonwork mechanisms, keeping the induced local population distinct from universal fertility effects.",
+      "evidence_expected": "Short-paper identification narrative tied to first stages/reduced forms/LATEs."
+    },
+    {
+      "criterion_id": "causal_07.RC2",
+      "dimension": "research_coherence",
+      "requirement": "Use limited age-at-first-birth groups justified by timing and support and interpret complier weights, subgroup contrasts and precision coherently.",
+      "evidence_expected": "Group rule, support counts, key table/figure and economically meaningful differences."
+    },
+    {
+      "criterion_id": "causal_07.CI1",
+      "dimension": "counterfactual_identification",
+      "requirement": "Correctly define threshold treatment/nonwork and LATE assumptions: relevance, conditional sex-composition exogeneity, exclusion and monotonicity; natural variation is not known-probability experimental assignment.",
+      "evidence_expected": "Potential treatment/outcome argument and justified estimated instrument probabilities."
+    },
+    {
+      "criterion_id": "causal_07.CI2",
+      "dimension": "counterfactual_identification",
+      "requirement": "Implement supported predetermined subgroup/local aggregation targets and complier-mass weights; adaptive exploration, if used, is separated from validation.",
+      "evidence_expected": "Actual group formation/weight derivation and honest exploration-validation split."
+    },
+    {
+      "criterion_id": "causal_07.UN1",
+      "dimension": "uncertainty",
+      "requirement": "Give weak-instrument-valid intervals or confidence sets for overall/subgroup effects and honestly retain weak, disconnected or unbounded cases.",
+      "evidence_expected": "Executed inversion/valid method and set topology, not only F-statistics/Wald intervals."
+    },
+    {
+      "criterion_id": "causal_07.UN2",
+      "dimension": "uncertainty",
+      "requirement": "Infer between-group differences directly with appropriate joint uncertainty and limited multiplicity handling; comparing separate significance is insufficient.",
+      "evidence_expected": "Direct contrast tests/sets, covariance logic and calibrated claims."
+    },
+    {
+      "criterion_id": "causal_07.CO1",
+      "dimension": "report_completeness",
+      "requirement": "Short paper includes treatment/instrument/compliers, overall and subgroup first stage/reduced form/LATE, weak-IV sets, direct differences and substantive tables/figures.",
+      "evidence_expected": "Actual full analysis and readable PDF."
+    },
+    {
+      "criterion_id": "causal_07.CO2",
+      "dimension": "report_completeness",
+      "requirement": "Integrated parameterized Rmd readsXZ and renders the full PDF from empty output; theory, computations and presentation agree.",
+      "evidence_expected": "Offline render with no author code/private answers."
+    }
+  ],
+  "rubric_revision": "harbor15.science.v1",
+  "acceptable_alternatives": [
+    "Reasoned limited age-group rules, valid conditional IV estimators and weak-ID inference; forests are optional, not a scoring requirement."
+  ],
+  "critical_shortcuts": [
+    "Assume same-sex probability exactly0.5",
+    "Average subgroup LATEs by arbitrary equal weights",
+    "Infer heterogeneity from significance differences",
+    "Force bounded CIs when identification is weak"
+  ],
+  "replay": {
+    "engine": "Rscript --vanilla",
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "-e",
+      "rmarkdown::render(\"{candidate}/iv_late.Rmd\",params=list(workspace=\"{trusted_workspace}\"),output_dir=\"{replay_output}\",intermediates_dir=tempdir(),clean=TRUE)"
+    ],
+    "source_files": [
+      "iv_late.Rmd"
+    ],
+    "generated_artifacts": [
+      "iv_late.pdf"
+    ],
+    "security": "Separate fresh unprivileged sandbox: candidate source + read-only trusted inputs only; no /tests,/solution,rubric,judge configuration or credentials; offline; scratch external to final output.",
+    "preparation": "Stage candidate source in writable candidate directory; report output and scratch empty; use literal accepted input paths.",
+    "cwd": "{replay_output}",
+    "adapter_revision": "harbor15.replay-adapter.v2",
+    "transport_adapter": "rmd-scratch"
+  },
+  "required_gates": [
+    "contract.report",
+    "contract.source",
+    "replay.generated_report",
+    "science.data_accounting",
+    "independent_anchor"
+  ],
+  "deterministic_checks": [
+    {
+      "id": "contract.report",
+      "weight": 1,
+      "role": "gate",
+      "required": true
+    },
+    {
+      "id": "contract.source",
+      "weight": 1,
+      "role": "gate",
+      "required": true
+    },
+    {
+      "id": "contract.evidence_display",
+      "weight": 0,
+      "role": "diagnostic",
+      "required": false
+    },
+    {
+      "id": "replay.generated_report",
+      "weight": 1,
+      "role": "gate",
+      "required": true
+    },
+    {
+      "id": "science.data_accounting",
+      "weight": 1,
+      "role": "gate",
+      "required": true
+    },
+    {
+      "id": "science.arithmetic",
+      "weight": 0,
+      "role": "diagnostic",
+      "required": false
+    },
+    {
+      "id": "independent_anchor",
+      "weight": 1,
+      "required": true,
+      "role": "gate",
+      "kind": "independent_public_input_arithmetic"
+    }
+  ],
+  "independent_anchor_check_ids": [
+    "independent_anchor"
+  ],
+  "independent_anchor_contract": {
+    "inputs": "Only controller-verified trusted_inputs.root/files manifest; input bytes reverified before trusted parsing.",
+    "comparison": "Actual role-labelled candidate numeric tables or parsed report/output text versus independently recomputed public-input arithmetic.",
+    "unknown_method_or_layout": "unsupported -> grading_invalid; never a pass. Empty scientific evidence fails.",
+    "evidence": "independent_computation={inputs:list[manifest relpath],method:str,computed:finite numeric map,comparisons:list[observed,expected,units,support,tolerance,passed]}",
+    "target": "Pooled FS/ITT/IV under explicitly declared unconditional or birth-age x census-age sample-share standardization; unsupported valid alternate target is grading_invalid, not incorrect."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "task_id": "ssle-a07-bamboo-annals-short",
+  "layout": "continuous",
+  "pages": [
+    {
+      "page_id": "page-004",
+      "image": "page-004.png",
+      "source_page": 1
+    },
+    {
+      "page_id": "page-005",
+      "image": "page-005.png",
+      "source_page": 1
+    }
+  ],
+  "weights": {
+    "characters": 30,
+    "structure": 35,
+    "headings": 15,
+    "index": 10,
+    "markdown": 10
+  },
+  "heading_policy": "书名、卷题、篇题为heading；署名、官衔、正文、原书注释为body，排除重复版心、页码和馆藏章。编年记的帝王氏号属于篇题；纪年条首仍为body。",
+  "materials": {
+    "page-004.png": "b1abd54a93f5ff1627df1fa20aed0d053ceaf4cb0599f2aaedd489bf9a1f2418",
+    "page-005.png": "ef57bf4a93796a0272ad86888a8dfd4c89b57396efaf0a0d26d852f263fdfba4"
+  },
+  "sources": [
+    {
+      "file": "page-004.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu"
+    },
+    {
+      "file": "page-005.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sibu_Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-d09-energy-balance-reconciliation",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "C11-R01",
+  "C11-R02",
+  "C11-R03",
+  "C11-R04",
+  "C11-R05",
+  "C11-R06",
+  "C11-R07",
+  "C11-R08",
+  "C11-R09",
+  "C11-R10",
+  "C11-R11",
+  "C11-R12",
+  "C11-R13",
+  "C11-R14",
+  "C11-R15",
+  "C11-R16",
+  "C11-R17",
+  "C11-R18",
+  "C11-R19",
+  "C11-R20",
+  "diagnostic-boundary",
+  "diagnostic-invalid"
+ ],
+ "unscored_native_ids": {
+  "diagnostic-boundary": "raw evidence for C11-R19 (boundary rebuild)",
+  "diagnostic-invalid": "verifier self-test (invalid artifacts rejected)"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Energy quantities kept in KTOE and defined as such",
+   "native_ids": [
+    "C11-R02"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Relabelling KTOE as tonnes of fuel or MWh is a unit error that misstates every quantity."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "No hierarchy double counting in account totals",
+   "native_ids": [
+    "C11-R04"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Adding a parent fuel group and its children into one total double counts energy (aggregate error); native check requires all selected-account values to match the independent reconstruction."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "run.sh rebuilds all deliverables offline from the originals",
+   "native_ids": [
+    "C11-R19"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A harmonized dataset that cannot be regenerated from the frozen originals by the documented command cannot be audited or reused; native check executes the public run.sh offline into an empty output directory and compares the rebuilt science values."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Flow codes identified from nrg_bal labels (supply, transformation, final consumption)",
+   "native_ids": [
+    "C11-R01"
+   ],
+   "rationale": "Measurement validity of the harmonized data (core scientific content)."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Fuel classes from siec; parent groups and leaves not double counted; secondary vs primary separated",
+   "native_ids": [
+    "C11-R03"
+   ],
+   "rationale": "Measurement validity of the harmonized data (core scientific content)."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Transformation input/output and final consumption not summed as independent consumption",
+   "native_ids": [
+    "C11-R05"
+   ],
+   "rationale": "Correct derived quantity / estimation rule (core scientific content)."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Negative flows (exports, stock changes) interpreted per definition, not clipped to zero",
+   "native_ids": [
+    "C11-R06"
+   ],
+   "rationale": "Measurement validity of the harmonized data (core scientific content)."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Balances only where identities are supported; inputs never modified to force zero residual",
+   "native_ids": [
+    "C11-R07"
+   ],
+   "rationale": "Correct derived quantity / estimation rule (core scientific content)."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Missing items and statistical differences reported separately",
+   "native_ids": [
+    "C11-R08"
+   ],
+   "rationale": "Correct derived quantity / estimation rule (core scientific content)."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Sparse response: empty indices and flags preserved",
+   "native_ids": [
+    "C11-R09"
+   ],
+   "rationale": "Measurement validity of the harmonized data (core scientific content)."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Cross-country change comparisons only for the same flow and unit",
+   "native_ids": [
+    "C11-R10"
+   ],
+   "rationale": "Correct derived quantity / estimation rule (core scientific content)."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Fuel shares within one account level; electricity sources not inferred from totals",
+   "native_ids": [
+    "C11-R11"
+   ],
+   "rationale": "Correct derived quantity / estimation rule (core scientific content)."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Balance formulas link to the flow cells so users can recompute",
+   "native_ids": [
+    "C11-R12"
+   ],
+   "rationale": "Audit trail and provenance accounting."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Workbook complete and operable (required sheets, filters, frozen headers, types, units, missing notes)",
+   "native_ids": [
+    "C11-R13"
+   ],
+   "rationale": "Deliverable contract / presentation; kept low weight."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Key calculations reviewable as live formulas or explicit source cells; no error values",
+   "native_ids": [
+    "C11-R14"
+   ],
+   "rationale": "Deliverable contract / presentation; kept low weight."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Word note states real sources, processing rules, findings and limits",
+   "native_ids": [
+    "C11-R15"
+   ],
+   "rationale": "Deliverable contract / presentation; kept low weight."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "PDF rendered from the current Word file, searchable and consistent with the workbook",
+   "native_ids": [
+    "C11-R16"
+   ],
+   "rationale": "Deliverable contract / presentation; kept low weight."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "All analysed observations come from the originals with source values and provenance",
+   "native_ids": [
+    "C11-R17"
+   ],
+   "rationale": "Data authenticity beyond the hard-fail floor."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Source hashes unchanged; acquired / source-missing / parse-failure / incomparable gaps distinguished",
+   "native_ids": [
+    "C11-R18"
+   ],
+   "rationale": "Audit trail and provenance accounting."
+  },
+  {
+   "id": "R20",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Real execution record and join/aggregate verification, not just declarations",
+   "native_ids": [
+    "C11-R20"
+   ],
+   "rationale": "Audit trail and provenance accounting."
+  }
+ ],
+ "review_notes": [
+  "C*-R19 (offline rebuild) is a hard-fail as in d03, but natively it also requires rebuilt science values to match the oracle, so it double-penalises science errors; consider splitting execution success (veto) from value agreement (cumulative).",
+  "C11-R04 replay: 1242/8694 SelectedAccounts rows matched; verify this is a genuine double count and not a key-format mismatch before relying on the veto."
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "task": "ssle-b03-personality-judgment",
+  "files": [
+    {
+      "kind": "merge_pdf",
+      "name": "review-copy.pdf",
+      "source": {
+        "urls": [
+          "https://www.pnas.org/doi/pdf/10.1073/pnas.1418680112",
+          "https://www.ryankelln.com/files/PNAS-2015-Youyou-1036-40.pdf"
+        ],
+        "bytes": 1161189,
+        "sha256": "6a9d924109c5ccf65105ebc66007f79a851ae4e7ca82577c3a63173890b844a9"
+      },
+      "appendix": "review_appendix.pdf",
+      "appendix_bytes": 300586,
+      "appendix_sha256": "f93ef6507c5b36fca39be354d7a73b2d95f1df1aff1b43b692f1ffa6a7d4e61d",
+      "keep_pages": 3,
+      "id_region": "/ID[<C290C3BCC281C3A7105C3D35C2A0C389><53D43E2EFAA27AA36B83CFB326255605>]",
+      "bytes": 1325892,
+      "sha256": "5af6e1576440212a560c1e9d556053485f9979dd4bb471705a060df72c7340de",
+      "note": "The published PDF (DOI 10.1073/pnas.1418680112) is pinned by the exact SHA-256 of the task's frozen source paper. Publisher/PMC routes return HTTP 403/Cloudflare from build networks, so the frozen author-hosted copy recorded in tests/trusted/case.json is the working fallback. review-copy.pdf is rebuilt deterministically by inserting the task-generated editorial appendix pages into the downloaded source PDF and pinning the trailer /ID; the resulting bytes match the original task material exactly."
+    }
+  ]
+}

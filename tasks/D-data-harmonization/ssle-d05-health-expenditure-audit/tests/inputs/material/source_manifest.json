@@ -1,0 +1,345 @@
+{
+  "task": "C06",
+  "files": [
+    {
+      "id": "wb_SH.XPD.CHEX.GD.ZS",
+      "filename": "wb_SH.XPD.CHEX.GD.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.GD.ZS?format=json&date=2000:2023&per_page=20000",
+      "final_url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.GD.ZS?format=json&date=2000:2023&per_page=20000",
+      "bytes": 1468732,
+      "sha256": "7568e4eed16e918faa149590e2990caab25b20c49d77d71c9e9e76373f7302b2",
+      "retrieved_at_utc": "2026-11-17T07:14:45.678269+00:00",
+      "format": "wb",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "rows": 6384,
+      "non_null": 5692,
+      "year_min": 2000,
+      "year_max": 2023,
+      "indicator": {
+        "id": "SH.XPD.CHEX.GD.ZS",
+        "value": "Current health expenditure (% of GDP)"
+      },
+      "entity_count": 262,
+      "api_metadata": {
+        "page": 1,
+        "pages": 1,
+        "per_page": 20000,
+        "total": 6384,
+        "sourceid": "2",
+        "lastupdated": "2026-11-11"
+      }
+    },
+    {
+      "id": "wb_SH.XPD.OOPC.CH.ZS",
+      "filename": "wb_SH.XPD.OOPC.CH.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.OOPC.CH.ZS?format=json&date=2000:2023&per_page=20000",
+      "final_url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.OOPC.CH.ZS?format=json&date=2000:2023&per_page=20000",
+      "bytes": 1612780,
+      "sha256": "e2ea11147f29a09a4514df81f088a121e0318144da315f1d37e6bdabce631005",
+      "retrieved_at_utc": "2026-11-17T07:14:46.732233+00:00",
+      "format": "wb",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "rows": 6384,
+      "non_null": 5692,
+      "year_min": 2000,
+      "year_max": 2023,
+      "indicator": {
+        "id": "SH.XPD.OOPC.CH.ZS",
+        "value": "Out-of-pocket expenditure (% of current health expenditure)"
+      },
+      "entity_count": 262,
+      "api_metadata": {
+        "page": 1,
+        "pages": 1,
+        "per_page": 20000,
+        "total": 6384,
+        "sourceid": "2",
+        "lastupdated": "2026-11-11"
+      }
+    },
+    {
+      "id": "wb_SH.XPD.CHEX.PC.CD",
+      "filename": "wb_SH.XPD.CHEX.PC.CD.json",
+      "upstream_url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?format=json&date=2000:2023&per_page=20000",
+      "final_url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?format=json&date=2000:2023&per_page=20000",
+      "bytes": 1566232,
+      "sha256": "dae444b1bbb3ce751da36daa247e34b36e28e7931e43b25e8ee6fb6da9e0c1cc",
+      "retrieved_at_utc": "2026-11-17T07:14:46.858302+00:00",
+      "format": "wb",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "rows": 6384,
+      "non_null": 5689,
+      "year_min": 2000,
+      "year_max": 2023,
+      "indicator": {
+        "id": "SH.XPD.CHEX.PC.CD",
+        "value": "Current health expenditure per capita (current US$)"
+      },
+      "entity_count": 262,
+      "api_metadata": {
+        "page": 1,
+        "pages": 1,
+        "per_page": 20000,
+        "total": 6384,
+        "sourceid": "2",
+        "lastupdated": "2026-11-11"
+      }
+    },
+    {
+      "id": "wb_NY.GDP.MKTP.CD",
+      "filename": "wb_NY.GDP.MKTP.CD.json",
+      "upstream_url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?format=json&date=2000:2023&per_page=20000",
+      "final_url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?format=json&date=2000:2023&per_page=20000",
+      "bytes": 1351697,
+      "sha256": "e3cff1196bf29db7740382c18edc9c01e75410bf72206a0cd6ea876307c5e32a",
+      "retrieved_at_utc": "2026-11-17T07:14:45.623570+00:00",
+      "format": "wb",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "rows": 6384,
+      "non_null": 6194,
+      "year_min": 2000,
+      "year_max": 2023,
+      "indicator": {
+        "id": "NY.GDP.MKTP.CD",
+        "value": "GDP (current US$)"
+      },
+      "entity_count": 262,
+      "api_metadata": {
+        "page": 1,
+        "pages": 1,
+        "per_page": 20000,
+        "total": 6384,
+        "sourceid": "2",
+        "lastupdated": "2026-11-11"
+      }
+    },
+    {
+      "id": "wb_SP.POP.TOTL",
+      "filename": "wb_SP.POP.TOTL.json",
+      "upstream_url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2000:2023&per_page=20000",
+      "final_url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2000:2023&per_page=20000",
+      "bytes": 1283983,
+      "sha256": "2db67f366bdc7b44ff482d83ae0f2fdfa47ecdf04f70f1486bf717d95d2c37cc",
+      "retrieved_at_utc": "2026-11-17T07:14:48.707218+00:00",
+      "format": "wb",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "rows": 6384,
+      "non_null": 6360,
+      "year_min": 2000,
+      "year_max": 2023,
+      "indicator": {
+        "id": "SP.POP.TOTL",
+        "value": "Population, total"
+      },
+      "entity_count": 262,
+      "api_metadata": {
+        "page": 1,
+        "pages": 1,
+        "per_page": 20000,
+        "total": 6384,
+        "sourceid": "2",
+        "lastupdated": "2026-11-11"
+      }
+    },
+    {
+      "id": "meta_SH.XPD.CHEX.GD.ZS",
+      "filename": "meta_SH.XPD.CHEX.GD.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/indicator/SH.XPD.CHEX.GD.ZS?format=json",
+      "final_url": "https://api.worldbank.org/v2/indicator/SH.XPD.CHEX.GD.ZS?format=json",
+      "bytes": 733,
+      "sha256": "cb5e886f95a04557929a38257085e6a03e98006e38e78c2e33d872ab84fc0f05",
+      "retrieved_at_utc": "2026-11-17T07:16:03.015779+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true,
+      "metadata_records": [
+        {
+          "id": "SH.XPD.CHEX.GD.ZS",
+          "name": "Current health expenditure (% of GDP)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Level of current health expenditure expressed as a percentage of GDP.  Estimates of current health expenditures include healthcare goods and services consumed during each year. This indicator does not include capital health expenditures such as buildings, machinery, IT and stocks of vaccines for emergency or outbreaks.",
+          "sourceOrganization": "Global Health Expenditure Database, updated December 12th, 2025, World Health Organization (WHO), uri: https://apps.who.int/nha/database",
+          "topics": [
+            {
+              "id": "8",
+              "value": "Health "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meta_SH.XPD.OOPC.CH.ZS",
+      "filename": "meta_SH.XPD.OOPC.CH.ZS.json",
+      "upstream_url": "https://api.worldbank.org/v2/indicator/SH.XPD.OOPC.CH.ZS?format=json",
+      "final_url": "https://api.worldbank.org/v2/indicator/SH.XPD.OOPC.CH.ZS?format=json",
+      "bytes": 588,
+      "sha256": "e0c4d378d0980a3b4f6dde564f6ea82ebdffe2d07895f17b4d392af44c6db6c8",
+      "retrieved_at_utc": "2026-11-17T07:16:03.108797+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true,
+      "metadata_records": [
+        {
+          "id": "SH.XPD.OOPC.CH.ZS",
+          "name": "Out-of-pocket expenditure (% of current health expenditure)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Share of out-of-pocket payments of total current health expenditures.  Out-of-pocket payments are spending on health directly out-of-pocket by households.",
+          "sourceOrganization": "Global Health Expenditure Database, updated December 12th, 2025, World Health Organization (WHO), uri: http://apps.who.int/nha/database",
+          "topics": [
+            {
+              "id": "8",
+              "value": "Health "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meta_SH.XPD.CHEX.PC.CD",
+      "filename": "meta_SH.XPD.CHEX.PC.CD.json",
+      "upstream_url": "https://api.worldbank.org/v2/indicator/SH.XPD.CHEX.PC.CD?per_page=100&format=json",
+      "final_url": "https://api.worldbank.org/v2/indicator/SH.XPD.CHEX.PC.CD?per_page=100&format=json",
+      "bytes": 597,
+      "sha256": "b88c85d3aafe41c260523f6d9d9644e3a017b0f7ef23e99298e476419fcaa46c",
+      "retrieved_at_utc": "2026-11-17T07:26:36.469015+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true,
+      "metadata_records": [
+        {
+          "id": "SH.XPD.CHEX.PC.CD",
+          "name": "Current health expenditure per capita (current US$)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Current expenditures on health per capita in current US dollars. Estimates of current health expenditures include healthcare goods and services consumed during each year.",
+          "sourceOrganization": "Global Health Expenditure Database, updated December 12th, 2025, World Health Organization (WHO), uri: http://apps.who.int/nha/database",
+          "topics": [
+            {
+              "id": "8",
+              "value": "Health "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meta_NY.GDP.MKTP.CD",
+      "filename": "meta_NY.GDP.MKTP.CD.json",
+      "upstream_url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.CD?format=json",
+      "final_url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.CD?format=json",
+      "bytes": 938,
+      "sha256": "51cec1e144a5bad8d92238630c0a305e20116e86d34ad95c7c315ed166255b28",
+      "retrieved_at_utc": "2026-11-17T07:16:02.945333+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true,
+      "metadata_records": [
+        {
+          "id": "NY.GDP.MKTP.CD",
+          "name": "GDP (current US$)",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Gross domestic product is the total income earned through the production of goods and services in an economic territory during an accounting period. It can be measured in three different ways: using either the expenditure approach, the income approach, or the production approach. This indicator is expressed in current prices, meaning no adjustment has been made to account for price changes over time. This indicator is expressed in United States dollars.",
+          "sourceOrganization": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)",
+          "topics": [
+            {
+              "id": "3",
+              "value": "Economy & Growth"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meta_SP.POP.TOTL",
+      "filename": "meta_SP.POP.TOTL.json",
+      "upstream_url": "https://api.worldbank.org/v2/indicator/SP.POP.TOTL?format=json",
+      "final_url": "https://api.worldbank.org/v2/indicator/SP.POP.TOTL?format=json",
+      "bytes": 1099,
+      "sha256": "2f8491efc00bf2c0995112ff8e87aba69e5e9d22d0880b22f7e3a4ec757ba05c",
+      "retrieved_at_utc": "2026-11-17T07:16:05.203495+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true,
+      "metadata_records": [
+        {
+          "id": "SP.POP.TOTL",
+          "name": "Population, total",
+          "unit": "",
+          "source": {
+            "id": "2",
+            "value": "World Development Indicators"
+          },
+          "sourceNote": "Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates.",
+          "sourceOrganization": "World Population Prospects, United Nations (UN), uri: https://population.un.org/wpp/, publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), uri: https://unstats.un.org/home/nso_sites/, publisher: National Statistical Offices;\nEurostat: Demographic Statistics, Eurostat (ESTAT), uri: https://ec.europa.eu/eurostat/data/database?node_code=earn_ses_monthly, publisher: Eurostat;\nPopulation and Vital Statistics Report (various years), United Nations (UN), uri: https://unstats.un.org, publisher: UN Statistics Division",
+          "topics": [
+            {
+              "id": "19",
+              "value": "Climate Change"
+            },
+            {
+              "id": "8",
+              "value": "Health "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wb_countries",
+      "filename": "wb_countries.json",
+      "upstream_url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+      "final_url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+      "bytes": 113954,
+      "sha256": "c9acf3932785191a649cbc04c3056af4cf64a236e5c3b49d49be25ddb0440bce",
+      "retrieved_at_utc": "2026-11-17T07:14:52.760041+00:00",
+      "format": "json",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "json_valid": true
+    }
+  ],
+  "raw_bytes_unmodified": true,
+  "acquired": true,
+  "status": "format_and_content_profile_verified_not_full_task_oracle",
+  "derivative_files": [
+    "source_manifest.json",
+    "request.json"
+  ]
+}

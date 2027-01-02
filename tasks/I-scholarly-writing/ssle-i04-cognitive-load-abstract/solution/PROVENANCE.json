@@ -1,0 +1,58 @@
+{
+  "source_xml_sha256": "89394f61ec78255beeb27fcbe3d8411156ace9b69f5387bdd405ce10a0dd86fb",
+  "complete_paper_sha256": "10ca687421ad05b87f2729b626c2e578222521fd23db4260b823636409651a34",
+  "doi": "10.1371/journal.pone.0127680",
+  "source_bundle": "/Users/zhangrongzhou/Desktop/SJZX/tb4-prd/runs/abstractpack-five-20261117/bundles-complete/ssle-w04-cognitive-load-abstract",
+  "targets": {
+    "abstract": {
+      "source_ids": [
+        "front/article-meta/abstract"
+      ],
+      "gold_sha256": "b485abcccad247aa779297ad76d4f9282ad23eb9b2ba67517a1a5eae7dca529a",
+      "words": 130
+    },
+    "results": {
+      "source_ids": [
+        "p018",
+        "p019",
+        "p022"
+      ],
+      "gold_sha256": "5773f7a9c2128ab66030e271e42d364d9b2a8c5f8ac4fd62bc1f60d9ef426bf0",
+      "words": 499
+    },
+    "closing": {
+      "source_ids": [
+        "p023",
+        "p024"
+      ],
+      "gold_sha256": "5011a898273c2ac1200a326cd881a63d6312e8168ef040ac70bd807212dadac2",
+      "words": 254
+    }
+  },
+  "removed_context": [
+    {
+      "paragraph_id": "p006",
+      "text_sha256": "e1393c41304dca1f413b094f2ec36c938988f837a13b999912645243b1659992"
+    },
+    {
+      "paragraph_id": "p018",
+      "text_sha256": "e7749be5f8aa716c438965de129ac2c5bf9586c97108da661da78ca87f1b2bac"
+    },
+    {
+      "paragraph_id": "p019",
+      "text_sha256": "10c9f9af11c06f20cee92be85ae4647136f0fb254ed51af7e109d8292ea14c7c"
+    },
+    {
+      "paragraph_id": "p022",
+      "text_sha256": "02a3dd70749094762ae177cfa6145fe604be6f14aa8289b1626e3449a84760d8"
+    },
+    {
+      "paragraph_id": "p023",
+      "text_sha256": "eccdaebad212cd6e5d9b45e59a47c000111aca7ae8c77b7f73f8cab9d2390e3f"
+    },
+    {
+      "paragraph_id": "p024",
+      "text_sha256": "13afde74697240d27c66f0be1465d9296dd5b58f529c37c6d547a21427ec3402"
+    }
+  ]
+}

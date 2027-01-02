@@ -1,0 +1,201 @@
+{
+  "coefficients.csv": {
+    "columns": [
+      "analysis",
+      "model",
+      "component",
+      "term",
+      "estimate",
+      "se",
+      "statistic",
+      "df",
+      "p",
+      "irr",
+      "status"
+    ],
+    "identifiers": {
+      "model": [
+        "A_logit_adjusted",
+        "A_logit_unadjusted",
+        "A_nb2_adjusted",
+        "A_nb2_unadjusted",
+        "A_poisson_adjusted",
+        "A_poisson_unadjusted",
+        "A_zip_adjusted",
+        "A_zip_unadjusted",
+        "B_additive",
+        "B_interaction",
+        "B_standardized",
+        "original_1",
+        "original_2",
+        "original_3",
+        "original_4",
+        "original_5",
+        "original_6"
+      ],
+      "component": [
+        "dispersion",
+        "inflation",
+        "mean"
+      ],
+      "term": [
+        "ad_spend_k",
+        "alpha",
+        "chicago",
+        "const",
+        "emp_size",
+        "firm_age",
+        "first_A",
+        "first_A:num_names_2008",
+        "multiple_names",
+        "num_names_2008",
+        "on_google"
+      ]
+    }
+  },
+  "contrasts.csv": {
+    "columns": [
+      "analysis",
+      "model",
+      "mean0",
+      "mean1",
+      "difference",
+      "ratio"
+    ],
+    "identifiers": {
+      "model": [
+        "A_nb2_adjusted",
+        "A_zip_adjusted"
+      ]
+    }
+  },
+  "diagnostics.csv": {
+    "columns": [
+      "analysis",
+      "model",
+      "n",
+      "loglik",
+      "convergence",
+      "iterations",
+      "gradient_norm",
+      "covariance_condition",
+      "zero_fraction",
+      "variance_mean",
+      "deviance",
+      "pearson_dispersion",
+      "status",
+      "mcfadden_r2",
+      "warnings",
+      "alternative_logliks"
+    ],
+    "identifiers": {
+      "model": [
+        "A_logit_adjusted",
+        "A_logit_unadjusted",
+        "A_nb2_adjusted",
+        "A_nb2_unadjusted",
+        "A_poisson_adjusted",
+        "A_poisson_unadjusted",
+        "A_zip_adjusted",
+        "A_zip_unadjusted",
+        "B_additive",
+        "B_interaction",
+        "B_standardized",
+        "original_1",
+        "original_2",
+        "original_3",
+        "original_4",
+        "original_5",
+        "original_6"
+      ]
+    }
+  },
+  "samples.csv": {
+    "columns": [
+      "row_index",
+      "model",
+      "included",
+      "reason"
+    ],
+    "identifiers": {
+      "model": [
+        "A_logit_adjusted",
+        "A_logit_unadjusted",
+        "A_nb2_adjusted",
+        "A_nb2_unadjusted",
+        "A_poisson_adjusted",
+        "A_poisson_unadjusted",
+        "A_presence",
+        "A_presence_t",
+        "A_zip_adjusted",
+        "A_zip_unadjusted",
+        "B_additive",
+        "B_interaction",
+        "B_per_name",
+        "B_single",
+        "B_standardized",
+        "B_total",
+        "complaints",
+        "deflated",
+        "original_1",
+        "original_2",
+        "original_3",
+        "original_4",
+        "original_5",
+        "original_6"
+      ]
+    }
+  },
+  "summaries.csv": {
+    "columns": [
+      "analysis",
+      "sample",
+      "group",
+      "n",
+      "mean",
+      "sd"
+    ],
+    "identifiers": {
+      "sample": [
+        "A_presence_t",
+        "B_per_name",
+        "B_single",
+        "B_total",
+        "complaints",
+        "deflated"
+      ],
+      "group": [
+        "0",
+        "1"
+      ]
+    }
+  },
+  "tests.csv": {
+    "columns": [
+      "analysis",
+      "test",
+      "sample",
+      "n0",
+      "n1",
+      "estimate",
+      "statistic",
+      "df",
+      "p",
+      "status"
+    ],
+    "identifiers": {
+      "sample": [
+        "A_presence",
+        "A_presence_t",
+        "B_additive",
+        "B_interaction",
+        "B_per_name",
+        "B_single",
+        "B_standardized",
+        "B_total",
+        "complaints",
+        "deflated"
+      ]
+    }
+  }
+}

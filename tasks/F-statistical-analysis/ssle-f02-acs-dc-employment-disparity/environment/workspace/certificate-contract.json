@@ -1,0 +1,55 @@
+{
+  "schema": "ssle-acs-policy-certificate-v4",
+  "types": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      5
+    ]
+  ],
+  "equalities": "For each stratum: normalization then four exact DY margins (exact mode only); then each edge/type: row margin followed by column margin.",
+  "inequalities": "Uncertain mode: for each stratum/D/Y, upper then negative lower probability bound; then harm budget, transport budget if present, then negative signed Gq and G0 when signs specified.",
+  "dual": "Min c*x, x>=0, A*x=b,G*x<=h: u free,v<=0,A.T*u+G.T*v<=c; primal and dual objectives equal. Separation instead requires A.T*u+G.T*v<=0 and b*u+h*v>0.",
+  "tolerance": 2e-07
+}

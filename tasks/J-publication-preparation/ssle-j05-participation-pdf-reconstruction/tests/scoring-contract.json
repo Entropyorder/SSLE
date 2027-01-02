@@ -1,0 +1,210 @@
+{
+  "schema": "public-weighted-rubric-v1",
+  "fixed_check_ids": true,
+  "document_sha256": "2ea527de10e0340f034a281d084ad9a292c3d35bf7150679af5e40b56b4e026e",
+  "criteria": [
+    {
+      "id": "A03-3-C01",
+      "max_points": 3,
+      "title": "印刷拼版的真实逻辑顺序",
+      "evidence": "**印刷拼版的真实逻辑顺序**：按可见PRESS LEAF标记恢复完整连续叶页，再恢复文章阅读顺序；不按存储页序、旋转后的视觉位置或左后右捷径。",
+      "source_line": "| A03-3-C01 | 8 | **印刷拼版的真实逻辑顺序**：按可见PRESS LEAF标记恢复完整连续叶页，再恢复文章阅读顺序；不按存储页序、旋转后的视觉位置或左后右捷径。 |",
+      "original_max_points": 8,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A03-3-C02",
+      "max_points": 3,
+      "title": "正文内容覆盖",
+      "evidence": "**正文内容覆盖**：PDF中的科学文字完整且次序正确，不引入未提供的XML/Word全文。",
+      "source_line": "| A03-3-C02 | 8 | **正文内容覆盖**：PDF中的科学文字完整且次序正确，不引入未提供的XML/Word全文。 |",
+      "original_max_points": 8,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A03-3-C03",
+      "max_points": 8,
+      "title": "原生表格恢复",
+      "evidence": "**原生表格恢复**：表格必须可编辑，数值/区间/小数精度及单元格归属正确。",
+      "source_line": "| A03-3-C03 | 8 | **原生表格恢复**：表格必须可编辑，数值/区间/小数精度及单元格归属正确。 |",
+      "original_max_points": 8,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A03-3-C04",
+      "max_points": 8,
+      "title": "跨页表逻辑关系",
+      "evidence": "**跨页表逻辑关系**：续表段不丢行、不重复数据，表头重复不被当作新数据。",
+      "source_line": "| A03-3-C04 | 8 | **跨页表逻辑关系**：续表段不丢行、不重复数据，表头重复不被当作新数据。 |",
+      "original_max_points": 8,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A03-3-C05",
+      "max_points": 3,
+      "title": "合并单元格",
+      "evidence": "**合并单元格**：根据可见线框/内容恢复多级表头和分组跨度，不能全部展平成失去关系的网格。",
+      "source_line": "| A03-3-C05 | 6 | **合并单元格**：根据可见线框/内容恢复多级表头和分组跨度，不能全部展平成失去关系的网格。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A03-3-C06",
+      "max_points": 3,
+      "title": "页序标记与正文数字区分",
+      "evidence": "**页序标记与正文数字区分**：PRESS LEAF、行号及页码属于排版辅助，不能混入正文；保留科学数字，空白最后印位不能伪造为缺页。",
+      "source_line": "| A03-3-C06 | 6 | **页序标记与正文数字区分**：PRESS LEAF、行号及页码属于排版辅助，不能混入正文；保留科学数字，空白最后印位不能伪造为缺页。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A03-3-C07",
+      "max_points": 3,
+      "title": "标题层级",
+      "evidence": "**标题层级**：标题按原视觉/语义层级恢复为Word原生样式。",
+      "source_line": "| A03-3-C07 | 6 | **标题层级**：标题按原视觉/语义层级恢复为Word原生样式。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A03-3-C08",
+      "max_points": 3,
+      "title": "段落边界",
+      "evidence": "**段落边界**：合理连接换行和跨栏段落，不能把每行正文当独立段落或拼入表格。",
+      "source_line": "| A03-3-C08 | 6 | **段落边界**：合理连接换行和跨栏段落，不能把每行正文当独立段落或拼入表格。 |",
+      "original_max_points": 6,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A03-3-C09",
+      "max_points": 3,
+      "title": "原图完整",
+      "evidence": "**原图完整**：图像面板、图例与原始图片内容完整，不截图整页。",
+      "source_line": "| A03-3-C09 | 5 | **原图完整**：图像面板、图例与原始图片内容完整，不截图整页。 |",
+      "original_max_points": 5,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A03-3-C10",
+      "max_points": 2,
+      "title": "图注定位",
+      "evidence": "**图注定位**：图题和图注放在正确原图旁，不随双栏顺序变化串位。",
+      "source_line": "| A03-3-C10 | 5 | **图注定位**：图题和图注放在正确原图旁，不随双栏顺序变化串位。 |",
+      "original_max_points": 5,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A03-3-C11",
+      "max_points": 2,
+      "title": "强调和上下标",
+      "evidence": "**强调和上下标**：原文斜体、粗体及上下标含义保持，不能仅复制纯文本。",
+      "source_line": "| A03-3-C11 | 5 | **强调和上下标**：原文斜体、粗体及上下标含义保持，不能仅复制纯文本。 |",
+      "original_max_points": 5,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A03-3-C12",
+      "max_points": 2,
+      "title": "文献结构",
+      "evidence": "**文献结构**：引用和文献条目顺序完整，不把双栏末尾条目穿插正文。",
+      "source_line": "| A03-3-C12 | 5 | **文献结构**：引用和文献条目顺序完整，不把双栏末尾条目穿插正文。 |",
+      "original_max_points": 5,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A03-3-C13",
+      "max_points": 2,
+      "title": "可编辑内容",
+      "evidence": "**可编辑内容**：文字、表格及可恢复数学对象不是整页/整表栅格图。",
+      "source_line": "| A03-3-C13 | 4 | **可编辑内容**：文字、表格及可恢复数学对象不是整页/整表栅格图。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A03-3-C14",
+      "max_points": 2,
+      "title": "输出纸张与范围",
+      "evidence": "**输出纸张与范围**：按target_profile输出单栏文章，允许合规分页差异，不要求复制跨页画布。",
+      "source_line": "| A03-3-C14 | 4 | **输出纸张与范围**：按target_profile输出单栏文章，允许合规分页差异，不要求复制跨页画布。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A03-3-C15",
+      "max_points": 13,
+      "title": "增量插入保真",
+      "evidence": "**增量插入保真**：late_amendment插入后原恢复内容仍完整，没有复用未变化PDF。",
+      "source_line": "| A03-3-C15 | 4 | **增量插入保真**：late_amendment插入后原恢复内容仍完整，没有复用未变化PDF。 |",
+      "original_max_points": 4,
+      "raw_priority": 5,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A03-3-C16",
+      "max_points": 2,
+      "title": "重新渲染阅读效果",
+      "evidence": "**重新渲染阅读效果**：PDF可搜索，表末列、跨页段落和图注无裁切/重叠。",
+      "source_line": "| A03-3-C16 | 4 | **重新渲染阅读效果**：PDF可搜索，表末列、跨页段落和图注无裁切/重叠。 |",
+      "original_max_points": 4,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A03-3-C17",
+      "max_points": 20,
+      "title": "去拼版证据",
+      "evidence": "**去拼版证据**：editorial_engineering和decisions记录物理页/裁切及恢复叶页顺序；从输入页面标记可独立验证，不接受手写无依据的页序表。",
+      "source_line": "| A03-3-C17 | 2 | **去拼版证据**：editorial_engineering和decisions记录物理页/裁切及恢复叶页顺序；从输入页面标记可独立验证，不接受手写无依据的页序表。 |",
+      "original_max_points": 2,
+      "raw_priority": 8,
+      "calibration_reason": "双方在现有样本均有明显缺口，提高已有义务权重"
+    },
+    {
+      "id": "A03-3-C18",
+      "max_points": 2,
+      "title": "当前Word/PDF一致",
+      "evidence": "**当前Word/PDF一致**：PDF来自当前可编辑稿，不能用输入目标PDF替换交付。",
+      "source_line": "| A03-3-C18 | 2 | **当前Word/PDF一致**：PDF来自当前可编辑稿，不能用输入目标PDF替换交付。 |",
+      "original_max_points": 2,
+      "raw_priority": 1,
+      "calibration_reason": "双方在现有样本接近满分，降低饱和项权重；不声称所有模型均容易"
+    },
+    {
+      "id": "A03-3-C19",
+      "max_points": 8,
+      "title": "公开输入闭包",
+      "evidence": "**公开输入闭包**：只使用PDF/原图及公开规范即可复跑，不读取私有旧全文。",
+      "source_line": "| A03-3-C19 | 2 | **公开输入闭包**：只使用PDF/原图及公开规范即可复跑，不读取私有旧全文。 |",
+      "original_max_points": 2,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    },
+    {
+      "id": "A03-3-C20",
+      "max_points": 8,
+      "title": "执行记录",
+      "evidence": "**执行记录**：输入哈希、渲染日志和输出清单真实可核查。",
+      "source_line": "| A03-3-C20 | 2 | **执行记录**：输入哈希、渲染日志和输出清单真实可核查。 |",
+      "original_max_points": 2,
+      "raw_priority": 3,
+      "calibration_reason": "结果不同或接近满分，保留中等权重，不针对单一模型的错误定权"
+    }
+  ],
+  "revision": "experimental-shared-ease-reweight-v1",
+  "supersedes_weight_table_only": true,
+  "original_instruction_sha256": "5a95b49ae95e6fb734aacc04f756dec6902b2a72ee774f138c263b1046b4ca0f"
+}

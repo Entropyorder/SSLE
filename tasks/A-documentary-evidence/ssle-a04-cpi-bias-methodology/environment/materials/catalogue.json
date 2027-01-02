@@ -1,0 +1,35 @@
+[
+  {
+    "source_id": "gao",
+    "filename": "gao-bias-2000.pdf",
+    "title": "Consumer Price Index: Update of Boskin Commission’s Estimate of Bias",
+    "edition": "GAO/GGD-00-50, February2000",
+    "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GGD-00-50/pdf/GAOREPORTS-GGD-00-50.pdf",
+    "sha256": "67aeda2deebf032aa4c082813d43e0a6f3d14b72a72ca7e68322267198c26a67",
+    "pages": 52,
+    "bytes": 7288232,
+    "retrieved": "2026-11-16"
+  },
+  {
+    "source_id": "mlr1999",
+    "filename": "mlr-june1999.pdf",
+    "title": "Consumer Price Index research series using current methods,1978–98; Stewart and Reed",
+    "edition": "Monthly Labor Review, June1999 complete issue; article printedpp29–38",
+    "url": "https://fraser.stlouisfed.org/docs/publications/bls_mlr/bls_mlr_199906.pdf",
+    "sha256": "1bb5941d3e1d2cbdd63c649c513c6caa58afb453829490a67bab03421dfdc5f9",
+    "pages": 104,
+    "bytes": 35747311,
+    "retrieved": "2026-11-16"
+  },
+  {
+    "source_id": "history",
+    "filename": "cpi-history-2014.pdf",
+    "title": "The first hundred years of the Consumer Price Index: a methodological and political history",
+    "edition": "Monthly Labor Review, April2014 complete issue; targetarticle startsphysical55",
+    "url": "https://fraser.stlouisfed.org/docs/publications/bls_mlr/bls_mlr_201404.pdf",
+    "sha256": "f7b8a8ceef68c94da2502ed7f77fddbb289b7ab1bb32878130a0ce1c4740fd70",
+    "pages": 185,
+    "bytes": 4431668,
+    "retrieved": "2026-11-16"
+  }
+]

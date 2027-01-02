@@ -1,0 +1,24 @@
+schema_version = "1.4"
+artifacts = ["/app/out", "/app/submission"]
+[task]
+name = "entro-ai/e08-dhs-bilingual-migration"
+[metadata.ssle]
+id = "ssle-e08-dhs-bilingual-migration"
+domain = "E"
+domain_name = "Survey instrument design"
+legacy_domain = "H"
+legacy_name = "social-science/h20"
+legacy_dir = "h-dhs-bilingual-migration"
+scoring = "ssle-rubric-v1"
+
+[agent]
+timeout_sec = 3600
+[environment]
+build_timeout_sec = 1800
+network_mode = "no-network"
+[verifier]
+timeout_sec = 300
+environment_mode = "separate"
+[verifier.environment]
+build_timeout_sec = 1800
+network_mode = "no-network"

@@ -1,0 +1,60 @@
+{
+  "schema": "ssle-monetary-v4-contract",
+  "sample": [
+    "1990-02",
+    "2016-12"
+  ],
+  "horizons": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "outcomes": [
+    "us_rgdp",
+    "us_gdpdef"
+  ],
+  "response": "Y[t+h]-Y[t-1], supplied 100*log levels",
+  "common_sample": "Paired current surprises, complete 12 control lags and all 25 responses for both outcomes; no imputation.",
+  "regressors": {
+    "current": [
+      "ff4_hf",
+      "sp500_hf"
+    ],
+    "controls": [
+      "intercept",
+      "lag1..12 of gs1, logsp500, us_rgdp, us_gdpdef, ebpnew"
+    ],
+    "lagged_surprises": false
+  },
+  "centering": "Full-window paired surprise mean, fixed across equations.",
+  "coefficient_order": "horizon increasing, then GDP/price, then rate/stock",
+  "covariance": "Full-model HC0 calendar Bartlett HAC, inclusive bandwidth 25; weights 1-lag/26. Preserve every cross-outcome and cross-horizon block.",
+  "financial_model": "C is full-window paired ddof=1 surprise covariance, fixed in this analysis. AA'=C; rows rate/stock, columns policy/information; A00,A01,A11>=0 and A10<=0. Structural innovations have identity covariance.",
+  "hypothesis": "There exists one A and one coefficient vector b with all GDP/price policy responses <=0 and all information responses >=0 across all 25 horizons.",
+  "distance": "T*=inf_A inf_b (b-beta)'V^-1(b-beta) subject to the hypothesis signs at that A. Use the genuine joint covariance, no regularization or marginal replacement.",
+  "confidence_set": "95% joint coefficient ellipsoid with chi-square degrees of freedom equal to the full covariance rank. Report rank and conditioning. It is an asymptotic confidence-set inversion, not an exact chi-square distribution for T*.",
+  "reporting_resolution": "Certified global lower L and upper U, 0<=L<=T*<=U, with U-L<=0.01*(1+U). A threshold inside the bracket gives unresolved inference.",
+  "sensitivity": "Repeat the distance and global certification replacing V by diag(diag(V)); label this as a counterfactual covariance omission, not valid simultaneous inference."
+}

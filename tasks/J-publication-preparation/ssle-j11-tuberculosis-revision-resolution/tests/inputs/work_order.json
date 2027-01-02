@@ -1,0 +1,42 @@
+{
+  "id": "A06-1",
+  "scene": 6,
+  "variant": 1,
+  "title": "Impact of active tuberculosis on social mobility and its gender differences: Difference in differences using nationwide tuberculosis surveillance data and national health insurance data",
+  "doi": "10.1371/journal.pone.0334961",
+  "target_profile": {
+    "font": "DejaVu Serif",
+    "body_pt": 11,
+    "spacing": 2,
+    "margin_mm": 25,
+    "page_cm": [
+      21,
+      29.7
+    ],
+    "line_numbers": true
+  },
+  "source_group": "doi:10.1371/journal.pone.0334961",
+  "required_outputs": [
+    "clean.docx",
+    "clean.pdf",
+    "pending_review.docx",
+    "pending_review.pdf",
+    "disposition.json",
+    "execution_report.json",
+    "decisions.json",
+    "resolution_audit.json",
+    "editorial_engineering.json"
+  ],
+  "source_is_real": true,
+  "editorial_orders_are_benchmark_authored": true,
+  "edition": "2026-11-17-v4",
+  "incremental_required": true,
+  "scoring_contract": {
+    "independent_criteria": 20,
+    "maximum_criteria": 30,
+    "minimum_criteria": 10,
+    "total_points": 100,
+    "all_test_cases_including_incremental_and_negative_controls_share_criterion_ids": true
+  },
+  "v4_contract": "修订批准不是逐条独立：某些批准修改必须等其他修订获准才能应用。先执行原角色与保护范围规则，再沿revision_dependencies.json传播拒绝/待定；待定以原生修订保留，清洁稿保留原值。一条跨正文/表格依赖失败不能只接受另一半。"
+}

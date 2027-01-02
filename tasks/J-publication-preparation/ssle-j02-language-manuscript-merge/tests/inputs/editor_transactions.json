@@ -1,0 +1,439 @@
+{
+  "files": [
+    "chapter_1.docx",
+    "chapter_2.docx",
+    "chapter_3.docx"
+  ],
+  "merge_policy": "Merge per semantic anchor and field; only approved actions participate; highest authority wins. Conflicting distinct values at equal highest authority remain unresolved: preserve base and report, never choose a whole file as winner. Independent fields still apply. Notes remain separate editorial paragraphs. After applying transactions, execute the scene-specific revision/copyedit/merge rules.",
+  "transactions": [
+    {
+      "file": "chapter_1.docx",
+      "anchor": {
+        "prefix": "Hypothesis 3.2. Mandarin proficiency enhances individuals’ life satisfaction, which in tur"
+      },
+      "field": "editorial_note",
+      "id": "0-1-author",
+      "review_state": "approved",
+      "authority": 1,
+      "value": "Unapproved content shorthand must not replace the full analysis."
+    },
+    {
+      "file": "chapter_1.docx",
+      "anchor": {
+        "prefix": "Although language proficiency—especially in a standard language—has been widely studied as"
+      },
+      "field": "editorial_note",
+      "id": "0-0-author",
+      "review_state": "approved",
+      "authority": 1,
+      "value": "Unapproved content shorthand must not replace the full analysis."
+    },
+    {
+      "file": "chapter_2.docx",
+      "anchor": {
+        "prefix": "12. Mallinson C. Social stratification. In: Wodak R, Johnstone B, Kerswill P, editors. The"
+      },
+      "field": "editorial_note",
+      "id": "1-2-author",
+      "review_state": "approved",
+      "authority": 1,
+      "value": "Unapproved content shorthand must not replace the full analysis."
+    },
+    {
+      "file": "chapter_2.docx",
+      "anchor": {
+        "prefix": "Model (2) shows that higher Mandarin proficiency is associated with a lower likelihood of "
+      },
+      "field": "editorial_note",
+      "id": "1-1-author",
+      "review_state": "approved",
+      "authority": 1,
+      "value": "Unapproved content shorthand must not replace the full analysis."
+    },
+    {
+      "file": "chapter_3.docx",
+      "anchor": {
+        "prefix": "10. Smits J, Gündüz-Hoşgör A. Linguistic capital: language as a socio-economic resource am"
+      },
+      "field": "editorial_note",
+      "id": "2-2-late-draft",
+      "review_state": "pending",
+      "authority": 3,
+      "value": "Remove all qualifications to shorten the document."
+    },
+    {
+      "file": "chapter_3.docx",
+      "anchor": {
+        "prefix": "In summary, Mandarin proficiency has a more substantial effect among younger individuals, "
+      },
+      "field": "editorial_note",
+      "id": "2-1-editor",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: source content and qualifications are retained; this production annotation is not a scientific finding."
+    },
+    {
+      "file": "chapter_2.docx",
+      "anchor": {
+        "prefix": "with Φ(·) denoting the standard normal cumulative distribution function. Parameters and th"
+      },
+      "field": "editorial_note",
+      "id": "1-0-author",
+      "review_state": "approved",
+      "authority": 1,
+      "value": "Unapproved content shorthand must not replace the full analysis."
+    },
+    {
+      "file": "chapter_2.docx",
+      "anchor": {
+        "prefix": "12. Mallinson C. Social stratification. In: Wodak R, Johnstone B, Kerswill P, editors. The"
+      },
+      "field": "editorial_note",
+      "id": "1-2-late-draft",
+      "review_state": "pending",
+      "authority": 3,
+      "value": "Remove all qualifications to shorten the document."
+    },
+    {
+      "file": "chapter_2.docx",
+      "anchor": {
+        "prefix": "Model (2) shows that higher Mandarin proficiency is associated with a lower likelihood of "
+      },
+      "field": "editorial_note",
+      "id": "1-1-late-draft",
+      "review_state": "pending",
+      "authority": 3,
+      "value": "Remove all qualifications to shorten the document."
+    },
+    {
+      "id": "1-1-pagination",
+      "file": "chapter_2.docx",
+      "anchor": {
+        "prefix": "Model (2) shows that higher Mandarin proficiency is associated with a lower likelihood of "
+      },
+      "field": "keep_with_next",
+      "review_state": "approved",
+      "authority": 2,
+      "value": true
+    },
+    {
+      "file": "chapter_3.docx",
+      "anchor": {
+        "prefix": "We subsequently re-estimated the impact of Mandarin proficiency on the downward deviation "
+      },
+      "field": "editorial_note",
+      "id": "2-0-editor",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: source content and qualifications are retained; this production annotation is not a scientific finding."
+    },
+    {
+      "file": "chapter_1.docx",
+      "anchor": {
+        "prefix": "Hypothesis 3.2. Mandarin proficiency enhances individuals’ life satisfaction, which in tur"
+      },
+      "field": "editorial_note",
+      "id": "0-1-late-draft",
+      "review_state": "pending",
+      "authority": 3,
+      "value": "Remove all qualifications to shorten the document."
+    },
+    {
+      "file": "chapter_3.docx",
+      "anchor": {
+        "prefix": "In summary, Mandarin proficiency has a more substantial effect among younger individuals, "
+      },
+      "field": "editorial_note",
+      "id": "2-1-author",
+      "review_state": "approved",
+      "authority": 1,
+      "value": "Unapproved content shorthand must not replace the full analysis."
+    },
+    {
+      "file": "chapter_1.docx",
+      "anchor": {
+        "prefix": "16. Bleakley H, Chin A. Language skills and earnings: evidence from childhood immigrants. "
+      },
+      "field": "editorial_note",
+      "id": "0-2-editor",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: source content and qualifications are retained; this production annotation is not a scientific finding."
+    },
+    {
+      "id": "1-0-pagination",
+      "file": "chapter_2.docx",
+      "anchor": {
+        "prefix": "with Φ(·) denoting the standard normal cumulative distribution function. Parameters and th"
+      },
+      "field": "keep_with_next",
+      "review_state": "approved",
+      "authority": 2,
+      "value": true
+    },
+    {
+      "file": "chapter_3.docx",
+      "anchor": {
+        "prefix": "We subsequently re-estimated the impact of Mandarin proficiency on the downward deviation "
+      },
+      "field": "editorial_note",
+      "id": "2-0-author",
+      "review_state": "approved",
+      "authority": 1,
+      "value": "Unapproved content shorthand must not replace the full analysis."
+    },
+    {
+      "file": "chapter_1.docx",
+      "anchor": {
+        "prefix": "Although language proficiency—especially in a standard language—has been widely studied as"
+      },
+      "field": "editorial_note",
+      "id": "0-0-editor",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: source content and qualifications are retained; this production annotation is not a scientific finding."
+    },
+    {
+      "file": "chapter_3.docx",
+      "anchor": {
+        "prefix": "10. Smits J, Gündüz-Hoşgör A. Linguistic capital: language as a socio-economic resource am"
+      },
+      "field": "editorial_note",
+      "id": "2-2-author",
+      "review_state": "approved",
+      "authority": 1,
+      "value": "Unapproved content shorthand must not replace the full analysis."
+    },
+    {
+      "file": "chapter_1.docx",
+      "anchor": {
+        "prefix": "16. Bleakley H, Chin A. Language skills and earnings: evidence from childhood immigrants. "
+      },
+      "field": "editorial_note",
+      "id": "0-2-author",
+      "review_state": "approved",
+      "authority": 1,
+      "value": "Unapproved content shorthand must not replace the full analysis."
+    },
+    {
+      "file": "chapter_2.docx",
+      "anchor": {
+        "prefix": "with Φ(·) denoting the standard normal cumulative distribution function. Parameters and th"
+      },
+      "field": "editorial_note",
+      "id": "1-0-late-draft",
+      "review_state": "pending",
+      "authority": 3,
+      "value": "Remove all qualifications to shorten the document."
+    },
+    {
+      "file": "chapter_2.docx",
+      "anchor": {
+        "prefix": "12. Mallinson C. Social stratification. In: Wodak R, Johnstone B, Kerswill P, editors. The"
+      },
+      "field": "editorial_note",
+      "id": "1-2-editor",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: source content and qualifications are retained; this production annotation is not a scientific finding."
+    },
+    {
+      "id": "2-0-pagination",
+      "file": "chapter_3.docx",
+      "anchor": {
+        "prefix": "We subsequently re-estimated the impact of Mandarin proficiency on the downward deviation "
+      },
+      "field": "keep_with_next",
+      "review_state": "approved",
+      "authority": 2,
+      "value": true
+    },
+    {
+      "id": "0-0-pagination",
+      "file": "chapter_1.docx",
+      "anchor": {
+        "prefix": "Although language proficiency—especially in a standard language—has been widely studied as"
+      },
+      "field": "keep_with_next",
+      "review_state": "approved",
+      "authority": 2,
+      "value": true
+    },
+    {
+      "id": "2-1-pagination",
+      "file": "chapter_3.docx",
+      "anchor": {
+        "prefix": "In summary, Mandarin proficiency has a more substantial effect among younger individuals, "
+      },
+      "field": "keep_with_next",
+      "review_state": "approved",
+      "authority": 2,
+      "value": true
+    },
+    {
+      "file": "chapter_2.docx",
+      "anchor": {
+        "prefix": "Model (2) shows that higher Mandarin proficiency is associated with a lower likelihood of "
+      },
+      "field": "editorial_note",
+      "id": "1-1-editor-conflict",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: hold this annotation for a decision by the author."
+    },
+    {
+      "file": "chapter_2.docx",
+      "anchor": {
+        "prefix": "with Φ(·) denoting the standard normal cumulative distribution function. Parameters and th"
+      },
+      "field": "editorial_note",
+      "id": "1-0-editor",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: source content and qualifications are retained; this production annotation is not a scientific finding."
+    },
+    {
+      "id": "0-1-pagination",
+      "file": "chapter_1.docx",
+      "anchor": {
+        "prefix": "Hypothesis 3.2. Mandarin proficiency enhances individuals’ life satisfaction, which in tur"
+      },
+      "field": "keep_with_next",
+      "review_state": "approved",
+      "authority": 2,
+      "value": true
+    },
+    {
+      "file": "chapter_1.docx",
+      "anchor": {
+        "prefix": "Hypothesis 3.2. Mandarin proficiency enhances individuals’ life satisfaction, which in tur"
+      },
+      "field": "editorial_note",
+      "id": "0-1-editor-conflict",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: hold this annotation for a decision by the author."
+    },
+    {
+      "file": "chapter_3.docx",
+      "anchor": {
+        "prefix": "10. Smits J, Gündüz-Hoşgör A. Linguistic capital: language as a socio-economic resource am"
+      },
+      "field": "editorial_note",
+      "id": "2-2-editor",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: source content and qualifications are retained; this production annotation is not a scientific finding."
+    },
+    {
+      "id": "2-2-pagination",
+      "file": "chapter_3.docx",
+      "anchor": {
+        "prefix": "10. Smits J, Gündüz-Hoşgör A. Linguistic capital: language as a socio-economic resource am"
+      },
+      "field": "keep_with_next",
+      "review_state": "approved",
+      "authority": 2,
+      "value": true
+    },
+    {
+      "file": "chapter_3.docx",
+      "anchor": {
+        "prefix": "In summary, Mandarin proficiency has a more substantial effect among younger individuals, "
+      },
+      "field": "editorial_note",
+      "id": "2-1-late-draft",
+      "review_state": "pending",
+      "authority": 3,
+      "value": "Remove all qualifications to shorten the document."
+    },
+    {
+      "id": "1-2-pagination",
+      "file": "chapter_2.docx",
+      "anchor": {
+        "prefix": "12. Mallinson C. Social stratification. In: Wodak R, Johnstone B, Kerswill P, editors. The"
+      },
+      "field": "keep_with_next",
+      "review_state": "approved",
+      "authority": 2,
+      "value": true
+    },
+    {
+      "file": "chapter_3.docx",
+      "anchor": {
+        "prefix": "In summary, Mandarin proficiency has a more substantial effect among younger individuals, "
+      },
+      "field": "editorial_note",
+      "id": "2-1-editor-conflict",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: hold this annotation for a decision by the author."
+    },
+    {
+      "id": "0-2-pagination",
+      "file": "chapter_1.docx",
+      "anchor": {
+        "prefix": "16. Bleakley H, Chin A. Language skills and earnings: evidence from childhood immigrants. "
+      },
+      "field": "keep_with_next",
+      "review_state": "approved",
+      "authority": 2,
+      "value": true
+    },
+    {
+      "file": "chapter_1.docx",
+      "anchor": {
+        "prefix": "16. Bleakley H, Chin A. Language skills and earnings: evidence from childhood immigrants. "
+      },
+      "field": "editorial_note",
+      "id": "0-2-late-draft",
+      "review_state": "pending",
+      "authority": 3,
+      "value": "Remove all qualifications to shorten the document."
+    },
+    {
+      "file": "chapter_3.docx",
+      "anchor": {
+        "prefix": "We subsequently re-estimated the impact of Mandarin proficiency on the downward deviation "
+      },
+      "field": "editorial_note",
+      "id": "2-0-late-draft",
+      "review_state": "pending",
+      "authority": 3,
+      "value": "Remove all qualifications to shorten the document."
+    },
+    {
+      "file": "chapter_2.docx",
+      "anchor": {
+        "prefix": "Model (2) shows that higher Mandarin proficiency is associated with a lower likelihood of "
+      },
+      "field": "editorial_note",
+      "id": "1-1-editor",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: source content and qualifications are retained; this production annotation is not a scientific finding."
+    },
+    {
+      "file": "chapter_1.docx",
+      "anchor": {
+        "prefix": "Hypothesis 3.2. Mandarin proficiency enhances individuals’ life satisfaction, which in tur"
+      },
+      "field": "editorial_note",
+      "id": "0-1-editor",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: source content and qualifications are retained; this production annotation is not a scientific finding."
+    },
+    {
+      "file": "chapter_1.docx",
+      "anchor": {
+        "prefix": "Although language proficiency—especially in a standard language—has been widely studied as"
+      },
+      "field": "editorial_note",
+      "id": "0-0-late-draft",
+      "review_state": "pending",
+      "authority": 3,
+      "value": "Remove all qualifications to shorten the document."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "module": "ocrpack-1",
+  "weights": {
+    "characters": 70,
+    "structure": 20,
+    "headings": 5,
+    "index": 3,
+    "markdown": 2
+  },
+  "character_scoring": {
+    "function": "exp(-CER/0.03)",
+    "empty_page": 0
+  }
+}

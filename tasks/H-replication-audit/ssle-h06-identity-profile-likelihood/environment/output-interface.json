@@ -1,0 +1,254 @@
+{
+  "audit.csv": {
+    "columns": [
+      "sample",
+      "id",
+      "stakes",
+      "term",
+      "check",
+      "stored_value",
+      "reconstructed_value",
+      "status",
+      "source"
+    ],
+    "identifiers": {
+      "sample": [
+        "first",
+        "pooled",
+        "second"
+      ],
+      "term": [
+        "1",
+        "2"
+      ],
+      "check": [
+        "endpoint_class",
+        "immigrant_interaction",
+        "impatient",
+        "largelong",
+        "largestakes",
+        "longterm",
+        "round_partition",
+        "switch_alternate",
+        "typo_repair",
+        "white"
+      ]
+    }
+  },
+  "coefficients.csv": {
+    "columns": [
+      "sample",
+      "group",
+      "model",
+      "variant",
+      "parameter",
+      "estimate",
+      "model_se",
+      "cluster_se_uncorrected",
+      "cluster_se_corrected",
+      "p",
+      "ci_lower",
+      "ci_upper"
+    ],
+    "identifiers": {
+      "sample": [
+        "first",
+        "pooled",
+        "second"
+      ],
+      "model": [
+        "design",
+        "immigrant",
+        "type11",
+        "type12",
+        "type21",
+        "type22"
+      ],
+      "variant": [
+        "baseline",
+        "typo_repair"
+      ],
+      "group": [
+        "asian",
+        "black",
+        "white"
+      ]
+    }
+  },
+  "medians.csv": {
+    "columns": [
+      "sample",
+      "variant",
+      "type",
+      "treatment",
+      "linear_prediction",
+      "median_rate",
+      "treatment_control_ratio"
+    ],
+    "identifiers": {
+      "sample": [
+        "first",
+        "pooled",
+        "second"
+      ],
+      "variant": [
+        "baseline",
+        "typo_repair"
+      ]
+    }
+  },
+  "models.csv": {
+    "columns": [
+      "sample",
+      "group",
+      "model",
+      "variant",
+      "N",
+      "G",
+      "loglik",
+      "sigma",
+      "convergence",
+      "gradient_norm"
+    ],
+    "identifiers": {
+      "sample": [
+        "first",
+        "pooled",
+        "second"
+      ],
+      "model": [
+        "design",
+        "immigrant",
+        "type11",
+        "type12",
+        "type21",
+        "type22"
+      ],
+      "variant": [
+        "baseline",
+        "typo_repair"
+      ],
+      "group": [
+        "asian",
+        "black",
+        "white"
+      ]
+    }
+  },
+  "samples.csv": {
+    "columns": [
+      "sample",
+      "stage",
+      "reason",
+      "rows",
+      "subjects",
+      "group",
+      "model",
+      "variant"
+    ],
+    "identifiers": {
+      "sample": [
+        "first",
+        "pooled",
+        "second"
+      ],
+      "model": [
+        "",
+        "design",
+        "immigrant",
+        "type11",
+        "type12",
+        "type21",
+        "type22"
+      ],
+      "variant": [
+        "",
+        "baseline",
+        "typo_repair"
+      ],
+      "group": [
+        "",
+        "asian",
+        "black",
+        "white"
+      ],
+      "stage": [
+        "estimation",
+        "input"
+      ]
+    }
+  },
+  "profile_likelihood.json": {
+    "container": "list of records",
+    "keys": {
+      "sample": "first|second|pooled",
+      "terms": "array[string]",
+      "n": "integer",
+      "row_keys": "array[id:stakes:term] preserving retained source order",
+      "mle": {
+        "beta": "number",
+        "theta": "array[number] in terms order",
+        "loglik": "number",
+        "nuisance_max_score": "number"
+      },
+      "grid": [
+        {
+          "beta": "number",
+          "theta": "array[number] in terms order",
+          "loglik": "number",
+          "nuisance_max_score": "number"
+        }
+      ],
+      "lower": {
+        "beta": "number",
+        "theta": "array[number] in terms order",
+        "loglik": "number",
+        "nuisance_max_score": "number"
+      },
+      "upper": {
+        "beta": "number",
+        "theta": "array[number] in terms order",
+        "loglik": "number",
+        "nuisance_max_score": "number"
+      },
+      "critical": "number",
+      "null_LR": "number",
+      "null_p": "number"
+    },
+    "equivalent_layouts": "MLE may be split into scalar mle,mle_theta,mle_loglik,mle_nuisance_max_score or a complete six-vector with separately declared likelihood/score. Scalar interval endpoints alone do not supply required nuisance vectors."
+  },
+  "cluster_deletion.json": {
+    "container": "list of records",
+    "keys": {
+      "sample": "first|second|pooled",
+      "terms": "array[string]",
+      "row_keys": "array[id:stakes:term]",
+      "theta": "array[number]",
+      "information": "matrix[number]",
+      "clusters": [
+        {
+          "id": "source subject identifier",
+          "score": "array[number]",
+          "deletion_delta": "array[number]"
+        }
+      ],
+      "top_refits": [
+        {
+          "id": "source subject identifier",
+          "n": "integer",
+          "subjects": "integer",
+          "theta": "array[number]",
+          "loglik": "number",
+          "max_score": "number",
+          "treatment_cluster_se": "number"
+        }
+      ]
+    }
+  },
+  "_scope": {
+    "purpose": "Vocabulary and output layout only. Numerical estimands, tolerances, samples and required checks are defined by protocol.md. Additional explicitly labelled equivalent representations are accepted when independently verifiable.",
+    "scale_uncertainty": "model_se refers to observed-information SE. cluster_se_uncorrected/corrected refer to cluster sandwich uncertainty. Do not substitute one in another field.",
+    "profile_limit": "finite_profile_limit status distinguishes converged informative submodel from a finite full-model MLE.",
+    "audit_partitions": "Complete pooled endpoint records may supply round-specific checks through exact source-ID partitions; replacement audit is Asian-only."
+  }
+}

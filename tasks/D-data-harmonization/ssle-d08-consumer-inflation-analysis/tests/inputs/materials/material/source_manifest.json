@@ -1,0 +1,85 @@
+{
+  "task": "C10",
+  "files": [
+    {
+      "id": "full_eu_prc_hicp_manr",
+      "filename": "full_eu_prc_hicp_manr.json",
+      "upstream_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_manr?lang=EN&sinceTimePeriod=2015&untilTimePeriod=2023&geo=DE&geo=FR&geo=IT&geo=ES&geo=PL&geo=NL&unit=RCH_A",
+      "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_manr?lang=EN&sinceTimePeriod=2015&untilTimePeriod=2023&geo=DE&geo=FR&geo=IT&geo=ES&geo=PL&geo=NL&unit=RCH_A",
+      "bytes": 3416656,
+      "sha256": "c9250510f3294c75990d2d64543158256b0a3d3af59da61e9cacedd3d9890c5b",
+      "retrieved_at_utc": "2026-11-17T07:27:13.812437+00:00",
+      "format": "eurostat",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "dataset": "HICP - monthly data (annual rate of change) (1997-2025)",
+      "dimensions": [
+        "freq",
+        "unit",
+        "coicop",
+        "geo",
+        "time"
+      ],
+      "sizes": [
+        1,
+        1,
+        467,
+        6,
+        108
+      ],
+      "non_null": 256852,
+      "updated": "2026-02-06T23:00:00+0100",
+      "labels": {
+        "unit": {
+          "RCH_A": "Annual rate of change"
+        },
+        "geo": {
+          "DE": "Germany",
+          "ES": "Spain",
+          "FR": "France",
+          "IT": "Italy",
+          "NL": "Netherlands",
+          "PL": "Poland"
+        }
+      }
+    },
+    {
+      "id": "eu_api",
+      "filename": "eu_api.html",
+      "upstream_url": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-introduction",
+      "final_url": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-introduction",
+      "bytes": 217119,
+      "sha256": "a6c7899ee76415825a9bd286246f7e7c3b2ee347461e6e17609f2041a10acf97",
+      "retrieved_at_utc": "2026-11-17T07:26:34.601787+00:00",
+      "format": "html",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "title": "API - Introduction - User guides - Eurostat",
+      "text_characters": 8467
+    },
+    {
+      "id": "eu_hicp_method",
+      "filename": "eu_hicp_method.html",
+      "upstream_url": "https://ec.europa.eu/eurostat/web/hicp/methodology",
+      "final_url": "https://ec.europa.eu/eurostat/web/hicp/methodology",
+      "bytes": 198105,
+      "sha256": "307b889c6f95a7f728b9a7dd019f29060bcd66695c7305298843d0d1f3e2cd13",
+      "retrieved_at_utc": "2026-11-17T07:26:34.604851+00:00",
+      "format": "html",
+      "original_bytes_unchanged": true,
+      "validation": "parsed_actual_file",
+      "license_note": "Official source retained with attribution; source publication does not imply a new license grant from this design package.",
+      "title": "Methodology - Harmonised Indices of Consumer Prices (HICP) - Eurostat",
+      "text_characters": 4890
+    }
+  ],
+  "raw_bytes_unmodified": true,
+  "acquired": true,
+  "status": "format_and_content_profile_verified_not_full_task_oracle",
+  "derivative_files": [
+    "source_manifest.json",
+    "request.json"
+  ]
+}

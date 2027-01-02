@@ -1,0 +1,260 @@
+{
+  "coverage.csv": {
+    "columns": [
+      "participant",
+      "session",
+      "file",
+      "target_count",
+      "resolved_count",
+      "status",
+      "reason"
+    ]
+  },
+  "trials.csv": {
+    "columns": [
+      "file",
+      "sheet",
+      "target_row",
+      "participant",
+      "session",
+      "trial_index",
+      "condition",
+      "duration_ms",
+      "target",
+      "response",
+      "correct",
+      "cue_row",
+      "ctoa_row",
+      "iti_row",
+      "response_rows",
+      "feedback_row",
+      "status",
+      "reason"
+    ],
+    "identifiers": {
+      "condition": [
+        "Cue",
+        "NoCue"
+      ]
+    }
+  },
+  "starts.csv": {
+    "columns": [
+      "participant",
+      "condition",
+      "domain",
+      "start_index",
+      "start_v",
+      "start_t0",
+      "start_pg",
+      "v",
+      "t0",
+      "pg",
+      "nll",
+      "success",
+      "message"
+    ],
+    "identifiers": {
+      "domain": [
+        "historical",
+        "nonnegative"
+      ],
+      "condition": [
+        "Cue",
+        "NoCue"
+      ]
+    }
+  },
+  "inference.json": {
+    "analyses": {
+      "type": "array",
+      "items": {
+        "name": "str",
+        "participant_ids": {
+          "type": "array",
+          "items": "str"
+        },
+        "status": "str",
+        "reason": "str",
+        "tests": {
+          "v": {
+            "n": "int",
+            "mean_difference": "float",
+            "sd_difference": "float",
+            "t": "float",
+            "df": "int",
+            "p": "float"
+          },
+          "t0": {
+            "n": "int",
+            "mean_difference": "float",
+            "sd_difference": "float",
+            "t": "float",
+            "df": "int",
+            "p": "float"
+          }
+        }
+      }
+    }
+  },
+  "fits.csv": {
+    "columns": [
+      "participant",
+      "condition",
+      "domain",
+      "v",
+      "t0",
+      "pg",
+      "nll",
+      "converged",
+      "negative_threshold",
+      "variance_explained",
+      "status"
+    ],
+    "identifiers": {
+      "domain": [
+        "historical",
+        "nonnegative"
+      ],
+      "condition": [
+        "Cue",
+        "NoCue"
+      ]
+    }
+  },
+  "events.csv": {
+    "columns": [
+      "file",
+      "sheet",
+      "row",
+      "subject",
+      "session",
+      "event_type",
+      "code",
+      "time"
+    ]
+  },
+  "cells.csv": {
+    "columns": [
+      "participant",
+      "condition",
+      "duration_ms",
+      "k",
+      "n",
+      "proportion"
+    ],
+    "identifiers": {
+      "condition": [
+        "Cue",
+        "NoCue"
+      ]
+    }
+  },
+  "port_audit.json": {
+    "invocations": {
+      "type": "array",
+      "items": {
+        "command": {
+          "type": "array",
+          "items": "str"
+        },
+        "exit_code": "int",
+        "stdout": "str",
+        "stderr": "str"
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "claim": "str",
+        "port_lines": {
+          "type": "array",
+          "items": "int"
+        },
+        "workbook_coordinates": {
+          "type": "array",
+          "items": "str"
+        },
+        "evidence": "str",
+        "impact": "str"
+      }
+    },
+    "comparisons": {
+      "type": "array",
+      "items": {
+        "name": "str",
+        "cohort": {
+          "type": "array",
+          "items": "str"
+        },
+        "metrics": {
+          "condition": "str",
+          "port_v": "float",
+          "port_t0": "float",
+          "port_pg": "float",
+          "sse": "float",
+          "delta_v": "float",
+          "delta_t0": "float",
+          "delta_pg": "float"
+        },
+        "status": "str",
+        "reason": "str"
+      }
+    }
+  },
+  "curves.csv": {
+    "columns": [
+      "participant",
+      "condition",
+      "domain",
+      "duration_ms",
+      "k",
+      "n",
+      "observed",
+      "predicted"
+    ],
+    "identifiers": {
+      "domain": [
+        "historical",
+        "nonnegative"
+      ],
+      "condition": [
+        "Cue",
+        "NoCue"
+      ]
+    }
+  },
+  "global_threshold_audit.json": [
+    {
+      "participant": "str",
+      "condition": "Cue | NoCue",
+      "domain": "historical | nonnegative",
+      "regimes": [
+        {
+          "regime": "int0..8",
+          "order": [
+            "alpha",
+            "a",
+            "v"
+          ],
+          "point": [
+            "float"
+          ],
+          "probabilities": [
+            "float"
+          ],
+          "nll": "float",
+          "dual": [
+            "nonnegative_float"
+          ],
+          "scaled_stationarity": "nonnegative_float",
+          "complementarity": "nonnegative_float"
+        }
+      ],
+      "winning_regime": "int0..8",
+      "global_nll": "float",
+      "source_nll": "float",
+      "source_gap": "float"
+    }
+  ]
+}

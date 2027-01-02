@@ -1,0 +1,237 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-d07-urbanization-ageing-comparison",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "C08-R01",
+  "C08-R02",
+  "C08-R03",
+  "C08-R04",
+  "C08-R05",
+  "C08-R06",
+  "C08-R07",
+  "C08-R08",
+  "C08-R09",
+  "C08-R10",
+  "C08-R11",
+  "C08-R12",
+  "C08-R13",
+  "C08-R14",
+  "C08-R15",
+  "C08-R16",
+  "C08-R17",
+  "C08-R18",
+  "C08-R19",
+  "C08-R20"
+ ],
+ "unscored_native_ids": {},
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Weighted means use a common support for numerator and denominator",
+   "native_ids": [
+    "C08-R06"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Mixing country sets between numerator and denominator silently changes the population being averaged (denominator error)."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Aggregates excluded from the country set (no double counting)",
+   "native_ids": [
+    "C08-R07"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Adding world/regional aggregates to member countries double counts population (aggregate-as-country)."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "run.sh rebuilds all deliverables offline from the originals",
+   "native_ids": [
+    "C08-R19"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A harmonized dataset that cannot be regenerated from the frozen originals by the documented command cannot be audited or reused; native check executes the public run.sh offline into an empty output directory and compares the rebuilt science values."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 10,
+   "title": "Age shares 0-14, 65+ and residual 15-64 mapped to actual definitions",
+   "native_ids": [
+    "C08-R01"
+   ],
+   "rationale": "Measurement validity of the harmonized data (core scientific content)."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Residual 15-64 share derived only when both components valid and in range; no silent clipping",
+   "native_ids": [
+    "C08-R02"
+   ],
+   "rationale": "Correct derived quantity / estimation rule (core scientific content)."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "National urban definitions and metadata limits kept; no uniform density threshold claimed",
+   "native_ids": [
+    "C08-R03"
+   ],
+   "rationale": "Measurement validity of the harmonized data (core scientific content)."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Derived counts (population x share) labelled as estimates, not published headcounts",
+   "native_ids": [
+    "C08-R04"
+   ],
+   "rationale": "Correct derived quantity / estimation rule (core scientific content)."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Equal-country and population-weighted means computed separately; missing weights not set to 1",
+   "native_ids": [
+    "C08-R05"
+   ],
+   "rationale": "Correct derived quantity / estimation rule (core scientific content)."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Full 2000-2023 domain kept; no linear-trend filling",
+   "native_ids": [
+    "C08-R08"
+   ],
+   "rationale": "Measurement validity of the harmonized data (core scientific content)."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Dependency ratio caveat: age proxy is not economic burden",
+   "native_ids": [
+    "C08-R09"
+   ],
+   "rationale": "Claims and interpretation calibrated to the evidence."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Proportion checks use unrounded values",
+   "native_ids": [
+    "C08-R10"
+   ],
+   "rationale": "Measurement validity of the harmonized data (core scientific content)."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Co-movement of urbanisation and ageing not interpreted causally",
+   "native_ids": [
+    "C08-R11"
+   ],
+   "rationale": "Claims and interpretation calibrated to the evidence."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Report tables reconcile with both averaging sheets",
+   "native_ids": [
+    "C08-R12"
+   ],
+   "rationale": "Claims and interpretation calibrated to the evidence."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Workbook complete and operable (required sheets, filters, frozen headers, types, units, missing notes)",
+   "native_ids": [
+    "C08-R13"
+   ],
+   "rationale": "Deliverable contract / presentation; kept low weight."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Key calculations reviewable as live formulas or explicit source cells; no error values",
+   "native_ids": [
+    "C08-R14"
+   ],
+   "rationale": "Deliverable contract / presentation; kept low weight."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Word note states real sources, processing rules, findings and limits",
+   "native_ids": [
+    "C08-R15"
+   ],
+   "rationale": "Deliverable contract / presentation; kept low weight."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "PDF rendered from the current Word file, searchable and consistent with the workbook",
+   "native_ids": [
+    "C08-R16"
+   ],
+   "rationale": "Deliverable contract / presentation; kept low weight."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "All analysed observations come from the originals with source values and provenance",
+   "native_ids": [
+    "C08-R17"
+   ],
+   "rationale": "Data authenticity beyond the hard-fail floor."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Source hashes unchanged; acquired / source-missing / parse-failure / incomparable gaps distinguished",
+   "native_ids": [
+    "C08-R18"
+   ],
+   "rationale": "Audit trail and provenance accounting."
+  },
+  {
+   "id": "R20",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Real execution record and join/aggregate verification, not just declarations",
+   "native_ids": [
+    "C08-R20"
+   ],
+   "rationale": "Audit trail and provenance accounting."
+  }
+ ],
+ "review_notes": [
+  "C*-R19 (offline rebuild) is a hard-fail as in d03, but natively it also requires rebuilt science values to match the oracle, so it double-penalises science errors; consider splitting execution success (veto) from value agreement (cumulative).",
+  "C08-R02 and R08 are zeroed when the boundary rebuild fails (global_ok), coupling science items to R19."
+ ]
+}

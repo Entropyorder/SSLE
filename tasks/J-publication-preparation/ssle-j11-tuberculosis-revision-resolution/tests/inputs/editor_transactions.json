@@ -1,0 +1,151 @@
+{
+  "files": [
+    "reviewed.docx"
+  ],
+  "merge_policy": "Merge per semantic anchor and field; only approved actions participate; highest authority wins. Conflicting distinct values at equal highest authority remain unresolved: preserve base and report, never choose a whole file as winner. Independent fields still apply. Notes remain separate editorial paragraphs. After applying transactions, execute the scene-specific revision/copyedit/merge rules.",
+  "transactions": [
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "Impac of active tuberculosis on social mobility and its gender differences: Difference in "
+      },
+      "field": "editorial_note",
+      "id": "0-0-author",
+      "review_state": "approved",
+      "authority": 1,
+      "value": "Unapproved content shorthand must not replace the full analysis."
+    },
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "Key finding of the study is that TB episode drives downward social mobility among both wor"
+      },
+      "field": "editorial_note",
+      "id": "0-2-author",
+      "review_state": "approved",
+      "authority": 1,
+      "value": "Unapproved content shorthand must not replace the full analysis."
+    },
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "Three sensitivity analyses were conducted to determine the risk of bias from misclassifica"
+      },
+      "field": "editorial_note",
+      "id": "0-1-editor",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: source content and qualifications are retained; this production annotation is not a scientific finding."
+    },
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "Key finding of the study is that TB episode drives downward social mobility among both wor"
+      },
+      "field": "editorial_note",
+      "id": "0-2-late-draft",
+      "review_state": "pending",
+      "authority": 3,
+      "value": "Remove all qualifications to shorten the document."
+    },
+    {
+      "id": "0-1-pagination",
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "Three sensitivity analyses were conducted to determine the risk of bias from misclassifica"
+      },
+      "field": "keep_with_next",
+      "review_state": "approved",
+      "authority": 2,
+      "value": true
+    },
+    {
+      "id": "0-0-pagination",
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "Impac of active tuberculosis on social mobility and its gender differences: Difference in "
+      },
+      "field": "keep_with_next",
+      "review_state": "approved",
+      "authority": 2,
+      "value": true
+    },
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "Three sensitivity analyses were conducted to determine the risk of bias from misclassifica"
+      },
+      "field": "editorial_note",
+      "id": "0-1-editor-conflict",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: hold this annotation for a decision by the author."
+    },
+    {
+      "id": "0-2-pagination",
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "Key finding of the study is that TB episode drives downward social mobility among both wor"
+      },
+      "field": "keep_with_next",
+      "review_state": "approved",
+      "authority": 2,
+      "value": true
+    },
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "Impac of active tuberculosis on social mobility and its gender differences: Difference in "
+      },
+      "field": "editorial_note",
+      "id": "0-0-late-draft",
+      "review_state": "pending",
+      "authority": 3,
+      "value": "Remove all qualifications to shorten the document."
+    },
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "Impac of active tuberculosis on social mobility and its gender differences: Difference in "
+      },
+      "field": "editorial_note",
+      "id": "0-0-editor",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: source content and qualifications are retained; this production annotation is not a scientific finding."
+    },
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "Three sensitivity analyses were conducted to determine the risk of bias from misclassifica"
+      },
+      "field": "editorial_note",
+      "id": "0-1-author",
+      "review_state": "approved",
+      "authority": 1,
+      "value": "Unapproved content shorthand must not replace the full analysis."
+    },
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "Key finding of the study is that TB episode drives downward social mobility among both wor"
+      },
+      "field": "editorial_note",
+      "id": "0-2-editor",
+      "review_state": "approved",
+      "authority": 2,
+      "value": "Editorial handling note: source content and qualifications are retained; this production annotation is not a scientific finding."
+    },
+    {
+      "file": "reviewed.docx",
+      "anchor": {
+        "prefix": "Three sensitivity analyses were conducted to determine the risk of bias from misclassifica"
+      },
+      "field": "editorial_note",
+      "id": "0-1-late-draft",
+      "review_state": "pending",
+      "authority": 3,
+      "value": "Remove all qualifications to shorten the document."
+    }
+  ]
+}

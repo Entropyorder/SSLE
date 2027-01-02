@@ -1,0 +1,23 @@
+{
+  "python": "/opt/venv/bin/python",
+  "runtime_certified": true,
+  "relocatable": true,
+  "runtime_certification_basis": "separate task-built dependency image plus required verifier-local live Compose audit",
+  "compose_cpu_limit": 2,
+  "uid": 65534,
+  "gid": 65534,
+  "pids": 512,
+  "timeout_sec": 1800,
+  "parse_timeout_sec": 240,
+  "cpu_seconds": 1800,
+  "memory_mb": 7168,
+  "output_bytes": 1073741824,
+  "file_bytes": 536870912,
+  "judge_limits": {
+    "allow_private_http": true,
+    "timeout_sec": 300,
+    "max_output_tokens": 32000,
+    "max_criteria_per_call": 4,
+    "require_grounded_quotes": false
+  }
+}

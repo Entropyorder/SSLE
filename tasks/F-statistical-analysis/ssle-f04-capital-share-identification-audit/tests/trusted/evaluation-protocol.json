@@ -1,0 +1,15 @@
+{
+  "rubric_version": "5.0.0",
+  "judge_protocol": "narrative-judge-2.5.0",
+  "judge_model": "${SSLE_JUDGE_MODEL}",
+  "samples": 3,
+  "prompt_source_sha256": "b6e3bb11c41b8acbc9666309040ebe6ecbefb8acbfe19e4ece98cef92803f060",
+  "judge_stability_repetitions_required": 8,
+  "scientific_checks": 20,
+  "narrative_checks": 3,
+  "calibration_target": {
+    "deepseek_reward_strictly_less_than": 0.4
+  },
+  "candidate_source_execution": "Separate unprivileged Linux process, no external network",
+  "reference_local_seconds": 145.42200000000048
+}

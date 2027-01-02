@@ -1,0 +1,180 @@
+{
+  "materials": [
+    {
+      "file": "page-008.png",
+      "sha256": "a4280b28b47fac68fc87407054984222e0a378676691a58e723e3b58a6802e94",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CADAL01060126_%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu",
+      "license_evidence": "Commons exact-file metadata marks Public domain; extmetadata and immutable source identity stored in this evidence packet. Selected page raster is converted from downloaded JPEG to PNG without changing decoded RGB pixels. Original full file was not downloaded due HTTP429; original SHA1 is metadata only, not a local original-file verification.",
+      "derived_from": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/CADAL01060126_%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu/page8-1920px-CADAL01060126_%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_file": "CADAL01060126 四明叢書·四明人鑑.djvu",
+        "source_page": 8,
+        "source_sha1_metadata": "7a0b4d1ab6a8959f6c0d541d08a781aa9ac615cf",
+        "retrieved_at": 1794893138.883887,
+        "bytes": 697024,
+        "sha256": "18138f4d30727255ee2cfb5af4deb6dd6b052cf001c05d04c8caee6545334852",
+        "type": "Commons generated page raster, not original file download"
+      }
+    },
+    {
+      "file": "page-009.png",
+      "sha256": "8d4a9c6124bc1db677884bb1a9d37f094e423d361c895c22af334fb3f8139406",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CADAL01060126_%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu",
+      "license_evidence": "Commons exact-file metadata marks Public domain; extmetadata and immutable source identity stored in this evidence packet. Selected page raster is converted from downloaded JPEG to PNG without changing decoded RGB pixels. Original full file was not downloaded due HTTP429; original SHA1 is metadata only, not a local original-file verification.",
+      "derived_from": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/CADAL01060126_%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu/page9-1920px-CADAL01060126_%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_file": "CADAL01060126 四明叢書·四明人鑑.djvu",
+        "source_page": 9,
+        "source_sha1_metadata": "7a0b4d1ab6a8959f6c0d541d08a781aa9ac615cf",
+        "retrieved_at": 1794893140.245215,
+        "bytes": 616840,
+        "sha256": "54f3a01787dd43ec2803dc4a8a1fa75d5605ae271d08f346b2f9250c236e78e3",
+        "type": "Commons generated page raster, not original file download"
+      }
+    }
+  ],
+  "source_file": "CADAL01060126 四明叢書·四明人鑑.djvu",
+  "source_metadata": {
+    "size": 6162402,
+    "width": 3108,
+    "height": 6036,
+    "pagecount": 180,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/CADAL01060126_%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionurl": "https://commons.wikimedia.org/wiki/File:CADAL01060126_%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu",
+    "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/83763744",
+    "sha1": "7a0b4d1ab6a8959f6c0d541d08a781aa9ac615cf",
+    "extmetadata": {
+      "DateTime": {
+        "value": "2019-11-08 00:52:26",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "<div class=\"fn\">\n四明叢書·四明人鑑</div>",
+        "source": "commons-desc-page"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "四明叢書|四明人鑑|PD Old|CC-PD-Mark|Books without Wikidata item|Scans from the China Academic Digital Associative Library",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Artist": {
+        "value": "<div class=\"fn value\">\n(民國)张寿镛</div>",
+        "source": "commons-desc-page"
+      },
+      "ImageDescription": {
+        "value": "<div class=\"description\">\n彚編·郡邑類</div>",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Tsinghua_University\" class=\"extiw\" title=\"w:en:Tsinghua University\"><span title=\"public university in Beijing, China\">Tsinghua University</span></a>\n</bdi>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Public domain",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Copyrighted": {
+        "value": "False",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "pd",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    }
+  },
+  "source_api_receipt": {
+    "url": "https://commons.wikimedia.org/w/api.php?format=json&formatversion=2&action=query&titles=File%3ACADAL01060126+%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu%7CFile%3ASibu+Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu%7CFile%3A%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf%7CFile%3AWUL-bunko08+d0414+%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf%7CFile%3AKoseinikki+%28%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98%29.pdf&prop=imageinfo&iiprop=url%7Csize%7Csha1%7Cextmetadata",
+    "resolved_url": "https://commons.wikimedia.org/w/api.php?format=json&formatversion=2&action=query&titles=File%3ACADAL01060126+%E5%9B%9B%E6%98%8E%E5%8F%A2%E6%9B%B8%C2%B7%E5%9B%9B%E6%98%8E%E4%BA%BA%E9%91%91.djvu%7CFile%3ASibu+Congkan0086-%E6%B2%88%E7%B4%84-%E7%AB%B9%E6%9B%B8%E7%B4%80%E5%B9%B4-1-1.djvu%7CFile%3A%E5%88%A9%E7%91%AA%E7%AB%87%E8%A1%8C%E5%AF%A6.pdf%7CFile%3AWUL-bunko08+d0414+%E6%99%AF%E6%95%99%E6%B5%81%E8%A1%8C%E4%B8%AD%E5%9C%8B%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE.pdf%7CFile%3AKoseinikki+%28%E8%88%AA%E8%A5%BF%E6%97%A5%E8%A8%98%29.pdf&prop=imageinfo&iiprop=url%7Csize%7Csha1%7Cextmetadata",
+    "retrieved_at": 1794892150.178724,
+    "bytes": 11158,
+    "sha256": "21876e30faa709310a229e73d73d4540942391f19f829f1673f2926882e95407",
+    "content_type": "application/json; charset=utf-8"
+  },
+  "reference_license": {
+    "batchcomplete": true,
+    "query": {
+      "rightsinfo": {
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.zh",
+        "text": "Creative Commons Attribution-Share Alike 4.0"
+      }
+    }
+  },
+  "reference_revisions": [
+    {
+      "title": "Page:CADAL01060126 四明叢書·四明人鑑.djvu/8",
+      "revid": 2125418,
+      "timestamp": "2022-04-22T06:53:58Z",
+      "quality": 4,
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2125418",
+      "raw_revision": {
+        "revid": 2125418,
+        "parentid": 2034847,
+        "timestamp": "2022-04-22T06:53:58Z",
+        "slots": {
+          "main": {
+            "contentmodel": "proofread-page",
+            "contentformat": "text/x-wiki",
+            "content": "<noinclude><pagequality level=\"4\" user=\"Unite together\" /></noinclude>劉午亭先生傳略\n\n劉先生諱慈孚一名德崇號午亭鎮海崑亭人事母孝教子嚴與鄉里鄰䣊交必以誠蓋德行君子也天資豪爽日以琴書圖畫蒔花飲酒自適其性尤好吟詠凡目之所營人事之所值風俗之所繫良朋契友之往來里叟野老之談論悉著之於詩自號雲閑子即以名其詩有雲閑詩草四卷邑中耆舊詩拾遺若干卷又竭數年心力繪四明人鑑圖其見於文學者如此陳繼聰孝廉序先生詩稱為超塵之外得林泉之趣吐詞多雅為蛟<noinclude></noinclude>"
+          }
+        }
+      }
+    },
+    {
+      "title": "Page:CADAL01060126 四明叢書·四明人鑑.djvu/9",
+      "revid": 2125423,
+      "timestamp": "2022-04-22T06:58:08Z",
+      "quality": 4,
+      "permalink": "https://zh.wikisource.org/w/index.php?oldid=2125423",
+      "raw_revision": {
+        "revid": 2125423,
+        "parentid": 2034848,
+        "timestamp": "2022-04-22T06:58:08Z",
+        "slots": {
+          "main": {
+            "contentmodel": "proofread-page",
+            "contentformat": "text/x-wiki",
+            "content": "<noinclude><pagequality level=\"4\" user=\"Unite together\" /></noinclude>川後起之雋虞景璜孝廉序稱劉丈僻居萬山之中佐以詩畫發為詩歌意氣邁放而按之物情無不盡者王侍講榮商輯蛟川耆舊詩補稱先生嗜酒詩能書畫嘗留心鄉邦文獻此先生之見推於先達者先生生於道光廿二年壬寅七月廿五日丑時卒於光緒廿九年癸卯七月初五日午時享年六十歲元配王氏生道光十九年己亥三月十九日卯時生子三長和均次和壎三和坊女二鄉後學鄭岱雲謹識<noinclude></noinclude>"
+          }
+        }
+      }
+    }
+  ],
+  "attribution": "Wikisource page contributors, full revisions and editor metadata retained; CC BY-SA terms per stored rightsinfo",
+  "changes": [
+    {
+      "change": "移除非正文wiki模板和链接，保留实际可见文字；标题归类为主代理根据同版图像的结构标注。"
+    }
+  ],
+  "expert_certified": false,
+  "material_group": "siming-same-edition",
+  "image_receipts": "Actual selected page rasters and local hashes are verified; full source SHA1 is Commons metadata only."
+}

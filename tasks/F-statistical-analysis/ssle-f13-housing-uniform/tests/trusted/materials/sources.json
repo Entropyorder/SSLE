@@ -1,0 +1,46 @@
+{
+  "csv_hdc.zip": {
+    "url": "https://www2.census.gov/programs-surveys/acs/data/pums/2024/1-Year/csv_hdc.zip",
+    "sha256": "446dd019c2dbfef62331c527cb3cc1db1435f537e88ff081dbf66a0a05a86a59",
+    "bytes": 662760
+  },
+  "csv_pdc.zip": {
+    "url": "https://www2.census.gov/programs-surveys/acs/data/pums/2024/1-Year/csv_pdc.zip",
+    "sha256": "8e7e51aae5f3ddb7b63aae56eaadcfcdfb3fe2b15bcbdc0f1b8c78a6a76b8631",
+    "bytes": 1267545
+  },
+  "dictionary.txt": {
+    "url": "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/data_dict/PUMS_Data_Dictionary_2024.txt",
+    "sha256": "9a98282277aa7f2dafb12b0bdf38b258689d3a1a9c2abbd9b5e2c1ddde6f7b32",
+    "bytes": 306867
+  },
+  "accuracy.pdf": {
+    "url": "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/accuracy/2024AccuracyPUMS.pdf",
+    "sha256": "bbf08e33f99272f1d014b4d0e5cd9ac8c5258bf172aacd2eeb5f1008f377ce26",
+    "bytes": 382948
+  },
+  "anchor.pdf": {
+    "production_only": true,
+    "distributed": false,
+    "url": "https://www.jchs.harvard.edu/sites/default/files/reports/files/Harvard_JCHS_Americas_Rental_Housing_2026.pdf",
+    "sha256": "1ef9277ca9a3b635728dfcf7c37c663b43009bf08be32ad651c19e4d9886aace",
+    "bytes": 12984440
+  },
+  "research-page.html": {
+    "production_only": true,
+    "distributed": false,
+    "url": "https://www.jchs.harvard.edu/research-areas/working-papers/rent-eats-more-residual-income-housing-cost-burdens-2019-2023",
+    "sha256": "e3b73037065c3ce9a469a85e0309b01715a11bc7c6f3bfb72b672c7eac438b91",
+    "bytes": 40362
+  },
+  "psam_h11.csv": {
+    "from": "csv_hdc.zip",
+    "sha256": "9cf40696496ce3abad416ec02d1d839a97291c5ad3d442b52f20e48e4589ec42",
+    "bytes": 2298789
+  },
+  "psam_p11.csv": {
+    "from": "csv_pdc.zip",
+    "sha256": "50d60ef14b248da2bc1cc9a9df3be4aa51a0b385fcec7c6a962e76d26f1c0788",
+    "bytes": 4670143
+  }
+}

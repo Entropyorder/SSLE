@@ -1,0 +1,20 @@
+{
+  "entrypoint": [
+    "python",
+    "analysis.py",
+    "MATERIAL_DIRECTORY",
+    "OUTPUT_DIRECTORY"
+  ],
+  "cpu_seconds": 900,
+  "wall_seconds": 1200,
+  "address_space_bytes": 2147483648,
+  "blas_threads": 1,
+  "network": false,
+  "code_and_inputs": "read-only",
+  "generated_files": "Write to OUTPUT_DIRECTORY; use TMPDIR for scratch.",
+  "maximum_file_bytes": 33554432,
+  "maximum_bundle_bytes": 134217728,
+  "maximum_entries": 2048,
+  "ordinary_source_names": "User-created tests/, solution.py and similar ordinary sources are permitted; .git and .env are omitted.",
+  "scoring": "Replay contributes only its declared criterion; no global failure cap."
+}

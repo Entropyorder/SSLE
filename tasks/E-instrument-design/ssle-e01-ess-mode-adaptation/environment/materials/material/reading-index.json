@@ -1,0 +1,498 @@
+[
+  {
+    "file": "ess12.pdf",
+    "page_count": 105,
+    "method": "Verbatim PDF text keyword location, not authoritative module boundaries or an answer. Read surrounding pages and actual question IDs.",
+    "hits": [
+      {
+        "pdf_page": 2,
+        "matched_terms": [
+          "wellbeing"
+        ]
+      },
+      {
+        "pdf_page": 8,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 9,
+        "matched_terms": [
+          "feel"
+        ]
+      },
+      {
+        "pdf_page": 10,
+        "matched_terms": [
+          "feel"
+        ]
+      },
+      {
+        "pdf_page": 11,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 12,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 13,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 14,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 16,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 18,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 19,
+        "matched_terms": [
+          "feel"
+        ]
+      },
+      {
+        "pdf_page": 20,
+        "matched_terms": [
+          "feel"
+        ]
+      },
+      {
+        "pdf_page": 21,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 23,
+        "matched_terms": [
+          "feel"
+        ]
+      },
+      {
+        "pdf_page": 24,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 25,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 26,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 27,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 28,
+        "matched_terms": [
+          "feel"
+        ]
+      },
+      {
+        "pdf_page": 29,
+        "matched_terms": [
+          "feel",
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 34,
+        "matched_terms": [
+          "feel",
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 37,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 38,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 47,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 48,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 52,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 57,
+        "matched_terms": [
+          "feel"
+        ]
+      },
+      {
+        "pdf_page": 69,
+        "matched_terms": [
+          "feel"
+        ]
+      },
+      {
+        "pdf_page": 70,
+        "matched_terms": [
+          "feel",
+          "lonely"
+        ]
+      },
+      {
+        "pdf_page": 71,
+        "matched_terms": [
+          "feel"
+        ]
+      },
+      {
+        "pdf_page": 72,
+        "matched_terms": [
+          "feel",
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 73,
+        "matched_terms": [
+          "feel",
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 74,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 75,
+        "matched_terms": [
+          "feel",
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 76,
+        "matched_terms": [
+          "feel"
+        ]
+      },
+      {
+        "pdf_page": 77,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 78,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 79,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 80,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 81,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 82,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 83,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 84,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 85,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 86,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 87,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 88,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 89,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 90,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 92,
+        "matched_terms": [
+          "feel",
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 93,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 94,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 95,
+        "matched_terms": [
+          "feel"
+        ]
+      },
+      {
+        "pdf_page": 103,
+        "matched_terms": [
+          "feel"
+        ]
+      },
+      {
+        "pdf_page": 104,
+        "matched_terms": [
+          "feel"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "ess12paper.pdf",
+    "page_count": 41,
+    "method": "Verbatim PDF text keyword location, not authoritative module boundaries or an answer. Read surrounding pages and actual question IDs.",
+    "hits": [
+      {
+        "pdf_page": 2,
+        "matched_terms": [
+          "feel"
+        ]
+      },
+      {
+        "pdf_page": 3,
+        "matched_terms": [
+          "feel",
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 4,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 5,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 6,
+        "matched_terms": [
+          "feel",
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 7,
+        "matched_terms": [
+          "feel"
+        ]
+      },
+      {
+        "pdf_page": 8,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 9,
+        "matched_terms": [
+          "feel",
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 11,
+        "matched_terms": [
+          "feel",
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 12,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 18,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 20,
+        "matched_terms": [
+          "feel"
+        ]
+      },
+      {
+        "pdf_page": 26,
+        "matched_terms": [
+          "feel",
+          "lonely"
+        ]
+      },
+      {
+        "pdf_page": 27,
+        "matched_terms": [
+          "feel",
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 28,
+        "matched_terms": [
+          "feel",
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 29,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 30,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 31,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 32,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 33,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 34,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 35,
+        "matched_terms": [
+          "people"
+        ]
+      },
+      {
+        "pdf_page": 36,
+        "matched_terms": [
+          "feel"
+        ]
+      }
+    ]
+  }
+]

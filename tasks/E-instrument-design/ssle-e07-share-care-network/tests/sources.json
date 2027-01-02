@@ -1,0 +1,29 @@
+{
+  "task": "ssle-e07-share-care-network",
+  "files": [
+    {
+      "kind": "download",
+      "name": "share9_en.pdf",
+      "urls": ["https://share-eric.eu/fileadmin/user_upload/Questionnaires/Q-Wave_9/paperversion_en_GB_9_2_2a.pdf"],
+      "bytes": 705698,
+      "sha256": "553f75d27767631f42b9d3655aea9dca71f5d77052e4f6b7db7244db03a533d1",
+      "license_note": "Official SHARE ERIC questionnaire source retained with attribution; source publication does not imply a new license grant from this design package."
+    },
+    {
+      "kind": "download",
+      "name": "share9_de.pdf",
+      "urls": ["https://share-eric.eu/fileadmin/user_upload/Questionnaires/Q-Wave_9/paperversion_de_DE_9_2_2a.pdf"],
+      "bytes": 5612274,
+      "sha256": "681dbdcac45524fd3e5b38f0b1019dd5d554ff6164837d72a918eed68e42ec1b",
+      "license_note": "Official SHARE ERIC questionnaire source retained with attribution; source publication does not imply a new license grant from this design package."
+    },
+    {
+      "kind": "download",
+      "name": "share9_cover.pdf",
+      "urls": ["https://share-eric.eu/fileadmin/user_upload/Questionnaires/Q-Wave_9/SHAREW9_Coverscreen_content.pdf"],
+      "bytes": 840270,
+      "sha256": "57a63468dbcfed4acf137295fd010acc225dbaa05b9948666b9400abcc119990",
+      "license_note": "Official SHARE ERIC questionnaire source retained with attribution; source publication does not imply a new license grant from this design package."
+    }
+  ]
+}

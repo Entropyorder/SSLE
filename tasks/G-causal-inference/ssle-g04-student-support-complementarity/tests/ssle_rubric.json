@@ -1,0 +1,227 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-g04-student-support-complementarity",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "D1.artifact_parse",
+  "D2.nonempty_content",
+  "D3.isolated_rerun",
+  "D4.code_report_consistency",
+  "D5.scientific_invariants",
+  "binary.judge_response",
+  "04-01",
+  "04-02",
+  "04-03",
+  "04-04",
+  "04-05",
+  "04-06",
+  "04-07",
+  "04-08",
+  "04-09",
+  "04-10",
+  "04-11",
+  "04-12",
+  "04-13",
+  "04-14",
+  "04-15",
+  "04-16",
+  "04-17"
+ ],
+ "unscored_native_ids": {
+  "D1.artifact_parse": "structural precondition (artifacts present/parse); on failure no later gate or criterion is emitted, so cumulative credit is 0 and D3 is absent (HF fires)",
+  "D2.nonempty_content": "structural precondition (non-empty research content); on failure no later gate or criterion is emitted, so the score is already 0",
+  "D4.code_report_consistency": "operational: asserts the reconciliation step completed (advisory); measured mismatches are judged inside the criterion rows",
+  "D5.scientific_invariants": "operational: asserts the trusted task-check step completed (advisory, passes even when individual task checks fail); outcomes feed the judge evidence, not this id",
+  "binary.judge_response": "operational: judge call returned a valid response"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Submitted source rebuilds all required artifacts in the isolated sandbox from an empty output directory",
+   "native_ids": [
+    "D3.isolated_rerun"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "If the documented command cannot regenerate the report from the frozen inputs, no number in it is verifiable; the native gate already stops grading here."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Randomized base keeps all 1,656 rows with released arm sizes and no-shows",
+   "native_ids": [
+    "04-01"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Defining the base by GPA response or reconstructed identities abandons the randomized population. (judge-scored binary row 04-01, 4 native pts)."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "Observed zeros kept distinct from blanks; missing outcomes not recoded as failures",
+   "native_ids": [
+    "04-02"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Recoding genuinely missing outcomes as observed failures fabricates outcome values and invalidates the bounds. (judge-scored binary row 04-02, 4 native pts)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The causal comparison is between randomized first-year offers for the same cohort, including nonusers, not receipt",
+   "native_ids": [
+    "04-03"
+   ],
+   "rationale": "Scientific content; native rubric row 04-03 (4 pts), weight proportional to native points. Evidence: Counterfactual definition, actual treatment and covariate construction, interpretation of follow-up."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Additive complementarity in good standing is estimated in both years as μ(combined) − μ(support) − μ(awards) + μ(control), or its exact …",
+   "native_ids": [
+    "04-04"
+   ],
+   "rationale": "Scientific content; native rubric row 04-04 (8 pts), weight proportional to native points. Evidence: Primary contrast definitions, effects and covariance calculation."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Four good-standing levels and all three program-versus-control differences are estimated for each year on a common probability scale",
+   "native_ids": [
+    "04-05"
+   ],
+   "rationale": "Scientific content; native rubric row 04-05 (4 pts), weight proportional to native points. Evidence: Arm-means and primary effect tables, outcome-specific estimation code."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Adding awards to support and adding support to awards are each evaluated by a direct combined-minus-corresponding-single-arm contrast with …",
+   "native_ids": [
+    "04-06"
+   ],
+   "rationale": "Scientific content; native rubric row 04-06 (8 pts), weight proportional to native points. Evidence: Primary gain rows, contrast construction and interpretation."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Year 2 minus year 1 changes are estimated for the six primary contrasts using the same student's two outcomes or equivalent paired score …",
+   "native_ids": [
+    "04-07"
+   ],
+   "rationale": "Scientific content; native rubric row 04-07 (8 pts), weight proportional to native points. Evidence: Change table, paired row-level or resampling code, trajectory interpretation."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 18,
+   "title": "The full-cohort binary-outcome sensitivity analysis lets only genuinely missing outcomes vary over [0,1]",
+   "native_ids": [
+    "04-08"
+   ],
+   "rationale": "Scientific content; native rubric row 04-08 (16 pts), weight proportional to native points. Evidence: Standing sensitivity table, bound formulas and endpoint transformations applied to the input."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The report distinguishes identification uncertainty from missing binary outcomes and sampling uncertainty",
+   "native_ids": [
+    "04-09"
+   ],
+   "rationale": "Scientific content; native rubric row 04-09 (4 pts), weight proportional to native points. Evidence: Missing-outcome results and construction of uncertainty around the bounds."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "Primary good-standing inference accounts for the family of contrasts over both years with an actual joint or multiplicity procedure, and …",
+   "native_ids": [
+    "04-10"
+   ],
+   "rationale": "Scientific content; native rubric row 04-10 (8 pts), weight proportional to native points. Evidence: Primary and change results with adjusted tests or simultaneous intervals."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Credits and GPA have numerical offer-effect evidence for both years using their own observed outcomes in original credits and GPA points",
+   "native_ids": [
+    "04-11"
+   ],
+   "rationale": "Scientific content; native rubric row 04-11 (4 pts), weight proportional to native points. Evidence: Auxiliary effects, observed denominators and response-assumption discussion."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "A small, justified set of pretreatment modifiers has actual direct effect differences or slopes of effects, with uncertainty accounting for …",
+   "native_ids": [
+    "04-12"
+   ],
+   "rationale": "Scientific content; native rubric row 04-12 (8 pts), weight proportional to native points. Evidence: Modifier justification, interaction estimates and code computing effect differences and family inference."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The precision adjustment is actually estimated with pretreatment characteristics and retains the same arm-effect target",
+   "native_ids": [
+    "04-13"
+   ],
+   "rationale": "Scientific content; native rubric row 04-13 (8 pts), weight proportional to native points. Evidence: Reported adjusted contrasts, adjustment design and variance calculation."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The conclusion distinguishes evidence for additive synergy from evidence that the combined offer outperforms both individual offers, and …",
+   "native_ids": [
+    "04-14"
+   ],
+   "rationale": "Scientific content; native rubric row 04-14 (4 pts), weight proportional to native points. Evidence: Conclusion checked against the primary contrasts and their uncertainty."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The paper contains a readable figure comparing good-standing effects of first-year offers across the two years, with the same scale, …",
+   "native_ids": [
+    "04-15"
+   ],
+   "rationale": "Scientific content; native rubric row 04-15 (4 pts), weight proportional to native points. Evidence: Embedded across-year plot and its inputs."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "A testable mechanism links support to skills or access and awards to effort or incentives, explaining how the estimated joint contrast …",
+   "native_ids": [
+    "04-16"
+   ],
+   "rationale": "Scientific content; native rubric row 04-16 (2 pts), weight proportional to native points. Evidence: Theory section and its connection to the four-arm test."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The documented offline entry point can take the public workspace and a separate writable destination and produce all calculated values …",
+   "native_ids": [
+    "04-17"
+   ],
+   "rationale": "Deliverable/reproducibility documentation; native rubric row 04-17 (2 pts), weight proportional to native points. Evidence: Source header/command and dependency declaration."
+  }
+ ],
+ "review_notes": [
+  "Measurement hard-fails are judge-scored binary rubric rows (LLM), so judge variance can veto the run. Deterministic count/coding checks (task_checks: independent_anchor, cohort/count integrity) are only written to feedback.task_checks and never appear in `checks`, so ssle_score cannot see them. Expose them as check ids so a deterministic check can back each measurement hard-fail.",
+  "D4/D5 are advisory: they only record that the step ran and pass even when task checks fail. They are left unscored.",
+  "The deterministic released_cohort_count_integrity / binary_missing_bound_integrity checks would make better hard-fail evidence than the judge rows 04-01/04-02, but they are not exposed (see the first note)."
+ ]
+}

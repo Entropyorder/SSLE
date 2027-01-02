@@ -1,0 +1,11 @@
+{
+  "source_dois": [
+    "10.1371/journal.pone.0308713",
+    "10.1371/journal.pone.0339485",
+    "10.1371/journal.pone.0306121"
+  ],
+  "original_records": 100,
+  "additional_real_captures": 21,
+  "duplicate_capture_count": 20,
+  "note": "Pool records are real article reference captures. Extra captures do not imply they are cited by this manuscript. No numeric answer map or origin-class winner is supplied."
+}

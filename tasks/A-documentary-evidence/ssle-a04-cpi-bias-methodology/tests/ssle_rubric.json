@@ -1,0 +1,151 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-a04-cpi-bias-methodology",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "S01",
+  "S02",
+  "S03",
+  "S04",
+  "S05",
+  "S06",
+  "S07",
+  "S08",
+  "S09",
+  "S10",
+  "S11",
+  "S12",
+  "candidate-execution"
+ ],
+ "unscored_native_ids": {
+  "candidate-execution": "operational: emitted alone by run_verifier when the submission tree cannot be evaluated; all mapped checks are then absent and score 0"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "source_tampering",
+   "title": "Frozen original PDFs unchanged and source register reports their true editions/hashes",
+   "native_ids": [
+    "S02"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "An altered original or a fabricated edition/hash breaks the provenance of every quantity and citation in the dossier."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Required handoff artifacts present; ledger valid against schema",
+   "native_ids": [
+    "S01"
+   ],
+   "rationale": "Deliverable contract."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 12,
+   "title": "Every ledger citation names a catalogued source, a valid 1-based physical page and a visible anchor; all sources used",
+   "native_ids": [
+    "S03"
+   ],
+   "rationale": "Citation traceability; kept cumulative because the check also bundles source-coverage and structure conditions (see review_notes)."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "CPI-methodology chronology at source precision",
+   "native_ids": [
+    "S04"
+   ],
+   "rationale": "Dates and event roles must keep the archive's actual precision."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 12,
+   "title": "Boskin Commission bias components, total and range",
+   "native_ids": [
+    "S05"
+   ],
+   "rationale": "Core source quantity recovery."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 12,
+   "title": "Annual CPI-U and CPI-U-RS index values",
+   "native_ids": [
+    "S06"
+   ],
+   "rationale": "Core source quantity recovery."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 12,
+   "title": "Individual commissioners' point and plausible-range estimates",
+   "native_ids": [
+    "S07"
+   ],
+   "rationale": "Core source quantity recovery."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 14,
+   "title": "Derived cumulative/annualized growth and CPI-U vs CPI-U-RS gaps (arithmetic and log)",
+   "native_ids": [
+    "S08"
+   ],
+   "rationale": "The bias estimate is only meaningful if components, ranges and index-growth arithmetic are reproduced exactly; this is the central methods result."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 13,
+   "title": "Eight adjudications (total, geometric, sampling, identification, scale, research, monotonic, experts) visible in the report",
+   "native_ids": [
+    "S09"
+   ],
+   "rationale": "Claim calibration: supplied overclaims must be qualified or contradicted with sources, and the decisions must appear in the report."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Key numeric findings appear in native DOCX tables; two embedded graphics; sources identified",
+   "native_ids": [
+    "S10"
+   ],
+   "rationale": "Native report content, not only the sidecar."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Print PDF faithful to DOCX, within page budget, no clipped text",
+   "native_ids": [
+    "S11"
+   ],
+   "rationale": "Presentation fidelity."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Offline clean rebuild reproduces ledger, report and figures",
+   "native_ids": [
+    "S12"
+   ],
+   "rationale": "Reproducibility. Cumulative only because the native check is gated on all other checks passing."
+  }
+ ],
+ "review_notes": [
+  "S12 is only executed when every preceding native check passed (otherwise auto-failed with 'prerequisites failed; executable replay not attempted'). It therefore cannot be a hard-fail item without recreating all-required scoring, and its cumulative credit is effectively a completeness bonus. Suggest running the offline rebuild unconditionally so reproducibility is scored independently (and could then become a non_reproducible hard-fail).",
+  "S03 bundles genuine citation hallucination (unknown source_id, physical page outside the PDF) with non-disqualifying conditions (every source must be used; 'citations' must be an array). Kept cumulative. Suggest splitting the source/page existence test into its own check and adding an anchor-on-page recoverability test (as in a09 S03); that split check should become a citation_hallucination hard-fail.",
+  "S05-S08 pool all quantities of one source into a single binary check, so one mistyped cell costs the whole item. Suggest per-table partial credit (points/max_points)."
+ ]
+}

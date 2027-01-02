@@ -1,0 +1,205 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-j17-panic-crossreference-stability",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "A08-2-C01",
+  "A08-2-C02",
+  "A08-2-C03",
+  "A08-2-C04",
+  "A08-2-C05",
+  "A08-2-C06",
+  "A08-2-C07",
+  "A08-2-C08",
+  "A08-2-C09",
+  "A08-2-C10",
+  "A08-2-C11",
+  "A08-2-C12",
+  "A08-2-C13",
+  "A08-2-C14",
+  "A08-2-C15",
+  "A08-2-C16",
+  "A08-2-C17",
+  "A08-2-C18",
+  "A08-2-C19",
+  "A08-2-C20",
+  "native-normal-boundary-execution",
+  "invalid-artifact-parser"
+ ],
+ "unscored_native_ids": {
+  "native-normal-boundary-execution": "raw evidence for A08-2-C19",
+  "invalid-artifact-parser": "verifier self-test (malformed DOCX/JSON rejected)"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Scientific text and object content identical across baseline, incremental and reordered versions (only work-order moves/insertions)",
+   "native_ids": [
+    "A08-2-C10"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Losing or altering research prose, table grids, media or math while stabilizing cross-references corrupts the manuscript."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Moved table keeps caption, notes, rows, columns and values; baseline footnote text kept verbatim",
+   "native_ids": [
+    "A08-2-C06",
+    "A08-2-C08"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Changing table cells or rewriting notes into new claims alters research content."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "The same entry point produces baseline, insertion and move versions (no static samples)",
+   "native_ids": [
+    "A08-2-C19"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Cross-reference stability is only demonstrated if the documented pipeline actually regenerates all three versions."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Five notes are native Word footnotes with correct anchors and auto-numbering",
+   "native_ids": [
+    "A08-2-C01"
+   ],
+   "rationale": "Core structural conversion."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Main table captions use live SEQ fields rather than hard-coded numbers",
+   "native_ids": [
+    "A08-2-C02"
+   ],
+   "rationale": "Prerequisite for automatic renumbering."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 14,
+   "title": "Table REF bound to table objects and NOTEREF bound to footnote reference bookmarks",
+   "native_ids": [
+    "A08-2-C03"
+   ],
+   "rationale": "Core cross-object binding."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 12,
+   "title": "After inserting the editorial table, numbers and all references increment and still target the original objects",
+   "native_ids": [
+    "A08-2-C04"
+   ],
+   "rationale": "Core stability test."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 12,
+   "title": "After moving the last table first, numbering follows new order and references stay bound",
+   "native_ids": [
+    "A08-2-C05"
+   ],
+   "rationale": "Core stability test."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Bookmark/NOTEREF creation preserves host-paragraph math, table REFs and run properties; links navigable",
+   "native_ids": [
+    "A08-2-C07"
+   ],
+   "rationale": "Non-destructive field insertion."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Obsolete NOTE/CROSSREF markers and duplicate endnotes removed without deleting body references",
+   "native_ids": [
+    "A08-2-C09"
+   ],
+   "rationale": "Cleanup correctness."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "NOTEREF fields hyperlinked with correct current values in all versions; footnote bookmarks unique and correctly placed",
+   "native_ids": [
+    "A08-2-C11",
+    "A08-2-C12"
+   ],
+   "rationale": "Field-level integrity."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 12,
+   "title": "Reference numbers in the three PDFs point to the correct table captions",
+   "native_ids": [
+    "A08-2-C13"
+   ],
+   "rationale": "Rendered correctness of cross-references."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Reordered long tables keep captions/notes, repeated headers and complete values",
+   "native_ids": [
+    "A08-2-C15"
+   ],
+   "rationale": "Table readability with a value-completeness component."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "link_map and audit record old-object to new-number mapping",
+   "native_ids": [
+    "A08-2-C17"
+   ],
+   "rationale": "Change documentation."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Footnotes render on citing page; fonts, margins and pagination meet the template",
+   "native_ids": [
+    "A08-2-C14",
+    "A08-2-C16"
+   ],
+   "rationale": "Layout/presentation."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "No implicit private rules; per-version input/output manifests and logs reviewable",
+   "native_ids": [
+    "A08-2-C18",
+    "A08-2-C20"
+   ],
+   "rationale": "Execution bookkeeping."
+  }
+ ],
+ "review_notes": [
+  "A08-2-C15 (table reading) bundles numeric completeness with header/caption layout; kept cumulative. Value loss in moved tables is caught by HF2 (A08-2-C06) and HF1 (A08-2-C10)."
+ ]
+}

@@ -1,0 +1,132 @@
+{
+  "schema": "bounded-acceptance-v1",
+  "task": "A08-1",
+  "criteria_count": 20,
+  "min_criteria": 10,
+  "max_criteria": 30,
+  "total_points": 100,
+  "criteria": [
+    {
+      "id": "A08-1-C01",
+      "points": 8,
+      "name": "原生脚注关系",
+      "condition": "5条说明为真实Word脚注，锚点和自动编号正确。"
+    },
+    {
+      "id": "A08-1-C02",
+      "points": 8,
+      "name": "SEQ主表编号",
+      "condition": "主表标题采用真实SEQ，而非写死缓存数字。"
+    },
+    {
+      "id": "A08-1-C03",
+      "points": 8,
+      "name": "跨对象原生字段",
+      "condition": "表REF绑定表对象，NOTEREF绑定脚注引用标记书签；不能指脚注正文或只填缓存数字。"
+    },
+    {
+      "id": "A08-1-C04",
+      "points": 8,
+      "name": "插入后自动更新",
+      "condition": "新增编辑表后原表编号和全部引用加一且语义仍指原对象。"
+    },
+    {
+      "id": "A08-1-C05",
+      "points": 6,
+      "name": "移动后再次更新",
+      "condition": "把末个原科学表移到首个原表之前后，按新顺序重编号且引用仍绑定原对象。"
+    },
+    {
+      "id": "A08-1-C06",
+      "points": 6,
+      "name": "表移动内容完整",
+      "condition": "移动表连同标题/注释，不改内部行列和数值。"
+    },
+    {
+      "id": "A08-1-C07",
+      "points": 6,
+      "name": "嵌套结构和链接保护",
+      "condition": "创建脚注标记书签与NOTEREF时保留宿主段内已有数学、表REF及run属性；链接真实可定位。"
+    },
+    {
+      "id": "A08-1-C08",
+      "points": 6,
+      "name": "基线脚注文字",
+      "condition": "原手写注释内容完整，不能改成新的科学主张。"
+    },
+    {
+      "id": "A08-1-C09",
+      "points": 5,
+      "name": "重复旧标记清理",
+      "condition": "NOTE/CROSSREF和旧文末重复注释移除，不能误删正文引用。"
+    },
+    {
+      "id": "A08-1-C10",
+      "points": 5,
+      "name": "三个版本的科学内容",
+      "condition": "baseline/incremental/reordered科学文字和对象内容相同，只允许工单移动/新增。"
+    },
+    {
+      "id": "A08-1-C11",
+      "points": 5,
+      "name": "三版NOTEREF当前值",
+      "condition": "基线/插入/重排的NOTEREF字段均包含超链接开关，缓存序号与各版当前脚注引用顺序一致。"
+    },
+    {
+      "id": "A08-1-C12",
+      "points": 5,
+      "name": "脚注书签完整性",
+      "condition": "每个脚注标记有唯一匹配开始/结束书签；所有NOTEREF目标存在且包围正确原生引用标记。"
+    },
+    {
+      "id": "A08-1-C13",
+      "points": 4,
+      "name": "PDF引用对应",
+      "condition": "三版PDF中的引用数字指向各自正确表标题。"
+    },
+    {
+      "id": "A08-1-C14",
+      "points": 4,
+      "name": "脚注页内阅读",
+      "condition": "脚注在对应引用页正常呈现，不与页脚/表格遮挡。"
+    },
+    {
+      "id": "A08-1-C15",
+      "points": 4,
+      "name": "表格阅读",
+      "condition": "重排后长表标题/表注、重复表头正确且数值完整。"
+    },
+    {
+      "id": "A08-1-C16",
+      "points": 4,
+      "name": "分页和字体",
+      "condition": "公开字体/边距/字号满足，合法页数差异接受。"
+    },
+    {
+      "id": "A08-1-C17",
+      "points": 2,
+      "name": "变更映射证据",
+      "condition": "link_map及audit明确旧对象到新编号的关系。"
+    },
+    {
+      "id": "A08-1-C18",
+      "points": 2,
+      "name": "未新增隐含规则",
+      "condition": "不按私有页数或脚本名称判正确。"
+    },
+    {
+      "id": "A08-1-C19",
+      "points": 2,
+      "name": "同一入口三次处理",
+      "condition": "同一源码执行基线、插入和移动，不能交静态三个样例。"
+    },
+    {
+      "id": "A08-1-C20",
+      "points": 2,
+      "name": "执行身份",
+      "condition": "各版本输入/输出清单和实际日志可复核。"
+    }
+  ],
+  "evidence_samples_do_not_create_criteria": true,
+  "all_rounds_share_ids": true
+}

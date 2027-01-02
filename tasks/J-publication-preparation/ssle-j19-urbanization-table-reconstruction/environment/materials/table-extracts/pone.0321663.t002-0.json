@@ -1,0 +1,141 @@
+{
+  "column_indices": [
+    0,
+    2
+  ],
+  "rows": [
+    {
+      "source_row": 5,
+      "cells": [
+        "Economic growth (Eco)",
+        "Per capita GDP (yuan/ person)"
+      ]
+    },
+    {
+      "source_row": 3,
+      "cells": [
+        "Population agglomeration (Peo)",
+        "Number of employment in secondary and tertiary industries/ total employment number (%)"
+      ]
+    },
+    {
+      "source_row": 2,
+      "cells": [
+        "Population agglomeration (Peo)",
+        "Urban population/ urban area (Ten thousand people/ sq2)"
+      ]
+    },
+    {
+      "source_row": 13,
+      "cells": [
+        "Environmental protection (Env)",
+        "Discharge of industrial wastewater (ten thousand tons)"
+      ]
+    },
+    {
+      "source_row": 8,
+      "cells": [
+        "Economic growth (Eco)",
+        "Total per capita retail sales of consumer goods (yuan/ person)"
+      ]
+    },
+    {
+      "source_row": 14,
+      "cells": [
+        "Environmental protection (Env)",
+        "Harmless treatment rate of household garbage (%)"
+      ]
+    },
+    {
+      "source_row": 15,
+      "cells": [
+        "Environmental protection (Env)",
+        "Park green area per capita (m2/person)"
+      ]
+    },
+    {
+      "source_row": 1,
+      "cells": [
+        "Population agglomeration (Peo)",
+        "Urban population/ total population (%)"
+      ]
+    },
+    {
+      "source_row": 16,
+      "cells": [
+        "Environmental protection (Env)",
+        "Farmland area (thousand hectares)"
+      ]
+    },
+    {
+      "source_row": 11,
+      "cells": [
+        "Social public service (Soc)",
+        "Public transport vehicles per 10,000 people (vehicles/ ten thousand persons)"
+      ]
+    },
+    {
+      "source_row": 18,
+      "cells": [
+        "Urban-rural coordination (Coo)",
+        "Urban per capita expenditure/ rural per capita expenditure (%)"
+      ]
+    },
+    {
+      "source_row": 4,
+      "cells": [
+        "Population agglomeration (Peo)",
+        "Registered urban unemployment rate (%)"
+      ]
+    },
+    {
+      "source_row": 17,
+      "cells": [
+        "Urban-rural coordination (Coo)",
+        "Urban per capita disposable income/ rural per capita disposable income (%)"
+      ]
+    },
+    {
+      "source_row": 7,
+      "cells": [
+        "Economic growth (Eco)",
+        "The proportion of secondary and tertiary industries in GDP (%)"
+      ]
+    },
+    {
+      "source_row": 10,
+      "cells": [
+        "Social public service (Soc)",
+        "Years of education per capita (year/ person)"
+      ]
+    },
+    {
+      "source_row": 9,
+      "cells": [
+        "Social public service (Soc)",
+        "Proportion of education expenditure in government expenditure (%)"
+      ]
+    },
+    {
+      "source_row": 6,
+      "cells": [
+        "Economic growth (Eco)",
+        "Per capita disposable income of urban residents (yuan/ person)"
+      ]
+    },
+    {
+      "source_row": 0,
+      "cells": [
+        "First-level indicator",
+        "Indicator description"
+      ]
+    },
+    {
+      "source_row": 12,
+      "cells": [
+        "Social public service (Soc)",
+        "Total area of urban roads/ total urban population (square meters/ person)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+schema_version = "1.4"
+artifacts = ["/app/out", "/app/submission"]
+
+[task]
+name = "entro-ai/j14-bioeconomy-bibliography-repair"
+
+[metadata.ssle]
+id = "ssle-j14-bioeconomy-bibliography-repair"
+domain = "J"
+domain_name = "Publication preparation"
+legacy_domain = "I"
+legacy_name = "Documents/a07-1"
+legacy_dir = "i-bioeconomy-bibliography-repair"
+scoring = "ssle-rubric-v1"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+build_timeout_sec = 1800
+network_mode = "no-network"
+cpus = 2
+memory_mb = 2048
+
+[verifier]
+timeout_sec = 900
+environment_mode = "separate"
+
+[verifier.environment]
+build_timeout_sec = 1800
+network_mode = "no-network"
+cpus = 2
+memory_mb = 2048

@@ -1,0 +1,52 @@
+[
+  {
+    "notice": "old-journal",
+    "authority_rank": 0,
+    "status": "approved",
+    "settings": {
+      "font": "DejaVu Sans",
+      "body_pt": 10,
+      "spacing": 1,
+      "margin_mm": 18,
+      "page_cm": [
+        21.59,
+        27.94
+      ],
+      "line_numbers": false
+    }
+  },
+  {
+    "notice": "journal-B-general",
+    "authority_rank": 1,
+    "status": "approved",
+    "settings": {
+      "font": "DejaVu Serif",
+      "body_pt": 11,
+      "spacing": 1.5,
+      "margin_mm": 25,
+      "page_cm": [
+        21,
+        29.7
+      ],
+      "line_numbers": false
+    }
+  },
+  {
+    "notice": "typesetter-discussion-draft",
+    "authority_rank": 5,
+    "status": "unapproved",
+    "settings": {
+      "body_pt": 8,
+      "spacing": 1,
+      "margin_mm": 12
+    }
+  },
+  {
+    "notice": "signed-editor-exceptions",
+    "authority_rank": 3,
+    "status": "approved",
+    "settings": {
+      "line_numbers": true
+    }
+  }
+]

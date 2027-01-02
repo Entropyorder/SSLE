@@ -1,0 +1,104 @@
+[
+  {
+    "candidate": "r2-v0",
+    "role": "media/image1.png",
+    "file": "compatible-store/r2/v0/image1.png",
+    "sha256": "2a3cdb0831da43895b4adea067436dd290d992120ad2f97578ebe0b28e1dc516",
+    "provides": {
+      "role_2": 0
+    },
+    "requires": {}
+  },
+  {
+    "candidate": "r2-v2",
+    "role": "media/image1.png",
+    "file": "compatible-store/r2/v2/image1.png",
+    "sha256": "7e3b2d7e2024996d0ae432078dea6912ada3cb1bc9bc15359e561f670e87e9ed",
+    "provides": {
+      "role_2": 2
+    },
+    "requires": {}
+  },
+  {
+    "candidate": "r2-v1",
+    "role": "media/image1.png",
+    "file": "compatible-store/r2/v1/image1.png",
+    "sha256": "5d01bc16e69e75c74b1dca0c7a5a2319b75384d52dfb07bf68192b1826f14941",
+    "provides": {
+      "role_2": 1
+    },
+    "requires": {}
+  },
+  {
+    "candidate": "r0-v2",
+    "role": "macros.tex",
+    "file": "compatible-store/r0/v2/macros.tex",
+    "sha256": "800e2555545813d6741ad9479e9bb5394234d18311f5c0af106c5c87f4176a78",
+    "provides": {
+      "role_0": 2
+    },
+    "requires": {
+      "role_1": 0
+    }
+  },
+  {
+    "candidate": "r1-v0",
+    "role": "media/image2.png",
+    "file": "compatible-store/r1/v0/image2.png",
+    "sha256": "83fb8db5b6d402b99f56a904d09ea710b07400ec4718d9bbfab70f3ac231b171",
+    "provides": {
+      "role_1": 0
+    },
+    "requires": {
+      "role_2": 1
+    }
+  },
+  {
+    "candidate": "r0-v1",
+    "role": "macros.tex",
+    "file": "compatible-store/r0/v1/macros.tex",
+    "sha256": "800e2555545813d6741ad9479e9bb5394234d18311f5c0af106c5c87f4176a78",
+    "provides": {
+      "role_0": 1
+    },
+    "requires": {
+      "role_1": 2
+    }
+  },
+  {
+    "candidate": "r1-v2",
+    "role": "media/image2.png",
+    "file": "compatible-store/r1/v2/image2.png",
+    "sha256": "7330ebfee46dbcbbcf220451e988f550d291f29d284c94cbf50a7cd25eaf2108",
+    "provides": {
+      "role_1": 2
+    },
+    "requires": {
+      "role_2": 0
+    }
+  },
+  {
+    "candidate": "r1-v1",
+    "role": "media/image2.png",
+    "file": "compatible-store/r1/v1/image2.png",
+    "sha256": "1559d808ec42148c6f4ed34bc4908c30f1cc72f71a535a14be46f0ce77737fe8",
+    "provides": {
+      "role_1": 1
+    },
+    "requires": {
+      "role_2": 2
+    }
+  },
+  {
+    "candidate": "r0-v0",
+    "role": "macros.tex",
+    "file": "compatible-store/r0/v0/macros.tex",
+    "sha256": "3c02085d9db6b8ad76b603fd4ff13c56965c63df886789cc8a2eea4dc546d54e",
+    "provides": {
+      "role_0": 0
+    },
+    "requires": {
+      "role_1": 1
+    }
+  }
+]

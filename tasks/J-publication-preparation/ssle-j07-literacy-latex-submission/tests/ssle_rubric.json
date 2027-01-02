@@ -1,0 +1,241 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-j07-literacy-latex-submission",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "A04-3-C01",
+  "A04-3-C02",
+  "A04-3-C03",
+  "A04-3-C04",
+  "A04-3-C05",
+  "A04-3-C06",
+  "A04-3-C07",
+  "A04-3-C08",
+  "A04-3-C09",
+  "A04-3-C10",
+  "A04-3-C11",
+  "A04-3-C12",
+  "A04-3-C13",
+  "A04-3-C14",
+  "A04-3-C15",
+  "A04-3-C16",
+  "A04-3-C17",
+  "A04-3-C18",
+  "A04-3-C19",
+  "A04-3-C20",
+  "diagnostic-invalid-empty-project",
+  "diagnostic-boundary-page-execution"
+ ],
+ "unscored_native_ids": {
+  "diagnostic-invalid-empty-project": "verifier self-test (empty project must be rejected by build entry point)",
+  "diagnostic-boundary-page-execution": "raw execution evidence for C06/C07 page-insertion build"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Full Word body text and all authors/affiliations preserved in the LaTeX project",
+   "native_ids": [
+    "A04-3-C01"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Dropping manuscript text or authors during conversion corrupts the research record; the submission is unusable. Threshold 1.0: any lost/altered object is disqualifying."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "In-text citations and reference list conserved (no lost authors or entries)",
+   "native_ids": [
+    "A04-3-C15"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Losing references or author names in conversion misrepresents the scholarly attribution of the paper. Threshold 1.0: any lost/altered object is disqualifying."
+  },
+  {
+   "id": "HF3",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Final project (with both supplements) recompiles from two fresh absolute paths with clean caches",
+   "native_ids": [
+    "A04-3-C19"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "A submission package that cannot be rebuilt from its own sources is not a deliverable for a journal. Threshold 1.0: any lost/altered object is disqualifying."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Native math conversion (fractions, sums, sub/superscripts, labels)",
+   "native_ids": [
+    "A04-3-C02"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Two supplements get independent label namespaces and ordered appendices",
+   "native_ids": [
+    "A04-3-C03"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Dynamic figure/table references via real label/ref",
+   "native_ids": [
+    "A04-3-C04"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Supplement tables/math excerpts carried over completely and marked as editorial reprint",
+   "native_ids": [
+    "A04-3-C05"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Page references rebind correctly after a one-page insertion",
+   "native_ids": [
+    "A04-3-C06"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Inserted editorial object updates existing references without altering science",
+   "native_ids": [
+    "A04-3-C07"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "Post-merge rebuild in fresh directories (no stale build logs)",
+   "native_ids": [
+    "A04-3-C08"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Native table structure with headers, spans and numeric precision",
+   "native_ids": [
+    "A04-3-C09"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 7,
+   "title": "Figures and captions bound to correct identities",
+   "native_ids": [
+    "A04-3-C10"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Source/resource closure inside the project archive",
+   "native_ids": [
+    "A04-3-C11"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 6,
+   "title": "No undefined references, duplicate labels or missing glyphs",
+   "native_ids": [
+    "A04-3-C12"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Long-table page quality (repeated heads, orientation, >=9pt)",
+   "native_ids": [
+    "A04-3-C13"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "Long equations and URLs break legally",
+   "native_ids": [
+    "A04-3-C14"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Two clean-path builds produce identical pages and text",
+   "native_ids": [
+    "A04-3-C16"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R17",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Report documents before/after label values of the dynamic test",
+   "native_ids": [
+    "A04-3-C17"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R18",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "article.pdf corresponds to the final source",
+   "native_ids": [
+    "A04-3-C18"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  },
+  {
+   "id": "R20",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Dependency/hash manifest traceable",
+   "native_ids": [
+    "A04-3-C20"
+   ],
+   "rationale": "Weighted by contribution to a usable, faithful production deliverable."
+  }
+ ],
+ "review_notes": [
+  "ssle-j07 A04-3-C09 bundles numeric-precision preservation (disqualifying if values change) with header/span structure (cosmetic); kept cumulative — consider splitting a pure cell-value fidelity check."
+ ]
+}

@@ -1,0 +1,36 @@
+{
+  "column_indices": [
+    0,
+    2
+  ],
+  "rows": [
+    {
+      "source_row": 0,
+      "cells": [
+        "Q8 Options",
+        "Std. Error"
+      ]
+    },
+    {
+      "source_row": 2,
+      "cells": [
+        "High school < Post graduate degree",
+        ".2073"
+      ]
+    },
+    {
+      "source_row": 3,
+      "cells": [
+        "College < Post graduate degree",
+        ".2267"
+      ]
+    },
+    {
+      "source_row": 1,
+      "cells": [
+        "High school < Bachelor’s degree",
+        ".2202"
+      ]
+    }
+  ]
+}

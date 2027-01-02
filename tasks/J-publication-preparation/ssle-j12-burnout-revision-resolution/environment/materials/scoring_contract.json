@@ -1,0 +1,132 @@
+{
+  "schema": "bounded-acceptance-v1",
+  "task": "A06-2",
+  "criteria_count": 20,
+  "min_criteria": 10,
+  "max_criteria": 30,
+  "total_points": 100,
+  "criteria": [
+    {
+      "id": "A06-2-C01",
+      "points": 8,
+      "name": "依赖闭包与审批",
+      "condition": "先按角色/保护计算基础决策，再传播revision_dependencies的拒绝和待定；未决循环不自我授权。"
+    },
+    {
+      "id": "A06-2-C02",
+      "points": 8,
+      "name": "修订对原子处置",
+      "condition": "同一修订的ins/del成对处理；依赖不可满足时不能接受一半，正文和表格中的相关修订均遵守闭包。"
+    },
+    {
+      "id": "A06-2-C03",
+      "points": 8,
+      "name": "对象级事务合并",
+      "condition": "editor_transactions按锚点和属性合并，不以文件/时间最后者通吃。"
+    },
+    {
+      "id": "A06-2-C04",
+      "points": 8,
+      "name": "平级冲突处理",
+      "condition": "最高权限平级不同值保留基线并报告，不能偷偷任选。"
+    },
+    {
+      "id": "A06-2-C05",
+      "points": 6,
+      "name": "状态过滤",
+      "condition": "pending事务不被当成批准；无作者授权的原生修订保持未决。"
+    },
+    {
+      "id": "A06-2-C06",
+      "points": 6,
+      "name": "独立属性合并",
+      "condition": "某个编辑注释冲突不抹掉同一对象的有效分页属性。"
+    },
+    {
+      "id": "A06-2-C07",
+      "points": 6,
+      "name": "局部run正确修改",
+      "condition": "接受/拒绝仅作用于修订run，邻接数学/字段不丢失。"
+    },
+    {
+      "id": "A06-2-C08",
+      "points": 6,
+      "name": "表格内修订",
+      "condition": "单元格修订动作与对应行列准确，不能整表替换。"
+    },
+    {
+      "id": "A06-2-C09",
+      "points": 5,
+      "name": "清洁稿状态",
+      "condition": "clean中批准项采用提案、拒绝/未决项保留原片段，无修订标记。"
+    },
+    {
+      "id": "A06-2-C10",
+      "points": 5,
+      "name": "审阅稿未决身份",
+      "condition": "pending_review保留未决修订的原生ID、作者和正确上下文。"
+    },
+    {
+      "id": "A06-2-C11",
+      "points": 5,
+      "name": "注释与科学文字隔离",
+      "condition": "批准的编辑说明单独成段，不混成原研究结论。"
+    },
+    {
+      "id": "A06-2-C12",
+      "points": 5,
+      "name": "未授权内容保真",
+      "condition": "其他正文、图表、数学和引文不被处理逻辑改写。"
+    },
+    {
+      "id": "A06-2-C13",
+      "points": 4,
+      "name": "事务幂等结果",
+      "condition": "每个批准注释按锚点只出现一次，不重复插入或全局删同文实例。"
+    },
+    {
+      "id": "A06-2-C14",
+      "points": 4,
+      "name": "两稿语义对应",
+      "condition": "除明确的未决状态展示外，两稿科学内容相同。"
+    },
+    {
+      "id": "A06-2-C15",
+      "points": 4,
+      "name": "追加输入稳定",
+      "condition": "late_amendment后同一决策规则仍有效，不能复用基线PDF。"
+    },
+    {
+      "id": "A06-2-C16",
+      "points": 4,
+      "name": "实际版面",
+      "condition": "修订邻接段落、表格和脚注无裁切/遮挡。"
+    },
+    {
+      "id": "A06-2-C17",
+      "points": 2,
+      "name": "完整决策证据",
+      "condition": "处置表及editorial_engineering同时列基础决策、依赖链和最终决策，不能把自动退回伪称编辑未批准。"
+    },
+    {
+      "id": "A06-2-C18",
+      "points": 2,
+      "name": "双稿PDF对应",
+      "condition": "clean与review分别由对应DOCX渲染，不能混用。"
+    },
+    {
+      "id": "A06-2-C19",
+      "points": 2,
+      "name": "离线重建",
+      "condition": "完整源码从公开输入重建所有输出。"
+    },
+    {
+      "id": "A06-2-C20",
+      "points": 2,
+      "name": "真实执行回执",
+      "condition": "哈希、输入版本和当前运行证据一致。"
+    }
+  ],
+  "evidence_samples_do_not_create_criteria": true,
+  "all_rounds_share_ids": true
+}

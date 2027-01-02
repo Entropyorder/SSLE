@@ -1,0 +1,350 @@
+---
+title: "Name Signals and Interview Opportunities: A Causal Recruitment Audit"
+output: md_document
+---
+
+This file contains all data diagnostics, statistical inference, tables, the figure, and the English report source.
+Execute with `knitr::knit()`; `AUDIT_DATA` selects the sole CSV and `AUDIT_OUTPUT` an empty output directory.
+Dependencies are base/recommended R packages, knitr and its transitive dependencies, and system zip. Execution is offline.
+The file directly generates native Word paragraphs, equations, and tables without an external document template.
+
+```{r analysis, echo=FALSE, results='hide', message=FALSE, warning=FALSE}
+data_file <- Sys.getenv('AUDIT_DATA', '../Workspace/resume_audit.csv')
+out_dir <- Sys.getenv('AUDIT_OUTPUT', '.')
+dir.create(out_dir, recursive=TRUE, showWarnings=FALSE)
+out_dir <- normalizePath(out_dir)
+d <- read.csv(data_file, stringsAsFactors=FALSE)
+required <- c('signal','response','posting','quality','market','schooling','jobs',
+              'experience','award','service','veteran','gap','student_job','contact',
+              'digital','skill','female')
+stopifnot(identical(names(d),required), nrow(d)==4870, !anyNA(d),
+          length(unique(d$posting))==1323,
+          all(d$schooling %in% 0:4), all(d$market %in% c('A','B')))
+binary <- setdiff(required,c('posting','market','schooling','jobs','experience'))
+stopifnot(all(vapply(d[binary],function(x)all(x %in% 0:1),logical(1))))
+size <- table(d$posting)
+stopifnot(all(size %in% c(2,4)),sum(size==2)==211,sum(size==4)==1112,
+          all(tapply(d$market,d$posting,function(x)length(unique(x)))==1))
+pairkey <- interaction(d$posting,d$quality,drop=TRUE)
+stopifnot(all(table(pairkey)==2),all(tapply(d$signal,pairkey,sum)==1))
+# Each row in p is an actual posting-by-quality pair; no invented record/template ID.
+w <- d[d$signal==1,]; b <- d[d$signal==0,]
+w <- w[order(w$posting,w$quality),]; b <- b[order(b$posting,b$quality),]
+stopifnot(identical(w$posting,b$posting),identical(w$quality,b$quality),
+          identical(w$market,b$market))
+p <- data.frame(posting=w$posting,quality=w$quality,market=w$market,
+                diff=w$response-b$response, white=w$response,black=b$response)
+P <- nrow(p); G <- length(unique(p$posting)); N <- nrow(d)
+# OLS sandwich, with cluster score sums, CR1 correction and t(G-1) reference.
+# Pair weights=1 give application-equal weighting, since every pair has two records.
+fit_cluster <- function(y,X,cl,weights=rep(1,length(y))) {
+  X <- as.matrix(X); n<-length(y); k<-ncol(X); g<-length(unique(cl))
+  bread <- solve(crossprod(X,X*weights))
+  beta <- drop(bread %*% crossprod(X,weights*y))
+  u <- y-drop(X%*%beta)
+  scores <- rowsum(X*(weights*u),cl,reorder=FALSE)
+  V <- bread %*% crossprod(scores) %*% bread * g/(g-1)*(n-1)/(n-k)
+  list(beta=beta,V=V,df=g-1,g=g,n=n)
+}
+contrast <- function(f,L,level=.95) {
+  est<-sum(L*f$beta); se<-sqrt(drop(t(L)%*%f$V%*%L))
+  crit<-qt((1+level)/2,f$df)
+  c(est=est,se=se,lo=est-crit*se,hi=est+crit*se,
+    p=2*pt(-abs(est/se),f$df))
+}
+meanfit <- function(z)fit_cluster(z$diff,matrix(1,nrow(z),1),z$posting)
+main <- contrast(meanfit(p),1)
+fq <- fit_cluster(p$diff,cbind(1,p$quality),p$posting)
+fc <- fit_cluster(p$diff,cbind(1,as.numeric(p$market=='B')),p$posting)
+low<-contrast(fq,c(1,0)); high<-contrast(fq,c(1,1))
+cityA<-contrast(fc,c(1,0)); cityB<-contrast(fc,c(1,1))
+dq<-contrast(fq,c(0,1)); dc<-contrast(fc,c(0,1))
+adjusted_p <- p.adjust(c(dq['p'],dc['p']),method='holm')
+simq<-contrast(fq,c(0,1),.975); simc<-contrast(fc,c(0,1),.975)
+# New computational seed; independent, equiprobable within-pair exchanges are assumed.
+# Sharp null: every application's outcome is invariant over all allowed ad allocations.
+set.seed(271828,kind='Mersenne-Twister',normal.kind='Inversion',sample.kind='Rejection')
+B <- 49999L; extreme <- 0L; done<-0L
+obs <- abs(sum(p$diff))
+while(done<B) {
+  m<-min(250L,B-done)
+  swaps<-matrix(sample(c(-1,1),P*m,replace=TRUE),nrow=P)
+  sums<-drop(crossprod(p$diff,swaps))
+  extreme<-extreme+sum(abs(sums)>=obs-1e-12); done<-done+m
+}
+ri_p<-(extreme+1)/(B+1)
+ri_mc<-sqrt(ri_p*(1-ri_p)/(B+1))
+ri_upper<-1-.05^(1/B)
+# A second design diagnostic is a descriptive standardized mean-difference table.
+xb <- data.frame('Education unreported'=as.numeric(d$schooling==0),
+ 'Less than high school'=as.numeric(d$schooling==1),'High school graduate'=as.numeric(d$schooling==2),
+ 'Some college'=as.numeric(d$schooling==3),'College or higher'=as.numeric(d$schooling==4),
+ 'Number of jobs'=d$jobs,'Years of experience'=d$experience,'Honors'=d$award,
+ 'Volunteer activities'=d$service,'Military experience'=d$veteran,'Resume gap'=d$gap,
+ 'Work while studying'=d$student_job,'Email address listed'=d$contact,'Computer skills'=d$digital,
+ 'Special skills'=d$skill,'Female name'=d$female,check.names=FALSE)
+balance<-t(vapply(xb,function(x){
+  a<-x[d$signal==1]; z<-x[d$signal==0]
+  c(white=mean(a),black=mean(z),smd=(mean(a)-mean(z))/sqrt((var(a)+var(z))/2))
+},numeric(3)))
+# Sensitivities: new ad-equal target, complete-four-application target, and adjusted
+# model-assisted estimate of the original target at expected zero covariate differences.
+pairs_per_ad<-as.numeric(table(p$posting)[as.character(p$posting)])
+ad_equal<-contrast(fit_cluster(p$diff,matrix(1,P,1),p$posting,1/pairs_per_ad),1)
+four<-p[pairs_per_ad==2,]; two<-p[pairs_per_ad==1,]
+full4<-contrast(meanfit(four),1); only2<-contrast(meanfit(two),1)
+deltaX <- cbind(experience=w$experience-b$experience,jobs=w$jobs-b$jobs,
+               college=as.numeric(w$schooling==4)-as.numeric(b$schooling==4),
+               female=w$female-b$female)
+fadj<-fit_cluster(p$diff,cbind(1,deltaX),p$posting)
+adj<-contrast(fadj,c(1,rep(0,ncol(deltaX))))
+# Identity check via application-level unadjusted regression, same point estimate.
+rawfit<-fit_cluster(d$response,cbind(1,d$signal),d$posting)
+stopifnot(abs(rawfit$beta[2]-main['est'])<1e-12,
+          abs(main['est']-(mean(w$response)-mean(b$response)))<1e-12)
+
+# Black-and-white forest plot; all rows use the same direction and probability scale.
+scratch<-tempfile('audit_doc_'); dir.create(scratch)
+fig<-file.path(scratch,'effect.png')
+vals<-rbind(main,low,high,cityA,cityB)
+png(fig,width=1800,height=950,res=300,type='cairo')
+par(mar=c(4.5,7.3,1,1),family='Liberation Serif',cex=.90,mgp=c(2.8,.8,0))
+y<-5:1
+plot(vals[,'est']*100,y,xlim=range(c(0,vals[,'lo']*100,vals[,'hi']*100))+
+       c(-.35,.35),ylim=c(.5,5.5),yaxt='n',xlab='White-minus-Black name callback probability (percentage points)',
+     ylab='',pch=19,bty='l')
+axis(2,at=y,labels=c('All applications','Low quality','High quality','City A','City B'),las=1)
+abline(v=0,lty=2,col='gray45'); segments(vals[,'lo']*100,y,vals[,'hi']*100,y,lwd=1.4)
+dev.off()
+
+# Self-contained DOCX writer: native text, editable OMML equations, three-line tables.
+esc<-function(s){s<-gsub('&','&amp;',as.character(s),fixed=TRUE); s<-gsub('<','&lt;',s,fixed=TRUE); gsub('>','&gt;',s,fixed=TRUE)}
+f<-function(x,digits=2)formatC(as.numeric(x),format='f',digits=digits)
+pp<-function(x)f(100*x)
+pv<-function(x)if(x<.0001)'<0.0001' else f(x,4)
+ci<-function(x)paste0('[',pp(x['lo']),', ',pp(x['hi']),']')
+body<-character()
+add<-function(s)body<<-c(body,s)
+para<-function(s,style='Normal')add(paste0('<w:p><w:pPr><w:pStyle w:val="',style,'"/>',if(grepl(':$',s))'<w:keepNext/>' else '', '</w:pPr><w:r><w:t xml:space="preserve">',esc(s),'</w:t></w:r></w:p>'))
+head1<-function(s)para(s,'Heading1')
+mr<-function(x)paste0('<m:r><m:rPr><m:sty m:val="p"/></m:rPr><w:rPr><w:rFonts w:ascii="STIX Math" w:hAnsi="STIX Math"/><w:sz w:val="22"/></w:rPr><m:t xml:space="preserve">',esc(x),'</m:t></m:r>')
+msub<-function(x,y)paste0('<m:sSub><m:e>',x,'</m:e><m:sub>',mr(y),'</m:sub></m:sSub>')
+msup<-function(x,y)paste0('<m:sSup><m:e>',x,'</m:e><m:sup>',mr(y),'</m:sup></m:sSup>')
+hat<-function(x)paste0('<m:acc><m:accPr><m:chr m:val="&#x0302;"/></m:accPr><m:e>',mr(x),'</m:e></m:acc>')
+bar<-function(x)paste0('<m:bar><m:barPr><m:pos m:val="top"/></m:barPr><m:e>',mr(x),'</m:e></m:bar>')
+frac<-function(x,y)paste0('<m:f><m:num>',x,'</m:num><m:den>',y,'</m:den></m:f>')
+maths<-c(
+ paste0(mr('τ = '),frac(mr('1'),mr('N')),msub(mr(' Σ'),'i'),mr(' { E['),msub(mr('Y'),'i'),mr('('),msub(mr('Z'),'a'),mr(') | '),msub(mr('Z'),'i'),mr('=1, D] − E['),msub(mr('Y'),'i'),mr('('),msub(mr('Z'),'a'),mr(') | '),msub(mr('Z'),'i'),mr('=0, D] }')),
+ paste0(hat('τ'),mr(' = '),frac(mr('1'),mr('P')),msub(mr(' Σ'),'j'),msub(mr(' D'),'j'),mr(' = '),msub(bar('Y'),'1'),mr(' − '),msub(bar('Y'),'0'),mr(',    N = 2P')),
+ paste0(hat('V'),mr('('),hat('τ'),mr(') = '),frac(mr('G'),mr('G−1')),frac(mr('1'),msup(mr('P'),'2')),msub(mr(' Σ'),'a'),msup(paste0(mr(' { '),msub(mr('Σ'),'j∈a'),mr(' ('),msub(mr('D'),'j'),mr('−'),hat('τ'),mr(') }')),'2')),
+ paste0(hat('p'),mr(' = '),frac(paste0(mr('1 + #{ |'),msup(mr('T'),'*'),mr('| ≥ |'),msub(mr('T'),'obs'),mr('| }')),mr('B+1'))))
+# A centered native equation and a separate right-aligned number share one line.
+eq<-function(s,n)add(paste0('<w:p><w:pPr><w:ind w:firstLine="0"/><w:tabs><w:tab w:val="center" w:pos="4510"/><w:tab w:val="right" w:pos="9020"/></w:tabs><w:jc w:val="left"/><w:keepNext/><w:spacing w:before="120" w:after="120" w:line="336" w:lineRule="auto"/></w:pPr><w:r><w:tab/></w:r><m:oMath>',maths[n],'</m:oMath><w:r><w:tab/><w:t>(',n,')</w:t></w:r></w:p>'))
+tab<-function(caption,headers,rows,widths=NULL){
+ para(caption,'Caption'); nr<-nrow(rows); nc<-length(headers)
+ if(is.null(widths))widths<-rep(floor(9020/nc),nc)
+ add(paste0('<w:tbl><w:tblPr><w:jc w:val="center"/><w:tblW w:w="9020" w:type="dxa"/><w:tblLayout w:type="fixed"/>',
+ '<w:tblBorders><w:top w:val="single" w:sz="10"/><w:bottom w:val="single" w:sz="10"/><w:left w:val="nil"/><w:right w:val="nil"/><w:insideH w:val="nil"/><w:insideV w:val="nil"/></w:tblBorders>',
+ '<w:tblCellMar><w:top w:w="45" w:type="dxa"/><w:bottom w:w="45" w:type="dxa"/><w:left w:w="80" w:type="dxa"/><w:right w:w="80" w:type="dxa"/></w:tblCellMar></w:tblPr><w:tblGrid>',
+ paste0('<w:gridCol w:w="',widths,'"/>',collapse=''),'</w:tblGrid>'))
+ allrows<-rbind(headers,rows)
+ for(i in seq_len(nrow(allrows))){
+   add(paste0('<w:tr><w:trPr><w:cantSplit/>',if(i==1)'<w:tblHeader/>' else '','</w:trPr>'))
+   for(j in seq_len(nc)){
+    add(paste0('<w:tc><w:tcPr><w:tcW w:w="',widths[j],'" w:type="dxa"/>',
+      if(i==1)'<w:tcBorders><w:bottom w:val="single" w:sz="6"/></w:tcBorders>' else '',
+      '</w:tcPr><w:p><w:pPr><w:pStyle w:val="TableText"/>',
+      if(nr<=8 || i==nrow(allrows))'<w:keepNext/>' else '',
+      '<w:jc w:val="',if(j==1)'left' else 'center','"/></w:pPr><w:r>',
+      if(i==1)'<w:rPr><w:b/></w:rPr>' else '',
+      '<w:t>',esc(allrows[i,j]),'</w:t></w:r></w:p></w:tc>'))
+   };add('</w:tr>')
+ };add('</w:tbl>')
+}
+note<-function(s)para(s,'Note')
+
+# Section: question and substantive argument.
+para('Name Signals and Interview Opportunities','Title')
+para('A Causal Study of Application Portfolios, Resume Quality, and City Differences','Subtitle')
+para('Abstract','Heading1')
+para(sprintf('Recruitment screening processes both resume content and identity signals. This study uses randomized name assignments within existing job advertisements and resume-quality strata to estimate the effect of White-sounding rather than Black-sounding names on interview callbacks by telephone or email. The %d applications form %d advertisement clusters and %d name-pair strata. The application-weighted name-assignment effect is %s percentage points, with an advertisement-cluster 95%% interval of %s percentage points.',N,G,P,pp(main['est']),ci(main)))
+para(sprintf('Under the exchange model preserving advertisement-by-quality quotas, %s pair swaps yield a two-sided sharp-null p-value of %s. The name-effect difference between high- and low-quality resumes is %s percentage points; the difference between City B and City A is %s percentage points. Their Holm-adjusted p-values are %s and %s, respectively. Equal advertisement weighting, complete four-application advertisements, and limited covariate adjustment consistently indicate a positive gap between name assignments in access to interviews.',format(B,big.mark=','),pv(ri_p),pp(dq['est']),pp(dc['est']),pv(adjusted_p[1]),pv(adjusted_p[2])))
+para('Keywords: name signals; interview callbacks; randomized audit; advertisement clusters; effect heterogeneity','Note')
+head1('1. Research Question and Testable Predictions')
+para('Initial recruitment screening is a decision under limited information. Employers can infer job fit from experience, education, and skills, but may also use social-category information conveyed by names. Equal employment opportunity requires resume evaluation to remain neutral to name signals. Random assignment of identity signals in audit applications makes names comparable with respect to pre-existing resume characteristics by design, turning screening differences into a testable causal question.')
+para('The study specifies three comparisons in advance. First, does a White-sounding rather than Black-sounding name change callback probability? Second, does the name effect vary across pre-existing high- and low-quality resume packages? Richer relevant information could reduce reliance on identity or complement the evaluation of names. Third, is the name effect the same in the two recruiting cities? The latter two questions are tested directly through differences in name effects; the statistical evidence comes from those differences and their intervals.')
+para('The analysis concerns name assignments and their associated contact arrangements in this advertisement audit portfolio; the outcome is an interview callback. Preferences, statistical inference, and name familiarity can all contribute to this total signal effect. The comparison combines these channels into an observable screening response.')
+
+# Section: data and design.
+head1('2. Data Structure and Application Design')
+para('The input consists of prepared, publicly available replication micro-observations, not untreated original collection records. Each row is one resume-to-advertisement application. All applications are retained; similar resume content and nonunique legacy identifiers are not grounds for deduplication. The analysis uses only actual advertisement keys and within-advertisement quality strata. Preparation is limited to necessary column selection, format conversion, and de-identification; education category 0 always means unreported.')
+para('Quality packages were formed before names were assigned and include experience, skills, honors, and other resume characteristics. Every observed advertisement-by-quality stratum contains two resumes, one receiving each name signal. Four-application advertisements contain one pair at each quality level; two-application advertisements contain only one quality stratum. Pairs define randomized name-comparison strata, not identical resume templates, and name gender imposes no additional matching constraint.')
+sample_rows<-rbind(c('All applications',N,G,P),c('Four-application ads',sum(size==4)*4,sum(size==4),nrow(four)),
+ c('Two-application ads',sum(size==2)*2,sum(size==2),nrow(two)),
+ c('Low quality',sum(d$quality==0),length(unique(p$posting[p$quality==0])),sum(p$quality==0)),
+ c('High quality',sum(d$quality==1),length(unique(p$posting[p$quality==1])),sum(p$quality==1)),
+ c('City A',sum(d$market=='A'),length(unique(p$posting[p$market=='A'])),sum(p$market=='A')),
+ c('City B',sum(d$market=='B'),length(unique(p$posting[p$market=='B'])),sum(p$market=='B')))
+tab('Table 1. Full Sample and Randomized Comparison Structure',c('Sample','Applications','Ads','Pairs'),sample_rows,c(3200,1940,1940,1940))
+note('Note: An advertisement can appear in both quality rows, so advertisement counts across those rows must not be added. Cities A and B are de-identified cities. All counts are calculated from individual input records.')
+para(sprintf('There are %d missing values across core fields and the resume characteristics used here. Advertisement-level checks show a constant city within each cluster; all %d quality strata contain exactly one White-sounding and one Black-sounding name. Among two-application advertisements, %d clusters are high quality and %d are low quality. These structures are enforced as program assertions to prevent misuse of advertisement numbering, deletion of two-application advertisements, or treatment of correlated quality strata as independent advertisements.',sum(is.na(d)),P,sum(two$quality==1),sum(two$quality==0)))
+para('Callbacks include interview contact by telephone or email; no recorded callback is coded 0. Listing an email address is a pre-existing resume characteristic. The implemented name signal also includes the corresponding contact and voicemail arrangements, so the intervention is defined as the complete implemented version. Applicants within an advertisement face the same job and screening process; this shared setting informs both the estimand and statistical dependence.')
+
+# Section: balance.
+head1('3. Resume Comparability and Randomization Diagnostics')
+para('Name quotas are exactly balanced within every quality stratum, so the two name groups have the same quality and city composition. Other pre-existing resume characteristics diagnose observed comparability. Table 2 reports group means and standardized mean differences. Binary-variable means are proportions; jobs and experience are measured in counts and years. Education is represented by category indicators to avoid treating the unreported code as zero years of schooling.')
+tab('Table 2. Pre-existing Characteristics by Name Signal',c('Characteristic','White-name mean','Black-name mean','Std. difference'),
+ cbind(rownames(balance),apply(balance,2,function(x)f(x,3))),c(3020,2000,2000,2000))
+para(sprintf('The largest absolute standardized difference is %s, for "%s". Name gender differs within %d pairs, confirming that pairing is constrained by advertisement and quality. Descriptive comparability complements the specified lottery design: identification rests on randomized name assignment, while diagnostics help detect coding or preparation errors.',f(max(abs(balance[,'smd'])),3),rownames(balance)[which.max(abs(balance[,'smd']))],sum(w$female!=b$female)))
+para('The primary estimate retains observed callbacks and randomized quota structure without selection based on balance-test significance. The precision comparison uses only four pre-existing characteristics: experience, job count, college-or-higher education, and name gender. The adjustment set is not expanded in response to callbacks.')
+
+# Section: identification.
+head1('4. Estimand, Counterfactuals, and Inference')
+para('Let Zᵢ=1 denote a White-sounding name and Zᵢ=0 a Black-sounding name, let a index advertisements, and let Yᵢ(Zₐ) denote a callback outcome that may depend on all name assignments within the advertisement. The counterfactual assigns the alternative name to a resume in the same observed advertisement portfolio, preserving the one-White/one-Black quota within its quality stratum and averaging over other allowed assignments. The finite-sample, application-weighted estimand is:')
+eq('τ = N⁻¹ Σᵢ { E[Yᵢ(Zₐ) | Zᵢ=1, D] − E[Yᵢ(Zₐ) | Zᵢ=0, D] }',1)
+para('D denotes the audit assignment design. Names are randomized with equal probabilities, quality is determined beforehand, recording is accurate, and implementation matches the specified intervention. Within-advertisement interference is retained in Yᵢ(Zₐ). Independence or sufficiently weak dependence across advertisement clusters is the working condition for cluster inference below. Because of the quota, switching one resume’s name also switches its partner’s name. The estimand is defined by the design-implied conditional distribution.')
+para('For each advertisement-by-quality pair stratum j, let Dⱼ be the observed White-name callback minus the Black-name callback. Each pair has exactly two applications, so equal pair weighting equals equal application weighting:')
+eq('τ̂ = P⁻¹ Σⱼ Dⱼ = Ȳ₁ − Ȳ₀ ,     N = 2P',2)
+para('Equal-probability randomized names make the design expectation of this estimator equal to equation (1). Name effects within quality and city groups use the same definition with subgroup weights; heterogeneity is expressed as a difference between two name effects. Quality and city are predetermined groups; the causal comparison always concerns randomized name assignments within each group.')
+para('Uncertainty is clustered by advertisement. In the primary mean model, an advertisement’s score sums all its pair residuals, incorporating covariance between its two quality strata into the variance.')
+eq('V̂(τ̂) = [G / (G−1)] P⁻² Σₐ { Σⱼ∈ₐ (Dⱼ−τ̂) }²',3)
+para('Intervals use a t reference distribution with G−1 degrees of freedom. Group contrasts and precision adjustment use advertisement-cluster CR1 sandwich variances in pair-level regressions, with G/(G−1) and (P−1)/(P−k) corrections, where k is the number of regression coefficients. This is approximate inference relying on many advertisement clusters; tables also report group support counts.')
+para('The two heterogeneity contrasts form one testing family with Holm-adjusted p-values. Bonferroni simultaneous intervals are also reported: each has 97.5% coverage, giving at least 95% joint coverage for the two. These tests concern the weak null of equal average effects. In contrast, the pair-swap test concerns the sharp null that no allowed name allocation changes any application outcome; it is calculated separately.')
+
+# Section: main results + figure.
+head1('5. Average Effect of Name Signals')
+mainrows<-rbind(c('Black name',nrow(b),sum(b$response),paste0(pp(mean(b$response)),'%')),
+ c('White name',nrow(w),sum(w$response),paste0(pp(mean(w$response)),'%')))
+tab('Table 3. Callback Outcomes with Equal Application Weights',c('Name signal','Applications','Callbacks','Callback rate'),mainrows,c(3020,2000,2000,2000))
+para(sprintf('A White-sounding rather than Black-sounding name increases average callback probability by %s percentage points, with an advertisement-cluster standard error of %s percentage points, a 95%% interval of %s percentage points, and a two-sided p-value of %s. Relative to the Black-name callback rate, the White-name callback-rate ratio is %s. Primary inference uses the absolute probability difference to express the change in opportunities per hundred applications.',pp(main['est']),pp(main['se']),ci(main),pv(main['p']),f(mean(w$response)/mean(b$response),3)))
+para('This estimate comes from the full-sample randomized name comparison. Figure 1 places the overall estimate and four prespecified subgroups on the same percentage-point scale, showing point estimates and advertisement-cluster 95% intervals. Horizontal interval lengths show subgroup uncertainty; direct tests of between-group differences appear in Table 6.')
+add('<w:p><w:pPr><w:jc w:val="center"/><w:ind w:firstLine="0"/><w:keepNext/><w:spacing w:line="240" w:lineRule="auto"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="5486400" cy="2895600"/><wp:docPr id="1" name="Name-effect plot"/><a:graphic><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic><pic:nvPicPr><pic:cNvPr id="0" name="effect.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="rIdFig"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="5486400" cy="2895600"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>')
+para('Figure 1. Name-Signal Effects Overall and in Prespecified Groups','Caption')
+note('Note: Points show the White-minus-Black name difference in callback probability (percentage points); horizontal lines are advertisement-cluster 95% confidence intervals; the dashed line denotes zero. The overall estimate and each subgroup use equal application weights.')
+para('Name signals produce a positive gap at the interview-entry stage. Given the same application quotas, advertisement environment, and quality structure, changing identity assignments changes the probability of interview contact. The effect refers to the complete audit portfolio and includes employers’ screening responses to the candidate mix within advertisements.')
+
+# Section: RI.
+head1('6. Quota-Preserving Pair-Swap Test')
+para('The sharp null states that every application’s callback outcome is invariant across all allowed name allocations within its advertisement. This definition allows within-advertisement interference under the alternative. Holding observed callbacks and complete advertisement vectors fixed, the test swaps the two resumes’ name labels with probability 1/2 within each observed advertisement-by-quality stratum. It does not reshuffle quality, cities, or records across advertisements.')
+para(sprintf('The joint assignment model assumes independent swaps across pair strata, including the two quality strata within one advertisement. This supplements the known one-White/one-Black quota with an executable exchange distribution. Computation uses seed 271828 and %d Monte Carlo swaps. Each statistic is the mean of all pair differences; two-sided extremeness is determined by its absolute value.',B))
+eq('p̂ = (1 + #{ |T*| ≥ |Tobs| }) / (B+1)',4)
+rirows<-rbind(c('Neither received a callback',sum(p$white==0 & p$black==0)),
+ c('White name only',sum(p$white==1 & p$black==0)),
+ c('Black name only',sum(p$white==0 & p$black==1)),
+ c('Both received callbacks',sum(p$white==1 & p$black==1)))
+tab('Table 4. Callback Combinations within Pairs',c('Callback combination','Pairs'),rirows,c(6500,2520))
+para(sprintf('The observed sum of pair differences is %d. Across %d swaps, %d absolute statistics are at least as extreme; the plus-one p-value is %s. For the exchange-distribution tail probability, the one-sided binomial 95%% upper bound after zero exceedances is %s. This rejects the sharp null of invariance across all allowed allocations and is consistent in direction with the advertisement-cluster evidence on average effects.',sum(p$diff),B,extreme,f(ri_p,6),f(ri_upper,6)))
+para('A two-application advertisement swaps only its observed quality stratum; a four-application advertisement swaps its two observed strata separately. Every allocation retains the advertisement’s name counts and quality composition. All callback observations within an advertisement participate jointly in the same overall statistic.')
+para('This test provides a finite-sample reference distribution under the explicit exchange model. Original sequential lottery records are unavailable; the computational seed ensures repeatability of this Monte Carlo calculation. The joint exchange assumption used for inference is stated where the distribution is generated. Equality of name effects across quality strata or cities is assessed next using advertisement-cluster covariances of the corresponding contrasts.')
+
+# Section: hetero.
+head1('7. Name-Effect Heterogeneity by Quality and City')
+subsets<-list(p[p$quality==0,],p[p$quality==1,],p[p$market=='A',],p[p$market=='B',])
+subvals<-list(low,high,cityA,cityB)
+subrows<-do.call(rbind,lapply(1:4,function(i){z<-subsets[[i]]; v<-subvals[[i]];
+ c(c('Low quality','High quality','City A','City B')[i],nrow(z)*2,length(unique(z$posting)),
+ pp(mean(z$black)),pp(mean(z$white)),pp(v['est']),ci(v))}))
+tab('Table 5. Name-Assignment Effects in Prespecified Groups',c('Group','Apps.','Ads','Black rate','White rate','Effect','95% interval'),
+ subrows,c(1450,1100,650,1100,1100,1000,2620))
+note('Note: Callback rates are percentages; effects and intervals are percentage points. Quality and city models are estimated separately, targeting equal application weights within each subgroup.')
+hetrows<-rbind(c('High − low quality',pp(dq['est']),ci(dq),pv(dq['p']),pv(adjusted_p[1]),ci(simq)),
+ c('City B − City A',pp(dc['est']),ci(dc),pv(dc['p']),pv(adjusted_p[2]),ci(simc)))
+tab('Table 6. Name-Effect Differences and Two-Comparison Adjustment',c('Contrast','Est.','95% interval','Raw p','Holm p','Simultaneous interval'),
+ hetrows,c(1900,850,1850,1050,1050,2320))
+note('Note: Simultaneous intervals are 97.5% Bonferroni intervals for each contrast, giving at least 95% joint coverage. Each difference is a direct linear contrast in a pair-level regression.')
+para(sprintf('The name effect is %s percentage points in the high-quality stratum and %s in the low-quality stratum, a difference of %s percentage points. Its interval is %s percentage points; the p-value adjusted for two heterogeneity comparisons is %s. The quality-group point estimates suggest that richer resumes coexist with a larger name gap, but adjusted evidence on the difference does not reach the 5%% level.',pp(high['est']),pp(low['est']),pp(dq['est']),ci(dq),pv(adjusted_p[1])))
+para(sprintf('The name effects in Cities A and B are %s and %s percentage points, respectively. The City B-minus-A difference is %s percentage points, with a 95%% interval of %s and an adjusted p-value of %s. Both cities have positive point estimates; the observed difference interval is compatible with equal name effects.',pp(cityA['est']),pp(cityB['est']),pp(dc['est']),ci(dc),pv(adjusted_p[2])))
+para('These two prespecified dimensions describe how responses to name assignments vary across the existing resume pool and recruiting cities. Quality strata combine several characteristics; cities represent predetermined recruiting environments. Each group has support from hundreds of advertisements. Inference on differences retains covariance between quality strata within advertisements and controls comparison errors within a single two-test family.')
+
+# Section: robustness/conclusion.
+head1('8. Weighting, Application Composition, and Specification')
+rob<-list(main,ad_equal,full4,only2,adj)
+rr<-do.call(rbind,lapply(seq_along(rob),function(i)c(c('Primary: application-equal','Advertisement-equal','Four-application ads only','Two-application ads only','Four-covariate adjustment')[i],
+ c(N,N,nrow(four)*2,nrow(two)*2,N)[i],c(G,G,length(unique(four$posting)),length(unique(two$posting)),G)[i],pp(rob[[i]]['est']),ci(rob[[i]]))))
+tab('Table 7. Limited Robustness Comparisons',c('Specification','Apps.','Ads','Effect','95% interval'),rr,c(3100,1000,1000,1200,2720))
+para('Equal advertisement weighting gives every advertisement the same total weight: each pair is weighted by the inverse of its advertisement’s observed pair count. Two-application advertisements therefore receive greater relative weight than in the primary analysis. The complete four-application sample retains both quality strata, whereas the two-application sample describes portfolios with only one quality stratum. These comparisons target advertisement averages or composition-specific sample effects.')
+para('Precision adjustment adds within-pair differences in years of experience, job count, college-or-higher education, and female-name indicators to the pair-difference regression. The intercept is evaluated at the randomization expectation of zero covariate differences. This limited linear model-assisted comparison retains the original target, all applications, and advertisement clusters. The primary report uses the unadjusted estimator, which does not require this working model.')
+para(sprintf('The effect is %s percentage points under equal advertisement weighting, %s among complete four-application advertisements, and %s among two-application advertisements; limited adjustment gives %s percentage points. All point estimates remain positive under changes in weighting and composition, consistent with the primary finding. The precision-adjusted interval is %s percentage points.',pp(ad_equal['est']),pp(full4['est']),pp(only2['est']),pp(adj['est']),ci(adj)))
+head1('9. Conclusion')
+para(sprintf('Across %d audit applications, randomized White-sounding rather than Black-sounding names increase interview callback probability by an average of %s percentage points. Advertisement-cluster intervals and a sharp-null test preserving actual quality quotas jointly support an effect of name assignments on screening opportunities. Shared competition within advertisements is incorporated into the design-based target and inference structure.',N,pp(main['est'])))
+para('Name effects have positive point estimates at both quality levels and in both cities. Multiple-comparison adjustment for prespecified heterogeneity contrasts leaves substantial uncertainty, so the conclusion centers on the average name effect. The average effect supports a framework in which both resume information and identity signals enter initial screening, while contrast intervals constrain interpretations of quality complementarity or city differences.')
+para('The study characterizes the causal effect of implemented name and contact arrangements on interview access by telephone or email. The existing advertisement portfolio, name quotas, complete application sample, and explicit comparison direction jointly define the substantive meaning of the result.')
+note('Computation: The integrated R Markdown executes structural assertions, advertisement-cluster sandwich inference, two heterogeneity adjustments, and pair swaps from the single input CSV to generate all tables, the figure, and this report. Callback rates, differences, intervals, and p-values are inserted from the same computational objects.')
+
+# Embedded in each native R DOCX generator: no added runtime dependency.
+# Explicit English font inheritance, with East Asian fallback and native math preserved.
+fonts_english_parts <- function(root) {
+  transform <- function(s, pattern, fun) {
+    hits <- gregexpr(pattern,s,perl=TRUE)[[1]]
+    if(hits[1]<0) return(s)
+    lens <- attr(hits,'match.length')
+    for(i in rev(seq_along(hits))) {
+      a<-hits[i];b<-a+lens[i]-1L
+      s<-paste0(if(a>1)substr(s,1,a-1)else'',fun(substr(s,a,b)),substr(s,b+1,nchar(s)))
+    };s
+  }
+  rf <- function(east='Noto Serif CJK SC',math=FALSE) paste0('<w:rFonts w:ascii="',if(math)'STIX Math'else'Liberation Serif','" w:hAnsi="',if(math)'STIX Math'else'Liberation Serif','" w:cs="',if(math)'STIX Math'else'Liberation Serif','" w:eastAsia="',if(math)'STIX Math'else east,'"/>')
+  lang <- '<w:lang w:val="en-US" w:eastAsia="en-US" w:bidi="en-US"/>'
+  props <- function(s,east='Noto Serif CJK SC',math=FALSE) {
+    s<-gsub('<w:rFonts\\b[^>]*/>|<w:lang\\b[^>]*/>','',s,perl=TRUE)
+    sub('<w:rPr>',paste0('<w:rPr>',rf(east,math),lang),s,fixed=TRUE)
+  }
+  nodeprops <- function(s,east='Noto Serif CJK SC',math=FALSE) {
+    s<-gsub('<w:rPr/>','<w:rPr></w:rPr>',s,fixed=TRUE)
+    if(!grepl('<w:rPr>',s,fixed=TRUE)) {
+      if(grepl('<w:style ',s,fixed=TRUE))s<-sub('</w:style>','<w:rPr></w:rPr></w:style>',s,fixed=TRUE)
+      else s<-sub('^(<[^>]+>)','\\1<w:rPr></w:rPr>',s,perl=TRUE)
+    }
+    transform(s,'<w:rPr>.*?</w:rPr>',function(q)props(q,east,math))
+  }
+  for(path in list.files(file.path(root,'word'),pattern='[.]xml$',recursive=TRUE,full.names=TRUE)) {
+    s<-paste(readLines(path,warn=FALSE,encoding='UTF-8'),collapse='\n')
+    s<-gsub('Songti SC','Noto Serif CJK SC',s,fixed=TRUE);s<-gsub('Heiti SC','Noto Sans CJK SC',s,fixed=TRUE)
+    s<-gsub('STIX Math','STIX Math',s,fixed=TRUE)
+    s<-gsub(' w:(asciiTheme|hAnsiTheme|eastAsiaTheme|csTheme|cstheme)="[^"]*"','',s,perl=TRUE)
+    s<-gsub('ja-JP','en-US',s,fixed=TRUE)
+    if(basename(path)=='styles.xml') {
+      s<-transform(s,'<w:style\\b.*?</w:style>',function(q) {
+        east<-if(grepl('w:styleId="(Title|Subtitle|Heading[0-9]+)"|w:eastAsia="Noto Sans CJK SC"',q,perl=TRUE))'Noto Sans CJK SC'else'Noto Serif CJK SC'
+        nodeprops(q,east)
+      })
+      s<-transform(s,'<w:rPr>.*?</w:rPr>',function(q)props(q,if(grepl('Noto Sans CJK SC',q,fixed=TRUE))'Noto Sans CJK SC'else'Noto Serif CJK SC'))
+    } else if(grepl('<w:p',s,fixed=TRUE)) {
+      s<-transform(s,'<w:p>.*?</w:p>',function(p) {
+        east<-if(grepl('w:pStyle w:val="(Title|Subtitle|Heading[0-9]+)"',p,perl=TRUE))'Noto Sans CJK SC'else'Noto Serif CJK SC'
+        p<-transform(p,'<w:r>.*?</w:r>',function(q)nodeprops(q,if(grepl('w:eastAsia="Noto Sans CJK SC"',q,fixed=TRUE))'Noto Sans CJK SC'else east))
+        p<-transform(p,'<m:r>.*?</m:r>',function(q)nodeprops(q,'Noto Serif CJK SC',TRUE))
+        if(!grepl('<w:pPr>',p,fixed=TRUE))p<-sub('<w:p>','<w:p><w:pPr></w:pPr>',p,fixed=TRUE)
+        p<-sub('</w:pPr>',paste0('<w:rPr>',rf(east),lang,'</w:rPr></w:pPr>'),p,fixed=TRUE)
+        p
+      })
+    }
+    writeLines(enc2utf8(s),path,useBytes=TRUE)
+  }
+}
+
+# Build Open Packaging Convention parts; no external templates or private inputs.
+parts<-file.path(scratch,'docx'); dir.create(parts)
+for(z in c('_rels','word','word/_rels','word/media'))dir.create(file.path(parts,z),recursive=TRUE,showWarnings=FALSE)
+put<-function(path,s)writeLines(s,file.path(parts,path),useBytes=TRUE)
+put('[Content_Types].xml','<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/><Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/><Override PartName="/word/footer1.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml"/></Types>')
+put('_rels/.rels','<?xml version="1.0" encoding="UTF-8"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>')
+put('word/_rels/document.xml.rels','<?xml version="1.0" encoding="UTF-8"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rIdStyle" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/><Relationship Id="rIdFig" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/effect.png"/><Relationship Id="rIdFooter" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/footer" Target="footer1.xml"/></Relationships>')
+styles <- '<w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="Liberation Serif" w:hAnsi="Liberation Serif" w:eastAsia="Noto Serif CJK SC"/><w:color w:val="000000"/><w:sz w:val="22"/><w:lang w:val="en-US" w:eastAsia="en-US"/></w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:spacing w:after="80" w:line="330" w:lineRule="atLeast"/><w:ind w:firstLine="440"/><w:jc w:val="both"/><w:widowControl/></w:pPr></w:pPrDefault></w:docDefaults><w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/></w:style>'
+style<-function(id,size,bold=FALSE,center=FALSE,font='Noto Serif CJK SC',after=100,before=0){paste0('<w:style w:type="paragraph" w:styleId="',id,'"><w:name w:val="',id,'"/><w:basedOn w:val="Normal"/><w:pPr><w:ind w:firstLine="0"/><w:spacing w:before="',before,'" w:after="',after,'" w:line="',if(id=='TableText')'240' else '280','" w:lineRule="atLeast"/>',if(id %in% c('Heading1','Caption'))'<w:keepNext/>' else '',if(center)'<w:jc w:val="center"/>' else '', '</w:pPr><w:rPr><w:rFonts w:eastAsia="',font,'"/><w:sz w:val="',size,'"/>',if(bold)'<w:b/>' else '', '</w:rPr></w:style>')}
+styles<-paste0(styles,style('Title',34,TRUE,TRUE,'Heiti SC',160,0),style('Subtitle',22,FALSE,TRUE,after=180),style('Heading1',25,TRUE,FALSE,'Heiti SC',100,180),style('Caption',21,TRUE,TRUE,after=80,before=100),style('Note',19,FALSE,FALSE,after=100),style('TableText',19,FALSE,FALSE,after=0),'</w:styles>')
+put('word/styles.xml',styles)
+put('word/footer1.xml','<w:ftr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:p><w:pPr><w:jc w:val="center"/><w:ind w:firstLine="0"/></w:pPr><w:r><w:rPr><w:sz w:val="18"/></w:rPr><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText>PAGE</w:instrText></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r></w:p></w:ftr>')
+put('word/document.xml',paste0('<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><w:body>',paste0(body,collapse=''),'<w:sectPr><w:footerReference w:type="default" r:id="rIdFooter"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1361" w:bottom="1361" w:left="1361" w:right="1361" w:header="500" w:footer="500"/></w:sectPr></w:body></w:document>'))
+file.copy(fig,file.path(parts,'word/media/effect.png'),overwrite=TRUE)
+target<-file.path(out_dir,'Research_Report.docx'); if(file.exists(target))unlink(target)
+fonts_english_parts(parts)
+oldwd<-getwd(); setwd(parts)
+utils::zip(target,list.files('.',all.files=TRUE,no..=TRUE),flags='-q -r -X')
+setwd(oldwd)
+stopifnot(file.exists(target),file.info(target)$size>10000)
+# Console receipt remains outside scientific delivery when knit to scratch.
+print(list(n=N,ads=G,pairs=P,main=main,quality_difference=dq,city_difference=dc,
+           holm=adjusted_p,swap_B=B,swap_extreme=extreme,swap_p=ri_p,
+           swap_mcse=ri_mc,ad_equal=ad_equal,four=full4,two=only2,adjusted=adj))
+```

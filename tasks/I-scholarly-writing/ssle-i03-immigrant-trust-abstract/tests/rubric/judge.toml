@@ -1,0 +1,138 @@
+[judge]
+judge = "platform"
+files = ["/app/out/abstract.md", "/app/out/results.md", "/app/out/discussion.md", "/app/materials/paper.md"]
+mode = "batched"
+samples = 3
+reasoning_effort = "low"
+timeout = 360
+prompt_template = "prompt.md"
+
+[scoring]
+aggregation = "weighted-mean"
+
+[[criterion]]
+id = "abstract_independence"
+name = "abstract_independence"
+type = "rubric"
+weight = 10
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/abstract.md. Convey the weak positive trust-friendship relation (approximately .10 or negligible) and substantively independent associations with attitudes: neither friendship-building by trust nor trust-building by friendship is established as the explanation. Accept the authors' independence interpretation or a qualified version, not literal proof of zero association or no possible causal pathway.\nRetained public evidence:\np018: However, we noticed a very low correlation between generalized trust and having immigrant friends, r = .10, p = < .001.\nTable 3: <tr><td>Cross-group friendship * generalized trust</td><td></td><td></td><td></td><td></td><td></td><td></td><td>.007</td><td>.015</td></tr>\n\nAdditional indispensable component (no standalone credit):\nAssess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/abstract.md. Present both questions (trust versus anti-immigrant sentiment and dependence on immigrant friendship) and the representative, 21-European-country multilevel survey design incorporating ethnic diversity. Exact sample size and year are optional.\nRetained public evidence:\np010: Israel was excluded from the analysis due to the unique nature of the immigration context in that country.\np016: Next, these variables were analyzed by means of multilevel analysis to take into account the nested structure of the data and to control for possible confounding variables.\np009: taking a cross-national approach to examine whether this finding holds for 21 European societies\np007: we do not expect that the negative relation between generalized trust and anti-immigrant sentiments is dependent upon cross-group friendships (H3).\n\nAssess ONLY /app/out/abstract.md. State that higher generalized trust and having immigrant friends each relate to less anti-immigrant sentiment; these are survey associations, not experimentally identified effects.\nRetained public evidence:\np018: Individual-level correlations revealed a significant negative relationship between having cross-group friendships and anti-immigrant sentiments, r = -.27, p = < .001.\np018: Moreover, there was a significant negative relationship between generalized trust and anti-immigrant sentiments, r = -.32, p = < .001."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "abstract"
+reference_origin = "withheld_original_passage"
+gate_group = "abstract_complete"
+gate_group_weight = 15
+
+[[criterion]]
+id = "abstract_radius"
+name = "abstract_radius"
+type = "rubric"
+weight = 5
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/abstract.md. Interpret the attitude finding as consistent with immigrants being included in the radius of trusted others, so trust's inclusive outlook extends beyond particular intergroup experiences. This is an interpretation, not direct measurement of everyone's trust radius.\nRetained public evidence:\np004: In other words, generalized trust must apply to some extent to immigrants for the negative relation between generalized trust and anti-immigrant sentiments to occur.\np006: trust in most people from a variety of different groups—even strangers from outgroups one has never met—cannot completely rest on personal experience."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "abstract"
+reference_origin = "withheld_original_passage"
+gate_group = "abstract_complete"
+gate_group_weight = 15
+
+[[criterion]]
+id = "results_coefficients__results_incremental_explanation"
+name = "results_coefficients__results_incremental_explanation"
+type = "rubric"
+weight = 12
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/results.md. Interpret Model 2 friendship and Model 3 trust as significant negative predictors. Convey approximate coefficients -.64 and -.23, or their substantive scale equivalents: friendship versus none about .64 points lower on the 0–10 sentiment outcome and one trust point about .23 points lower. Exact p-values are optional.\nRetained public evidence:\nTable 3: <tr><td>Cross-group friendship</td><td></td><td></td><td>-.640***</td><td>.038</td><td>-.612***</td><td>.035</td><td>-.602***</td><td>.033</td></tr>\nTable 3: <tr><td>Generalized trust</td><td></td><td></td><td></td><td></td><td>-.227***</td><td>.012</td><td>-.230***</td><td>.013</td></tr>\np012: (0 = no immigrant friends, 1 = immigrant friends)\np014: Afterwards, the three statements were reverse coded in which higher scores reflected higher levels of anti-immigrant sentiments to aid interpretation of the results.\n\nAssess ONLY /app/out/results.md. Explain that adding trust in Model 3 improves explained variance relative to Model 2 and adds explanatory value beyond already included predictors. Numerical R2 endpoints and a blanket claim that every other significance is unchanged are not required.\nRetained public evidence:\nTable 3: <tr><td>R2 individual level</td><td>.102</td><td></td><td>.128</td><td></td><td>.172</td><td></td><td>.174</td><td></td></tr>\nTable 3: <tr><td>R2 country level</td><td>.363</td><td></td><td>.405</td><td></td><td>.507</td><td></td><td>.486</td><td></td></tr>"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "results"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 35
+
+[[criterion]]
+id = "results_h1_radius"
+name = "results_h1_radius"
+type = "rubric"
+weight = 12
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/results.md. Connect the negative trust association to H1's substantive prediction and immigrant inclusion in generalized trust judgments. H1 label is optional; inclusion is inferential rather than separately measured.\nRetained public evidence:\np005: We hypothesize a negative relationship between generalized trust and anti-immigrant sentiments in European societies (H1).\np004: In other words, generalized trust must apply to some extent to immigrants for the negative relation between generalized trust and anti-immigrant sentiments to occur."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "results"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 35
+
+[[criterion]]
+id = "results_stability__results_no_moderation"
+name = "results_stability__results_no_moderation"
+type = "rubric"
+weight = 11
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/results.md. Compare friendship's coefficient before and after adding trust: it remains nearly unchanged (about -.64 to -.61). Explain that the friendship-attitude association is not accounted for by trust, supporting substantive independence rather than proving statistical independence or ruling out all mediation.\nRetained public evidence:\nTable 3: <tr><td>Cross-group friendship</td><td></td><td></td><td>-.640***</td><td>.038</td><td>-.612***</td><td>.035</td><td>-.602***</td><td>.033</td></tr>\np016: In Model 3, we then added in generalized trust to examine its relation with anti-immigrant sentiments (H1).\n\nAssess ONLY /app/out/results.md. Interpret Model 4's nonsignificant interaction as no evidence that the trust-attitude association depends on immigrant friendship (equivalently, no evidence that trust moderates the friendship association), supporting H3. Do not confuse interaction with the small but significant bivariate correlation; H2 may be described as substantively supported, not exact statistical independence. The original loose phrase not associated (H2), adjacent to a correctly interpreted no-moderation result, is accepted as a substantive-independence summary. Do not require a bivariate-correlation qualification absent from this selected result. Explicit claims of exactly zero correlation, a nonsignificant bivariate test, or causal impossibility are different and remain errors.\nRetained public evidence:\nTable 3: <tr><td>Cross-group friendship * generalized trust</td><td></td><td></td><td></td><td></td><td></td><td></td><td>.007</td><td>.015</td></tr>\np007: even if cross-group friendship and generalized trust are not correlated, generalized trust could still moderate the association between cross-group friendships and anti-immigrant sentiments."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "results"
+reference_origin = "withheld_original_passage"
+gate_group = "results_complete"
+gate_group_weight = 35
+
+[[criterion]]
+id = "closing_inclusive_worldview"
+name = "closing_inclusive_worldview"
+type = "rubric"
+weight = 9
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Synthesize both negative attitude associations and interpret trust specifically as an inclusive worldview whose radius encompasses immigrants across ethnic-cultural differences. Do not equate generalized trust with trust only in a particular outgroup.\nRetained public evidence:\np018: Moreover, there was a significant negative relationship between generalized trust and anti-immigrant sentiments, r = -.32, p = < .001.\np018: Individual-level correlations revealed a significant negative relationship between having cross-group friendships and anti-immigrant sentiments, r = -.27, p = < .001.\np004: In other words, generalized trust must apply to some extent to immigrants for the negative relation between generalized trust and anti-immigrant sentiments to occur."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_1"
+gate_group_weight = 17
+
+[[criterion]]
+id = "closing_trust_concepts"
+name = "closing_trust_concepts"
+type = "rubric"
+weight = 8
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Explain that generalized trust and outgroup-specific trust need not have the same relation to intergroup contact: previous contact findings concern other forms such as outgroup trust, while this study does not find the analogous linkage for generalized trust. Naming both concepts and this differing relationship sufficiently conveys the original conceptual distinction; an extra definition of each construct is not required. Further investigation of that distinction is an appropriate implication, not a measured mechanism.\nRetained public evidence:\np002: Outgroup trust and generalized trust are two very different concepts: Outgroup trust is an attitudinal measure of trustworthiness of a particular outgroup [23,24], while generalized trust is a general disposition to what extent one trusts (unfamiliar) others in general [14,25].\np006: trust in most people from a variety of different groups—even strangers from outgroups one has never met—cannot completely rest on personal experience."
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_1"
+gate_group_weight = 17
+
+[[criterion]]
+id = "closing_contact_mechanism"
+name = "closing_contact_mechanism"
+type = "rubric"
+weight = 9
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Explain substantive independence and the unsupported explanatory chain trust -> easier immigrant friendship -> more positive immigrant attitudes. The small correlation and stable main associations/no interaction undermine this as the account of trust's attitude relationship; accept the authors' interpretation or an explicit qualification that observational models do not conclusively exclude mediation or causal directions. Do not separately award repeated statements of independence.\nRetained public evidence:\np018: However, we noticed a very low correlation between generalized trust and having immigrant friends, r = .10, p = < .001.\nTable 3: <tr><td>Cross-group friendship</td><td></td><td></td><td>-.640***</td><td>.038</td><td>-.612***</td><td>.035</td><td>-.602***</td><td>.033</td></tr>\nTable 3: <tr><td>Cross-group friendship * generalized trust</td><td></td><td></td><td></td><td></td><td></td><td></td><td>.007</td><td>.015</td></tr>"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_2"
+gate_group_weight = 33
+
+[[criterion]]
+id = "closing_generalization_tension"
+name = "closing_generalization_tension"
+type = "rubric"
+weight = 24
+description = "Assess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Develop the conceptual implication: inclusive generalized trust versus exclusionary anti-immigrant attitudes may partly overlap as opposing outlooks, and trust may generalize beyond specific experiences rather than converting negative encounters into blanket hostility. Treat conceptual overlap and contrasting generalization as interpretations, not proof that the measures are identical or that equal exposure to labor-market competition was measured. Exact speculative exposure examples are optional.\nRetained public evidence:\np001: Generalized trust is an abstract outlook toward people in general, encompassing a wide circle of unfamiliar others (e.g. strangers, fellow citizens, foreigners).\np002: Generalized trust would operate as a notion of a benefit of the doubt that should be extended toward all potential interaction partners, whether or not interaction has already taken place [26,27].\np014: “Is [country] made a worse or a better place to live by people coming to live here from other countries?”\n\nAdditional indispensable component (no standalone credit):\nAssess ONLY this criterion and its listed components. All listed indispensable relationships and qualifications must be correct; otherwise score 0. Accurate paraphrases and explicit optional-detail exceptions remain acceptable.\n\nAssess ONLY /app/out/discussion.md. Conclude that country-level diversity is not associated with higher anti-immigrant sentiment and that the observed pattern instead tends negative. Interpret national migrant-stock diversity rather than individual immigrant status. Accept the original summary or a qualified account noting attenuation/non-significance in Model 4; do not claim proven causal protection.\nRetained public evidence:\np020: In more ethnically diverse countries there was less prejudice against immigrants.\np020: Self-evidently, this does not yet imply any causality as it is also likely that immigrants are more strongly attracted to societies with lower levels of anti-immigrant sentiments.\nTable 3: <tr><td>International migrant stock</td><td>-.040***</td><td>.011</td><td>-.030**</td><td>.012</td><td>-.026*</td><td>.013</td><td>-.024</td><td>.015</td></tr>"
+levels = ["Incomplete: a necessary component, relationship, comparison or qualification is missing or materially wrong.", "Complete: every necessary component is explicitly and correctly reconstructed in the assigned file."]
+[criterion.annotations]
+dimension = "content"
+target = "closing"
+reference_origin = "withheld_original_passage"
+gate_group = "closing_reasoning_2"
+gate_group_weight = 33
+

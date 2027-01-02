@@ -1,0 +1,13 @@
+{
+  "rubric_version": "fuzzy-rd-research-1.0.0",
+  "visual_judge_protocol": "rendered-figure-judge-1.1.2",
+  "supporting_text_protocol": "narrative-judge-2.6.0",
+  "diagnosis_judge_protocol": "research-diagnosis-judge-1.0.0",
+  "diagnosis_judge_source_sha256": "f81da50a762736329ce133b588568d351353b1bb646f1c73f6b27f839ce84df3",
+  "visual_judge_source_sha256": "a716c0859e20d5656155710a1aa92a917b756bf33d85236dc2513d04502521b3",
+  "family_source_sha256": "532498282826d99fb9b83ea6e462a32fb773c4a9bca1834098b64082805d0978",
+  "samples_per_assessment": 3,
+  "required_stability_repetitions": 8,
+  "model_identity": "Exact platform-configured model and returned fingerprint recorded at runtime",
+  "exact_scientific_values": "Program-graded; never included as gold in visual-judge inputs"
+}

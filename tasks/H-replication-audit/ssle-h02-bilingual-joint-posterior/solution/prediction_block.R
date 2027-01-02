@@ -1,0 +1,30 @@
+held_country_prediction<-function(original,refit,country){
+ dat<-model.frame(original);held<-as.character(dat$country_id)==country
+ X<-getME(original,'X')[held,,drop=FALSE];y<-getME(original,'y')[held]
+ schools<-as.character(dat$school_id[held]);groups<-split(seq_along(y),schools)
+ vv<-as.data.frame(VarCorr(refit));variance<-setNames(vv$vcov,vv$grp)
+ country_v<-variance[['country_id']];school_v<-variance[['school_id:country_id']];residual<-variance[['Residual']]
+ stopifnot(is.finite(country_v),is.finite(school_v),residual>0)
+ C<-as.matrix(vcov(refit));b<-fixef(refit);stopifnot(identical(colnames(X),names(b)))
+ error<-y-as.numeric(X%*%b);n<-length(y)
+ # First integrate each unseen school's random intercept, then country.
+ inv_school<-function(M){
+  if(is.null(dim(M)))M<-matrix(M,ncol=1)
+  answer<-M/residual
+  for(ix in groups)answer[ix,]<-M[ix,,drop=FALSE]/residual-school_v/(residual*(residual+length(ix)*school_v))*matrix(colSums(M[ix,,drop=FALSE]),nrow=length(ix),ncol=ncol(M),byrow=TRUE)
+  answer
+ }
+ ones<-rep(1,n);a<-as.vector(inv_school(ones));den<-1+country_v*sum(a)
+ inverse_V<-function(M){
+  A<-inv_school(M);A-country_v/den*outer(a,colSums(A))
+ }
+ ldV<-sum(vapply(groups,function(ix)(length(ix)-1)*log(residual)+log(residual+length(ix)*school_v),numeric(1)))+log(den)
+ W<-inverse_V(X);r<-as.vector(inverse_V(error));H<-crossprod(X,W)
+ L<-t(chol(C));small<-diag(ncol(X))+t(L)%*%H%*%L
+ projected<-as.vector(t(L)%*%crossprod(X,r));delta<-as.vector(L%*%solve(small,projected))
+ precision_error<-r-as.vector(W%*%delta)
+ logdet<-ldV+as.numeric(determinant(small,logarithm=TRUE)$modulus)
+ quadratic<-sum(error*precision_error)
+ predictive_diagonal<-residual+school_v+country_v+rowSums((X%*%C)*X)
+ list(excluded_country=country,row_ids=rownames(dat)[held],schools=schools,n=n,terms=colnames(X),mean=as.vector(X%*%b),variance_diagonal=predictive_diagonal,standardized_error=error/sqrt(predictive_diagonal),precision_error=precision_error,logdet=logdet,quadratic=quadratic,log_density=-.5*(n*log(2*pi)+logdet+quadratic),variance=as.list(variance),beta=as.vector(b),coefficient_covariance=C)
+}

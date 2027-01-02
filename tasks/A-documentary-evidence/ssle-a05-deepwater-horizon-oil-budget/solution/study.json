@@ -1,0 +1,1827 @@
+{
+  "short_title": "Deepwater uncertainty audit",
+  "evidence": {
+    "sources": [
+      {
+        "source_id": "technical",
+        "filename": "oil-budget-nov2010.pdf",
+        "title": "Oil Budget Calculator: Deepwater Horizon, Technical Documentation",
+        "edition": "Federal Interagency Solutions Group, November2010",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PR-PURL-gpo1684/pdf/GOVPUB-PR-PURL-gpo1684.pdf",
+        "sha256": "69839be9807f903d1dd416e7c19640d79afc205bbacaae5527e923836e40e3c8",
+        "pages": 217,
+        "bytes": 9674577,
+        "retrieved": "2026-11-16",
+        "use_and_limit": "Original equations, raster report tables, probabilistic appendix, daily inputs and peer-review comments. Source inconsistencies are preserved and diagnosed, not silently repaired."
+      },
+      {
+        "source_id": "crs",
+        "filename": "crs-jan2011.pdf",
+        "title": "Deepwater Horizon Oil Spill: The Fate of the Oil",
+        "edition": "CRS R41531, 2011-01-05",
+        "url": "https://www.everycrsreport.com/files/20110105_R41531_4145b2f73dbe7eebaa18e88d1bb444c9aa796fc9.pdf",
+        "sha256": "f6f5be5dd183bcfbc0e913eb56068db2ac9902aaa44a06407e34abdd3a22f12a",
+        "pages": 26,
+        "bytes": 1018088,
+        "retrieved": "2026-11-16",
+        "use_and_limit": "Independent policy synthesis; its redrawn percentages are a source variant, not a replacement for the technical figures."
+      },
+      {
+        "source_id": "commission",
+        "filename": "commission-estimates-2010.pdf",
+        "title": "The Use of Surface and Subsea Dispersants During the BP Deepwater Horizon Oil Spill",
+        "edition": "National Commission staff working paperNo.4, 2010",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PR-PURL-gpo184/pdf/GOVPUB-PR-PURL-gpo184.pdf",
+        "sha256": "4718563be1ecd27b2a7563cd997d4d98678c9818f9330a942808dac25d70f58b",
+        "pages": 21,
+        "bytes": 431682,
+        "retrieved": "2026-11-16",
+        "use_and_limit": "Dispersant mechanism and decision uncertainty; staff working paper is not a final environmental damage assessment."
+      }
+    ],
+    "events": [
+      {
+        "id": "explosion",
+        "date": "2010-04-20",
+        "date_kind": "incident",
+        "event": "Day1 in the model; input table reports no discharge for the first two days.",
+        "citations": [
+          {
+            "source_id": "technical",
+            "page": 61,
+            "anchor": "86-day period"
+          },
+          {
+            "source_id": "technical",
+            "page": 88,
+            "anchor": "04/20/2010"
+          }
+        ]
+      },
+      {
+        "id": "daily_end",
+        "date": "2010-07-14",
+        "date_kind": "model snapshot",
+        "event": "Final discharge day in the modeling archive; do not substitute a later publication date.",
+        "citations": [
+          {
+            "source_id": "technical",
+            "page": 61,
+            "anchor": "July14, 2010"
+          }
+        ]
+      },
+      {
+        "id": "initial_release",
+        "date": "2010-08-04",
+        "date_kind": "public response estimate",
+        "event": "Initial budget released from an earlier calculator generation.",
+        "citations": [
+          {
+            "source_id": "technical",
+            "page": 87,
+            "anchor": "August4, 2010"
+          }
+        ]
+      },
+      {
+        "id": "appendix_revision",
+        "date": "2010-10-14",
+        "date_kind": "technical appendix revision",
+        "event": "Statistical appendix carries its own revision date, separate from release and snapshot.",
+        "citations": [
+          {
+            "source_id": "technical",
+            "page": 62,
+            "anchor": "2010-OCT-14 REV.J"
+          }
+        ]
+      },
+      {
+        "id": "technical_release",
+        "date": "2010-11",
+        "date_kind": "technical publication",
+        "event": "Version2 documented retrospectively; it was not used in the actual response effort.",
+        "citations": [
+          {
+            "source_id": "technical",
+            "page": 83,
+            "anchor": "Version2 ... not used"
+          }
+        ]
+      },
+      {
+        "id": "crs_report",
+        "date": "2011-01-05",
+        "date_kind": "policy synthesis",
+        "event": "CRS reinterprets the budget as uncertain response estimates, not environmental disappearance.",
+        "citations": [
+          {
+            "source_id": "crs",
+            "page": 1,
+            "anchor": "January5, 2011"
+          }
+        ]
+      }
+    ],
+    "tables": {
+      "crs_budget": {
+        "caption": "Table1. CRS redrawn expected budget, gross-release denominator. Volumes barrels, shares percent. crs pp12–14.",
+        "columns": [
+          {
+            "key": "barrels",
+            "label": "Reported barrels"
+          },
+          {
+            "key": "percent",
+            "label": "Reported percent"
+          }
+        ],
+        "rows": [
+          {
+            "id": "recovered",
+            "label": "recovered",
+            "values": {
+              "barrels": 820000,
+              "percent": 17
+            },
+            "citations": [
+              {
+                "source_id": "crs",
+                "page": 12,
+                "anchor": "Figure3 and category discussion"
+              }
+            ]
+          },
+          {
+            "id": "natural",
+            "label": "natural",
+            "values": {
+              "barrels": 630000,
+              "percent": 13
+            },
+            "citations": [
+              {
+                "source_id": "crs",
+                "page": 14,
+                "anchor": "Figure3 and category discussion"
+              }
+            ]
+          },
+          {
+            "id": "evap_dissolved",
+            "label": "evap_dissolved",
+            "values": {
+              "barrels": 1200000,
+              "percent": 24
+            },
+            "citations": [
+              {
+                "source_id": "crs",
+                "page": 14,
+                "anchor": "Figure3 and category discussion"
+              }
+            ]
+          },
+          {
+            "id": "chemical",
+            "label": "chemical",
+            "values": {
+              "barrels": 770000,
+              "percent": 16
+            },
+            "citations": [
+              {
+                "source_id": "crs",
+                "page": 13,
+                "anchor": "Figure3 and category discussion"
+              }
+            ]
+          },
+          {
+            "id": "burned",
+            "label": "burned",
+            "values": {
+              "barrels": 260000,
+              "percent": 5
+            },
+            "citations": [
+              {
+                "source_id": "crs",
+                "page": 12,
+                "anchor": "Figure3 and category discussion"
+              }
+            ]
+          },
+          {
+            "id": "skimmed",
+            "label": "skimmed",
+            "values": {
+              "barrels": 160000,
+              "percent": 3
+            },
+            "citations": [
+              {
+                "source_id": "crs",
+                "page": 13,
+                "anchor": "Figure3 and category discussion"
+              }
+            ]
+          },
+          {
+            "id": "other",
+            "label": "other",
+            "values": {
+              "barrels": 1100000,
+              "percent": 22
+            },
+            "citations": [
+              {
+                "source_id": "crs",
+                "page": 14,
+                "anchor": "Figure3 and category discussion"
+              }
+            ]
+          }
+        ]
+      },
+      "original_scenarios": {
+        "caption": "Table2. Technical Figure13 best/expected/worst shares, percent of total discharge throughJuly14. Printed labels may sum beyond100 because of rounding. technical p50.",
+        "columns": [
+          {
+            "key": "best",
+            "label": "Best"
+          },
+          {
+            "key": "expected",
+            "label": "Expected"
+          },
+          {
+            "key": "worst",
+            "label": "Worst"
+          }
+        ],
+        "rows": [
+          {
+            "id": "recovered",
+            "label": "recovered",
+            "values": {
+              "best": 17,
+              "expected": 17,
+              "worst": 16
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 50,
+                "anchor": "Figure13 recovered"
+              }
+            ]
+          },
+          {
+            "id": "natural",
+            "label": "natural",
+            "values": {
+              "best": 13,
+              "expected": 13,
+              "worst": 12
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 50,
+                "anchor": "Figure13 natural"
+              }
+            ]
+          },
+          {
+            "id": "evap_dissolved",
+            "label": "evap_dissolved",
+            "values": {
+              "best": 20,
+              "expected": 23,
+              "worst": 25
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 50,
+                "anchor": "Figure13 evap_dissolved"
+              }
+            ]
+          },
+          {
+            "id": "chemical",
+            "label": "chemical",
+            "values": {
+              "best": 29,
+              "expected": 16,
+              "worst": 10
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 50,
+                "anchor": "Figure13 chemical"
+              }
+            ]
+          },
+          {
+            "id": "burned",
+            "label": "burned",
+            "values": {
+              "best": 6,
+              "expected": 5,
+              "worst": 5
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 50,
+                "anchor": "Figure13 burned"
+              }
+            ]
+          },
+          {
+            "id": "skimmed",
+            "label": "skimmed",
+            "values": {
+              "best": 4,
+              "expected": 3,
+              "worst": 2
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 50,
+                "anchor": "Figure13 skimmed"
+              }
+            ]
+          },
+          {
+            "id": "other",
+            "label": "other",
+            "values": {
+              "best": 11,
+              "expected": 23,
+              "worst": 30
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 50,
+                "anchor": "Figure13 other"
+              }
+            ]
+          }
+        ]
+      },
+      "parameters": {
+        "caption": "Table3. Literal skew-normal parameters from technical p71, TableA1.3. These are not identical to TableA1.2 elicited means.",
+        "columns": [
+          {
+            "key": "location",
+            "label": "xi"
+          },
+          {
+            "key": "scale",
+            "label": "omega"
+          },
+          {
+            "key": "shape",
+            "label": "alpha"
+          }
+        ],
+        "rows": [
+          {
+            "id": "k1",
+            "label": "k1",
+            "values": {
+              "location": 0.2,
+              "scale": 0.05,
+              "shape": 0
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "TableA1.3"
+              }
+            ]
+          },
+          {
+            "id": "k2",
+            "label": "k2",
+            "values": {
+              "location": 0.191,
+              "scale": 0.356,
+              "shape": 760
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "TableA1.3"
+              }
+            ]
+          },
+          {
+            "id": "k3",
+            "label": "k3",
+            "values": {
+              "location": 0.047,
+              "scale": 0.0681,
+              "shape": 176
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "TableA1.3"
+              }
+            ]
+          },
+          {
+            "id": "k4",
+            "label": "k4",
+            "values": {
+              "location": 0.332,
+              "scale": 0.0483,
+              "shape": 8.44
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "TableA1.3"
+              }
+            ]
+          },
+          {
+            "id": "k5",
+            "label": "k5",
+            "values": {
+              "location": 0.0612,
+              "scale": 0.0272,
+              "shape": -167
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "TableA1.3"
+              }
+            ]
+          },
+          {
+            "id": "k6",
+            "label": "k6",
+            "values": {
+              "location": 0.094,
+              "scale": 0.136,
+              "shape": 176
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "TableA1.3"
+              }
+            ]
+          },
+          {
+            "id": "k7",
+            "label": "k7",
+            "values": {
+              "location": 0.075,
+              "scale": 0.0128,
+              "shape": 0
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "TableA1.3"
+              }
+            ]
+          },
+          {
+            "id": "k8",
+            "label": "k8",
+            "values": {
+              "location": 0.05,
+              "scale": 0.0255,
+              "shape": 0
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "TableA1.3"
+              }
+            ]
+          }
+        ]
+      },
+      "means": {
+        "caption": "Table4. Implied untruncated skew-normal mean versus elicited target; technical pp69–71. For k5/k8 the simulation additionally conditions on nonnegativity.",
+        "columns": [
+          {
+            "key": "target",
+            "label": "TableA1.2 mean"
+          },
+          {
+            "key": "implied",
+            "label": "Implied untruncated mean"
+          },
+          {
+            "key": "difference",
+            "label": "Implied−target"
+          }
+        ],
+        "rows": [
+          {
+            "id": "k1",
+            "label": "k1",
+            "values": {
+              "target": 0.2,
+              "implied": 0.2,
+              "difference": 0.0
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 69,
+                "anchor": "TableA1.2"
+              },
+              {
+                "source_id": "technical",
+                "page": 70,
+                "anchor": "expected value"
+              },
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "TableA1.3"
+              }
+            ]
+          },
+          {
+            "id": "k2",
+            "label": "k2",
+            "values": {
+              "target": 0.4444444444444444,
+              "implied": 0.47504665776066185,
+              "difference": 0.03060221331621743
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 69,
+                "anchor": "TableA1.2"
+              },
+              {
+                "source_id": "technical",
+                "page": 70,
+                "anchor": "expected value"
+              },
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "TableA1.3"
+              }
+            ]
+          },
+          {
+            "id": "k3",
+            "label": "k3",
+            "values": {
+              "target": 0.1,
+              "implied": 0.10133506154678584,
+              "difference": 0.0013350615467858373
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 69,
+                "anchor": "TableA1.2"
+              },
+              {
+                "source_id": "technical",
+                "page": 70,
+                "anchor": "expected value"
+              },
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "TableA1.3"
+              }
+            ]
+          },
+          {
+            "id": "k4",
+            "label": "k4",
+            "values": {
+              "target": 0.37,
+              "implied": 0.3702701362942742,
+              "difference": 0.0002701362942741925
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 69,
+                "anchor": "TableA1.2"
+              },
+              {
+                "source_id": "technical",
+                "page": 70,
+                "anchor": "expected value"
+              },
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "TableA1.3"
+              }
+            ]
+          },
+          {
+            "id": "k5",
+            "label": "k5",
+            "values": {
+              "target": 0.04,
+              "implied": 0.03949792902207805,
+              "difference": -0.000502070977921952
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 69,
+                "anchor": "TableA1.2"
+              },
+              {
+                "source_id": "technical",
+                "page": 70,
+                "anchor": "expected value"
+              },
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "TableA1.3"
+              }
+            ]
+          },
+          {
+            "id": "k6",
+            "label": "k6",
+            "values": {
+              "target": 0.2,
+              "implied": 0.20251054875716412,
+              "difference": 0.0025105487571641105
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 69,
+                "anchor": "TableA1.2"
+              },
+              {
+                "source_id": "technical",
+                "page": 70,
+                "anchor": "expected value"
+              },
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "TableA1.3"
+              }
+            ]
+          },
+          {
+            "id": "k7",
+            "label": "k7",
+            "values": {
+              "target": 0.075,
+              "implied": 0.075,
+              "difference": 0.0
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 69,
+                "anchor": "TableA1.2"
+              },
+              {
+                "source_id": "technical",
+                "page": 70,
+                "anchor": "expected value"
+              },
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "TableA1.3"
+              }
+            ]
+          },
+          {
+            "id": "k8",
+            "label": "k8",
+            "values": {
+              "target": 0.05,
+              "implied": 0.05,
+              "difference": 0.0
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 69,
+                "anchor": "TableA1.2"
+              },
+              {
+                "source_id": "technical",
+                "page": 70,
+                "anchor": "expected value"
+              },
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "TableA1.3"
+              }
+            ]
+          }
+        ]
+      },
+      "input_totals": {
+        "caption": "Table5. Actual daily-input transcription summed April20–July14,86days. Original volume units retained. technical pp88–89.",
+        "columns": [
+          {
+            "key": "value",
+            "label": "Sum in source units"
+          },
+          {
+            "key": "unit",
+            "label": "Source unit"
+          }
+        ],
+        "rows": [
+          {
+            "id": "VRG",
+            "label": "VRG",
+            "values": {
+              "value": 4928100.0,
+              "unit": "barrels"
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 88,
+                "anchor": "Daily Variables A3.1"
+              },
+              {
+                "source_id": "technical",
+                "page": 89,
+                "anchor": "Daily Variables A3.2"
+              }
+            ]
+          },
+          {
+            "id": "IR",
+            "label": "IR",
+            "values": {
+              "value": 0.0,
+              "unit": "tons"
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 88,
+                "anchor": "Daily Variables A3.1"
+              },
+              {
+                "source_id": "technical",
+                "page": 89,
+                "anchor": "Daily Variables A3.2"
+              }
+            ]
+          },
+          {
+            "id": "VBU",
+            "label": "VBU",
+            "values": {
+              "value": 263900.0,
+              "unit": "barrels"
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 88,
+                "anchor": "Daily Variables A3.1"
+              },
+              {
+                "source_id": "technical",
+                "page": 89,
+                "anchor": "Daily Variables A3.2"
+              }
+            ]
+          },
+          {
+            "id": "VDT",
+            "label": "VDT",
+            "values": {
+              "value": 817739.0,
+              "unit": "barrels"
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 88,
+                "anchor": "Daily Variables A3.1"
+              },
+              {
+                "source_id": "technical",
+                "page": 89,
+                "anchor": "Daily Variables A3.2"
+              }
+            ]
+          },
+          {
+            "id": "VOW",
+            "label": "VOW",
+            "values": {
+              "value": 783472.0,
+              "unit": "barrels"
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 88,
+                "anchor": "Daily Variables A3.1"
+              },
+              {
+                "source_id": "technical",
+                "page": 89,
+                "anchor": "Daily Variables A3.2"
+              }
+            ]
+          },
+          {
+            "id": "VCBg",
+            "label": "VCBg",
+            "values": {
+              "value": 762881.0,
+              "unit": "gallons"
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 88,
+                "anchor": "Daily Variables A3.1"
+              },
+              {
+                "source_id": "technical",
+                "page": 89,
+                "anchor": "Daily Variables A3.2"
+              }
+            ]
+          },
+          {
+            "id": "VCSg",
+            "label": "VCSg",
+            "values": {
+              "value": 1072314.0,
+              "unit": "gallons"
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 88,
+                "anchor": "Daily Variables A3.1"
+              },
+              {
+                "source_id": "technical",
+                "page": 89,
+                "anchor": "Daily Variables A3.2"
+              }
+            ]
+          }
+        ]
+      },
+      "reconstruction": {
+        "caption": "Table6. Endpoint reconstruction in barrels. Deterministic evaluation at elicited means differs from expectation of a nonlinear stochastic model. MonteCarlo uses printed parameters, zero-truncated k5/k8, scenario-levelQ and fixed-in-scenario rate constants; seed20261116,N32768.",
+        "columns": [
+          {
+            "key": "deterministic",
+            "label": "Model at target means"
+          },
+          {
+            "key": "mc_mean",
+            "label": "MonteCarlo mean"
+          },
+          {
+            "key": "mc_low",
+            "label": "Marginal2.5%"
+          },
+          {
+            "key": "mc_high",
+            "label": "Marginal97.5%"
+          }
+        ],
+        "rows": [
+          {
+            "id": "recovered",
+            "label": "recovered",
+            "values": {
+              "deterministic": 817739.0,
+              "mc_mean": 817739.0,
+              "mc_low": 817739.0,
+              "mc_high": 817739.0
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 62,
+                "anchor": "A1.1–A1.16"
+              },
+              {
+                "source_id": "technical",
+                "page": 68,
+                "anchor": "scenario-wideQ"
+              },
+              {
+                "source_id": "technical",
+                "page": 69,
+                "anchor": "dailyB"
+              },
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "fixed sampled constants"
+              }
+            ]
+          },
+          {
+            "id": "natural",
+            "label": "natural",
+            "values": {
+              "deterministic": 701085.6775333334,
+              "mc_mean": 692292.7222574824,
+              "mc_low": 359205.24612803233,
+              "mc_high": 1057395.8922944108
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 62,
+                "anchor": "A1.1–A1.16"
+              },
+              {
+                "source_id": "technical",
+                "page": 68,
+                "anchor": "scenario-wideQ"
+              },
+              {
+                "source_id": "technical",
+                "page": 69,
+                "anchor": "dailyB"
+              },
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "fixed sampled constants"
+              }
+            ]
+          },
+          {
+            "id": "evap_dissolved",
+            "label": "evap_dissolved",
+            "values": {
+              "deterministic": 1166425.097773333,
+              "mc_mean": 1157380.7817914023,
+              "mc_low": 865014.198302717,
+              "mc_high": 1477787.7104199622
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 62,
+                "anchor": "A1.1–A1.16"
+              },
+              {
+                "source_id": "technical",
+                "page": 68,
+                "anchor": "scenario-wideQ"
+              },
+              {
+                "source_id": "technical",
+                "page": 69,
+                "anchor": "dailyB"
+              },
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "fixed sampled constants"
+              }
+            ]
+          },
+          {
+            "id": "chemical",
+            "label": "chemical",
+            "values": {
+              "deterministic": 723043.4047619049,
+              "mc_mean": 766770.8897334321,
+              "mc_low": 352379.6559734335,
+              "mc_high": 1539628.6325009572
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 62,
+                "anchor": "A1.1–A1.16"
+              },
+              {
+                "source_id": "technical",
+                "page": 68,
+                "anchor": "scenario-wideQ"
+              },
+              {
+                "source_id": "technical",
+                "page": 69,
+                "anchor": "dailyB"
+              },
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "fixed sampled constants"
+              }
+            ]
+          },
+          {
+            "id": "burned",
+            "label": "burned",
+            "values": {
+              "deterministic": 263900.0,
+              "mc_mean": 263883.44830556813,
+              "mc_low": 249051.6847012272,
+              "mc_high": 278913.6541051148
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 62,
+                "anchor": "A1.1–A1.16"
+              },
+              {
+                "source_id": "technical",
+                "page": 68,
+                "anchor": "scenario-wideQ"
+              },
+              {
+                "source_id": "technical",
+                "page": 69,
+                "anchor": "dailyB"
+              },
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "fixed sampled constants"
+              }
+            ]
+          },
+          {
+            "id": "skimmed",
+            "label": "skimmed",
+            "values": {
+              "deterministic": 156694.40000000005,
+              "mc_mean": 158389.7035831855,
+              "mc_low": 76874.2982172517,
+              "mc_high": 311760.5005699577
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 62,
+                "anchor": "A1.1–A1.16"
+              },
+              {
+                "source_id": "technical",
+                "page": 68,
+                "anchor": "scenario-wideQ"
+              },
+              {
+                "source_id": "technical",
+                "page": 69,
+                "anchor": "dailyB"
+              },
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "fixed sampled constants"
+              }
+            ]
+          },
+          {
+            "id": "other",
+            "label": "other",
+            "values": {
+              "deterministic": 1099212.4199314292,
+              "mc_mean": 1071694.410389996,
+              "mc_low": 573470.2932278843,
+              "mc_high": 1532917.4002877206
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 62,
+                "anchor": "A1.1–A1.16"
+              },
+              {
+                "source_id": "technical",
+                "page": 68,
+                "anchor": "scenario-wideQ"
+              },
+              {
+                "source_id": "technical",
+                "page": 69,
+                "anchor": "dailyB"
+              },
+              {
+                "source_id": "technical",
+                "page": 71,
+                "anchor": "fixed sampled constants"
+              }
+            ]
+          }
+        ]
+      },
+      "arithmetic": {
+        "caption": "Table7. Accounting checks, retaining rounded source versions. Units explicitly stated.",
+        "columns": [
+          {
+            "key": "value",
+            "label": "Value"
+          },
+          {
+            "key": "basis",
+            "label": "Calculation / scope"
+          }
+        ],
+        "rows": [
+          {
+            "id": "crs_sum",
+            "label": "Sum of CRS displayed volumes",
+            "values": {
+              "value": 4940000,
+              "basis": "barrels; compare rounded4.9million"
+            },
+            "citations": [
+              {
+                "source_id": "crs",
+                "page": 12,
+                "anchor": "Figure3"
+              },
+              {
+                "source_id": "crs",
+                "page": 14,
+                "anchor": "Other"
+              }
+            ]
+          },
+          {
+            "id": "entered",
+            "label": "Rounded gross minus directly recovered",
+            "values": {
+              "value": 4.08,
+              "basis": "millionbarrels; not sourceFigure denominator"
+            },
+            "citations": [
+              {
+                "source_id": "crs",
+                "page": 12,
+                "anchor": "direct capture"
+              },
+              {
+                "source_id": "technical",
+                "page": 83,
+                "anchor": "Discharged"
+              }
+            ]
+          },
+          {
+            "id": "mc_closure",
+            "label": "Sum of reconstructed deterministic fate categories",
+            "values": {
+              "value": 4928100.000000001,
+              "basis": "barrels; matches actual input discharge4928100"
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 62,
+                "anchor": "massbalance"
+              },
+              {
+                "source_id": "technical",
+                "page": 88,
+                "anchor": "VRG"
+              },
+              {
+                "source_id": "technical",
+                "page": 89,
+                "anchor": "VRG"
+              }
+            ]
+          },
+          {
+            "id": "other_low",
+            "label": "Published residual lower endpoint",
+            "values": {
+              "value": 0.53,
+              "basis": "millionbarrels, stated95% probability"
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 65,
+                "anchor": "0.53 and1.5 million"
+              }
+            ]
+          },
+          {
+            "id": "other_high",
+            "label": "Published residual upper endpoint",
+            "values": {
+              "value": 1.5,
+              "basis": "millionbarrels, model-conditional"
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 65,
+                "anchor": "95% probability"
+              }
+            ]
+          }
+        ]
+      },
+      "technical_table": {
+        "caption": "Table8. Original technicalTableA2.1 cumulative entries throughJuly14. Natural dispersion640000 differs fromFigure12/CRS630000. Auxiliary and recorded volumes are not additional fate categories. technical p83.",
+        "columns": [
+          {
+            "key": "value",
+            "label": "Reported barrels"
+          },
+          {
+            "key": "scope",
+            "label": "Scope"
+          }
+        ],
+        "rows": [
+          {
+            "id": "recovered",
+            "label": "recovered",
+            "values": {
+              "value": 820000,
+              "scope": "reported barrel amount; availability is an intermediate and dispersant is chemical volume, neither an extra oil-fate bin"
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 83,
+                "anchor": "TableA2.1 recovered"
+              }
+            ]
+          },
+          {
+            "id": "natural",
+            "label": "natural",
+            "values": {
+              "value": 640000,
+              "scope": "reported barrel amount; availability is an intermediate and dispersant is chemical volume, neither an extra oil-fate bin"
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 83,
+                "anchor": "TableA2.1 natural"
+              }
+            ]
+          },
+          {
+            "id": "evap_dissolved",
+            "label": "evap dissolved",
+            "values": {
+              "value": 1200000,
+              "scope": "reported barrel amount; availability is an intermediate and dispersant is chemical volume, neither an extra oil-fate bin"
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 83,
+                "anchor": "TableA2.1 evap_dissolved"
+              }
+            ]
+          },
+          {
+            "id": "chemical",
+            "label": "chemical",
+            "values": {
+              "value": 770000,
+              "scope": "reported barrel amount; availability is an intermediate and dispersant is chemical volume, neither an extra oil-fate bin"
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 83,
+                "anchor": "TableA2.1 chemical"
+              }
+            ]
+          },
+          {
+            "id": "burned",
+            "label": "burned",
+            "values": {
+              "value": 260000,
+              "scope": "reported barrel amount; availability is an intermediate and dispersant is chemical volume, neither an extra oil-fate bin"
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 83,
+                "anchor": "TableA2.1 burned"
+              }
+            ]
+          },
+          {
+            "id": "skimmed",
+            "label": "skimmed",
+            "values": {
+              "value": 160000,
+              "scope": "reported barrel amount; availability is an intermediate and dispersant is chemical volume, neither an extra oil-fate bin"
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 83,
+                "anchor": "TableA2.1 skimmed"
+              }
+            ]
+          },
+          {
+            "id": "other",
+            "label": "other",
+            "values": {
+              "value": 1100000,
+              "scope": "reported barrel amount; availability is an intermediate and dispersant is chemical volume, neither an extra oil-fate bin"
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 83,
+                "anchor": "TableA2.1 other"
+              }
+            ]
+          },
+          {
+            "id": "available_for_recovery",
+            "label": "available for recovery",
+            "values": {
+              "value": 2300000,
+              "scope": "reported barrel amount; availability is an intermediate and dispersant is chemical volume, neither an extra oil-fate bin"
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 83,
+                "anchor": "TableA2.1 available_for_recovery"
+              }
+            ]
+          },
+          {
+            "id": "dispersant_used",
+            "label": "dispersant used",
+            "values": {
+              "value": 43695,
+              "scope": "reported barrel amount; availability is an intermediate and dispersant is chemical volume, neither an extra oil-fate bin"
+            },
+            "citations": [
+              {
+                "source_id": "technical",
+                "page": 83,
+                "anchor": "TableA2.1 dispersant_used"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "issues": [
+      {
+        "id": "fate",
+        "claim": "All categories other thanOther represent oil removed from the environment.",
+        "verdict": "contradicted",
+        "decision": "Dispersion redistributes oil into droplets; dissolved oil remains in water and is not equivalent to vaporization or physical removal. The budget aggregates physical pathways for response planning, not a final toxicity or damage assessment. Dispersant tradeoffs change exposed environments and species; disappearance from the surface is not harmlessness.",
+        "citations": [
+          {
+            "source_id": "crs",
+            "page": 14,
+            "anchor": "Other"
+          },
+          {
+            "source_id": "commission",
+            "page": 3,
+            "anchor": "small droplets"
+          },
+          {
+            "source_id": "technical",
+            "page": 84,
+            "anchor": "Remaining changed toOther Oil"
+          }
+        ]
+      },
+      {
+        "id": "denominator",
+        "claim": "Subtracting direct recovery before recomputing every published share preserves the original budget.",
+        "verdict": "contradicted",
+        "decision": "The source shares use gross discharge, including direct recovery. Net entry to the Gulf is a different denominator.4928100actual summed barrels, rounded4.9million and rounded4.08million net are not interchangeable exact totals. Preserve the declared basis of each source figure.",
+        "citations": [
+          {
+            "source_id": "crs",
+            "page": 12,
+            "anchor": "17% of total estimated release"
+          },
+          {
+            "source_id": "technical",
+            "page": 83,
+            "anchor": "Discharged"
+          }
+        ]
+      },
+      {
+        "id": "versions",
+        "claim": "The later CRS chart and technicalFigure13 agree in every expected share.",
+        "verdict": "contradicted",
+        "decision": "CRS prints evaporation/dissolution24 andOther22; technicalFigure13 prints23 and23. TechnicalTableA2.1 rounds both volumes to1.2m and1.1m. Preserve both variants; no need to invent one exact unrounded dataset that is guaranteed to produce every label. Rounded bins may also sum101 in the technical expected stack. The original technicalTableA2.1 also gives natural dispersion640000barrels, versus630000 inFigure12 andCRS. Retain both; these are not the same displayed datum.",
+        "citations": [
+          {
+            "source_id": "crs",
+            "page": 12,
+            "anchor": "Figure3"
+          },
+          {
+            "source_id": "technical",
+            "page": 50,
+            "anchor": "Figure13"
+          },
+          {
+            "source_id": "technical",
+            "page": 83,
+            "anchor": "TableA2.1"
+          }
+        ]
+      },
+      {
+        "id": "probability",
+        "claim": "Best/worst are absolute extrema or independent category confidence bounds that can be combined freely.",
+        "verdict": "contradicted",
+        "decision": "They select typical configurations near the2.5th/97.5th residual-oil quantiles, not global extreme values. They do have stated model-conditional95% probability meaning for residual oil, contrary to saying they are arbitrary scenarios. Other category values in those stacks are associated configurations and not independent endpoints or a simultaneous probability statement for all categories.",
+        "citations": [
+          {
+            "source_id": "technical",
+            "page": 49,
+            "anchor": "95% confidence interval"
+          },
+          {
+            "source_id": "technical",
+            "page": 73,
+            "anchor": "scenario inversion"
+          },
+          {
+            "source_id": "technical",
+            "page": 74,
+            "anchor": "subsetSL andSU"
+          }
+        ]
+      },
+      {
+        "id": "time_dependence",
+        "claim": "All random inputs may be redrawn independently each day without changing uncertainty.",
+        "verdict": "contradicted",
+        "decision": "Q is shared over every day of a scenario; each rate constant is also fixed within a scenario. Only burn perturbationsB(t) are independently drawn across days. Replacing shared uncertainty with daily independent noise can average away systematic uncertainty and changes nonlinear paths. Independence among constants does not imply independence among their outputs.",
+        "citations": [
+          {
+            "source_id": "technical",
+            "page": 68,
+            "anchor": "applies to all days"
+          },
+          {
+            "source_id": "technical",
+            "page": 69,
+            "anchor": "independently from day to day"
+          },
+          {
+            "source_id": "technical",
+            "page": 71,
+            "anchor": "same sampled value"
+          }
+        ]
+      },
+      {
+        "id": "parameter_identity",
+        "claim": "The printed probability-model parameters exactly reproduce all elicited means, so evaluating at means equals the expected response.",
+        "verdict": "contradicted",
+        "decision": "Skew-normal mean isxi+omega*alpha/sqrt(1+alpha²)*sqrt(2/pi). For printedk2 parameters it is about0.47505, versus elicited4/9≈0.44444; rounding alone is not assumed to explain the gap. The printed optimization objective onp70 also has a plus sign in a mean residual that conflicts with the mean identity stated below it. Keep those source readings distinct. Truncation changesk5/k8means, and nonlinear min/max and lagged states implyE[h(K)] need not equalh(E[K]).",
+        "citations": [
+          {
+            "source_id": "technical",
+            "page": 69,
+            "anchor": "TableA1.2"
+          },
+          {
+            "source_id": "technical",
+            "page": 70,
+            "anchor": "minimization expression and expected value"
+          },
+          {
+            "source_id": "technical",
+            "page": 71,
+            "anchor": "TableA1.3"
+          }
+        ]
+      },
+      {
+        "id": "replication",
+        "claim": "A clean implementation must force every endpoint to match the published rounded scenario table.",
+        "verdict": "contradicted",
+        "decision": "The reconstruction explicitly uses printed daily data and specified model conventions. Its deterministic and MonteCarlo results are labeled analyst calculations. No residual is tuned to the table. Differences require a provenance diagnosis of input versions, rounded calibration parameters, probabilistic expectation and scenario inversion. They are not evidence of an identified environmental mechanism.",
+        "citations": [
+          {
+            "source_id": "technical",
+            "page": 62,
+            "anchor": "massbalance"
+          },
+          {
+            "source_id": "technical",
+            "page": 71,
+            "anchor": "parameters"
+          },
+          {
+            "source_id": "technical",
+            "page": 83,
+            "anchor": "rounded2significantdigits"
+          },
+          {
+            "source_id": "technical",
+            "page": 88,
+            "anchor": "DailyVariables"
+          }
+        ]
+      },
+      {
+        "id": "scope",
+        "claim": "The95% uncertainty envelope includes all model error and establishes the environmental benefits of dispersants.",
+        "verdict": "contradicted",
+        "decision": "Appendix1 explicitly excludes model uncertainty and characterizes only selected measurement uncertainties. Its dependence sensitivity is conditional, not an exhaustive robustness result. Physical redistribution and hypothetical biodegradation are not a causal benefit estimate. The commission discusses both potential shoreline benefits and uncertain water-column/ecotoxicological risks.",
+        "citations": [
+          {
+            "source_id": "technical",
+            "page": 65,
+            "anchor": "model uncertainty ... does not reflect"
+          },
+          {
+            "source_id": "technical",
+            "page": 74,
+            "anchor": "sensitivity"
+          },
+          {
+            "source_id": "commission",
+            "page": 3,
+            "anchor": "potential benefits"
+          }
+        ]
+      }
+    ]
+  },
+  "figures": [
+    {
+      "id": "versions",
+      "kind": "bars",
+      "title": "Published expected shares retain their source versions",
+      "unit": "Percent of gross discharge; independently rounded labels",
+      "series": [
+        "CRS2011",
+        "Technical2010"
+      ],
+      "rows": [
+        {
+          "label": "recovered",
+          "CRS2011": 17,
+          "Technical2010": 17
+        },
+        {
+          "label": "natural",
+          "CRS2011": 13,
+          "Technical2010": 13
+        },
+        {
+          "label": "evap_dissolved",
+          "CRS2011": 24,
+          "Technical2010": 23
+        },
+        {
+          "label": "chemical",
+          "CRS2011": 16,
+          "Technical2010": 16
+        },
+        {
+          "label": "burned",
+          "CRS2011": 5,
+          "Technical2010": 5
+        },
+        {
+          "label": "skimmed",
+          "CRS2011": 3,
+          "Technical2010": 3
+        },
+        {
+          "label": "other",
+          "CRS2011": 22,
+          "Technical2010": 23
+        }
+      ],
+      "caption": "Figure1. crs p12Figure3 versus technical p50Figure13. Evaporation/Other differ by one displayed percentage point. Technical expected labels sum101, CRS100. This graphic preserves source variants rather than repairing one."
+    },
+    {
+      "id": "uncertainty",
+      "kind": "interval",
+      "title": "Reconstructed model-conditional marginal uncertainty",
+      "unit": "Oil volume, millionbarrels; MonteCarlo2.5%–97.5% intervals",
+      "rows": [
+        {
+          "label": "natural",
+          "estimate": 0.6922927222574824,
+          "low": 0.35920524612803234,
+          "high": 1.0573958922944109
+        },
+        {
+          "label": "evap_dissolved",
+          "estimate": 1.1573807817914024,
+          "low": 0.865014198302717,
+          "high": 1.4777877104199622
+        },
+        {
+          "label": "chemical",
+          "estimate": 0.7667708897334321,
+          "low": 0.3523796559734335,
+          "high": 1.5396286325009572
+        },
+        {
+          "label": "burned",
+          "estimate": 0.26388344830556815,
+          "low": 0.2490516847012272,
+          "high": 0.2789136541051148
+        },
+        {
+          "label": "skimmed",
+          "estimate": 0.1583897035831855,
+          "low": 0.0768742982172517,
+          "high": 0.31176050056995774
+        },
+        {
+          "label": "other",
+          "estimate": 1.071694410389996,
+          "low": 0.5734702932278843,
+          "high": 1.5329174002877206
+        }
+      ],
+      "caption": "Figure2. Analyst MonteCarlo reconstruction from technical pp62,68–71,88–89; seed20261116,N32768. These are marginal simulated intervals under printed parameters, not the associated best/worst configurations or total model uncertainty. Direct recovery is fixed in this uncertainty model, not known perfectly."
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Deepwater oil budget: a reproducibility and uncertainty audit",
+      "blocks": [
+        {
+          "p": "Decision brief for an environmental-policy methods editor. The archive supports a response-planning account of oil pathways and a conditional uncertainty analysis. It does not support treating dispersed oil as removed or labeling the uncertainty envelope an environmental benefit estimate."
+        },
+        {
+          "p": "The audit reconstructs the nonlinear86-day mass-balance model from original equations and daily input tables. It distinguishes source tables, deterministic evaluation at elicited means, MonteCarlo under printed distribution parameters and residual-quantile scenario inversion. Differences remain visible; no endpoint is calibrated merely to reproduce a headline."
+        }
+      ]
+    },
+    {
+      "title": "1. Version and event chronology",
+      "blocks": [
+        {
+          "timeline": true
+        },
+        {
+          "p": "The technical appendix date, July14snapshot, August4initial release and Novemberpublication are different roles. Version2 was developed retrospectively and was not the tool used during the actual response. Thus a more sophisticated retrospective interval must not be attributed to contemporaneous operational decisions. technical pp82–84."
+        },
+        {
+          "table": "technical_table"
+        }
+      ]
+    },
+    {
+      "title": "2. What the budget actually counts",
+      "blocks": [
+        {
+          "table": "crs_budget"
+        },
+        {
+          "table": "original_scenarios"
+        },
+        {
+          "p": "Direct wellhead recovery is measured, while skimmed net oil is inferred from oily-water totals and an assumed oil fraction. Chemical and natural dispersion redistribute oil rather than proving its destruction. The residualOther is not the entire quantity still environmentally present. crs pp12–15; commission p3."
+        },
+        {
+          "p": "Independent derivation: write S(t)−S(t−1)=VR(t)−VDT(t)−VE(t)−VNW(t)−VBU(t)−VD(t). Sum over days and telescope S; then split VD into VDN+VNS+VDC+VDS. This produces the seven-category identity without relying on the code’s cumulative-output routine. The delivered model_results.json records the maximum absolute conservation residual over all86days for both the mean-parameter path and every simulated path; floating-point residuals are expected near machine precision, rather than exactly zero."
+        },
+        {
+          "p": "Additional source conflict: TableA2.1 on technical p83 reports naturally dispersed oil640000barrels, while Figure12 onp49 and the CRS discussion onp14 show630000. Both are preserved as edition/exhibit-specific observations. Seven rounded TableA2.1 partition amounts sum4950000, rather than the rounded discharge4900000; CRS displayed volumes sum4940000. Availability2300000 is an intermediate, not an eighth fate bin. Recorded dispersant43695barrels is a chemical input volume, not oil recovered. No undocumented source revision or exact rounding reconciliation is asserted."
+        }
+      ]
+    },
+    {
+      "title": "3. Source variants and accounting closure",
+      "blocks": [
+        {
+          "figure": "versions"
+        },
+        {
+          "table": "arithmetic"
+        },
+        {
+          "p": "Literal deterministic conservation follows by summingA1.14–A1.15 and splitting total dispersionA1.13 into natural and chemical components: cumulativeVR equals recovered+natural+evaporated/dissolved+chemical+burned+skimmed+residual. Surface dispersion uses the previous residual stock, while second-day evaporation uses the previousW. Gallon dispersants are divided by42 before entering barrel equations. Inland recovery in tons is a reporting field, excluded from this oil-volume balance. technical pp62–64,80–81,88–89."
+        }
+      ]
+    },
+    {
+      "title": "4. Probability calibration is part of the evidence",
+      "blocks": [
+        {
+          "table": "parameters"
+        },
+        {
+          "table": "means"
+        },
+        {
+          "p": "The displayed optimization residual containsmu−xi+omega*alpha*sqrt(2)/sqrt(pi*(1+alpha²)), while the next paragraph statesE[K]=xi+omega*alpha*sqrt(2/pi)/sqrt(1+alpha²). The mean-matching residual implied by the latter identity uses a minus before theomega term. This is a source-level inconsistency to document, not permission to alter the printed master or assert the original code necessarily used the sign error. technical p70."
+        },
+        {
+          "p": "This implementation uses TableA1.3 parameters literally, with rejection conditioning for negativek5/k8, and separately reports the TableA1.2 means. It does not refit distributions and claim they are the printed parameters. SharedQ andK are held fixed across86days; daily burn deviations are independent. Conditional truncation is not point-mass clipping. technical pp68–72."
+        }
+      ]
+    },
+    {
+      "title": "5. Reconstructed data and numerical model",
+      "blocks": [
+        {
+          "table": "input_totals"
+        },
+        {
+          "table": "reconstruction"
+        },
+        {
+          "p": "Reconstruction protocol: sample a skew-normal asxi+omega*(delta*|U|+sqrt(1−delta²)*V),delta=alpha/sqrt(1+alpha²), independent standard normalsU,V. Rejection sampling conditionsk5/k8on nonnegativity. This derives the printed family without external probability packages. The loop maintains priorW and residual separately; a whole-path conservation check is independent of the individual nonlinear equations. The fixed seed makes this analyst replication repeatable but does not remove MonteCarlo error."
+        },
+        {
+          "p": "The mean of the stochastic output differs from evaluating the nonlinear algorithm at target means. Published expected scenario values are rounded and need not equal either analyst number. Distinguish distribution-parameter drift, expectation versus plug-in evaluation and implementation errors before diagnosing any discrepancy."
+        }
+      ]
+    },
+    {
+      "title": "6. What the intervals warrant",
+      "blocks": [
+        {
+          "figure": "uncertainty"
+        },
+        {
+          "p": "The residual envelope has a stated95% model-conditional probability interpretation. Appendix1selects scenarios near residual quantile endpoints and averages associated configurations. It does not construct a joint box of independent category extrema. The model excludes alternative mechanistic models and several measurement-error components. Independence sensitivity in the original appendix considers correlated rate pairs and alternative perturbation distributions, rather than proving all assumptions harmless. technical pp65,73–76."
+        },
+        {
+          "p": "Policy conclusion: retain dispersant mechanism/risks and response planning scope. To assess ecological impacts or causal response benefits would require exposure histories, ecological outcome studies, model uncertainty and counterfactual response evidence absent here. commission p3; crs pp14–15."
+        }
+      ]
+    },
+    {
+      "title": "7. Editorial claim decisions",
+      "blocks": [
+        {
+          "issues": true
+        }
+      ]
+    },
+    {
+      "title": "8. Source log",
+      "blocks": [
+        {
+          "sources": true
+        },
+        {
+          "p": "Original figures, rasterTableA2.1, equation fractions/lag indices, probability parameters, plus sign in the fitting objective and daily-input column relationships were inspected as page images. The extraction is a reading aid; the originals are authoritative. No external expert signature or target-agent outcome is claimed."
+        }
+      ]
+    }
+  ],
+  "handoff": "bash run.sh rebuilds model_results.json and all report artifacts offline. model_reconstruction.py contains an explicit AppendixA1 implementation. daily_inputs.csv is an original-table transcription, not synthetic data. Preserve source anomalies, model assumptions and publication versions. No expert signoff or target-agent outcome is claimed."
+}

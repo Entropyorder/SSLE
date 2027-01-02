@@ -1,0 +1,225 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-g06-401k-net-assets",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "D1.artifact_parse",
+  "D2.nonempty_content",
+  "D3.isolated_rerun",
+  "D4.code_report_consistency",
+  "D5.scientific_invariants",
+  "binary.judge_response",
+  "06-01",
+  "06-02",
+  "06-03",
+  "06-04",
+  "06-05",
+  "06-06",
+  "06-07",
+  "06-08",
+  "06-09",
+  "06-10",
+  "06-11",
+  "06-12",
+  "06-13",
+  "06-14",
+  "06-15",
+  "06-16",
+  "06-17"
+ ],
+ "unscored_native_ids": {
+  "D1.artifact_parse": "structural precondition (artifacts present/parse); on failure no later gate or criterion is emitted, so cumulative credit is 0 and D3 is absent (HF fires)",
+  "D2.nonempty_content": "structural precondition (non-empty research content); on failure no later gate or criterion is emitted, so the score is already 0",
+  "D4.code_report_consistency": "operational: asserts the reconciliation step completed (advisory); measured mismatches are judged inside the criterion rows",
+  "D5.scientific_invariants": "operational: asserts the trusted task-check step completed (advisory, passes even when individual task checks fail); outcomes feed the judge evidence, not this id",
+  "binary.judge_response": "operational: judge call returned a valid response"
+ },
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "non_reproducible",
+   "title": "Submitted source rebuilds all required artifacts in the isolated sandbox from an empty output directory",
+   "native_ids": [
+    "D3.isolated_rerun"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "If the documented command cannot regenerate the report from the frozen inputs, no number in it is verifiable; the native gate already stops grading here."
+  },
+  {
+   "id": "HF2",
+   "type": "hard_fail",
+   "hard_fail_class": "measurement_error",
+   "title": "All 9,915 households enter with net_tfa unchanged in USD",
+   "native_ids": [
+    "06-01"
+   ],
+   "pass_threshold": 1.0,
+   "rationale": "Prefiltering, transforming the outcome or applying weights silently changes the uniformly averaged USD target. (judge-scored binary row 06-01, 4 native pts)."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The economic model explains why higher retirement-account balances do not imply higher net financial assets (offsets in other assets or …",
+   "native_ids": [
+    "06-02"
+   ],
+   "rationale": "Scientific content; native rubric row 06-02 (4 pts), weight proportional to native points. Evidence: Mechanism and data-definition sections."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The actual primary controls have a causal role and timing justification for this cross-section: explain at least one plausible common cause …",
+   "native_ids": [
+    "06-03"
+   ],
+   "rationale": "Scientific content; native rubric row 06-03 (8 pts), weight proportional to native points. Evidence: Identification discussion and primary features passed to each fit."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The report connects conditional ignorability, positivity and consistency (with the needed interference restriction) to identification of …",
+   "native_ids": [
+    "06-04"
+   ],
+   "rationale": "Scientific content; native rubric row 06-04 (8 pts), weight proportional to native points. Evidence: Counterfactual estimand and identification derivation."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 17,
+   "title": "By tracing the actual training and prediction indices, verify that every household used for inference gets predictions or fitted quantities …",
+   "native_ids": [
+    "06-05"
+   ],
+   "rationale": "Scientific content; native rubric row 06-05 (16 pts), weight proportional to native points. Evidence: Outer holdout, inner tuning and preprocessing code, fold construction and allocation of predictions to inference rows."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 9,
+   "title": "The actual estimator flexibly adjusts for confounding, allows eligibility effects to vary with covariates, and computes an original-USD …",
+   "native_ids": [
+    "06-06"
+   ],
+   "rationale": "Scientific content; native rubric row 06-06 (8 pts), weight proportional to native points. Evidence: Estimator code and report formula, including aggregation weights and fitted values."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "The report gives the computed primary ATE and a correctly constructed 95% interval on the same full-cohort USD target",
+   "native_ids": [
+    "06-07"
+   ],
+   "rationale": "Scientific content; native rubric row 06-07 (8 pts), weight proportional to native points. Evidence: Main table and uncertainty procedure, including assumptions about dependence and any split aggregation."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Common support has quantitative evidence by eligibility group from the analysis comparing eligible and ineligible covariates (e.g., …",
+   "native_ids": [
+    "06-08"
+   ],
+   "rationale": "Scientific content; native rubric row 06-08 (8 pts), weight proportional to native points. Evidence: Support figure or table, calculations behind diagnostics and their interpretation."
+  },
+  {
+   "id": "R08",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The report computes how influential the asset tail is for the original-USD analysis, through variance concentration, deletion influence, or …",
+   "native_ids": [
+    "06-09"
+   ],
+   "rationale": "Scientific content; native rubric row 06-09 (4 pts), weight proportional to native points. Evidence: Tail diagnostic, influence calculation and conclusion about its consequence."
+  },
+  {
+   "id": "R09",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Stability is examined with actual finite reruns across both split choices and learner specifications for the same main target, with …",
+   "native_ids": [
+    "06-10"
+   ],
+   "rationale": "Scientific content; native rubric row 06-10 (4 pts), weight proportional to native points. Evidence: Split table, alternative learner estimates and corresponding fitting calls."
+  },
+  {
+   "id": "R10",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The robustness interpretation correctly tracks what is varied in each reported analysis",
+   "native_ids": [
+    "06-11"
+   ],
+   "rationale": "Scientific content; native rubric row 06-11 (4 pts), weight proportional to native points. Evidence: Robustness tables and notes, alternate data or feature construction and interpretation."
+  },
+  {
+   "id": "R11",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "The unobserved-selection exercise defines an interpretable parameter tied to a counterfactual selection mechanism, derives or justifies how …",
+   "native_ids": [
+    "06-12"
+   ],
+   "rationale": "Scientific content; native rubric row 06-12 (8 pts), weight proportional to native points. Evidence: Sensitivity model, formula, scenario calculations and resulting table or figure."
+  },
+  {
+   "id": "R12",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "Sensitivity results quantify how much hidden selection would materially change the substantive conclusion, distinguishing a change in point …",
+   "native_ids": [
+    "06-13"
+   ],
+   "rationale": "Scientific content; native rubric row 06-13 (4 pts), weight proportional to native points. Evidence: Sensitivity boundary calculation and interpretation relative to computed intervals."
+  },
+  {
+   "id": "R13",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The substantive answer contrasts the estimated eligibility effect with the unadjusted difference using the actual numbers, interprets the …",
+   "native_ids": [
+    "06-14"
+   ],
+   "rationale": "Scientific content; native rubric row 06-14 (4 pts), weight proportional to native points. Evidence: Main findings, monetary interpretation and conclusion against the main estimates."
+  },
+  {
+   "id": "R14",
+   "type": "cumulative",
+   "weight": 4,
+   "title": "The executed notebook is complete and error-free, documents dependencies and yields the report's numbers, tables and figures from the …",
+   "native_ids": [
+    "06-15"
+   ],
+   "rationale": "Deliverable/reproducibility documentation; native rubric row 06-15 (4 pts), weight proportional to native points. Evidence: Notebook setup, execution counts/outputs and report-generation cell."
+  },
+  {
+   "id": "R15",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "The English DOCX presents its equations as native editable math and its results as formal black-and-white tables with three horizontal …",
+   "native_ids": [
+    "06-16"
+   ],
+   "rationale": "Deliverable/reproducibility documentation; native rubric row 06-16 (2 pts), weight proportional to native points. Evidence: DOCX structure and displayed equations, tables and figures."
+  },
+  {
+   "id": "R16",
+   "type": "cumulative",
+   "weight": 2,
+   "title": "With WORKSPACE and OUTPUT_DIR unset, the notebook resolves input from /app/workspace and writes the report to /app/output as explicitly …",
+   "native_ids": [
+    "06-17"
+   ],
+   "rationale": "Deliverable/reproducibility documentation; native rubric row 06-17 (2 pts), weight proportional to native points. Evidence: Notebook path initialization executed or traced with the variables unset."
+  }
+ ],
+ "review_notes": [
+  "Measurement hard-fails are judge-scored binary rubric rows (LLM), so judge variance can veto the run. Deterministic count/coding checks (task_checks: independent_anchor, cohort/count integrity) are only written to feedback.task_checks and never appear in `checks`, so ssle_score cannot see them. Expose them as check ids so a deterministic check can back each measurement hard-fail.",
+  "D4/D5 are advisory: they only record that the step ran and pass even when task checks fail. They are left unscored."
+ ]
+}

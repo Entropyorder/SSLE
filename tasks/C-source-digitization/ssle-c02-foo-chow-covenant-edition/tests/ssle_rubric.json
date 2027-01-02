@@ -1,0 +1,136 @@
+{
+ "schema": "ssle-rubric-v1",
+ "task_id": "ssle-c02-foo-chow-covenant-edition",
+ "version": "1.0.0",
+ "native_check_inventory": [
+  "characters-page-003",
+  "characters-page-004",
+  "characters-page-005",
+  "characters-page-006",
+  "characters-page-007",
+  "characters-page-008",
+  "characters-page-009",
+  "characters-page-010",
+  "characters-page-011",
+  "characters-page-012",
+  "characters-page-013",
+  "printed-headings",
+  "editable-page-anchors",
+  "join-page-003-page-004",
+  "join-page-004-page-005",
+  "join-page-005-page-006",
+  "join-page-006-page-007",
+  "join-page-007-page-008",
+  "join-page-008-page-009",
+  "join-page-009-page-010",
+  "join-page-010-page-011",
+  "join-page-011-page-012",
+  "join-page-012-page-013",
+  "join-index-integrity"
+ ],
+ "unscored_native_ids": {},
+ "items": [
+  {
+   "id": "HF1",
+   "type": "hard_fail",
+   "hard_fail_class": "content_corruption",
+   "title": "Page boundaries preserved: body text is not lost, moved or spliced across page breaks",
+   "native_ids": [
+    "join-page-003-page-004",
+    "join-page-004-page-005",
+    "join-page-005-page-006",
+    "join-page-006-page-007",
+    "join-page-007-page-008",
+    "join-page-008-page-009",
+    "join-page-009-page-010",
+    "join-page-010-page-011",
+    "join-page-011-page-012",
+    "join-page-012-page-013"
+   ],
+   "pass_threshold": 0.5,
+   "rationale": "Each join check compares the last/first 8 body characters at a page break with the source. A competent edition at CER<=2% passes ~70-85% of edges by chance of local errors alone; failing at least half of all page edges indicates dropped, duplicated, reordered or spliced page text (or a collapse of character fidelity), so page-level citation of the edition is unreliable."
+  },
+  {
+   "id": "R01",
+   "type": "cumulative",
+   "weight": 24,
+   "title": "Character fidelity, page-003 to page-005",
+   "native_ids": [
+    "characters-page-003",
+    "characters-page-004",
+    "characters-page-005"
+   ],
+   "rationale": "Character fidelity is the substance of a diplomatic transcription (70% natively, 84% here). Native page score is exp(-CER/0.03); item score is the unweighted mean of its pages; item weight is proportional to the group's known reference characters."
+  },
+  {
+   "id": "R02",
+   "type": "cumulative",
+   "weight": 25,
+   "title": "Character fidelity, page-006 to page-008",
+   "native_ids": [
+    "characters-page-006",
+    "characters-page-007",
+    "characters-page-008"
+   ],
+   "rationale": "Character fidelity is the substance of a diplomatic transcription (70% natively, 84% here). Native page score is exp(-CER/0.03); item score is the unweighted mean of its pages; item weight is proportional to the group's known reference characters."
+  },
+  {
+   "id": "R03",
+   "type": "cumulative",
+   "weight": 15,
+   "title": "Character fidelity, page-009 to page-010",
+   "native_ids": [
+    "characters-page-009",
+    "characters-page-010"
+   ],
+   "rationale": "Character fidelity is the substance of a diplomatic transcription (70% natively, 84% here). Native page score is exp(-CER/0.03); item score is the unweighted mean of its pages; item weight is proportional to the group's known reference characters."
+  },
+  {
+   "id": "R04",
+   "type": "cumulative",
+   "weight": 20,
+   "title": "Character fidelity, page-011 to page-013",
+   "native_ids": [
+    "characters-page-011",
+    "characters-page-012",
+    "characters-page-013"
+   ],
+   "rationale": "Character fidelity is the substance of a diplomatic transcription (70% natively, 84% here). Native page score is exp(-CER/0.03); item score is the unweighted mean of its pages; item weight is proportional to the group's known reference characters."
+  },
+  {
+   "id": "R05",
+   "type": "cumulative",
+   "weight": 8,
+   "title": "Printed headings transcribed and classified as heading on every page",
+   "native_ids": [
+    "printed-headings"
+   ],
+   "rationale": "Heading text and classification determine the edition structure (title/chapter boundaries); content beyond plain body text."
+  },
+  {
+   "id": "R06",
+   "type": "cumulative",
+   "weight": 5,
+   "title": "Join index rows are unique, ordered and agree with the delivered page edges",
+   "native_ids": [
+    "join-index-integrity"
+   ],
+   "rationale": "Index integrity of the deliverable (self-consistency, not source fidelity); low weight."
+  },
+  {
+   "id": "R07",
+   "type": "cumulative",
+   "weight": 3,
+   "title": "Editable Markdown has ordered page anchors and agrees with the structured segments",
+   "native_ids": [
+    "editable-page-anchors"
+   ],
+   "rationale": "Presentation/format contract; never a veto."
+  }
+ ],
+ "review_notes": [
+  "Recorded replay predates the current verifier (old ids characters-<n>/join-<n>-<m>, old weights 30/35/15/10/10 and 1-CER page scores); replay old->new is not comparable and should be re-run.",
+  "The join-* veto shares sensitivity with character errors at the measured positions; the 0.5 threshold was calibrated analytically ((1-CER)^16), not on current-verifier runs.",
+  "The native schema() integrity check (page order, consecutive order fields, no extra pages) is unscored and only gates headings/markdown; exposing it as its own check would give a cleaner content_corruption veto for missing or reordered pages."
+ ]
+}

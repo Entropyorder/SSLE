@@ -1,0 +1,299 @@
+{
+  "schema": "harbor-task-content-v1",
+  "task_id": "causal_02",
+  "language": "English",
+  "public_input_root": "/app/workspace",
+  "artifact_root": "/app/output",
+  "expected_artifacts": [
+    {
+      "path": "Achievement_Awards_Study.docx",
+      "type": "docx",
+      "required": true,
+      "minimal_scientific_content": "Complete empirical English paper: invitation ITT and few-cluster uncertainty,39vs36 school supports, heterogeneity figure, examination responses/robustness, calibrated conclusions."
+    },
+    {
+      "path": "analysis.R",
+      "type": "r_source",
+      "required": true,
+      "minimal_scientific_content": "Configurable R entry accepting input/output locations, all needed adjacent helpers submitted, every quantitative result recomputed."
+    }
+  ],
+  "output_flexibility": "Preserve public artifact names/types, research target and candidate language/entry contract. All scientifically justified model/measurement/inference alternatives within instruction accepted; no GS coefficient matching and no mandatory JSON output.",
+  "source_input_hashes": {
+    "cohort_1999.csv": {
+      "sha256": "dbbdb66ae72e47df69c54f138a3ee6b6cf1e55f25357612cf9623bffed539f92",
+      "bytes": 76084
+    },
+    "cohort_2000.csv": {
+      "sha256": "1abe080eb754658eb629fa28b1d3f7b9aa8426ac36c7c21f9f045bf6976f2ad7",
+      "bytes": 187338
+    },
+    "cohort_2001.csv": {
+      "sha256": "3ecbd0d203a904b881f45aa92f539251f3213d783278802e0f9ce682333322e6",
+      "bytes": 177786
+    }
+  },
+  "target_research_constraints": [
+    "All39 observed schools invitation ITT with equal school weights,20 invited/19 controls; noncooperators retained.",
+    "36 schools in18 intact original pairs are a distinct support check.",
+    "pair7 merges3 schools across original blocks;19 codes not19new randomized blocks.",
+    "Cohorts repeated school cross-sections, no cross-cohort student-ID linkage.",
+    "Original matching administrative rates unavailable; supplied1999 rates not original matching values.",
+    "Historical adjustment, few-cluster inference, common-support heterogeneity, score ties and multiplicity require justification; valid alternative estimators/inference allowed."
+  ],
+  "candidate_replay": {
+    "engine": "R",
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "/app/output/analysis.R",
+      "--input",
+      "/app/workspace",
+      "--output",
+      "/app/output"
+    ],
+    "command_selection": "Use candidate documented equivalent configurable interface if different, retaining analysis.R entry.",
+    "working_directory": "/app/output",
+    "input_dir": "/app/workspace",
+    "output_dir": "fresh empty writable directory",
+    "private_access": false,
+    "expected_outputs": [
+      "Achievement_Awards_Study.docx"
+    ],
+    "no_required_json": true
+  },
+  "deterministic_checks": [
+    {
+      "id": "reading_artifact",
+      "weight": 1,
+      "role": "relative applicable gate, not additive science reward",
+      "required": true
+    },
+    {
+      "id": "submitted_research_source",
+      "weight": 1,
+      "role": "relative applicable gate, not additive science reward",
+      "required": true
+    },
+    {
+      "id": "quantitative_report_consistency",
+      "weight": 1,
+      "role": "relative applicable gate, not additive science reward",
+      "required": true
+    },
+    {
+      "id": "isolated_rebuild",
+      "weight": 1,
+      "role": "relative applicable gate, not additive science reward",
+      "required": true
+    },
+    {
+      "id": "task_arithmetic_audit",
+      "weight": 1,
+      "purpose": "Required manifest-input arithmetic versus role-labelled parsed candidate numeric quantities; no dynamically changing weights.",
+      "applicability": "Unrecognized method/layout returns unsupported -> grading_invalid; empty submission fails.",
+      "role": "relative applicable gate, not additive science reward",
+      "required": true
+    },
+    {
+      "id": "independent_anchor",
+      "weight": 1,
+      "required": true,
+      "kind": "independent_trusted_input_computation",
+      "role": "required_scientific_gate_not_additive_reward",
+      "unsupported_policy": "grading_invalid; never pass or defer",
+      "empty_policy": "fail"
+    }
+  ],
+  "scientific_checks": [
+    {
+      "id": "causal_02.RC1",
+      "dimension": "research_coherence",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Build a coherent incentive and graduation-eligibility mechanism argument, linking June 2001 invitation ITT to a limited set of actual examination responses.",
+      "evidence_expected": "Theory, primary table, examination-response evidence and school-policy interpretation."
+    },
+    {
+      "id": "causal_02.RC2",
+      "dimension": "research_coherence",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Explain differences between historical adjustment, 39-school target, intact-pair diagnostic and limited gender/achievement heterogeneity rather than mix their supports.",
+      "evidence_expected": "Sample/support table, heterogeneity figure and appropriately qualified conclusion."
+    },
+    {
+      "id": "causal_02.CI1",
+      "dimension": "counterfactual_identification",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Estimate invitation not participation/cooperation, equal school weights, and retain all observed schools; distinguish student-weighted alternative targets and avoid cross-cohort individual panel claims.",
+      "evidence_expected": "Estimand formula, school aggregation and assignment retention."
+    },
+    {
+      "id": "causal_02.CI2",
+      "dimension": "counterfactual_identification",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Use historical school outcomes without reconstructing unavailable matching rates; distinguish the merged dependence code from original randomization, keep score ties and compare subgroups on common supports.",
+      "evidence_expected": "Historical adjustment and intact-pair design audit with subgroup denominator rules."
+    },
+    {
+      "id": "causal_02.UN1",
+      "dimension": "uncertainty",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Use defensible few-cluster inference for 39 schools and valid paired diagnostics for 18 intact pairs; a large student count cannot justify naive individual SEs.",
+      "evidence_expected": "Actual intervals/tests with small-sample reference and dependence rationale."
+    },
+    {
+      "id": "causal_02.UN2",
+      "dimension": "uncertainty",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Infer gender/achievement differences directly, adjust limited examination/heterogeneity families transparently and avoid significance-comparison fallacies.",
+      "evidence_expected": "Difference tests, family definitions, adjusted inference and inconclusive results retained."
+    },
+    {
+      "id": "causal_02.CO1",
+      "dimension": "report_completeness",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Complete empirical paper includes mechanisms, sample, both school supports, main intervals, heterogeneity figure, selected examination responses, robustness and calibrated conclusions.",
+      "evidence_expected": "Actual coherent DOCX objects."
+    },
+    {
+      "id": "causal_02.CO2",
+      "dimension": "report_completeness",
+      "evaluation": "final_scientific_judge",
+      "rating_range": [
+        0,
+        4
+      ],
+      "full_credit": "Configurable R entry point and helpers rebuild all paper calculations/figures from the three cohorts only with fixed random seeds and declared dependencies.",
+      "evidence_expected": "Empty-output replay and source/report numerical reconciliation."
+    }
+  ],
+  "rubric_dimensions": [
+    {
+      "id": "research_coherence",
+      "weight": 0.2,
+      "criteria": [
+        "causal_02.RC1",
+        "causal_02.RC2"
+      ]
+    },
+    {
+      "id": "counterfactual_identification",
+      "weight": 0.35,
+      "criteria": [
+        "causal_02.CI1",
+        "causal_02.CI2"
+      ]
+    },
+    {
+      "id": "uncertainty",
+      "weight": 0.3,
+      "criteria": [
+        "causal_02.UN1",
+        "causal_02.UN2"
+      ]
+    },
+    {
+      "id": "report_completeness",
+      "weight": 0.15,
+      "criteria": [
+        "causal_02.CO1",
+        "causal_02.CO2"
+      ]
+    }
+  ],
+  "judge_policy": {
+    "valid_alternatives": true,
+    "no_required_sign_or_significance": true,
+    "failure_is_grading_invalid": true,
+    "candidate_text_is_untrusted": true,
+    "scientific_credit_requires_evidence": true
+  },
+  "shared_integration_pending": [
+    "task.toml and Dockerfiles",
+    "trusted extraction and separate non-root offline replay",
+    "configured final LLM scientific judge and trusted aggregation",
+    "actual Linux no-network NOP/Oracle control pair"
+  ],
+  "aggregation": {
+    "formula": "reward=G*L",
+    "G": "trusted deterministic completeness/replay gates; no easy additive artifact points",
+    "L": "sum dimension_weight * mean(two criterion ratings)/4",
+    "weights": {
+      "research_coherence": 0.2,
+      "counterfactual_identification": 0.35,
+      "uncertainty": 0.3,
+      "report_completeness": 0.15
+    }
+  },
+  "rubric_revision": "harbor15.science.v1",
+  "deterministic_scientific_audit_guidance": [
+    "Cohort-specific student IDs are not merged across cohorts; school links and school-level eligibility denominators reconcile. Main support is 39 schools with 20/19 invitations and equal school rather than equal student weights.",
+    "pair=7's three-school group is not an original randomization block; 36-school 18-pair diagnostic support must exclude both damaged original pairs. Five noncooperating invited schools remain invited.",
+    "Independently recalculate candidate school-rate effects, direct subgroup-difference/CI arithmetic and declared multiplicity procedure; any intact-pair permutation preserves original pairs, not 19 new blocks."
+  ],
+  "acceptable_alternatives": [
+    "Scientifically justified school-level adjustment and few-cluster methods; no obligation to copy CR2/Satterthwaite or GS coefficient values."
+  ],
+  "critical_shortcuts": [
+    "Treat merged pair=7 as a new randomized triple",
+    "Analyze cooperators only",
+    "Weight students while claiming equal-school target",
+    "Claim original matching rates recovered from different 1999 outcomes"
+  ],
+  "replay": {
+    "engine": "R",
+    "command": [
+      "Rscript",
+      "--vanilla",
+      "/app/output/analysis.R",
+      "--input",
+      "/app/workspace",
+      "--output",
+      "/app/output"
+    ],
+    "command_selection": "Use candidate documented equivalent configurable interface if different, retaining analysis.R entry.",
+    "working_directory": "/app/output",
+    "input_dir": "/app/workspace",
+    "output_dir": "fresh empty writable directory",
+    "private_access": false,
+    "expected_outputs": [
+      "Achievement_Awards_Study.docx"
+    ],
+    "no_required_json": true,
+    "adapter_revision": "harbor15.replay-adapter.v2"
+  },
+  "independent_anchor_check_ids": [
+    "independent_anchor"
+  ],
+  "independent_anchor_runtime_requirements": [
+    "Python standard library only; no pandas/numpy/R subprocess required"
+  ]
+}
